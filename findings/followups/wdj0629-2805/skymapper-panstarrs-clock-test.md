@@ -1,7 +1,7 @@
 ---
 parent: wdj0629-2805
 id: skymapper-panstarrs-clock-test
-title: "The star changes by about 28% in violet light, in step with the clock, but Pan-STARRS does not show the wave before 2014"
+title: "The star faded by 22% in violet light, in step with the clock, but Pan-STARRS does not show the wave before 2014"
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-24
@@ -33,7 +33,7 @@ reproduce:
       label: "Pan-STARRS exposures of the target"
     - path: findings/followups/wdj0629-2805/code/skymapper-panstarrs-clock-test/ps1_field_det.csv
       label: "Pan-STARRS exposures of comparison stars"
-  data_inputs: "SkyMapper DR4 (TAP), Pan-STARRS DR2 (MAST), and lightcurves.csv of the finding (all included)"
+  data_inputs: "SkyMapper DR4 (TAP), Pan-STARRS DR2 (MAST), both included; lightcurves.csv of the finding"
 plot:
   mode: scatter
   x_label: "Year"
@@ -43,22 +43,32 @@ plot:
       color: "#7c3aed"
       style: points
       points:
-
+        - [2018.215, 12.49]
+        - [2019.192, -12.49]
     - label: "SkyMapper u (ultraviolet)"
       color: "#0891b2"
       style: points
       points:
-
+        - [2018.215, 22.29]
+        - [2019.192, -21.47]
+        - [2020.087, -0.82]
     - label: "SkyMapper g"
       color: "#15803d"
       style: points
       points:
-
+        - [2014.851, -0.72]
+        - [2018.215, 3.15]
+        - [2018.261, 1.33]
+        - [2020.707, -3.76]
     - label: "Pan-STARRS g"
       color: "#b45309"
       style: points
       points:
-
+        - [2011.022, 1.82]
+        - [2012.049, 0.6]
+        - [2013.111, -3.16]
+        - [2014.012, -1.4]
+        - [2014.146, 2.15]
 evidence:
   - label: "New data"
     value: "SkyMapper DR4 (2014-2021) and Pan-STARRS DR2 (2010-2015); neither is used in the finding"
@@ -87,7 +97,7 @@ I tested the published clock (period 1.748 yr, maximum at 2019.84) on two survey
 | g | 4 | 3.0 +/- 1.2% | 8 of 70 |
 | r | 4 | 1.2 +/- 1.2% | 27 of 66 |
 
-In violet the star faded by 0.27 mag, about 28%, between the two visits. The comparison stars scatter by 0.09 mag. The g and r values match the published 3.4% and 1.3%, but on their own they are not significant.
+In violet the star faded by 0.27 mag, about 22%, between the two visits. The comparison stars scatter by 0.09 mag. The g and r values match the published 3.4% and 1.3%, but on their own they are not significant.
 
 **This favours metals over dust.** The parent entry could not exclude dust in front of the star. Ordinary dust dims violet only slightly more than green, not by about five times. A jump that steep next to the calcium H and K lines is what an uneven surface with metals would give, and the star is classed as DZ. This is an inference from broad filters and not a spectrum.
 
