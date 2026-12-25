@@ -137,7 +137,7 @@ The entry gives 1.07 (0.93-1.41). That agrees with the middle row, so its main m
 - Some controls may have undetected companions. That would make the spot wave look larger than it is.
 - I assumed the spot wave grows in step with the main spot wave.
 - I used the first-order tidal formula, with a 5% error on it, 4% on the star's radius and 5% on its mass. A star swollen by activity, or one with extra light from another star, could fall outside these.
-- Gaia DR4 gives a line width of 85 +/- 2 km/s, while a 0.72 solar-radius star locked to the orbit should show at most 55. I do not read this as evidence against the entry: in 101 other small close binaries, 38% have an excess at least as large. It does mean the width cannot be used to fix the tilt.
+- Gaia DR4 gives a line width of 85 +/- 2 km/s, while a 0.72 solar-radius star locked to the orbit should show at most 55. I do not read this as evidence against the entry: in 100 other small close binaries, 38% have an excess at least as large. It does mean the width cannot be used to fix the tilt.
 - The other three systems were not tested.
 
 ## Next steps
