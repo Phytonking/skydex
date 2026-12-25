@@ -5,7 +5,7 @@ title: "The 40.98-day period holds and the orbit is even more stretched (0.687),
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-25
-summary: "All seven TESS sectors, ZTF and Gaia brightness confirm the 40.98-day pair. A joint fit gives an eccentricity of 0.687, not 0.673 or 0.644. The size and brightness of the stars give about 0.69 suns each. The Gaia velocities are unusable: all 51 visits are flagged invalid."
+summary: "All seven TESS sectors, ZTF and Gaia brightness confirm the 40.98-day pair. A joint fit gives an eccentricity of 0.687, not 0.673 or 0.644. The size and brightness of the stars give about 0.69 suns each. The Gaia velocities are no support: all 51 visits are flagged invalid."
 reproduce:
   command: cd findings/followups/elg-11-j092614/code/period-confirmed-masses-from-light && python3 tess.py && python3 get.py e 1121130435856384512 141.561936 73.539783 && python3 getall.py && mv targets_rv.csv rv.csv && python3 times.py && python3 shape.py && python3 final.py && python3 size.py
   files:
@@ -281,7 +281,7 @@ The long eclipse lasts 12.1 hours from first to last contact and the short one 3
 
 Normal model stars that satisfy the eclipses have 0.68 to 0.75 suns of mass and 0.66 to 0.69 suns of radius at solar metals, for ages of 1 to 10 billion years. So these are ordinary K dwarfs, as the entry says. There is no sign that they are swollen by more than a few percent.
 
-**The Gaia velocities are not evidence.** The entry says that Gaia's velocity scatter of 6.22 km/s matches the predicted orbit. The single visits are now public. All 51 are flagged as invalid. Of the 46 with a value, 23 lie beyond 100 km/s, and they run from -870 to +960 km/s. This pair can reach only some tens of km/s. The star is too faint for that instrument, so the scatter is noise. It says nothing for or against the orbit, and the finding does not need it.
+**The Gaia velocities are not evidence.** The entry says that Gaia's velocity scatter of 6.22 km/s matches the predicted orbit. The single visits are now public. All 51 are flagged as invalid. Of the 46 with a value, 23 lie beyond 100 km/s, and they run from -870 to +960 km/s. This pair can reach only some tens of km/s. The star is very faint for that instrument, so wild errors dominate and the scatter cannot be read as orbital motion. About half of the values are sane, and with comparison stars such visits can sometimes be used together. I did not try that here: the two stars are almost equal, so their lines blend and the average would hardly move. The finding does not need the velocities.
 
 ## Limits
 
