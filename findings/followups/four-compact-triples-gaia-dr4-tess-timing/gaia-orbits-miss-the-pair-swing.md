@@ -408,7 +408,7 @@ But Gaia's long orbits hold only one motion. The larger swing with the pair was 
 | Predicted from the velocities alone (middle of all fits) | 108 |
 | Velocities and eclipse times fitted together | 83 |
 
-The prediction from the velocities alone is still loose. Single fits give 97 to 220 (68% range), and only about half of them beat the entry's curve. But 99% beat the steady clock.
+The prediction from the velocities alone is still loose. Single fits give 98 to 215 (68% range), and only 43% of them beat the entry's curve. But 99% beat the steady clock.
 
 The joint fit does not make the velocities worse (chi2 41, against 39 alone). It gives an oval orbit (eccentricity 0.45 +- 0.03, 197.9 +- 0.2 days) and three stars of about 1.4, 0.20 and 0.65 suns. The entry notes that its curve fits better if it is moved by 7 days. The closest approach in the joint fit comes 7 +- 4 days later than in Gaia's orbit. So this puzzle goes away.
 
