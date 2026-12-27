@@ -1,0 +1,1 @@
+speed solar radii/day [17.09 13.41] full width (h) [13.5 17.2]
