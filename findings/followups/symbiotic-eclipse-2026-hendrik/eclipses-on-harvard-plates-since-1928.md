@@ -341,7 +341,7 @@ The entry shows that the blue light of this star vanished for months in 2016, 20
 
 ## Findings
 
-**1. The star is missing on old plates when it should be.** I used 138 plate nights from 1896 to 1952. On each of them at least 60% of the comparison stars are seen. The star is normally at about 15.8 mag in blue light on the plates.
+**1. The star is missing on old plates when it should be.** I used 138 plate nights from 1897 to 1951. On each of them at least 60% of the comparison stars are seen. The star is normally at about 15.8 mag in blue light on the plates.
 
 | Eclipse | Plate nights inside | Star |
 |---|---|---|
@@ -394,7 +394,7 @@ ASAS-SN did not see the star on 9 October 2026 (limit g 16.6, normal about 14.6)
 
 - The star is also missing on 10 nights outside eclipses, mostly on weaker plates. So one missing night alone proves nothing. The strength is in the full set.
 - The 17th night inside an eclipse is from 1897, on a weak plate (61% of the comparison stars).
-- There are no useful plates of this star after 1952 in my set, so the eclipses between 1954 and 2006 are not checked.
+- There are no useful plates of this star after 1951 in my set, so the eclipses between 1954 and 2006 are not checked.
 - The length comes from edges of different eclipses.
 
 ## Next steps
