@@ -5,9 +5,9 @@ title: "The star that faded by 3 mag repeats every 6.37 days when it is quiet, a
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-27
-summary: "When it is not fading, the star changes by about 2% with a period of 6.365 days. ZTF g, ZTF r and Gaia all show it. This fits a young, spotted star in NGC 6823. The fade has the colour of real dust, and the star is still 7% below its old level."
+summary: "When it is not fading, the star changes by about 2% with a period of 6.365 days. ZTF g, ZTF r and Gaia all show it. This fits a young, spotted star in NGC 6823. The fade has the colour of dust, WISE saw it in infrared too, and the star is still 7% below its old level."
 reproduce:
-  command: cd findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days && sh fetch.sh && python3 spin.py && python3 alias.py && python3 fold.py && python3 level.py
+  command: cd findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days && sh fetch.sh && python3 spin.py && python3 alias.py && python3 fold.py && python3 level.py && python3 wise.py
   files:
     - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/fetch.sh
       label: "Gets the ZTF light curves"
@@ -33,6 +33,12 @@ reproduce:
       label: "Slow change of the normal level"
     - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/level.txt
       label: "Output of level.py"
+    - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/wise.py
+      label: "Infrared light and place of the WISE source"
+    - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/wise.txt
+      label: "Output of wise.py"
+    - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/neowise.tbl
+      label: "NEOWISE single images within 7 arcsec"
     - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/gaia_visits.csv
       label: "Gaia DR4 G, BP, RP visits"
     - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/ztf_dr24_photometry.csv
@@ -47,7 +53,7 @@ reproduce:
       label: "ZTF g filter"
     - path: findings/followups/gaia-dr4-2020115469437304960-deep-fading/code/repeats-every-six-days/z_r.txt
       label: "ZTF r filter"
-  data_inputs: "ZTF DR24 light curves (IRSA); Gaia DR4 epoch photometry and source table (ESA); Pan-STARRS1 DR2 stack (MAST); filter curves (SVO)"
+  data_inputs: "ZTF DR24 light curves and NEOWISE single images (IRSA); Gaia DR4 epoch photometry and source table (ESA); Pan-STARRS1 DR2 stack (MAST); filter curves (SVO)"
 plot:
   mode: scatter
   x_label: "Phase (period 6.365 days, shown twice)"
@@ -134,6 +140,8 @@ evidence:
     value: "1st, 2.2 times the next star"
   - label: "Fade in g / fade in r"
     value: "1.28 +- 0.03 (1.20 +- 0.03 without the close neighbour)"
+  - label: "Fade in infrared (WISE W1), April 2022"
+    value: "0.56 mag for the star alone (0.42 to 0.71)"
   - label: "Level in 2025 against 2018 to 2021"
     value: "0.075 mag fainter in r, 0.086 mag in g"
   - label: "Difference to the motion of NGC 6823"
@@ -182,7 +190,17 @@ So this is dust, with grains a little larger than normal. An eclipse by a solid 
 
 **5. The true depth is unknown, and more than 3.2 mag is likely.** The neighbour 2 arcsec away has r = 21.1 in Pan-STARRS. That is 4.5% of the normal light of our star. At the deepest point only 5.3% was left. So nearly all of that light can come from the neighbour, if ZTF measured both stars together.
 
-**6. The star did not come back fully.** The entry says that it returned to normal. Against its neighbours, it was 0.03 mag fainter in r just after the event. The gap grew to 0.075 mag in r and 0.086 mag in g by 2025. The typical neighbour stays within 0.01 mag, but 1 of the 24 changed by more in each colour.
+**6. The star also faded in infrared.** WISE cannot separate our star from a red neighbour 6.3 arcsec away. The two look like one source, 2.2 arcsec from our star towards the neighbour. In April 2022 two things happened together, as they should when only our star fades:
+
+| | Quiet half years (18) | April 2022 (8 images) |
+|---|---|---|
+| W1 light of both together | steady to 0.05 mag | **0.32 +- 0.07 mag fainter** |
+| W2 light of both together | steady to 0.07 mag | 0.19 +- 0.09 mag fainter |
+| Place, towards the neighbour | 2.2 +- 0.2 arcsec | **3.7 +- 0.2 arcsec** |
+
+From the place, our star gives about 64% of the quiet W1 light. Then the star alone faded by 0.56 mag (0.42 to 0.71). ZTF r had 2.5 to 3.0 mag in the same weeks. Normal dust would give only about 0.2 mag in W1. So some of the dust has large grains, or the r fade was really much deeper than ZTF shows (point 5).
+
+**7. The star did not come back fully.** The entry says that it returned to normal. Against its neighbours, it was 0.03 mag fainter in r just after the event. The gap grew to 0.075 mag in r and 0.086 mag in g by 2025. The typical neighbour stays within 0.01 mag, but 1 of the 24 changed by more in each colour.
 
 ## Controls
 
@@ -195,6 +213,7 @@ So this is dust, with grains a little larger than normal. An eclipse by a solid 
 
 - Spots are the simplest reading, but old stars in close pairs can have spots too. Only a spectrum can prove youth (lithium, hydrogen emission).
 - Gaia is faintest 0.07 of a turn later than ZTF. That is about 2 sigma, and most of the Gaia data are older.
+- WISE has no image in the deepest weeks of ZTF, and its value for the star alone depends on the share of 64%.
 - The neighbour correction uses one catalogue value (r = 21.1), and the neighbour is very red.
 - TESS observed the place in July 2022, during the event. The field is too crowded for a clean curve of this faint star, so I did not use it.
 - I did not test if the dips themselves follow the 6.37 days. The nights are too few for this.
