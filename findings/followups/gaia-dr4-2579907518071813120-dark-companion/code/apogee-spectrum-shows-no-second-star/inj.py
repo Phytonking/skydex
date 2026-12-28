@@ -14,4 +14,4 @@ def job(i):
 if __name__=='__main__':
     import sys
     with Pool(9) as p:r=pd.DataFrame(sum(p.map(job,[tg]+clean[:8],1),[]),columns='set type bl f v z near a'.split())
-    r.to_csv('inj.csv',index=False)
+    r.assign(near=r.near.astype(int),z=r.z.round(2)).drop(columns='a').to_csv('inj.csv',index=False)
