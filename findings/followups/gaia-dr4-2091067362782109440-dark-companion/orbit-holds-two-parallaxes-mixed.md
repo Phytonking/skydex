@@ -7,52 +7,12 @@ author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-28
 summary: "A blind refit of the raw Gaia data confirms the 1384-day orbit. The listed mass of 1.41 suns and the listed AMRF of 0.941 use different parallaxes. The parallax in the entry gives 1.61 suns, the corrected one 1.42 and an AMRF of 0.88."
 reproduce:
-  command: cd findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed && bash fetch.sh; python3 run.py; python3 ctl.py; python3 sig.py; python3 final.py; python3 mass.py; python3 vetast.py; python3 flags.py; python3 next.py
+  command: cd findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed && bash fetch1.sh; python3 mass.py; python3 vetast.py
   files:
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/fetch.sh
-      label: "Fetches all Gaia data"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/orb.py
-      label: "Archive query"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/ctlq.py
-      label: "Orbits of the targets and controls"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/mk.py
-      label: "Star list"
+    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/fetch1.sh
+      label: "Fetches the raw star tracking"
     - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/targ.csv
       label: "Gaia orbits of the targets"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/pool.csv
-      label: "Gaia orbits of the control pool"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/all.csv
-      label: "Stars used"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/pull.py
-      label: "Gaia visit spectra"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/rv.py
-      label: "Gaia visit times"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/ep.py
-      label: "Helper"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/quad.py
-      label: "Helper"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/pat.txt
-      label: "Line patterns from bright dwarfs"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/joint.py
-      label: "Fit of all visit spectra at once"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/orbfit.py
-      label: "The same fit along a known sky orbit"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/run.py
-      label: "Runs it on every star"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/res.csv
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/ctl.py
-      label: "Summary of the controls"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/ctl.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/sig.py
-      label: "Shuffled visits"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/sig.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/final.py
-      label: "All line patterns"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/final.txt
-      label: "Its output"
     - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/orbit.py
       label: "Orbit fit to raw star tracking"
     - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/mass.py
@@ -63,14 +23,10 @@ reproduce:
       label: "Blind fit with a new period search in each redraw"
     - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/vetast.txt
       label: "Its output"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/flags.py
-      label: "Counts the solution flags"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/flags.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/next.py
-      label: "Dates for new velocities"
-    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/next.txt
-      label: "Its output"
+    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/res.csv
+      label: "Speed fit of every star (code in the lead report)"
+    - path: findings/followups/gaia-dr4-2091067362782109440-dark-companion/code/orbit-holds-two-parallaxes-mixed/ctl.txt
+      label: "Summary of the controls"
   data_inputs: "Gaia DR4 epoch astrometry, visit spectra, nss_two_body_orbit, nss_masses and gaia_source"
 plot:
   mode: scatter
@@ -186,6 +142,8 @@ Both AMRF values are above the 0.78 that the entry uses as the limit for ordinar
 - **Orbit.** We fitted the raw Gaia star tracking again, with a blind period search that does not know the published orbit.
 - **Mass.** We drew the visits at random 400 times, refitted, and turned each orbit into a companion mass. We used Gaia's mass for the visible star.
 - **Speeds.** For a dark companion the sky orbit predicts the speed curve of the star, apart from its sign. We fitted all visit spectra at once along that curve.
+
+The code for the speed fit is attached to the [report on TIC 189644408](https://skydex.org/gaia-dr4-5657994653655153408-dark-companion).
 
 ## Controls
 

@@ -7,52 +7,12 @@ author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-28
 summary: "A blind refit of the raw Gaia data confirms the 865-day orbit. The companion has 1.43 suns with the corrected parallax and 1.60 with the one the entry lists. Best time for velocities: September 2027 to February 2028."
 reproduce:
-  command: cd findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax && bash fetch.sh; python3 run.py; python3 ctl.py; python3 sig.py; python3 final.py; python3 mass.py; python3 vetast.py; python3 flags.py; python3 next.py
+  command: cd findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax && bash fetch1.sh; python3 mass.py; python3 vetast.py
   files:
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/fetch.sh
-      label: "Fetches all Gaia data"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/orb.py
-      label: "Archive query"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/ctlq.py
-      label: "Orbits of the targets and controls"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/mk.py
-      label: "Star list"
+    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/fetch1.sh
+      label: "Fetches the raw star tracking"
     - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/targ.csv
       label: "Gaia orbits of the targets"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/pool.csv
-      label: "Gaia orbits of the control pool"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/all.csv
-      label: "Stars used"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/pull.py
-      label: "Gaia visit spectra"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/rv.py
-      label: "Gaia visit times"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/ep.py
-      label: "Helper"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/quad.py
-      label: "Helper"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/pat.txt
-      label: "Line patterns from bright dwarfs"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/joint.py
-      label: "Fit of all visit spectra at once"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/orbfit.py
-      label: "The same fit along a known sky orbit"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/run.py
-      label: "Runs it on every star"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/res.csv
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/ctl.py
-      label: "Summary of the controls"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/ctl.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/sig.py
-      label: "Shuffled visits"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/sig.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/final.py
-      label: "All line patterns"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/final.txt
-      label: "Its output"
     - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/orbit.py
       label: "Orbit fit to raw star tracking"
     - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/mass.py
@@ -63,14 +23,10 @@ reproduce:
       label: "Blind fit with a new period search in each redraw"
     - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/vetast.txt
       label: "Its output"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/flags.py
-      label: "Counts the solution flags"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/flags.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/next.py
-      label: "Dates for new velocities"
-    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/next.txt
-      label: "Its output"
+    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/res.csv
+      label: "Speed fit of every star (code in the lead report)"
+    - path: findings/followups/gaia-dr4-772129433561390976-dark-companion/code/orbit-holds-mass-depends-on-parallax/ctl.txt
+      label: "Summary of the controls"
   data_inputs: "Gaia DR4 epoch astrometry, visit spectra, nss_two_body_orbit, nss_masses and gaia_source"
 plot:
   mode: scatter
@@ -184,6 +140,8 @@ So the case for a neutron star over a heavy white dwarf rests on a correction th
 - **Orbit.** We fitted the raw Gaia star tracking again, with a blind period search that does not know the published orbit.
 - **Mass.** We drew the visits at random 400 times, refitted, and turned each orbit into a companion mass. We used Gaia's mass for the visible star.
 - **Speeds.** For a dark companion the sky orbit predicts the speed curve of the star, apart from its sign. We fitted all visit spectra at once along that curve.
+
+The code for the speed fit is attached to the [report on TIC 189644408](https://skydex.org/gaia-dr4-5657994653655153408-dark-companion).
 
 ## Controls
 

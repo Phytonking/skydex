@@ -7,52 +7,12 @@ author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-28
 summary: "The entry was held back by an unread Gaia flag. The flag says that Gaia tried to add its velocities and gave up. 76% of strong orbits carry it. A blind refit confirms the orbit and a companion of 1.05 to 1.15 suns."
 reproduce:
-  command: cd findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds && bash fetch.sh; python3 run.py; python3 ctl.py; python3 sig.py; python3 final.py; python3 mass.py; python3 vetast.py; python3 flags.py; python3 next.py
+  command: cd findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds && bash fetch1.sh; python3 mass.py; python3 vetast.py; python3 flags.py
   files:
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/fetch.sh
-      label: "Fetches all Gaia data"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/orb.py
-      label: "Archive query"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/ctlq.py
-      label: "Orbits of the targets and controls"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/mk.py
-      label: "Star list"
+    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/fetch1.sh
+      label: "Fetches the raw star tracking"
     - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/targ.csv
       label: "Gaia orbits of the targets"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/pool.csv
-      label: "Gaia orbits of the control pool"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/all.csv
-      label: "Stars used"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/pull.py
-      label: "Gaia visit spectra"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/rv.py
-      label: "Gaia visit times"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/ep.py
-      label: "Helper"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/quad.py
-      label: "Helper"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/pat.txt
-      label: "Line patterns from bright dwarfs"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/joint.py
-      label: "Fit of all visit spectra at once"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/orbfit.py
-      label: "The same fit along a known sky orbit"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/run.py
-      label: "Runs it on every star"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/res.csv
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/ctl.py
-      label: "Summary of the controls"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/ctl.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/sig.py
-      label: "Shuffled visits"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/sig.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/final.py
-      label: "All line patterns"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/final.txt
-      label: "Its output"
     - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/orbit.py
       label: "Orbit fit to raw star tracking"
     - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/mass.py
@@ -63,13 +23,15 @@ reproduce:
       label: "Blind fit with a new period search in each redraw"
     - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/vetast.txt
       label: "Its output"
+    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/res.csv
+      label: "Speed fit of every star (code in the lead report)"
+    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/ctl.txt
+      label: "Summary of the controls"
+    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/orb.py
+      label: "Archive query"
     - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/flags.py
       label: "Counts the solution flags"
     - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/flags.txt
-      label: "Its output"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/next.py
-      label: "Dates for new velocities"
-    - path: findings/followups/gaia-dr4-6338423851089642752-dark-companion/code/gaia-flag-explained-white-dwarf-mass-holds/next.txt
       label: "Its output"
   data_inputs: "Gaia DR4 epoch astrometry, visit spectra, nss_two_body_orbit, nss_masses and gaia_source"
 plot:
@@ -196,6 +158,8 @@ The entry gives 1.07 (1.05 to 1.09). It uses the corrected parallax for the mass
 - **Orbit.** We fitted the raw Gaia star tracking again, with a blind period search that does not know the published orbit.
 - **Mass.** We drew the visits at random 400 times, refitted, and turned each orbit into a companion mass. We used Gaia's mass for the visible star.
 - **Speeds.** For a dark companion the sky orbit predicts the speed curve of the star, apart from its sign. We fitted all visit spectra at once along that curve.
+
+The code for the speed fit is attached to the [report on TIC 189644408](https://skydex.org/gaia-dr4-5657994653655153408-dark-companion).
 
 ## Controls
 
