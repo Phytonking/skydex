@@ -205,7 +205,7 @@ In 7 of the 19 split visits the two stars are listed in the opposite order. All 
 - Gaia's split velocities give a pair swing of 17.1 ± 0.7 km/s. The raw spectra give 13.6 ± 0.4. The spectra value agrees with the other masses; the split velocities are probably bent by the third star's lines, which Gaia did not model.
 - The same velocities, with the outer orbit left free, prefer an eccentricity of 0.12 ± 0.05. Gaia's positions give 0.29 ± 0.02.
 - The spectra fit gives all three stars the same line pattern. The third star is cooler, so its light share is approximate. The fakes return this share too high by 0.03.
-- The mass from the eclipse times uses the pair masses from the spectra and holds the outer orbit fixed. If the outer orbit may move within Gaia\'s errors, the good solutions give 0.79 to 0.85 Suns.
+- The mass from the eclipse times uses the pair masses from the spectra and holds the outer orbit fixed. If the outer orbit may move within Gaia's errors, the good solutions give 0.79 to 0.85 Suns.
 - The depth test assumes that TESS depths compare between sectors to 1.5%. With 3% the limits are about 1 degree looser.
 - TESS sector 76 did not help. The star falls just off the light-sensitive part of the camera, so there are no usable data.
 
