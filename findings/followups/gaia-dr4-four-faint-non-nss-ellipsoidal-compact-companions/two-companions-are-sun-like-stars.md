@@ -560,7 +560,7 @@ In the first two systems, the giants have about 1.4 suns (1.0 to 2.0) and 1.0 su
 - **Planted compact objects.** We replaced the data by the best compact model plus the real scatter, four times. The normal star was then better by -0.2, 3.6, 1.5 and 0.5. The real data give 198 and 73.
 - **Planted stars.** With a planted sun-like star, the normal star was better by 279 and 108.
 - **Other phases.** In Gaia G we put the dip at six other phases. The strongest positive value was 3.7 sigma for the first star and 1.3 sigma for the second. At the hidden phase, it is above 8 and about 7 sigma.
-- **The opposite phase.** When the companion is in front, Gaia shows no clear dip. This is expected for a small star in front of a large giant.
+- **The opposite phase.** When the companion is in front, Gaia, TESS and ZTF g show no clear dip. ZTF r shows a weak one for the first star (38 +- 11 mmag), about half as deep as at the hidden phase. A shallow dip or none is expected for a small star in front of a large giant.
 
 ## Limits
 
