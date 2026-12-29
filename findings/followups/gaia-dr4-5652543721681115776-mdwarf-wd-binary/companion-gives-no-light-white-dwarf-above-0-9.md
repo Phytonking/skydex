@@ -212,7 +212,7 @@ The entry holds. The companion has **0.99 suns (0.97 to 1.01)** if it is dark, t
 
 (The two values are for the two image widths explained below.)
 
-The entry gives 1.18 suns when light is allowed, with a range up to 1.84. The upper part of that range needs more than 15% of light, which does not fit (chi2 worse by 16 to 32).
+The entry gives 1.18 suns when light is allowed, with a range up to 1.84. Masses above 1.5 suns need more than 15% of light, which fits badly (chi2 worse by 16 to 32).
 
 **The scan-angle warning in the entry is not in Gaia DR3.** The entry quotes `ipd_gof_harmonic_amplitude = 0.169`, a possible sign of a second light. Gaia DR3 gives 0.011 for this star. That is normal: 39% of 1,556 neighbours of similar brightness have more. In the Gaia DR4 source table this field is empty. We could not find where 0.169 comes from.
 
@@ -234,9 +234,9 @@ The two values are for images with a width (sigma) of 60 and 45 mas.
 
 ## Controls
 
-**Real stars.** We ran the test on 18 other Gaia binaries at similar distances. Their light is known from their speeds (`nss_masses`).
+**Real stars.** We ran the test on 18 other nearby Gaia binaries (30 to 140 pc). Their light is known from their speeds (`nss_masses`).
 
-- 9 binaries with 5 to 29% of light: the bend prefers light in all 9, and in 8 of them by 3.5 or more in chi2.
+- 9 binaries with 5 to 29% of light: the bend prefers light in all 9, and in 8 of them by 3 or more in chi2 (the ninth: 1.0).
 - 9 binaries without light: we find 0 to 1% in all 9.
 - The *amount* of light is only good to a factor of about 2. Found divided by known has a middle value of 0.96 for a width of 52 mas, 0.72 for 45 and 1.28 for 60. That is why we give results for 45 and 60.
 
@@ -266,5 +266,5 @@ So the limit of 5% is a best estimate, not a wall. About 10% of light is unlikel
 ## Next steps
 
 1. An ultraviolet image or a blue spectrum. A white dwarf that is not too old would show beside this red star.
-2. A sharp infrared image is not needed to find a red dwarf above 0.2 suns. For fainter ones, infrared spectra are the better choice.
+2. An infrared spectrum with good signal, to look for a red dwarf of 0.1 to 0.2 suns.
 3. The bend test can be used on other dark companions with orbits of 30 mas or more.
