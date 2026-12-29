@@ -170,8 +170,10 @@ Can a slow curve make a false short period? We simulated stars with **only** the
 | BD+12 168B | 73 | 58 | 6 | 20% | 1.2% |
 | HIP 14614 | 39 | 31 | 6 | 11% | 1.0% |
 | TOI-1416 | 25 | 19 | 7 | 1.4% | 1.0% |
+| HIP 4801 | 35 | 19 | 6 | 4.8% | 0.2% |
+| HIP 113161 | 19 | 10 | 6 | 0.2% | 0.4% |
 
-So the curve makes 70 to 80% of the signal at the false period. For HIP 14614, the curve without any noise gives 29.17 days as the best short period. Gaia lists 29.22.
+So in the first four stars the curve makes 70 to 80% of the signal at the false period. In the last two it makes about half, and for TOI-1416 and HIP 113161 the curve does not single out the published period. For HIP 14614, the curve without any noise gives 29.17 days as the best short period. Gaia lists 29.22.
 
 **3. HIP 15255 has a real companion, but a slow one.** Hipparcos gives an outside check. The motion of this star today differs from its mean motion since 1991 by 1.85 mas per year (chi-square 2849 in the catalog of accelerations). The change points to 118 degrees, and the curve in the Gaia data to 124 degrees. Gaia sees a faint neighbour at 3.6 arcseconds with the same distance. This is not the cause: it stands in another direction (358 degrees), and its pull is about 40 times too weak. A body of one solar mass would have to be within about 55 au, or 1 arcsecond. A lighter one must be closer.
 
@@ -205,7 +207,7 @@ Two of them, and HIP 15255, lie near a quarter of a year (91.3 days). A dependen
 ## Limits
 
 - Our noise test looks at one star at a time. Gaia searched a very large number of stars, so even a chance of 0.7% is not rare in the full catalog.
-- We added extra noise to each star until a single star fits. This makes the test a little too kind to the noise. Six stars in the noise group have a gain of 21 or more and are closer to the border.
+- We added extra noise to each star until a single star fits. This makes the test a little too kind to the noise. Five stars in the noise group have a gain above 21 and are closer to the border.
 - HIP 4801, HIP 113161 and TOI-1416 also pass the noise test. We put them into the curve group because the curve fits better. For HIP 4801 the curve is weak, and its direction (344 degrees) does not agree with the change since Hipparcos (237 degrees).
 - TOI-1416 has a clear curve, but Hipparcos sees no change (chi-square 0.8). It can be a companion with a period below about 25 years, or an error in the Gaia positions.
 - BD+12 168B has a neighbour at 5.7 arcseconds with the same distance. Its pull is about five times too weak for the curve.
@@ -213,6 +215,6 @@ Two of them, and HIP 15255, lie near a quarter of a year (91.3 days). A dependen
 
 ## Next steps
 
-- **Fit the curve first.** A short orbit from Gaia should be compared with a slow curve, not only with a single star. In four of our six cases the curve wins clearly.
+- **Fit the curve first.** A short orbit from Gaia should be compared with a slow curve, not only with a single star. In five of our six cases the curve wins clearly (BIC difference of 15 or more).
 - **Look at HIP 15255.** Sharp images could show the inner companion within 1 arcsecond.
 - **Two spectra of HIP 4801**, about 25 days apart, would settle its 51-day orbit. The orbit needs a swing of kilometres per second.
