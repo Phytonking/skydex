@@ -255,7 +255,7 @@ Phase 0 and phase 0.5 are the two ends of the orbit. Near phase 0 the two stars'
 
 The dark brown dwarf is ruled out. The clock also holds: the 2011 and the 2025 nights are 14 years apart and show the same pattern.
 
-**We cannot give the masses yet.** The best fits want higher speeds than the entry: about 50 km/s for the star with the narrow line, and 60 to 100 for the other. Taken at face value, that needs a total mass of 1.4 suns or more, and an orbit that we see almost from the side. Gaia says that the orbit is tilted by 37 to 43 degrees. We think that our line shapes are too simple. One star is magnetic, and its line changes as it spins.
+**We cannot give the masses yet.** The best fits want higher speeds than the entry. In seven of eight line shapes the star with the narrow line has 47 to 51 km/s and the other 62 to 99. The eighth gives 28 and 82. Taken at face value, that needs a total mass of 1.4 suns or more, and an orbit that we see almost from the side. Gaia says that the orbit is tilted by 37 to 43 degrees. We think that our line shapes are too simple. One star is magnetic, and its line changes as it spins.
 
 ## How we did it
 
