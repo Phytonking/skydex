@@ -476,5 +476,5 @@ The two agree. But this check is weak: orbits of 10 to 200 years all predict alm
 
 ## Next steps
 
-1. **One speed in 2028 or 2029 would tell a short orbit from a long one.** The star should move at about 12 km/s in early 2027 in all cases (68%: 11 to 15). In early 2029 we expect about 33 km/s if the period is below 11 years, and about 12 km/s if it is above 16 years.
+1. **One speed in 2028 or 2029 would tell a short orbit from a long one.** In early 2027 the difference is still small: about 17 km/s if the period is below 11 years and 14 km/s if it is above 16 years (all orbits, 68%: 11 to 15). In early 2029 we expect about 33 km/s if the period is below 11 years, and about 12 km/s if it is above 16 years.
 2. A sharp spectrum with good signal in the blue, to look for the lines of one or two normal stars.
