@@ -270,7 +270,7 @@ The difference is largest where the period error is small. For 112 of the 855 th
 ## Controls
 
 - **Short periods.** 8 stars of the entry's own control sample have a ground period. All 8 Gaia periods are right, and the entry rejects none.
-- **Independent data.** The ground periods come from the catalog of spectroscopic orbits (SB9), the catalog of visual orbits (ORB6, only grades 1 to 3), known planets, and Feng et al. (2022). None of the SB9 orbits that we looked at uses Gaia positions. Feng et al. use Gaia and Hipparcos positions together with speeds.
+- **Independent data.** The ground periods come from the catalog of spectroscopic orbits (SB9), the catalog of visual orbits (ORB6, only grades 1 to 3), known planets, and Feng et al. (2022). Of the 758 periods, 627 are from SB9. 567 of these were published before 2018, and only 7 in 2022 or later, when the first Gaia orbits came out. The 17 periods from Feng et al. use Gaia and Hipparcos positions together with speeds, and some recent planet periods may do so too.
 
 ## Limits
 
