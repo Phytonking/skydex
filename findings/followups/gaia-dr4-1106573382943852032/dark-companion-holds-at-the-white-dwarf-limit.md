@@ -61,6 +61,10 @@ reproduce:
       label: "Sky alone and speeds alone"
     - path: findings/followups/gaia-dr4-1106573382943852032/code/dark-companion-holds-at-the-white-dwarf-limit/alone.txt
       label: "Its output"
+    - path: findings/followups/gaia-dr4-1106573382943852032/code/dark-companion-holds-at-the-white-dwarf-limit/pair.py
+      label: "Planted companions that shine"
+    - path: findings/followups/gaia-dr4-1106573382943852032/code/dark-companion-holds-at-the-white-dwarf-limit/pair.txt
+      label: "Its output"
     - path: findings/followups/gaia-dr4-1106573382943852032/code/dark-companion-holds-at-the-white-dwarf-limit/pts.py
       label: "Makes the points of the plot"
     - path: findings/followups/gaia-dr4-1106573382943852032/code/dark-companion-holds-at-the-white-dwarf-limit/pts_joint.csv
@@ -199,7 +203,17 @@ The passes alone already ask for a companion of about 1.4 suns. The speeds of th
 
 ## Controls
 
-- Planted orbits: a dark companion of 1.378 suns is found again as 1.378 ± 0.050. When we plant two normal stars, the fit prefers them over a dark companion by 27, so the test can see light when it is there.
+- Planted orbits: a dark companion of 1.378 suns is found again as 1.378 ± 0.050.
+- Planted light, with the visible star kept at 0.88 suns. The test sees normal stars when they are there, but it cannot tell a dark companion from a 1.0-sun white dwarf with a red dwarf:
+
+| Planted companion (1.38 suns in total) | Its own model beats dark in |
+|---|---|
+| Two equal normal stars | 100% of 72 cases (by 85 in chi2) |
+| Three equal normal stars | 94% (by 13) |
+| White dwarf of 0.8 with a normal star | 97% (by 8) |
+| White dwarf of 1.0 with a red dwarf | 56% (by 0.3) |
+
+- The planted lines at the end of `joint.txt` for two normal stars and for the 0.8-sun white dwarf let the visible star drift to other masses (0.50 and 0.77 suns). Use `pair.txt` for these.
 - The sky orbit is 1.04 ± 0.04 times the size expected from the speeds. Light from the companion would make this number smaller than 1.
 - A different parallax correction (0 to 0.070 mas) moves the mass between 1.37 and 1.41.
 - A visible star of 0.75 or 0.95 suns gives a companion of 1.28 or 1.41.
