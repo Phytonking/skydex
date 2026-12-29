@@ -61,6 +61,8 @@ plot:
       color: "#2855A7"
       style: line
       points:
+        - [1800.0, 968.4]
+        - [1900.0, 247.7]
         - [2000.0, 93.2]
         - [2100.0, 16.9]
         - [2150.0, 3.5]
@@ -71,6 +73,7 @@ plot:
         - [2500.0, 53.4]
         - [2700.0, 103.2]
         - [3000.0, 170.7]
+        - [3500.0, 258.6]
 evidence:
   - label: "Companion, if dark"
     value: "1.46 suns (95%: 1.33 to 1.58); entry 1.45"
@@ -136,6 +139,6 @@ This is a 1.5 sigma effect, so it proves nothing. But it fits the entry's own re
 
 ## Next steps
 
-- Look for a second set of lines in a good spectrum. Two stars of about 0.8 suns would give 5% of the light.
+- Look for a second set of lines in a good spectrum. Two stars of about 0.8 suns would give about 3% of the light.
 - More precise speeds help most: the size ratio is known to 0.04, and 0.02 would separate dark from two stars.
 - The entry could use 0.050 mas for the correction. The mass then changes by only 0.03 suns.
