@@ -973,7 +973,7 @@ evidence:
   - label: "Signal as strong by chance"
     value: "3 to 5 of 80 other Be stars, 1 of 200 single stars; entry 1 of 91"
   - label: "3 suns planted in 280 real stars"
-    value: "none looks as small as HD 259440 (shape SALT+C12)"
+    value: "1 looks as small as HD 259440, a star with a signal of its own"
 ---
 
 ## Findings
@@ -1001,7 +1001,7 @@ The entry holds. Our own code finds the same small orbit and the same companion 
 
 So the chance of a false signal at this period is about 4% for a Be star, not 1%. Some of these Be stars may have real companions, so 4% is an upper value. But no star in either group has its best period within 15 days of 317 days with a gain like this. The period match makes the detection much stronger than the 4% alone.
 
-**The black hole limit survives in real stars.** We planted a companion of 3 suns in the raw data of all 280 stars. None of them came out as small as HD 259440 (shape SALT+C12).
+**The black hole limit survives in real stars.** We planted a companion of 3 suns in the raw data of all 280 stars. Only one came out as small as HD 259440 (shape SALT+C12). That star (Gaia DR4 470710552881675648) already has a strong signal of its own and scatters three times more than HD 259440.
 
 ## How we did it
 
@@ -1017,7 +1017,7 @@ We used the 85 Gaia passes that Gaia's own solution uses, and the published orbi
 | C12 alone | 0.83 | 10.2 | 80 ± 25 | 15.2 | 11.8 |
 
 - With the very eccentric shape SALT+M18, Gaia alone does not exclude 3 suns. It is the measured speed swing that does. The entry also says this limit is weaker.
-- Gaia prefers the two new orbits (gain 23 to 24) over the older ones (10 to 14). The old C12 orbit puts the closest approach half a turn away from the new ones.
+- Gaia prefers the two new orbits (gain 23 to 24) over the older ones (10 to 14). The old C12 orbit puts the closest approach about 0.4 of an orbit away from the new ones.
 
 ## Controls
 
@@ -1026,9 +1026,9 @@ We used the 85 Gaia passes that Gaia's own solution uses, and the published orbi
 | Planted | Size found, middle (68%) | Mass found, middle | Mass of 2.5 suns or more |
 |---|---|---|---|
 | 1.4 suns, shape SALT+C12 | 92 (80 to 102) | 1.4 | 0% |
-| 3 suns, shape SALT+C12 | 184 (174 to 195) | 3.0 | 100% |
+| 3 suns, shape SALT+C12 | 184 (174 to 195) | 3.0 | 199 of 200 |
 | 1.4 suns, shape SALT+M18 | 91 (78 to 106) | 1.4 | 1% |
-| 3 suns, shape SALT+M18 | 187 (175 to 201) | 3.0 | 100% |
+| 3 suns, shape SALT+M18 | 187 (175 to 201) | 3.0 | 199 of 200 |
 
 - The same test with 30 microarcsec of extra noise, as in HD 259440, gives almost the same numbers.
 - In the 80 Be stars a planted companion of 3 suns is wrongly rejected (cost above 4) in 6 to 8% of the cases, a little more than in single stars (2%).
