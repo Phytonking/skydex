@@ -51,6 +51,10 @@ reproduce:
       label: "Their jump, and the test of faint spectra"
     - path: findings/followups/hip-64443-b/code/the-planet-holds-but-the-star-may-drift/k2an.txt
       label: "Its output"
+    - path: findings/followups/hip-64443-b/code/the-planet-holds-but-the-star-may-drift/cut.py
+      label: "Other limits for quiet stars"
+    - path: findings/followups/hip-64443-b/code/the-planet-holds-but-the-star-may-drift/cut.txt
+      label: "Its output"
     - path: findings/followups/hip-64443-b/code/the-planet-holds-but-the-star-may-drift/hk.py
       label: "Drifts seen by HARPS"
     - path: findings/followups/hip-64443-b/code/the-planet-holds-but-the-star-may-drift/harps.csv
@@ -205,6 +209,7 @@ The mass does not care. The period can be up to 15 days shorter than in the entr
 
 - **Our own method on other stars.** The jump of three reference stars is 63, 34 and 56 m/s with our speeds (45, 41 and 58 in the headers). For HIP 64443 we get 113 ± 7. So the large jump is not a flaw of the header speeds.
 - **Faint spectra.** The old spectra of this star are faint (signal to noise 11 to 18). On other stars, old spectra with 12 to 19 agree with brighter ones to 5 ± 5 m/s. Below 12 they come out 19 ± 7 m/s too low. Only one spectrum here is that faint, and without it the jump is 97.5.
+- **The limit for "quiet".** With limits of 10 to 40 m/s instead of 20, the middle jump stays at 46 to 49. A limit of 30 lets in 18 more stars with the K2 line list. Two of these 51 jump by more than 96: HD 222237 (121) and HD 8049 (216). Both have known companions, a giant planet and a white dwarf.
 - **Weak lines.** This star has few metals and weaker lines. The jump does not depend on line depth (0.0 ± 0.3 m/s per percent, 97 stars).
 - **Perspective.** The motion of the star across the sky fakes a drift of only 0.2 m/s per year.
 
