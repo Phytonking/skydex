@@ -173,7 +173,7 @@ evidence:
 | Bends slowly | 23.7 | 37.9 |
 | Bends, and the bend changes | 17.7 | 18.4 |
 
-None of the 60,000 simulated stars does as well. The best period is 1371 days, and the fit is good (chi-square 54 for 60 visits).
+None of the 60,000 simulated stars does as well. The best period is 1371 days (chi-square 54 for 60 visits). This uses 0.035 mas of extra noise per visit, the value that the orbit fit itself asks for. The simulations use the same noise.
 
 **2. The speeds agree with the Gaia orbit.** We took 12,000 orbits that fit the Gaia data alone. Each one predicts the speeds, with nothing to adjust but the zero point and the extra noise. Gaia alone cannot tell the two ends of the orbit apart (the node), so half of the orbits predict the opposite speeds.
 
