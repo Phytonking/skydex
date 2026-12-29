@@ -119,6 +119,8 @@ The entry has one open problem. Gaia's orbit does not match a speed that LAMOST 
 | Zhang and others, corrected | -32.4 +- 5.9 km/s |
 | **Our measurement** | **-31.0 +- 4.4 km/s** |
 
+A second way gives the same. The LAMOST table reads 10.4 +- 0.5 km/s too low for 154 stars on this spectrograph. Corrected for that, -41.7 becomes -31.3.
+
 **2. The disagreement is smaller, but still there.** We looked at all orbits that fit the Gaia data. They predict -4 km/s for that day, with a wide range (95%: -22 to +8). Only 0.5% of them agree with our LAMOST speed. Adding it to the fit costs 6.7 in chi2. With the entry's value it costs 10.5.
 
 **3. The heavy companion does not depend on this.**
