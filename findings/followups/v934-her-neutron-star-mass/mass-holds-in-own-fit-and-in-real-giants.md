@@ -17,6 +17,10 @@ reproduce:
       label: "Helper: Gaia archive"
     - path: findings/followups/v934-her-neutron-star-mass/code/mass-holds-in-own-fit-and-in-real-giants/rv.py
       label: "Helper: Gaia speeds"
+    - path: findings/followups/v934-her-neutron-star-mass/code/mass-holds-in-own-fit-and-in-real-giants/ep.py
+      label: "Helper: file list of Gaia"
+    - path: findings/followups/v934-her-neutron-star-mass/code/mass-holds-in-own-fit-and-in-real-giants/quad.py
+      label: "Helper"
     - path: findings/followups/v934-her-neutron-star-mass/code/mass-holds-in-own-fit-and-in-real-giants/orbit.py
       label: "Helper: reads the Gaia passes"
     - path: findings/followups/v934-her-neutron-star-mass/code/mass-holds-in-own-fit-and-in-real-giants/hinkle.py
