@@ -344,7 +344,7 @@ Masses are in solar masses, for an orbit seen edge-on. If it is tilted, both are
 
 A stretched star should give 0.25. This confirms both periods with other data. SS 406 has a wave of 0.024 ± 0.004 mag too, but at 0.29, and it also varies in other ways. LS 1324 has no clear wave.
 
-**5. TYC 9028-1282-1 shows no companion lines.** The best second spectrum there gains no more than chance allows. The entry says the same: its companion is not seen.
+**5. TYC 9028-1282-1 shows no companion lines.** A second spectrum improves the fit there by about the same amount at every speed, even in the wrong direction, so no moving companion is found. The entry says the same: its companion is not seen.
 
 ## Controls
 
@@ -353,7 +353,7 @@ A stretched star should give 0.25. This confirms both periods with other data. S
 - **Single lines.** The three calcium lines of TYC 6558-2721-1 give 16, 13 and 12 km/s. The two halves of the visits give 14 and 16.
 - **Artificial data.** With a companion that stands still we find 2.1 ± 1.0 km/s for TYC 6558-2721-1, 0.4 ± 1.0 for SS 406 and −0.7 ± 1.5 for LS 1324. With the measured speed put in, we get it back within 2 km/s.
 - **Dust between the stars.** It makes lines that stand still. We left out the known bands at 8621 and 8648 Å.
-- **Without calcium** the second spectrum gains nothing beyond chance in any star. So the result rests on the calcium emission alone.
+- **Without calcium** the second spectrum improves the fit by about the same amount at every speed, in all four stars. So the result rests on the calcium emission alone.
 
 ## Limits
 
