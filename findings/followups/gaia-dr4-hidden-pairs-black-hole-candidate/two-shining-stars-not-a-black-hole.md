@@ -201,7 +201,7 @@ evidence:
   - label: "Light of the pair"
     value: "54% of the g light, 17% in Gaia G, over 90% in the ultraviolet"
   - label: "Hot star"
-    value: "about 7,000 to 12,000 K, 3 to 5 solar radii"
+    value: "about 7,000 to 12,000 K, 3.4 to 5.5 solar radii"
   - label: "Mass of the pair from the eclipses"
     value: "7.5 solar masses (4.8 to 13)"
   - label: "Mass from the Gaia orbit, corrected for that light"
