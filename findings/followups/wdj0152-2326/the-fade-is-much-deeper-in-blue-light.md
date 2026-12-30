@@ -192,7 +192,7 @@ This agrees with the limits of the entry. Red is a little higher than green in e
 ## Limits
 
 - A red companion or background source at the same place would also make the faint star look redder. In October 2018 the z light was still 66 to 73%. The data do not exclude this, but such a source could not produce the quick changes.
-- The normal level rests on 2 to 4 exposures per filter, which differ by up to 5% in g and r and 7% in z.
+- The normal level rests on three exposures per filter, which differ by up to 5% in g and r and 7% in z.
 - The star is bluer than most field stars. This hardly matters here, because each filter is compared only with itself.
 - The night of 12 January 2018 was poor and is not used for the colour. The Y images are too shallow.
 - 56 of 544 ZTF images could not be downloaded. DECam has no public images of this star after December 2018.
