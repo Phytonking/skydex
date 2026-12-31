@@ -170,7 +170,7 @@ A dark planet blocks all colours almost equally. The edge of a star is a little 
 | Hidden M3 dwarf that loses 36% | 2.5 |
 | Hidden M4 dwarf that loses 94% | 0.1 |
 
-To cover 20% or more of such a star, the other body must be at least about twice as wide as Jupiter. That is too large for a planet of this age, so it is probably another small star.
+To cover 20% or more of such a star, the other body must be at least about twice as wide as Jupiter. That is too large for a normal old planet, so it is probably another small star.
 
 Gaia DR4 lists an orbit of about 5 years for this star. The entry mentions it as poorly constrained. A hidden companion on a wide orbit would explain it, but this orbit is too uncertain to be a proof.
 
@@ -189,8 +189,8 @@ The dips are real and do not get weaker in blue light. The entry saw a weak hint
 
 - **Real planets.** We measured eight known planets in the same way. ZTF gives 0.98 ± 0.04 of the known depth in red and 0.94 ± 0.06 in green. TIC 377390231 gives 0.39 ± 0.12 and 0.24 ± 0.17.
 - **Planted dips.** We planted dips of the TESS depth at 200 other phases of the same ZTF light. They come out at 38.2 ± 4.6 (red) and 39.3 ± 6.6 (green). None is as shallow as the real one.
-- **The clock.** Our own TESS light from the raw images shows the dips of 2020, 2022 and 2024 within 2 minutes of the clock. Most ZTF points are from the same years. A shift of up to 0.2 hours does not make the ZTF dip deeper than 15.5 mmag.
-- **TESS depth without cleaning.** The raw images give 25 to 30 mmag, still about twice the ZTF depth. No light of neighbours was removed there, so the true depth is larger.
+- **The clock.** Our own TESS light from the raw images shows the dips of 2020, 2022 and 2024 within 4 minutes of the clock. Most ZTF points are from the same years. A shift of up to 0.2 hours does not make the ZTF dip deeper than 15.5 mmag.
+- **TESS depth without cleaning.** The raw images give 22 to 30 mmag, still about twice the ZTF depth. No light of neighbours was removed there, so the true depth is larger.
 - **Gaia lists.** None of the three stars is in the DR4 tables of eclipsing binaries, transits or planet candidates. The entry had not checked these.
 
 ## Tests that did not work
