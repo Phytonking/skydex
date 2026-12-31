@@ -1,0 +1,2 @@
+shuffled dates, misfit: best 26556 median 26594
+made-up spectra with K 48 / 56: found 47.9+-0.9 and 56.5+-1.4

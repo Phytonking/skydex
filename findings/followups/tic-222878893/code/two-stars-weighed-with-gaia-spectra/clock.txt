@@ -1,0 +1,24 @@
+right clock                26314
+moved by 0.10 of a cycle   26550
+moved by 0.20 of a cycle   26598
+moved by 0.30 of a cycle   26591
+moved by 0.40 of a cycle   26585
+moved by 0.50 of a cycle   26555
+moved by 0.60 of a cycle   26581
+moved by 0.70 of a cycle   26597
+moved by 0.80 of a cycle   26613
+moved by 0.90 of a cycle   26541
+half period                26591
+two thirds                 26595
+double                     26562
+period +1%                 26580
+period -1%                 26591
+s -0.67 dates 5 star1 -31.9 star2 32.0 +- 2.0 2.7
+s -0.62 dates 5 star1 -31.3 star2 31.1 +- 1.8 2.4
+s -0.50 dates 5 star1 -18.7 star2 27.5 +- 2.0 2.7
+s -0.44 dates 5 star1 -23.8 star2 21.6 +- 1.8 2.5
+s -0.35 dates 5 star1 -14.5 star2 22.5 +- 1.8 2.5
+s -0.26 dates 5 star1 -9.5 star2 9.8 +- 2.1 2.7
+s 0.33 dates 5 star1 11.1 star2 -13.6 +- 2.3 3.0
+s 1.06 dates 4 star1 42.9 star2 -53.0 +- 2.2 3.0
+s 1.30 dates 4 star1 56.4 star2 -62.8 +- 1.7 2.4
