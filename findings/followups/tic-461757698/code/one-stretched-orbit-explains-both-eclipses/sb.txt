@@ -1,0 +1,5 @@
+width 12 gain 423 K1 36 K2 66 system 10 strengths 0.71 0.75 no motion 216
+width 18 gain 537 K1 66 K2 66 system 14 strengths 0.61 0.70 no motion 302
+width 25 gain 621 K1 72 K2 72 system 18 strengths 0.54 0.63 no motion 403
+gain from motion: real 234; 24 shuffles median 188 best 223
+K within 9 of best: [(54, 66), (54, 72), (60, 60), (60, 66), (60, 72), (66, 48), (66, 54), (66, 60), (66, 66), (66, 72), (72, 48), (72, 54), (72, 60), (72, 66), (72, 72), (78, 48), (78, 54), (78, 60), (78, 66), (84, 60)]

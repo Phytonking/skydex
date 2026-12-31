@@ -1,0 +1,10 @@
+K1=K2=0 misfit 10284.4, in true noise units above best 28.5
+K1=K2=20 misfit 10282.3, in true noise units above best 24.1
+K1=K2=40 misfit 10278.6, in true noise units above best 16.4
+K1=K2=50 misfit 10275.5, in true noise units above best 9.9
+K1=K2=59 misfit 10273.5, in true noise units above best 5.8
+K1=K2=70 misfit 10271.2, in true noise units above best 0.9
+K1=K2=80 misfit 10270.7, in true noise units above best 0.0
+K1=K2=90 misfit 10271.9, in true noise units above best 2.4
+K1=K2=110 misfit 10282.6, in true noise units above best 24.9
+K=59 with 36 shuffled date orders: best 10272.3 median 10285.1; as good as real: 1
