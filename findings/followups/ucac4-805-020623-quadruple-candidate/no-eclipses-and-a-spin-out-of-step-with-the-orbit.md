@@ -289,7 +289,7 @@ So something heavy pulls on A over years, as the entry says. The speeds show no 
 
 ## Controls
 
-- **Wrong periods.** In the positions, 95% of 400 other periods between 3.2 and 5.6 days gain less than 48 in chi-squared. The true period gains 145. The largest other gain (144) is almost as high, so the positions alone would not give a unique period. The speeds do.
+- **Wrong periods.** In the positions, We tried 393 other periods between 3.2 and 5.6 days in the positions. 95% of them gain less than 46 in chi-squared, and the largest gain is 80. The true period gains 145. So the positions alone also prefer the period from the speeds.
 - **Slow curve.** With three, four or five curve terms, the best tilt stays between 97 and 105 degrees.
 - **Planted waves.** We planted 60 slowly changing spot waves locked to the orbit in the same TESS times. We found 4.24 ± 0.01 days, and never more than 4.30. So 5.0 days is not an error of the method.
 

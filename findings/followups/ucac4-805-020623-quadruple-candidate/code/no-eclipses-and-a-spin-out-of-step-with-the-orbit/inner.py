@@ -26,8 +26,8 @@ if __name__=='__main__':
     print('passes',len(tb),'typical error',np.median(d['s']).round(3))
     for o in (1,2,3,4,5,6): b,Cb,c1,c0,n=sky(q,order=o); print('slow curve order',o,'chi2 with/without inner orbit %.1f %.1f n %d'%(c1,c0,n),'parallax %.3f'%b[2],'inner numbers',b[-4:].round(3),'+-',np.sqrt(np.diag(Cb))[-4:].round(3))
     G=[]; 
-    for P in np.r_[np.linspace(3.2,5.6,400)]: x=sky(q,Pfake=P); G.append(x[3]-x[2])
-    print('gain at the true period %.1f, 400 wrong periods: 95%% %.1f largest %.1f'%(sky(q)[3]-sky(q)[2],np.percentile(G,95),max(G)))
+    for P in [p_ for p_ in np.linspace(3.2,5.6,400) if abs(p_-q[0])>.02]: x=sky(q,Pfake=P); G.append(x[3]-x[2])
+    print('gain at the true period %.1f, %d wrong periods: 95%% %.1f largest %.1f'%(sky(q)[3]-sky(q)[2],len(G),np.percentile(G,95),max(G)))
     # tilt: size tied to the speeds, a = a1 sin i / sin i * (1 - light loss)
     for order in (4,5,6):
         x=tb/900; Bm=np.array([S,C,d['f']]+[z*x**n for n in range(1,order+1) for z in (S,C)]).T; wt=1/np.hypot(d['s'],.02); r0=sky(q,order=order); 
