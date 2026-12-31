@@ -1,0 +1,36 @@
+stars within 126 arcsec, RP:  [(0, 11.0, 1.0), (42, 17.0, 0.003), (44, 11.9, 0.301), (44, 11.9, 0.301), (46, 15.8, 0.008), (57, 17.3, 0.001), (64, 16.8, 0.001), (79, 15.3, 0.001), (79, 16.2, 0.0), (82, 17.4, 0.0), (84, 16.4, 0.0), (87, 15.0, 0.0)]
+own aperture: share of light from the star 0.62; own depth 429 -> 694+-105 ppm
+  length 1.5 h spoc: 877+-87 ppm, 10.1 sigma
+  length 2.0 h spoc: 839+-75 ppm, 11.1 sigma
+  length 2.5 h spoc: 799+-70 ppm, 11.4 sigma
+  length 3.1 h spoc: 741+-63 ppm, 11.8 sigma
+  length 3.7 h spoc: 650+-63 ppm, 10.4 sigma
+  length 4.5 h spoc: 523+-57 ppm, 9.1 sigma
+  length 6.0 h spoc: 400+-61 ppm, 6.6 sigma
+  length 1.5 h qlp: 771+-107 ppm, 7.2 sigma
+  length 2.0 h qlp: 689+-98 ppm, 7.0 sigma
+  length 2.5 h qlp: 743+-92 ppm, 8.1 sigma
+  length 3.1 h qlp: 721+-90 ppm, 8.1 sigma
+  length 3.7 h qlp: 611+-88 ppm, 6.9 sigma
+  length 4.5 h qlp: 546+-85 ppm, 6.4 sigma
+  length 6.0 h qlp: 406+-96 ppm, 4.2 sigma
+  length 1.5 h own: 463+-78 ppm, 5.9 sigma
+  length 2.0 h own: 445+-70 ppm, 6.3 sigma
+  length 2.5 h own: 459+-68 ppm, 6.8 sigma
+  length 3.1 h own: 436+-64 ppm, 6.8 sigma
+  length 3.7 h own: 360+-63 ppm, 5.7 sigma
+  length 4.5 h own: 263+-64 ppm, 4.1 sigma
+  length 6.0 h own: 144+-68 ppm, 2.1 sigma
+spoc P/2 extra dips -18+-67 even 738+-86 odd 754+-102 thirds -52+-69, -145+-71
+qlp P/2 extra dips -3+-89 even 752+-126 odd 654+-135 thirds 72+-89, -213+-91
+own P/2 extra dips -47+-71 even 409+-89 odd 454+-97 thirds -52+-73, -30+-76
+next 2027-01-03 15:46
+next 2027-01-12 21:55
+next 2027-01-22 04:04
+next 2027-01-31 10:12
+next 2027-02-09 16:21
+next 2027-02-18 22:30
+next 2027-02-28 04:38
+next 2027-03-09 10:47
+next 2027-03-18 16:55
+next 2027-03-27 23:04

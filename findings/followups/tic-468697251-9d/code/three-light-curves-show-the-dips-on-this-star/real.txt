@@ -1,0 +1,8 @@
+SECTOR 78 own times [3437.28 3446.54] depths [376. 261.] +-391 | mean 319+-277 ppm | at other clock shifts as deep: 0.202 of 638
+SECTOR 78 qlp times [3437.28 3446.54] depths [ 767. 1111.] +-940 | mean 939+-665 ppm | at other clock shifts as deep: 0.183 of 638
+own all sectors: 429+-65 ppm, 6.6 sigma; other shifts: scatter 1.03, largest 3.2 | without 78: 437+-67, 6.5 sigma | sectors to 25 390+-136; 52-73 437+-98; 78-86 446+-115
+   best sum near the clock: (np.float64(6.768443876032677), np.float64(9.2558874402), np.float64(0.00944444444444445))
+qlp all sectors: 706+-92 ppm, 7.7 sigma; other shifts: scatter 1.14, largest 2.8 | without 78: 703+-93, 7.6 sigma | sectors to 25 527+-232; 52-73 744+-130; 78-86 733+-157
+   best sum near the clock: (np.float64(8.259151314124425), np.float64(9.2560262799), np.float64(0.00944444444444445))
+spoc all sectors: 745+-66 ppm, 11.3 sigma; other shifts: scatter 1.08, largest 2.3 | without 78: 745+-66, 11.3 sigma | sectors to 25 822+-117; 52-73 761+-119; 78-86 667+-107
+   best sum near the clock: (np.float64(11.34959035203578), np.float64(9.255933720099998), np.float64(0.00944444444444445))
