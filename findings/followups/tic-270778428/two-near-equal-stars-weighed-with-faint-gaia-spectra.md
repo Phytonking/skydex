@@ -307,7 +307,7 @@ At first we compared the spectra with wavelengths in air. Gaia uses vacuum. The 
 
 - The spectra improve a lot with the right clock, but wrong clocks also improve the fit (typical shuffle: 163), because moving stars blur the lines. The proof is the comparison, not the size of the gain.
 - The simulation gives smaller errors (3 km/s) than redrawing the real spectra (up to 9). We use the larger ones.
-- We do not know for sure in which frame Gaia gives these spectra. We tried three options. The sun's frame fits best at all four line widths. The next best choice gives 42 to 60 and 54 to 60 km/s.
+- We do not know for sure in which frame Gaia gives these spectra. We tried three options. The sun's frame fits best at three of four line widths, and is level with another choice at the narrowest one (446 against 447). With the correction added, star A gets 54 to 60 and star B 42 to 60 km/s. With it taken off, the stars look less equal (72 to 84 and 24 to 42 km/s).
 - We used simple line shapes, round stars and one kind of edge darkening. The mass errors do not include this.
 - Two bright neighbours, 24 and 28 arcsec away, add light in TESS. We left the depth free in every sector and took the true depth from Gaia.
 
