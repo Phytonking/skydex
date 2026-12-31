@@ -150,7 +150,7 @@ We used the single Gaia DR4 passes of the star and of 55 comparison stars within
 
 So the fade lasted at least 182 days (17 September 2014 to 18 March 2015), as the two earlier reports said, and not only 146. The upper limit of 491 days stays.
 
-There is also a hint of an even earlier start. In the table of the entry, Pan-STARRS has the star 0.09 ± 0.02 mag faint in the i filter on 18 March 2014. The five earlier nights in that filter lie between 0.06 mag brighter and 0.01 mag fainter. The entry counts this night as normal. If it belongs to the fade, the fade lasted a full year. One night is not enough to say so.
+There is also a hint of an even earlier start. In the table of the entry, Pan-STARRS has the star 0.09 ± 0.02 mag faint in the i filter on 18 March 2014. The four earlier nights in that filter lie between 0.06 mag brighter and 0.01 mag fainter. The entry counts this night as normal. If it belongs to the fade, the fade lasted a full year. One night is not enough to say so.
 
 **2. No sign that the star turned bluer.** An earlier report, quoted in the entry, set the star aside partly because it became bluer in the dip. We compared the blue (BP) and red (RP) light of the six passes that have both.
 
