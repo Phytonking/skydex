@@ -142,7 +142,7 @@ evidence:
 
 The entry took a star like the Sun as an assumption, because Gaia gives no distance. We asked which kinds of stars are still possible.
 
-**1. Colour.** Gaia's colour of this star is not safe, because a star 50 times brighter stands 3.8 arcsec away. The Kepler-INT Survey saw both stars apart, in images with a sharpness of 0.96 arcsec. We turned its colours into Gaia's colour with 561 to 1,582 real stars of the same field.
+**1. Colour.** Gaia's colour of this star is not safe, because a star about 40 times brighter stands 3.8 arcsec away. The Kepler-INT Survey saw both stars apart, in images with a sharpness of 0.96 arcsec. We turned its colours into Gaia's colour with 561 to 1,582 real stars of the same field.
 
 | Colour | Value | Gaia colour (BP-RP) |
 |---|---|---|
@@ -172,11 +172,11 @@ With the dust in this direction, this fits a star of about 5,700 K. The Sun has 
 | Star (suns) | **1.03** | 0.93 to 1.49 | 0.85 to 2.18 |
 | Object (Jupiters) | **0.95** | 0.83 to 1.48 | 0.76 to 4.19 |
 
-The entry gave 9 to 13 Earth radii, or 0.8 to 1.2 Jupiters. Our middle value agrees, but the range to larger sizes is wider. There is a 16% chance that the star has left its youth and is over 1.5 times as wide as the Sun. In about 9% of the cases, the object is more than 2 Jupiters wide and cannot be a planet.
+The entry gave 9 to 13 Earth radii, or 0.8 to 1.2 Jupiters. Our middle value agrees, but the range to larger sizes is wider. There is a 16% chance that the star has already begun to swell and is over 1.5 times as wide as the Sun. In about 9% of the cases, the object is more than 2 Jupiters wide and cannot be a planet.
 
 ## Controls
 
-- **Other settings.** We changed the dust, the colour error, the parallax error and the shape of the orbit, used the raw light, and left out one test at a time. The star stays between 0.97 and 1.11 suns, and the object between 0.88 and 1.03 Jupiters. The chance of more than 2 Jupiters stays between 3 and 15%.
+- **Other settings.** We changed the dust, the colour error, the parallax error and the shape of the orbit, used the raw light, and left out one test at a time. The star stays between 0.97 and 1.12 suns, and the object between 0.88 and 1.03 Jupiters. The chance of more than 2 Jupiters stays between 3 and 15%.
 - **Planted stars.** We took 400 model stars of known size, added noise and ran the same steps. The true size was inside the 68% range in 259 cases (65%). It was inside the 95% range in 356 cases (89%). So our 95% ranges are a little too narrow. The middle value also comes out about 8% too small on average.
 - **The model against the real sky.** The model has too little dust: its stars are 0.09 to 0.13 magnitudes bluer than real stars of this field. We corrected for this with 0.12. It also has about a quarter more stars than the real field.
 - **Not a pair with KOI-4501.** The two stars move in opposite directions on the sky, so the faint star does not belong to the bright one.
