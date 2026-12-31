@@ -795,7 +795,7 @@ We measured the calcium lines again with our own code, three backgrounds and thr
 | At 1,245 km/s (SDSS value) | nothing (below zero) |
 | Noise added again, 1,000 times | 1,590 to 1,610 km/s, never off by more than 100 |
 
-The next best speed is strong because two of the three lines can be matched by mistake at a wrong speed.
+The next best speed is -2,600 km/s. There the third line of the pattern falls on the second, strongest line of the star, so a weaker match is expected.
 
 ### It is a giant, not a nearby dwarf
 
