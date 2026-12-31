@@ -1,0 +1,22 @@
+exposures 1992.6-1995 with phase within 0.05 of a predicted dip (year, phase, light %, orbit % without shift)
+   1993.40 0.266 -6.6 -2.6 | 1993.93 0.277 1.8 -0.0 | 1994.74 0.226 -1.9 -10.2 | 1994.95 0.225 1.3 -8.3 | 1995.22 0.205 -5.5 -2.7
+   1993.12 0.719 -14.4 -0.0 | 1993.32 0.713 -10.2 -0.0 | 1993.62 0.743 -13.0 -3.4 | 1993.76 0.828 -2.6 -0.0 | 1993.80 0.819 1.4 -0.0 | 1993.81 0.753 -7.4 -5.7 | 1995.03 0.792 3.1 -5.9 | 1995.06 0.764 -2.7 -2.7 | 1995.27 0.789 2.0 -3.8
+  neighbour 29 change in mag at the low exposures [  nan   nan 0.011 0.017] scatter 0.028
+  neighbour 29 change in mag at the low exposures [0.004 0.03  0.021 0.023] scatter 0.033
+  neighbour 176 change in mag at the low exposures [   nan  0.122 -0.026 -0.049] scatter 0.055
+  neighbour 29 change in mag at the low exposures [  nan   nan 0.011 0.017] scatter 0.028
+  neighbour 29 change in mag at the low exposures [0.004 0.03  0.021 0.023] scatter 0.033
+  113 light curves of other stars in the same exposures: median shift in own scatter [ 0.17  0.16 -0.07  0.07] share more than 3 scatter fainter [0.01 0.   0.01 0.07]
+old orbit, clock shift free within 0.08: gain 46.5 at shift 0.035
+  light shuffled among exposures (separately before and after 1996), 2000 times: 95% 6.7, largest 32.1, share as good 0.0000
+misfit of MACHO without eclipses 352.9
+family A+ all 38118.1 = later light 37772.1 + MACHO 345.9 | swing 9.56 yr, turn 41.1 deg/yr, e 0.098, P 3.03354 | changes +2000.3 -2005.2 +2009.9 -2014.7 +2019.4 -2024.3 +2029.0 -2033.8
+family A- all 38138.1 = later light 37795.8 + MACHO 342.3 | swing 9.52 yr, turn -41.2 deg/yr, e 0.098, P 3.03355 | changes +2000.4 -2005.2 +2009.9 -2014.8 +2019.4 -2024.3 +2028.9 -2033.8
+family B+ all 38176.1 = later light 37839.2 + MACHO 336.8 | swing 19.59 yr, turn 41.3 deg/yr, e 0.097, P 3.03354 | changes +1999.2 -2005.2 +2009.4 -2015.3 +2018.8 -2024.8 +2029.0 -2034.9
+family B- all 38196.8 = later light 37882.3 + MACHO 314.5 | swing 19.55 yr, turn -41.8 deg/yr, e 0.097, P 3.03355 | changes +1999.4 -2005.1 +2009.7 -2015.4 +2019.0 -2024.6 +2029.2 -2034.9
+family E+ all 38207.8 = later light 37868.9 + MACHO 338.9 | swing 9.59 yr, turn 12.6 deg/yr, e 0.168, P 3.03353 | changes +2000.4 -2005.0 +2010.0 -2014.6 +2019.6 -2024.2 +2029.2 -2033.8
+family C+ all 38296.7 = later light 37961.1 + MACHO 335.5 | swing 19.20 yr, turn 12.5 deg/yr, e 0.163, P 3.03353 | changes +1999.8 -2005.6 +2009.3 -2015.1 +2019.0 -2024.8 +2028.5 -2034.3
+family D+ all 38453.2 = later light 38100.3 + MACHO 352.9 | swing 15.40 yr, turn 41.9 deg/yr, e 0.098, P 3.03343 | changes +2004.0 -2008.9 +2019.4 -2024.3 +2034.8
+family D- all 38455.4 = later light 38102.7 + MACHO 352.7 | swing 15.43 yr, turn -40.7 deg/yr, e 0.097, P 3.03343 | changes +2003.9 -2008.9 +2019.3 -2024.3 +2034.8
+family E- all 38926.1 = later light 38584.5 + MACHO 341.5 | swing 9.58 yr, turn -77.5 deg/yr, e 0.102, P 3.03355 | changes +2000.7 -2004.0 +2010.2 -2013.6 +2019.8 -2023.2 +2029.4 -2032.7
+family C- all 40589.5 = later light 40244.9 + MACHO 344.6 | swing 21.97 yr, turn -23.0 deg/yr, e 0.230, P 3.03313 | changes -2000.5 +2014.4 -2022.5 +2036.4

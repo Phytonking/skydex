@@ -1,0 +1,20 @@
+28161 deepest shape: pair 1 0.159, pair 2 0.118 mag; dips of pair 2 at phases [0.265 0.285 0.835] width share 0.12
+  2010.0-2011.6 n  150 | pair 1   98+- 2% (39 in eclipse) | pair 2   58+- 5% (17), wrong clock   1+-11% | scatter 0.011
+  2011.6-2012.6 n  122 | pair 1   96+- 2% (26 in eclipse) | pair 2  133+- 5% (12), wrong clock   6+-34% | scatter 0.012
+  2012.6-2013.6 n   52 | pair 1  106+- 3% (18 in eclipse) | pair 2  125+- 7% (3), wrong clock  -1+- 8% | scatter 0.011
+  2013.6-2014.6 n   26 | pair 1   96+- 5% (7 in eclipse) | pair 2  134+-14% (2), wrong clock  -4+-13% | scatter 0.012
+  2014.6-2016.6 n   84 | pair 1   95+- 3% (22 in eclipse) | pair 2   -7+- 4% (11), wrong clock  -0+- 6% | scatter 0.010
+  2016.6-2018.6 n   73 | pair 1   90+- 3% (11 in eclipse) | pair 2    5+- 5% (5), wrong clock   2+- 5% | scatter 0.011
+  2018.6-2021.0 n   82 | pair 1   93+- 2% (21 in eclipse) | pair 2    4+- 6% (6), wrong clock   2+- 8% | scatter 0.010
+  2021.0-2025.0 n   82 | pair 1   92+- 4% (20 in eclipse) | pair 2   26+- 7% (10), wrong clock   2+-16% | scatter 0.014
+03906 deepest shape: pair 1 0.115, pair 2 0.106 mag; dips of pair 2 at phases [0.385 0.905] width share 0.05
+  2001.6-2003.6 n   85 | pair 1   -4+- 7% (5 in eclipse) | pair 2  205+-13% (4), wrong clock  30+-65% | scatter 0.011
+  2003.6-2005.6 n  131 | pair 1   18+-10% (5 in eclipse) | pair 2  130+- 8% (4), wrong clock  -5+- 5% | scatter 0.012
+  2005.6-2007.6 n  107 | pair 1   53+-13% (1 in eclipse) | pair 2  161+- 8% (5), wrong clock  -3+- 9% | scatter 0.011
+  2007.6-2009.6 n  122 | pair 1  186+-12% (5 in eclipse) | pair 2  135+- 9% (7), wrong clock   1+-18% | scatter 0.013
+  2009.6-2011.6 n  242 | pair 1   98+- 5% (13 in eclipse) | pair 2  108+- 7% (11), wrong clock   1+- 4% | scatter 0.010
+  2011.6-2012.6 n  228 | pair 1  141+- 6% (11 in eclipse) | pair 2   34+-10% (5), wrong clock   1+- 9% | scatter 0.011
+  2012.6-2014.6 n  110 | pair 1  151+- 8% (7 in eclipse) | pair 2  111+-24% (1), wrong clock  -3+- 8% | scatter 0.012
+  2014.6-2016.6 n   88 | pair 1  159+- 9% (10 in eclipse) | pair 2    2+-12% (1), wrong clock  -1+-11% | scatter 0.012
+  2016.6-2018.6 n   70 | pair 1  146+-15% (4 in eclipse) | pair 2   -5+-10% (4), wrong clock  -5+- 6% | scatter 0.011
+  2018.6-2025.0 n  172 | pair 1   12+- 6% (10 in eclipse) | pair 2   -8+- 6% (7), wrong clock  -1+- 5% | scatter 0.011

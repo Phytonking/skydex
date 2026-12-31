@@ -1,0 +1,30 @@
+family A 37764.2 lam0=1.441 P=3.034 r1=0.1466 r2=0.1293 J=0.6541 f2=0.3305 e=0.09779 w0=-2.491 wd=0.7131 c0=-0.2555 c1=0.2487 Pn=9.456 tm=-5.334
+    seasons 2009.9-2014.9 2019.3-2024.3 2028.8-2033.8 | turn of long axis 40.9 deg/yr = 8.8 yr per turn; most tilted from edge-on 30 deg
+    fitted to 2021.6 only: Pn 9.47, seasons 2009.8-2014.9 2019.3-2024.4 2028.8-2033.8; misfit 2023-2025: 17706 (no eclipses 18314, fit to all 17594)
+family B 37827.9 lam0=1.44 P=3.034 r1=0.1063 r2=0.1639 J=1.977 f2=0.4403 e=0.09727 w0=3.786 wd=0.7139 c0=-0.02874 c1=0.3009 Pn=17.83 tm=-9.547
+    seasons 2009.7-2015.3 2018.9-2025.7 2026.3-2033.1 2036.7-2037.7 | turn of long axis 40.9 deg/yr = 8.8 yr per turn; most tilted from edge-on 19 deg
+    fitted to 2021.6 only: Pn 15.07, seasons 2009.7-2015.1 2019.0-2030.1 2034.1-2037.7; misfit 2023-2025: 18843 (no eclipses 18314, fit to all 17613)
+family E 37867.1 lam0=1.448 P=3.034 r1=0.122 r2=0.152 J=1.321 f2=0.3339 e=0.1706 w0=-6.023 wd=0.2228 c0=-0.2986 c1=0.3053 Pn=9.615 tm=4.2
+    seasons 2010.0-2014.6 2019.6-2024.2 2029.2-2033.8 | turn of long axis 12.8 deg/yr = 28.2 yr per turn; most tilted from edge-on 37 deg
+    fitted to 2021.6 only: Pn 9.50, seasons 2009.9-2015.0 2019.4-2024.4 2028.9-2033.9; misfit 2023-2025: 18862 (no eclipses 18314, fit to all 17559)
+family C 37957.0 lam0=1.447 P=3.034 r1=0.1014 r2=0.1691 J=2.576 f2=0.4903 e=0.1663 w0=0.2531 wd=0.2218 c0=-0.0204 c1=0.3497 Pn=20.23 tm=-20.9
+    seasons 2009.7-2015.1 2018.9-2024.7 2029.6-2035.4 | turn of long axis 12.7 deg/yr = 28.3 yr per turn; most tilted from edge-on 22 deg
+    fitted to 2021.6 only: Pn 14.66, seasons 2009.7-2015.0 2019.1-2029.7 2033.7-2037.7; misfit 2023-2025: 20125 (no eclipses 18314, fit to all 17601)
+family D 38096.8 lam0=1.338 P=3.033 r1=0.1206 r2=0.1488 J=1.281 f2=0.336 e=0.09776 w0=-8.841 wd=0.7401 c0=-0.4787 c1=-0.4678 Pn=13.89 tm=-2.821
+    seasons 2009.7-2010.4 2019.4-2024.3 2033.3-2037.7 | turn of long axis 42.4 deg/yr = 8.5 yr per turn; most tilted from edge-on 71 deg
+    fitted to 2021.6 only: Pn 17.81, seasons 2009.7-2010.5 2019.2-2028.3 2037.0-2037.7; misfit 2023-2025: 21842 (no eclipses 18314, fit to all 17489)
+family A, 95% from redrawn blocks:
+   lam0 1.4259 to 1.4529
+   P 3.0335 to 3.0336
+   r1 0.13441 to 0.15301
+   r2 0.11886 to 0.14179
+   J 0.5104 to 0.88505
+   f2 0.3094 to 0.37873
+   e 0.095702 to 0.10027
+   w0 -2.5883 to -2.44
+   wd 0.70284 to 0.72866
+   c0 -0.27031 to -0.24007
+   c1 0.21468 to 0.2789
+   Pn 9.3851 to 9.5636
+   tm -5.4032 to -5.2594
+   turn per year (deg) 40.3 to 41.7 next season starts 2028.6 to 2029.0, ends 2033.6 to 2034.0

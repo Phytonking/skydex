@@ -1,0 +1,10 @@
+pair 1 period in TESS 1.033620 d; 159 pieces, error 7.0 min, scatter 6.5 min
+chi2 without 137 for 156; best: 70.6 d gain 11, 2.5 min | 64.9 d gain 10, 2.4 min | 90.3 d gain 9, 2.3 min | 23.3 d gain 8, 2.2 min | 20.7 d gain 8, 2.2 min | 87.3 d gain 8, 2.2 min
+shuffled best gain: median 12, 95% 16, max 19
+  planted 30 d: found from 4.0 min
+  planted 45 d: found from 4.0 min
+  planted 60 d: found from 6.0 min
+  planted 80 d: found from 6.0 min
+  planted 110 d: found from 6.0 min
+  planted 160 d: found from 6.0 min
+  planted 230 d: found from 6.0 min

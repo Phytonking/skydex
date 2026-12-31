@@ -1,0 +1,10 @@
+03906 planted [0, 0] full light 31 e/s, scatter 9.49; sectors kept 7 of 43
+  S07 2019.08 pair1 -191+-440 pair2 -849+-249 (free pair 1: 316)
+  S11 2019.37 pair1  403+-355 pair2 -362+-380 (free pair 1: -2936)
+  S28 2020.64 pair1 -1286+-522 pair2 -112+-876 (free pair 1: -1661)
+  S36 2021.24 pair1 -226+-315 pair2 -1400+-173 (free pair 1: -1553)
+  S67 2023.56 pair1 -477+-498 pair2 -1066+-217 (free pair 1: -1017)
+  S69 2023.72 pair1    6+-208 pair2  280+-132 (free pair 1: 801)
+  S98 2025.96 pair1  -23+-63 pair2  -66+-62 (free pair 1: -734)
+years 2019.0-2019.7, 2 sectors: pair 1 169+-297% (best 335% at shift -0.010) | pair 2 -703+-244% (best 345% at -0.050), wrong clock -51%
+years 2022.8-2024.0, 2 sectors: pair 1 -66+-241% (best 490% at shift +0.050) | pair 2 -84+-673% (best 239% at -0.030), wrong clock -78%

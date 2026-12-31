@@ -1,0 +1,9 @@
+misfit of the light after 2022: no eclipses 18314, fit to all light 17594
+before 2021.7: 20123.8 | after 2022: 17735 | swing 9.42 yr, turn -40.8 deg/yr, e 0.099, seasons 2009.9-2015.0 2019.3-2024.4 2028.7-2033.9
+before 2021.7: 20126.1 | after 2022: 17706 | swing 9.47 yr, turn 40.5 deg/yr, e 0.100, seasons 2009.8-2014.9 2019.3-2024.4 2028.8-2033.8
+before 2021.7: 20137.5 | after 2022: 17799 | swing 9.60 yr, turn 40.8 deg/yr, e 0.099, seasons 2009.9-2014.8 2019.5-2024.4 2029.1-2034.0
+before 2021.7: 20159.4 | after 2022: 19346 | swing 14.68 yr, turn -41.1 deg/yr, e 0.098, seasons 2009.7-2014.7 2019.2-2029.4 2033.9-2037.7
+before 2021.7: 20180.3 | after 2022: 18897 | swing 9.54 yr, turn 3.9 deg/yr, e 0.097, seasons 2009.9-2015.0 2019.5-2024.5 2029.0-2034.0
+before 2021.7: 20213.1 | after 2022: 19755 | swing 14.84 yr, turn -1.9 deg/yr, e 0.095, seasons 2009.7-2015.0 2019.1-2029.8 2033.9-2037.7
+before 2021.7: 20267.0 | after 2022: 18317 | swing 9.57 yr, turn -77.6 deg/yr, e 0.102, seasons 2010.3-2013.4 2019.9-2023.0 2029.4-2032.6
+before 2021.7: 20457.3 | after 2022: 18783 | swing 9.53 yr, turn 8.6 deg/yr, e 0.117, seasons 2009.7-2013.0 2015.8-2022.6 2025.3-2032.1 2034.8-2037.7
