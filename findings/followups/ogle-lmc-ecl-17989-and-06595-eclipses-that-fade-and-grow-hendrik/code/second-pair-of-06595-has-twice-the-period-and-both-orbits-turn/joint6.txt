@@ -1,0 +1,45 @@
+points 4228 no eclipses 8325
+4075.9 lam0=-0.3588 P=5.3 r1=0.09962 r2=0.1108 J=1.157 f2=0.2989 e=0.1228 w0=1.616 wd=0.09447 c0=0.04028 c1=0.2465 Pn=150 tm=45.59
+4084.5 lam0=2.782 P=5.3 r1=0.1059 r2=0.1061 J=1.038 f2=0.3028 e=0.09856 w0=4.733 wd=0.1304 c0=0.1029 c1=-0.09115 Pn=53.26 tm=59.99
+4131.3 lam0=-0.3589 P=5.3 r1=0.09922 r2=0.1106 J=1.169 f2=0.2997 e=0.1238 w0=-4.662 wd=0.09229 c0=1.052 c1=1.173 Pn=128.7 tm=58.28
+4132.4 lam0=2.783 P=5.3 r1=0.09926 r2=0.1106 J=1.319 f2=0.3015 e=0.1228 w0=-1.522 wd=0.0936 c0=0.4041 c1=0.5248 Pn=84.8 tm=36.41
+4146.9 lam0=2.79 P=5.3 r1=0.1106 r2=0.09893 J=0.844 f2=0.3016 e=0.1146 w0=-1.531 wd=0.1048 c0=-0.06227 c1=0.1074 Pn=17.1 tm=0.7659
+4227.1 lam0=-0.3372 P=5.3 r1=0.09685 r2=0.1106 J=1.194 f2=0.3033 e=0.1325 w0=-4.673 wd=0.08857 c0=0.8028 c1=0.8073 Pn=21.15 tm=-7.37
+4241.1 lam0=2.812 P=5.3 r1=0.1118 r2=0.09722 J=0.7975 f2=0.3045 e=0.09878 w0=4.693 wd=0.1431 c0=1.168 c1=-1.174 Pn=22.04 tm=3.167
+4261.9 lam0=2.792 P=5.3 r1=0.1149 r2=0.1043 J=0.7722 f2=0.2922 e=0.04693 w0=-4.96 wd=-0.2824 c0=0.1209 c1=0.1173 Pn=49.67 tm=30.9
+solutions within 6: 8 swing [139, 150]
+lam0 -0.358826 95% -0.373161 to 2.7959
+P 5.29952 95% 5.29947 to 5.29959
+r1 0.0996166 95% 0.0961947 to 0.111866
+r2 0.110802 95% 0.0964374 to 0.112463
+J 1.15723 95% 0.799016 to 1.29089
+f2 0.29885 95% 0.290325 to 0.315586
+e 0.122817 95% 0.0977319 to 0.147391
+w0 1.61578 95% -1.58009 to 4.76531
+wd 0.0944687 95% 0.073199 to 0.144695
+c0 0.0402777 95% -0.343934 to 0.180859
+c1 0.246453 95% 0.108759 to 0.423552
+Pn 150 95% 65.2817 to 150
+tm 45.5879 95% -31.9995 to 54.4066
+turn 5.41 (4.19 to 8.29) deg/yr
+1993 eclipse 1 0.0% at 0.200, eclipse 2 0.8% at 0.890; mean depth 95% 0.0 to 2.7
+1996 eclipse 1 0.0% at 0.585, eclipse 2 0.8% at 0.903; mean depth 95% 0.0 to 2.2
+1999 eclipse 1 0.2% at 0.340, eclipse 2 0.9% at 0.913; mean depth 95% 0.0 to 2.1
+2002 eclipse 1 1.0% at 0.342, eclipse 2 1.2% at 0.921; mean depth 95% 0.0 to 2.6
+2005 eclipse 1 2.1% at 0.347, eclipse 2 1.6% at 0.926; mean depth 95% 0.1 to 3.6
+2008 eclipse 1 3.6% at 0.356, eclipse 2 2.4% at 0.927; mean depth 95% 1.5 to 4.6
+2010 eclipse 1 4.7% at 0.363, eclipse 2 3.1% at 0.927; mean depth 95% 2.7 to 5.4
+2012 eclipse 1 6.0% at 0.370, eclipse 2 4.1% at 0.924; mean depth 95% 3.8 to 6.4
+2014 eclipse 1 7.3% at 0.379, eclipse 2 5.2% at 0.921; mean depth 95% 4.9 to 7.8
+2016 eclipse 1 8.7% at 0.388, eclipse 2 6.6% at 0.917; mean depth 95% 6.4 to 9.2
+2018 eclipse 1 10.1% at 0.397, eclipse 2 8.2% at 0.912; mean depth 95% 8.0 to 10.8
+2020 eclipse 1 11.6% at 0.407, eclipse 2 9.9% at 0.906; mean depth 95% 9.9 to 12.4
+2022 eclipse 1 13.1% at 0.416, eclipse 2 11.7% at 0.901; mean depth 95% 11.7 to 13.4
+2024 eclipse 1 13.9% at 0.424, eclipse 2 13.0% at 0.895; mean depth 95% 13.0 to 14.0
+2026 eclipse 1 13.8% at 0.434, eclipse 2 12.8% at 0.892; mean depth 95% 11.9 to 15.1
+2028 eclipse 1 12.4% at 0.443, eclipse 2 11.1% at 0.889; mean depth 95% 9.6 to 14.0
+2030 eclipse 1 10.7% at 0.450, eclipse 2 9.3% at 0.887; mean depth 95% 7.4 to 13.4
+2033 eclipse 1 8.0% at 0.460, eclipse 2 6.9% at 0.886; mean depth 95% 4.3 to 12.8
+2036 eclipse 1 5.3% at 0.467, eclipse 2 4.9% at 0.889; mean depth 95% 1.6 to 13.0
+2040 eclipse 1 2.2% at 0.472, eclipse 2 2.8% at 0.898; mean depth 95% 0.0 to 13.2
+MACHO, eclipses of the first orbit planted at 20 other times: found size 0.96, scatter 0.06

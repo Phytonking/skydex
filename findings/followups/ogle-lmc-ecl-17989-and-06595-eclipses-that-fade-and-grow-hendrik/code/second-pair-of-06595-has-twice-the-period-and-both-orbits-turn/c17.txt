@@ -1,0 +1,46 @@
+starts near the best:
+  1361.1 e 0.327 turn 19.7 deg/yr swing 16.2 yr tilt 2 to 14 deg
+  1361.9 e 0.325 turn 19.7 deg/yr swing 33.2 yr tilt -12 to 13 deg
+  1365.8 e 0.325 turn 20.1 deg/yr swing 44.9 yr tilt -15 to 15 deg
+  1366.6 e 0.326 turn 19.6 deg/yr swing 29.6 yr tilt -11 to 14 deg
+  1367.2 e 0.328 turn 20.3 deg/yr swing 17.4 yr tilt 2 to 14 deg
+  1368.9 e 0.327 turn 20.2 deg/yr swing 19.3 yr tilt 2 to 17 deg
+  1369.5 e 0.327 turn 20.3 deg/yr swing 20.4 yr tilt 3 to 17 deg
+  1370.6 e 0.333 turn 21.4 deg/yr swing 40.7 yr tilt -1 to 90 deg
+shuffled light, best gain of 9 starts each: [11. 11. 11. 12. 12. 13. 14. 15. 18. 18. 19. 21. 21. 25. 27.]
+kept solutions 27
+   lam0 -0.6636 95% -0.71154 to -0.61809
+   P 2.909 95% 2.909 to 2.9091
+   r1 0.13918 95% 0.071877 to 0.15961
+   r2 0.094349 95% 0.077214 to 0.16695
+   J 0.30152 95% 0.3 to 3
+   f2 0.35181 95% 0.22086 to 0.50157
+   e 0.32695 95% 0.31073 to 0.34542
+   w0 -0.46444 95% -0.55854 to -0.30386
+   wd 0.34399 95% 0.32772 to 0.37913
+   c0 0.14089 95% -0.17303 to 0.21713
+   c1 -0.10175 95% -0.43458 to 0.15964
+   Pn 16.242 95% 14.86 to 41.923
+   tm 10.123 95% -14.349 to 49.659
+   turn deg/yr 19.7 (18.8 to 21.7)
+  1995 deepest 8.6% at 0.030, other 6.3% at 0.329; deepest, 95%: 0.0 to 12.1
+  2000 deepest 9.8% at 0.788, other 8.1% at 0.365; deepest, 95%: 0.0 to 12.8
+  2002 deepest 5.4% at 0.380, other 4.9% at 0.698; deepest, 95%: 0.0 to 9.0
+  2004 deepest 2.6% at 0.667, other 0.9% at 0.373; deepest, 95%: 0.0 to 4.1
+  2006 deepest 2.8% at 0.672, other 0.0% at 0.256; deepest, 95%: 0.0 to 4.3
+  2008 deepest 4.7% at 0.693, other 0.0% at 0.334; deepest, 95%: 0.6 to 6.9
+  2010 deepest 7.9% at 0.713, other 1.5% at 0.081; deepest, 95%: 5.4 to 10.4
+  2011 deepest 9.8% at 0.719, other 4.4% at 0.042; deepest, 95%: 8.1 to 11.4
+  2012 deepest 11.4% at 0.720, other 7.0% at 0.019; deepest, 95%: 10.3 to 12.5
+  2013 deepest 12.3% at 0.712, other 8.2% at 0.008; deepest, 95%: 10.8 to 14.0
+  2014 deepest 12.4% at 0.690, other 8.2% at 0.003; deepest, 95%: 10.8 to 15.4
+  2015 deepest 12.3% at 0.658, other 8.2% at 0.008; deepest, 95%: 10.8 to 14.5
+  2016 deepest 10.5% at 0.609, other 8.2% at 0.018; deepest, 95%: 8.6 to 13.2
+  2017 deepest 7.7% at 0.031, other 7.0% at 0.547; deepest, 95%: 6.2 to 11.2
+  2018 deepest 6.4% at 0.041, other 3.4% at 0.483; deepest, 95%: 4.5 to 9.0
+  2020 deepest 2.9% at 0.059, other 0.3% at 0.384; deepest, 95%: 0.4 to 4.5
+  2022 deepest 0.7% at 0.346, other 0.2% at 0.056; deepest, 95%: 0.0 to 2.9
+  2024 deepest 3.5% at 0.349, other 0.0% at 0.957; deepest, 95%: 0.0 to 5.6
+  2026 deepest 7.8% at 0.369, other 0.4% at 0.896; deepest, 95%: 0.0 to 10.9
+  2028 deepest 11.7% at 0.390, other 5.3% at 0.773; deepest, 95%: 0.1 to 13.8
+  2030 deepest 12.4% at 0.395, other 8.2% at 0.700; deepest, 95%: 0.5 to 15.4

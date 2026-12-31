@@ -1,0 +1,26 @@
+TESS sectors 32 points 15642 years 2018.6-2026.0
+  size at the predicted times 0.57+-0.05; at 79 other shifts of the clock: scatter 0.08, largest 0.23 at 0.500; within .03:  [-0.2  -0.    0.34  0.57  0.43  0.12 -0.09]
+  2018-2020 size 0.80+-0.12
+  2020-2022 size 0.69+-0.09
+  2022-2024 size 0.38+-0.11
+  2024-2027 size 0.46+-0.08
+  TESS size with orbit "full": 0.57+-0.05
+  TESS size with orbit "no turn": 0.55+-0.06
+  TESS size with orbit "constant tilt": 0.56+-0.05
+  TESS size with orbit "round orbit": 0.60+-0.06
+   MACHO star 41 points 373 years 1992.8-2000.0 scatter 0.024; pair 1 depth 0.39 mag
+   MACHO star 41 points 361 years 1992.8-2000.0 scatter 0.029; pair 1 depth 0.41 mag
+MACHO exposures 400 scatter 2.0%
+  full                     predicted: 25 exposures deeper than 3%, deepest 11.4%, size 0.04+-0.05
+  no turn                  predicted: 33 exposures deeper than 3%, deepest 12.5%, size -0.00+-0.06
+  constant tilt            predicted: 30 exposures deeper than 3%, deepest 13.5%, size 0.03+-0.04
+  constant tilt, no turn   predicted: 44 exposures deeper than 3%, deepest 13.2%, size 0.04+-0.04
+  round orbit              predicted: 0 exposures deeper than 3%, deepest 1.2%, size -1.97+-1.74
+  swing 20 yr              predicted: 26 exposures deeper than 3%, deepest 12.6%, size 0.04+-0.05
+  swing 25 yr              predicted: 30 exposures deeper than 3%, deepest 13.7%, size 0.03+-0.04
+  swing 30 yr              predicted: 29 exposures deeper than 3%, deepest 13.2%, size 0.03+-0.04
+  swing 50 yr              predicted: 23 exposures deeper than 3%, deepest 9.6%, size 0.05+-0.06
+  swing 70 yr              predicted: 23 exposures deeper than 3%, deepest 7.9%, size 0.06+-0.07
+  swing 100 yr             predicted: 22 exposures deeper than 3%, deepest 7.0%, size 0.07+-0.08
+  swing 140 yr             predicted: 20 exposures deeper than 3%, deepest 6.5%, size 0.08+-0.09
+  MACHO, V-shaped dip at any phase of 5.2994 d: deepest 2.3+-0.7% median error 0.7%

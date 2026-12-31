@@ -1,0 +1,2 @@
+planted at shift 0.18: found size 0.83+-0.05; real eclipses 0.55
+planted at shift 0.29: found size 0.77+-0.05; real eclipses 0.53

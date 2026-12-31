@@ -1,0 +1,12 @@
+full                     misfit 3530.9 (+0.0) e 0.122 turn 5.48 deg/yr tilt 0.1 to 8.0 deg r1+r2 0.210 changes
+no turn                  misfit 3762.9 (+232.0) e 0.125 turn 0.00 deg/yr tilt -90.0 to 9.5 deg r1+r2 0.208 changes +1991.6 -2030.8
+constant tilt            misfit 3735.4 (+204.4) e 0.132 turn 4.84 deg/yr tilt 0.0 to 0.0 deg r1+r2 0.209 changes
+constant tilt, no turn   misfit 4133.8 (+602.9) e 0.113 turn 0.00 deg/yr tilt 0.3 to 0.3 deg r1+r2 0.208 changes
+round orbit              misfit 5042.0 (+1511.0) e 0.000 turn 0.00 deg/yr tilt 1.9 to 13.1 deg r1+r2 0.229 changes
+swing 20 yr              misfit 3564.2 (+33.2) e 0.125 turn 5.23 deg/yr tilt -1.4 to 8.0 deg r1+r2 0.210 changes
+swing 25 yr              misfit 3541.6 (+10.7) e 0.125 turn 5.38 deg/yr tilt 0.2 to 8.1 deg r1+r2 0.210 changes
+swing 30 yr              misfit 3533.2 (+2.3) e 0.124 turn 5.42 deg/yr tilt 0.6 to 8.1 deg r1+r2 0.210 changes
+swing 50 yr              misfit 3531.4 (+0.5) e 0.122 turn 5.47 deg/yr tilt -1.7 to 8.0 deg r1+r2 0.210 changes
+swing 70 yr              misfit 3532.3 (+1.4) e 0.122 turn 5.46 deg/yr tilt -6.4 to 7.9 deg r1+r2 0.210 changes
+swing 100 yr             misfit 3532.8 (+1.9) e 0.122 turn 5.46 deg/yr tilt -16.7 to 8.0 deg r1+r2 0.211 changes -2041.2 +2068.7
+swing 140 yr             misfit 3533.1 (+2.2) e 0.122 turn 5.46 deg/yr tilt -38.4 to 8.0 deg r1+r2 0.211 changes -2037.9

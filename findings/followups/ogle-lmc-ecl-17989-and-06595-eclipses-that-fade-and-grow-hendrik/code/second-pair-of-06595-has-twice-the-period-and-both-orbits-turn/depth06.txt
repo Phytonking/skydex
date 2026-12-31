@@ -1,0 +1,17 @@
+MACHO  1992.0-1996.5 -1.3+-1.0% (8) | 0.0+-1.4% (8) | mean -0.8+-0.8 | wrong places: median -0.4, scatter 1.3
+MACHO  1996.5-2001.0 0.6+-1.5% (7) | 0.4+-1.0% (12) | mean 0.5+-0.8 | wrong places: median 0.1, scatter 1.5
+OGLE   2001.0-2005.6 5.7+-1.6% (16) | 2.6+-2.6% (5) | mean 4.9+-1.3 | wrong places: median 0.3, scatter 2.4
+OGLE   2005.6-2009.6 0.5+-2.1% (9) | 4.4+-1.7% (20) | mean 2.8+-1.3 | wrong places: median -0.3, scatter 2.1
+OGLE   2009.6-2011.6 1.5+-1.8% (11) | 3.3+-1.6% (16) | mean 2.5+-1.2 | wrong places: median 0.3, scatter 1.3
+OGLE   2011.6-2012.6 4.8+-1.6% (15) | 4.8+-1.6% (12) | mean 4.8+-1.2 | wrong places: median -1.2, scatter 1.4
+OGLE   2012.6-2014.6 3.5+-2.0% (8) | 7.9+-3.3% (5) | mean 4.7+-1.7 | wrong places: median -2.5, scatter 3.1
+OGLE   2014.6-2016.6 6.5+-3.2% (4) | 6.3+-2.4% (7) | mean 6.4+-1.9 | wrong places: median -1.0, scatter 1.1
+OGLE   2016.6-2018.6 10.3+-2.4% (4) | 9.5+-2.8% (5) | mean 10.0+-1.8 | wrong places: median -1.0, scatter 1.6
+OGLE   2018.6-2020.5 8.6+-3.4% (3) | 11.1+-2.8% (6) | mean 10.1+-2.1 | wrong places: median 0.4, scatter 2.5
+OGLE   2020.5-2022.9 11.5+-2.4% (6) | 12.5+-2.2% (4) | mean 12.1+-1.6 | wrong places: median 0.1, scatter 0.6
+OGLE   2022.9-2023.4 9.3+-1.0% (40) | 12.0+-0.9% (39) | mean 10.9+-0.7 | wrong places: median 0.1, scatter 0.6
+OGLE   2023.4-2025.0 11.5+-0.6% (70) | 12.2+-0.5% (112) | mean 11.9+-0.4 | wrong places: median -0.2, scatter 0.5
+TESS   2018.0-2020.0 6.0+-2.0% (234) | 13.9+-2.0% (225) | mean 9.8+-1.4 | wrong places: median -0.3, scatter 4.0
+TESS   2020.0-2022.0 8.9+-1.8% (292) | 11.2+-1.8% (269) | mean 10.0+-1.3 | wrong places: median -0.5, scatter 2.0
+TESS   2022.0-2024.5 9.4+-2.5% (154) | 4.0+-2.3% (169) | mean 6.5+-1.7 | wrong places: median 0.6, scatter 3.4
+TESS   2024.5-2027.0 5.5+-1.8% (268) | 6.9+-1.9% (260) | mean 6.2+-1.3 | wrong places: median 1.0, scatter 3.2
