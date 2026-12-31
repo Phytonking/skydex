@@ -1,0 +1,39 @@
+edge .3                    3132.5 e 0.063 ecosw 0.0172 esinw 0.061 r1+r2 0.0819 r2/r1 0.97 J 0.94 incl 88.80 F0 30.0
+edge .5                    3132.7 e 0.065 ecosw 0.0172 esinw 0.062 r1+r2 0.0829 r2/r1 0.99 J 0.95 incl 88.72 F0 30.0
+edge .7                    3133.0 e 0.065 ecosw 0.0172 esinw 0.063 r1+r2 0.0841 r2/r1 0.99 J 0.95 incl 88.64 F0 30.1
+sectors to 61              1785.1 e 0.079 ecosw 0.0173 esinw 0.077 r1+r2 0.0808 r2/r1 1.39 J 0.91 incl 88.94 F0 28.8
+sectors from 62, and Gaia  1469.3 e 0.058 ecosw 0.0172 esinw 0.055 r1+r2 0.0830 r2/r1 0.87 J 0.94 incl 88.76 F0 31.3
+TESS only                  2990.6 e 0.067 ecosw 0.0171 esinw 0.065 r1+r2 0.0825 r2/r1 1.13 J 0.92 incl 88.99 F0 27.7
+   forecast for Gaia from TESS alone: 0.949 (seen 0.949) 0.892 (seen 0.893) 0.700 (seen 0.714) 0.716 (seen 0.749)
+A narrower data            2752.0 e 0.065 ecosw 0.0172 esinw 0.062 r1+r2 0.0829 r2/r1 1.00 J 0.95 incl 88.72 F0 30.0
+second eclipse 5.0072 d after the first
+eclipse times 44 typical error 5.8 min, scatter 6.4 min, chi2 56
+  eclipse A 1500 n 2 late by -2.9+-4.1 min
+  eclipse A 2200 n 5 late by -0.8+-2.3 min
+  eclipse A 2900 n 4 late by -0.1+-2.5 min
+  eclipse A 3600 n 4 late by 6.7+-2.7 min
+  eclipse A 4200 n 7 late by -4.8+-2.2 min
+  eclipse B 1500 n 2 late by 6.1+-4.3 min
+  eclipse B 2200 n 3 late by 1.9+-3.6 min
+  eclipse B 2900 n 4 late by -5.0+-3.2 min
+  eclipse B 3600 n 5 late by 1.5+-2.7 min
+  eclipse B 4200 n 8 late by -0.2+-2.8 min
+best wave in the times 34 d gain 12.4; shuffled 95% 24.7
+  planted wave of 4 min (60-800 d): found 6 of 40
+  planted wave of 6 min (60-800 d): found 20 of 40
+  planted wave of 8 min (60-800 d): found 31 of 40
+  planted wave of 10 min (60-800 d): found 36 of 40
+  planted wave of 15 min (60-800 d): found 38 of 40
+Gaia 5643118806793783552 n 118 scatter 0.0062 0.949 0.893 0.714 0.749
+Gaia 5643118811099909120 n 123 scatter 0.0035 0.997 0.998 1.000 0.994
+Gaia 5643118811099911296 n 120 scatter 0.0030 0.995 0.996 1.002 0.999
+Gaia 5643118806793793152 n 121 scatter 0.0129 1.078 1.002 1.009 1.008
+Gaia 5643118806793760512 n 118 scatter 0.0128 1.032 0.964 0.986 1.008
+next: eclipse B 2027-01-02 06:45 (BJD, sun frame), error 2 min
+next: eclipse A 2027-01-07 01:47 (BJD, sun frame), error 2 min
+next: eclipse B 2027-01-12 01:57 (BJD, sun frame), error 2 min
+next: eclipse A 2027-01-16 20:58 (BJD, sun frame), error 2 min
+next: eclipse B 2027-01-21 21:09 (BJD, sun frame), error 2 min
+next: eclipse A 2027-01-26 16:10 (BJD, sun frame), error 2 min
+next: eclipse B 2027-01-31 16:20 (BJD, sun frame), error 2 min
+next: eclipse A 2027-02-05 11:22 (BJD, sun frame), error 2 min

@@ -1,0 +1,2 @@
+light at 200 other places of the cycle: scatter 0.11 e/s, lowest -0.30 e/s; eclipses -10.7 and -9.2
+centre of the fold with shorter periods ['4.900 d: -6.2', '3.267 d: -0.8']
