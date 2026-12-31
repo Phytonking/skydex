@@ -232,7 +232,7 @@ So the hidden star is probably 0.04 to 0.11 arcsec away and gives roughly 16 to 
 | the brighter star | about 1.2 to 1.5 Jupiters (1.1 without a second star) | mostly still useful, but the second star's light weakens it |
 | the fainter star | about 1.6 to 2.0 Jupiters | does not apply |
 
-We cannot tell which star is crossed. The dip lasts 2.65 to 2.71 ± 0.05 hours. The longest dip expected is about 2.8 hours on the brighter star and 2.6 to 2.9 hours on the fainter one. Four Gaia passes fall in a dip, and the light centre moves by only -0.24 ± 0.14 mas along the line of the double. That rules out a wide or faint companion as the source of the dip, but not a close one.
+We cannot tell which star is crossed. The dip lasts 2.65 to 2.71 ± 0.05 hours. The longest dip expected is about 2.8 hours on the brighter star and 2.6 to 2.9 hours on the fainter one. Four Gaia passes fall in a dip, and the light centre moves by only -0.24 ± 0.14 mas along the line of the double. If the second star were about 0.11 arcsec away and dimmed itself, the shift would be 0.9 to 1.5 mas, which we do not see. At 0.04 arcsec it would be 0.3 to 0.5 mas, which we cannot exclude.
 
 A planet is still possible. A small star or brown dwarf around the fainter star is also possible.
 
@@ -260,7 +260,7 @@ ASAS-SN is a new, independent detection for the first two. Its value for TIC 423
 ## Controls
 
 - **Clean stars.** The 40 comparison stars have the same brightness and similar colour. We chose them because Gaia's summary flags call them clean, so they show how a single star behaves, not how common doubles are.
-- **Other flagged stars.** We also ran the telescope test on five neighbours that Gaia flags. In three of them our direction agrees with Gaia's to within 7 degrees. In the other two it is off by more than 30 degrees.
+- **Other flagged stars.** We also ran the telescope test on 12 neighbours that Gaia flags. Our direction agrees with Gaia's to within 7 degrees in four of them and within 17 degrees in seven. In four it is off by more than 30 degrees. So the direction from this test is only a rough guide, and the good match for TIC 423270845 is weaker support than it looks.
 - **Is Gaia's direction right?** For 13 close Kepler doubles, Gaia's angle agrees with the sharp images to within 5 degrees in 11 cases. Two are off by about 30 degrees.
 - **Places without a dip.** For TIC 352804248, 82 places without a dip gave a mean depth of 0.00% with a scatter of about 0.05%.
 
