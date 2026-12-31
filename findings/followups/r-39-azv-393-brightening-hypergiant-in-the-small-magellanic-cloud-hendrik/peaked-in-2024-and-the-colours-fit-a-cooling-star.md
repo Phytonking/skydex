@@ -153,7 +153,7 @@ plot:
 evidence:
   - label: "Rise in blue light, 2014 to late 2024"
     value: "0.58 mag; faded by 0.19 mag until late 2026"
-  - label: "Steady comparison stars"
+  - label: "Steady comparison stars (nine in g)"
     value: "at most 0.014 mag"
   - label: "Cooling star at the same total light"
     value: "chi-square 55 for 67 values, 16,000 K to 11,300 K (May 2024)"
@@ -216,24 +216,28 @@ The entry says that a spectrum from the bright phase is missing. For the peak th
 | Star | Known type | Si II / Si III |
 |---|---|---|
 | AzV 18 | B2 Ia | 0.30 ± 0.03 |
+| AzV 234 | B3 Iab | 1.3 ± 0.1 |
 | AzV 362 | B3 Ia | 2.3 ± 0.2 |
 | **R 39, Oct 2020** | | **2.6 ± 0.2** |
 | AzV 314 | B3 Iab | 2.9 ± 0.3 |
+| Sk 179 | B6 I (older types) | 3.2 ± 0.5 |
 | AzV 22 | B5 Ia | 3.9 ± 0.4 |
+| AzV 445 | B5 Iab | 3.9 ± 0.4 |
 | AzV 324 | B4 Iab | 12.5 ± 4.5 |
+| AzV 343, AzV 200 | B6 Iab, B8 Ia | above 10, Si III almost gone |
 
-So R 39 was a B3 star at that time. This is consistent with the 13,900 K of the model. It does not prove cooling, because older papers give types from B1.5 to B3 (1960 to 2010).
+So R 39 was most likely a B3 star at that time. The scale is not perfect: Sk 179 is listed as B6 but looks earlier in all our lines. Three stars of type B1 to B2 are only in the output file, all with ratios below 0.3. This is consistent with the 13,900 K of the model. It does not prove cooling, because older papers give types from B1.5 to B3 (1960 to 2010).
 
 ## Controls
 
-- **Steady stars.** Ten stars of similar brightness, treated in the same way, change by at most 0.014 mag in g between their first value and 2024. R 39 changes by 0.49 mag.
+- **Steady stars.** We used ten stars of similar brightness. Nine have g data, and treated in the same way they change by at most 0.014 mag in g between their first value and 2024. R 39 changes by 0.49 mag.
 - **Cameras.** After the correction with these stars, the three g cameras agree within 0.015 mag.
 - **Overlap.** The V and g data overlap in three half-years. The shift between them (0.025 mag) comes from there.
 
 ## Tests that did not settle anything
 
 - **Gaia spectra.** We used 38 single Gaia spectra from 2014 to 2019. The strength of three hydrogen lines changes by -0.11 ± 0.18 Å per year, which is no change. The spectra are noisy, and the expected cooling until 2019 is small.
-- **Magnesium against helium.** This ratio puts R 39 between B4 and B6 (0.54, against 0.27 for B3 Ia). Its helium line at 4471 Å is unusually weak. Wind light may fill it in, so we trust silicon more.
+- **Magnesium against helium.** This ratio would suggest a later type for R 39 (0.54, against 0.27 for B3 Ia, 0.32 for B5 Ia and 0.62 for B4 Iab). Its helium line at 4471 Å is unusually weak. Wind light may fill it in, so we trust silicon more.
 - **GIRAFFE.** ESO lists many GIRAFFE fields centred on this place from 2023 to 2025. The 54 public spectra we found belong to two other stars, the nearer one 67 arcsec away.
 
 ## Limits
