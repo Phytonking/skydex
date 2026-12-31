@@ -107,7 +107,7 @@ evidence:
   - label: "One light white dwarf and a dark one"
     value: "0.43 and 0.28 solar masses; chi-squared 11.8 in 10 colours"
   - label: "Two normal white dwarfs"
-    value: "0.61 and 0.71 solar masses; chi-squared 1.3, two more free numbers"
+    value: "0.61 and 0.71 solar masses; chi-squared 1.3, one more free number"
   - label: "Light of the companion"
     value: "about 21% (68%: 19 to 24%)"
   - label: "Colour pattern of a pair"
@@ -145,7 +145,7 @@ At periods more than about 25% away, chi-squared is at least 17,580.
 | Chi-squared, calibrated Gaia colours (10 values) | 11.8 | 1.3 |
 | Chi-squared, SkyMapper colours (11 values) | 11.9 | 4.5 |
 
-The ranges are 68%. The second option has two more free numbers. With the SkyMapper colours the masses are 0.62 and 0.67.
+The ranges are 68%. The second option has one more free number, the temperature of star 2. With the SkyMapper colours the masses are 0.62 and 0.67.
 
 The masses in the second option are the most common ones for white dwarfs. The first option needs two unusual stars. White dwarfs of 0.28 Suns are thought to form only when a close partner strips a star, and those pairs usually have orbits of days, not 1,420 days.
 
