@@ -1,0 +1,10 @@
+all | clock only 32 crossings: P 143.168 e 0.37 turn 2.1 deg/yr scatter 0.84 d gain over an orbit that does not turn: 2lnL +129
+all | inner 32 crossings: P 143.169 e 0.37 turn 2.2 deg/yr scatter 0.36 d  K 1.05 1.42 phase 175
+without sector 88 | clock only 31 crossings: P 143.159 e 0.35 turn 2.3 deg/yr scatter 0.80 d gain over an orbit that does not turn: 2lnL +128
+without sector 88 | inner 31 crossings: P 143.161 e 0.35 turn 2.4 deg/yr scatter 0.32 d  K 0.94 1.49 phase 179
+without sectors 88, 7, 4, 10 | clock only 28 crossings: P 143.159 e 0.36 turn 2.3 deg/yr scatter 0.69 d gain over an orbit that does not turn: 2lnL +125
+without sectors 88, 7, 4, 10 | inner 28 crossings: P 143.159 e 0.35 turn 2.5 deg/yr scatter 0.25 d  K 0.76 1.51 phase 180
+ground only | clock only 20 crossings: P 143.176 e 0.41 turn 1.7 deg/yr scatter 0.48 d gain over an orbit that does not turn: 2lnL +105
+ground only | inner 20 crossings: P 143.161 e 0.36 turn 2.4 deg/yr scatter 0.14 d  K 0.61 1.00 phase 195
+without MACHO | clock only 19 crossings: P 143.088 e 0.16 turn 5.4 deg/yr scatter 0.97 d gain over an orbit that does not turn: 2lnL +23
+without MACHO | inner 19 crossings: P 143.148 e 0.11 turn -13.3 deg/yr scatter 0.31 d  K -1.95 -0.77 phase 5

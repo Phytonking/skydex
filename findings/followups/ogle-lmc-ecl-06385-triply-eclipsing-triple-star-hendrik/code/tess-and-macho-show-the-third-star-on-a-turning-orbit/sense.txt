@@ -1,0 +1,4 @@
+clock forwards 2lnL -20.9 P 143.168 e 0.373 w(2023) 84 turn 2.1 deg/yr scatter 0.84 K 1.00 1.00 ph 0
+clock backwards 2lnL -30.7 P 143.008 e 0.900 w(2023) 271 turn -0.3 deg/yr scatter 0.98 K 1.00 1.00 ph 0
+inner forwards 2lnL -2.7 P 143.169 e 0.368 w(2023) 84 turn 2.2 deg/yr scatter 0.36 K -1.05 -1.42 ph 355
+inner backwards 2lnL -18.7 P 143.013 e 0.900 w(2023) 271 turn -0.3 deg/yr scatter 0.74 K -1.31 0.22 ph 354

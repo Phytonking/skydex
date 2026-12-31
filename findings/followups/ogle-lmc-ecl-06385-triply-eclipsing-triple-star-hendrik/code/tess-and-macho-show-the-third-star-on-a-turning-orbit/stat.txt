@@ -1,0 +1,4 @@
+A crossings, period 143.3, from the entry: best dip of the sector within 1.2 d in 6 of 6 covered
+B crossings: 1 of 7
+same period, 550 other phases (at least 3 d away): most matches 4 mean share 0.085 ; phase of most: 102.5
+chance of 6 of 6 at that share: 3.7e-07

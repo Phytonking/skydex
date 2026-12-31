@@ -1,0 +1,13 @@
+S01 centre of the lost light 0.18 px from the star (-0.12, +0.12), 5.8 e/s, 8 points
+S04 centre of the lost light 0.12 px from the star (+0.00, +0.12), 3.3 e/s, 6 points
+S07 centre of the lost light 0.73 px from the star (-0.38, +0.62), 2.6 e/s, 3 points
+S10 centre of the lost light 0.28 px from the star (-0.12, +0.25), 2.9 e/s, 5 points
+S12 centre of the lost light 0.00 px from the star (+0.00, +0.00), 4.9 e/s, 4 points
+S28 centre of the lost light 0.12 px from the star (+0.12, +0.00), 3.0 e/s, 4 points
+S33 centre of the lost light 0.18 px from the star (+0.12, -0.12), 3.0 e/s, 5 points
+S36 centre of the lost light 0.12 px from the star (+0.00, -0.12), 2.1 e/s, 9 points
+S38 centre of the lost light 0.28 px from the star (+0.25, +0.12), 4.1 e/s, 7 points
+S67 centre of the lost light 0.18 px from the star (+0.12, -0.12), 3.7 e/s, 4 points
+S88 centre of the lost light 1.23 px from the star (+1.12, +0.50), 3.0 e/s, 20 points
+S96 centre of the lost light 0.28 px from the star (-0.25, -0.12), 2.0 e/s, 4 points
+mean offset 0.07, 0.10 px

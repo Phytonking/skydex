@@ -1,0 +1,27 @@
+gain from the inner pair: real 2lnL +18.3; with 120 wrong inner periods median +4.3, largest +29.7, as large as the real one: 6
+  period           143.2 (95%: 143.15 to 143.28)
+  eccentricity     0.3684 (95%: 0.33778 to 0.9)
+  turn deg/yr      2.196 (95%: 0.32742 to 2.9147)
+  K1               1.052 (95%: 0.67106 to 1.765)
+  K2               1.421 (95%: -0.79626 to 2.1467)
+  inner phase deg  175.1 (95%: 158.1 to 191.44)
+next crossings (JD-2450000, 95% of the clock; the inner pair adds up to about 1.4 d)
+  A 10928.6 2025-09-10 (10927.9 to 10929.1)
+  A 11072.0 2026-01-31 (11071.2 to 11072.5)
+  A 11215.3 2026-06-23 (11214.6 to 11215.8)
+  A 11358.7 2026-11-14 (11357.9 to 11359.2)
+  A 11502.0 2027-04-06 (11501.2 to 11502.6)
+  A 11645.4 2027-08-27 (11644.6 to 11646.0)
+  B 10999.9 2025-11-20 (10998.6 to 11000.7)
+  B 11142.7 2026-04-12 (11141.3 to 11143.5)
+  B 11285.5 2026-09-02 (11284.1 to 11286.4)
+  B 11428.3 2027-01-22 (11426.9 to 11429.3)
+  B 11571.1 2027-06-14 (11569.7 to 11572.2)
+nights within 1 day of an expected crossing (turning orbit), and how many were dim; inner eclipses left out
+  MACHO    1993-2000: A 8 of 24, B 6 of 19; far from crossings 1 of 904
+  OGLE-III 2001-2010: A 0 of 9, B 0 of 5; far from crossings 0 of 343
+  OGLE-IV  2010-2016: A 0 of 14, B 0 of 10; far from crossings 1 of 483
+  Gaia     2015-2020: A 0 of 1, B 0 of 0; far from crossings 1 of 50
+  OGLE-IV  2016-2022: A 1 of 3, B 0 of 3; far from crossings 0 of 128
+  OGLE-IV  2022-2025: A 4 of 10, B 6 of 11; far from crossings 2 of 354
+MACHO: 16 dim nights, 14 in the two best 6-day windows of 143.3 d; 5000 random draws of nights: at most 10
