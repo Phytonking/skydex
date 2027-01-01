@@ -1,0 +1,4 @@
+speeds used 39 of 41 (two more than 40 km/s off left out), swing 0.2 km/s, shuffled dates give 2.6 in the middle and 5.2 at 95%
+  planted swing 4 km/s (57 Jupiters): smaller than seen in 0.0%
+  planted swing 6 km/s (86 Jupiters): smaller than seen in 0.0%
+  planted swing 8 km/s (114 Jupiters): smaller than seen in 0.0%

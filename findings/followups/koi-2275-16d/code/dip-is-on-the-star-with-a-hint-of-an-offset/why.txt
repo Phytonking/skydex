@@ -1,0 +1,12 @@
+Gaia zero point 0.057: radius 1.89 +- 0.08, density 0.185 of the Sun, a/R 15.1, longest round-orbit transit 8.1 (7.3 to 9.0) h, size of planet 2.6 Earths
+zero point 0.03: radius 1.94 +- 0.09, density 0.171 of the Sun, a/R 14.7, longest round-orbit transit 8.3 (7.5 to 9.2) h, size of planet 2.7 Earths
+  planets alone at their star (half-normal 0.26): share of transits this long 0.0055; stretch in those 0.55
+  planets in groups (Rayleigh 0.05): share of transits this long 0.0000; stretch in those 0.00
+  flat: share of transits this long 0.0267; stretch in those 0.71
+least stretch for a central transit: e = 0.45  with 13.0 h and the longest T: 0.33
+round orbit, track 0: density 0.040 of the Sun
+round orbit, track 0.5: density 0.026 of the Sun
+round orbit, track 0.8: density 0.009 of the Sun
+round orbit, hidden star crossed centrally by a body 0.1 of its size: density 0.051; it must give at least 1.65% of the light (4.5 mag fainter)
+round orbit, hidden star crossed centrally by a body 0.3 of its size: density 0.085; it must give at least 0.18% of the light (6.8 mag fainter)
+round orbit, hidden star crossed centrally by a body 0.6 of its size: density 0.158; it must give at least 0.05% of the light (8.3 mag fainter)

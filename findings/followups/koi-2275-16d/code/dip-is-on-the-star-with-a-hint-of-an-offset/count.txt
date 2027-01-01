@@ -1,0 +1,4 @@
+stars of G 17.7 to 20 within 50 arcsec: 18 -> chance of one within 0.8 arcsec 0.0046
+a star with M_G 2.5 (radius about 3 Suns) at G 17.7 stands 10 kpc away (0.3 mag dust)
+a star with M_G 2.5 (radius about 3 Suns) at G 19.0 stands 17 kpc away (0.3 mag dust)
+a star with M_G 2.5 (radius about 3 Suns) at G 20.0 stands 28 kpc away (0.3 mag dust)

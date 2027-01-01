@@ -1,0 +1,8 @@
+PDCSAP_FLUX
+  window 1.1 d, curve 2: 67 dips, depth 168 ppm, other starts scatter 10.0 (largest dip 37, largest bump -30) -> 16.7 sigma; median dip 175; odd 169 even 175; half way -11
+  window 1.5 d, curve 2: 67 dips, depth 161 ppm, other starts scatter 11.7 (largest dip 22, largest bump -38) -> 13.6 sigma; median dip 168; odd 174 even 166; half way -12
+  window 2.0 d, curve 3: 67 dips, depth 165 ppm, other starts scatter 11.3 (largest dip 30, largest bump -52) -> 14.6 sigma; median dip 166; odd 179 even 165; half way 0
+SAP_FLUX
+  window 1.1 d, curve 2: 67 dips, depth 154 ppm, other starts scatter 9.0 (largest dip 52, largest bump -50) -> 16.8 sigma; median dip 160; odd 155 even 166; half way 21
+  window 1.5 d, curve 2: 67 dips, depth 148 ppm, other starts scatter 11.9 (largest dip 59, largest bump -53) -> 12.3 sigma; median dip 153; odd 144 even 166; half way 23
+  window 2.0 d, curve 3: 67 dips, depth 150 ppm, other starts scatter 17.7 (largest dip 50, largest bump -57) -> 8.4 sigma; median dip 158; odd 153 even 158; half way 29

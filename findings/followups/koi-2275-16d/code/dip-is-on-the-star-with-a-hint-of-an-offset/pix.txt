@@ -1,0 +1,39 @@
+Q1 dips 2, target 73920 e/s, giant 184206 e/s, misfit of the picture 3.3%, shift 0.01 0.03 pixel
+Q2 dips 5, target 76097 e/s, giant 191131 e/s, misfit of the picture 5.8%, shift -0.02 0.04 pixel
+Q3 dips 4, target 80498 e/s, giant 202362 e/s, misfit of the picture 7.7%, shift -0.03 0.04 pixel
+Q4 dips 4, target 73281 e/s, giant 187931 e/s, misfit of the picture 1.0%, shift 0.01 0.01 pixel
+Q5 dips 5, target 72895 e/s, giant 184426 e/s, misfit of the picture 3.8%, shift 0.01 0.03 pixel
+Q6 dips 5, target 74280 e/s, giant 188039 e/s, misfit of the picture 6.9%, shift -0.02 0.02 pixel
+Q7 dips 5, target 81014 e/s, giant 204182 e/s, misfit of the picture 8.3%, shift -0.03 0.03 pixel
+Q8 dips 4, target 72911 e/s, giant 188535 e/s, misfit of the picture 1.0%, shift 0.01 0.01 pixel
+Q9 dips 6, target 72548 e/s, giant 183267 e/s, misfit of the picture 3.3%, shift 0.01 0.04 pixel
+Q10 dips 5, target 73167 e/s, giant 185216 e/s, misfit of the picture 7.2%, shift -0.02 0.04 pixel
+Q11 dips 5, target 80239 e/s, giant 203707 e/s, misfit of the picture 8.3%, shift -0.04 0.03 pixel
+Q12 dips 4, target 73217 e/s, giant 189362 e/s, misfit of the picture 1.6%, shift 0.01 0.02 pixel
+Q13 dips 4, target 72012 e/s, giant 182044 e/s, misfit of the picture 3.1%, shift 0.00 0.03 pixel
+Q14 dips 4, target 71997 e/s, giant 183947 e/s, misfit of the picture 7.4%, shift -0.03 0.05 pixel
+Q15 dips 4, target 77690 e/s, giant 197839 e/s, misfit of the picture 7.2%, shift -0.03 0.03 pixel
+Q16 dips 4, target 72894 e/s, giant 189449 e/s, misfit of the picture 1.8%, shift 0.03 0.01 pixel
+Q17 dips 2, target 71522 e/s, giant 182652 e/s, misfit of the picture 2.8%, shift 0.00 0.03 pixel
+
+fine place of the lost light: east -0.5 north +0.0 arcsec; dips planted on the star scatter by 0.14 and 0.17 (middle +0.01 +0.00)
+   the four detector places: place 0      quarters [2, 6, 10, 14]: east -0.6 north -0.2, scatter 0.40 0.42
+   the four detector places: place 1      quarters [3, 7, 11, 15]: east -0.3 north +0.2, scatter 0.25 0.36
+   the four detector places: place 2      quarters [4, 8, 12, 16]: east -1.0 north +0.0, scatter 0.48 0.38
+   the four detector places: place 3      quarters [1, 5, 9, 13, 17]: east -0.3 north +0.2, scatter 0.29 0.40
+   pictures with misfit below 4%          quarters [1, 4, 5, 8, 9, 12, 13, 16, 17]: east -0.5 north +0.1, scatter 0.23 0.22
+   misfit above 4%                        quarters [2, 3, 6, 7, 10, 11, 14, 15]: east -0.5 north +0.0, scatter 0.20 0.27
+   first half                             quarters [1, 2, 3, 4, 5, 6, 7, 8]: east -0.6 north +0.0, scatter 0.22 0.23
+   second half                            quarters [9, 10, 11, 12, 13, 14, 15, 16, 17]: east -0.5 north +0.0, scatter 0.21 0.21
+
+real dips: free place east -1 north +0 arcsec, better than on the target by 1.9
+   star at 0.0 arcsec, G 13.2: would lose 11.0 +- 0.6 e/s (0.015% of its light), chi2 worse than the target by 0.0
+   star at 1.9 arcsec, G 18.6: would lose 6.7 +- 0.5 e/s (1.294% of its light), chi2 worse than the target by 136.7
+   star at 9.6 arcsec, G 12.2: would lose 24.8 +- 19.0 e/s (0.013% of its light), chi2 worse than the target by 302.2
+   star at 15.2 arcsec, G 17.7: would lose 5.0 +- 4.2 e/s (0.426% of its light), chi2 worse than the target by 302.5
+   star at 18.6 arcsec, G 19.3: would lose -2.6 +- 4.5 e/s (-0.965% of its light), chi2 worse than the target by 303.9
+target light 74898 e/s, giant 190315 e/s; loss of the target 147 ppm
+both bright stars free: target 11.1 +- 0.6, giant -13.6 +- 19.2 e/s
+planted on the target (11 e/s): free place east +0.0 +- 0.0 north +0.0 +- 0.0; target better than faint star by 109 (77 to 136), than giant by 300 (258 to 349)
+planted on the faint star at 1.9 arcsec (14 e/s): free place east +2.0 +- 0.0 north +0.0 +- 0.0; target better than faint star by -235 (-285 to -197), than giant by 419 (364 to 475)
+planted on the bright giant (299 e/s): free place east +2.0 +- 0.0 north +9.0 +- 0.0; target better than faint star by -3 (-7 to 1), than giant by -243 (-298 to -194)

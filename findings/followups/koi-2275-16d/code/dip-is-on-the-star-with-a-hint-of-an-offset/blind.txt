@@ -1,0 +1,12 @@
+real  length 4.0 h: strongest 12.4 at 15.743 days
+down  length 4.0 h: strongest 8.3 at 15.743 days
+cut   length 4.0 h: strongest 6.0 at 52.936 days
+real  length 8.0 h: strongest 14.8 at 15.743 days
+down  length 8.0 h: strongest 8.5 at 15.743 days
+cut   length 8.0 h: strongest 6.8 at 3.821 days
+real  length 13.4 h: strongest 14.0 at 15.743 days
+down  length 13.4 h: strongest 7.1 at 15.748 days
+cut   length 13.4 h: strongest 8.4 at 3.821 days
+shuffled, length 4 : strongest of 8: 6.3
+shuffled, length 8 : strongest of 8: 7.4
+shuffled, length 13.4 : strongest of 8: 7.9

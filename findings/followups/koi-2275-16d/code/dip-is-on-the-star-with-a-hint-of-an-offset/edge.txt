@@ -1,0 +1,11 @@
+size ratio 0.0125: best length 13.5 h, edge 0.2 h, chi2 above the best 0.0
+size ratio 0.05: best length 14.0 h, edge 0.7 h, chi2 above the best 0.0
+size ratio 0.1: best length 14.5 h, edge 1.3 h, chi2 above the best 0.4
+size ratio 0.15: best length 15.5 h, edge 2.0 h, chi2 above the best 1.3
+size ratio 0.2: best length 16.0 h, edge 2.7 h, chi2 above the best 2.4
+size ratio 0.25: best length 17.0 h, edge 3.4 h, chi2 above the best 3.6
+size ratio 0.3: best length 17.5 h, edge 4.0 h, chi2 above the best 4.7
+size ratio 0.4: best length 19.5 h, edge 5.6 h, chi2 above the best 6.9
+size ratio 0.5: best length 20.5 h, edge 6.8 h, chi2 above the best 8.9
+size ratio 0.6: best length 21.5 h, edge 8.1 h, chi2 above the best 10.8
+size ratio 0.8: best length 21.5 h, edge 9.6 h, chi2 above the best 20.3

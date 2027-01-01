@@ -1,0 +1,8 @@
+as before                                    lost light east -0.5 north +0.0 (better than on the star by 8.2) | star itself appears east +0.18 north -0.84, scatter of quarters 0.19 0.53
+star images 0.15 pixel wider                 lost light east -0.6 north +0.1 (better than on the star by 8.5) | star itself appears east -0.08 north -0.16, scatter of quarters 0.18 0.65
+0.3 pixel wider                              lost light east -0.5 north +0.2 (better than on the star by 6.5) | star itself appears east -0.21 north -0.35, scatter of quarters 0.29 0.88
+simple noise, pixels independent             lost light east -0.8 north +0.1 (better than on the star by 12.0) | star itself appears east +0.18 north -0.84, scatter of quarters 0.19 0.53
+pixels of the giant left out                 lost light east -0.6 north +0.0 (better than on the star by 10.1) | star itself appears east +0.18 north -0.84, scatter of quarters 0.19 0.53
+measured from where the star itself appears  lost light east -0.5 north +0.1 (better than on the star by 6.2) | star itself appears east +0.18 north -0.84, scatter of quarters 0.19 0.53
+same, 0.15 pixel wider                       lost light east -0.5 north +0.2 (better than on the star by 5.4) | star itself appears east -0.08 north -0.16, scatter of quarters 0.18 0.65
+same, pixels independent                     lost light east -0.7 north +0.2 (better than on the star by 10.8) | star itself appears east +0.18 north -0.84, scatter of quarters 0.19 0.53
