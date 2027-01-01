@@ -1,0 +1,27 @@
+field a ('target', 'west') light of the neighbour / target in the TESS band 0.0599; Gaia depth says 0.558 % of the target's light must go missing
+S7   10 eclipses, misfit 11.1%: lost by target -0.044 +- 0.160, by neighbour  0.451 +- 0.178 | all on neighbour 0.408 +- 0.045 | half an orbit later  0.099 (10) | neighbour fits better than target: True
+S34  10 eclipses, misfit 10.1%: lost by target  0.093 +- 0.141, by neighbour  0.464 +- 0.151 | all on neighbour 0.558 +- 0.049 | half an orbit later  0.025 (12) | neighbour fits better than target: True
+S61  12 eclipses, misfit 12.5%: lost by target  0.054 +- 0.107, by neighbour  0.535 +- 0.126 | all on neighbour 0.588 +- 0.058 | half an orbit later  0.028 (10) | neighbour fits better than target: True
+S88  11 eclipses, misfit 10.2%: lost by target  0.093 +- 0.091, by neighbour  0.447 +- 0.075 | all on neighbour 0.542 +- 0.054 | half an orbit later -0.022 (12) | neighbour fits better than target: True
+S108 11 eclipses, misfit 13.4%: lost by target -0.016 +- 0.157, by neighbour  0.618 +- 0.181 | all on neighbour 0.602 +- 0.076 | half an orbit later  0.101 (11) | neighbour fits better than target: True
+S109 12 eclipses, misfit 22.0%: lost by target  0.146 +- 0.236, by neighbour  0.449 +- 0.216 | all on neighbour 0.588 +- 0.052 | half an orbit later  0.001 (12) | neighbour fits better than target: True
+S110 12 eclipses, misfit 13.6%: lost by target  0.018 +- 0.180, by neighbour  0.433 +- 0.246 | all on neighbour 0.452 +- 0.173 | half an orbit later -0.513 (9) | neighbour fits better than target: True
+S111  8 eclipses, misfit 11.6%: lost by target  0.377 +- 0.200, by neighbour  0.046 +- 0.156 | all on neighbour 0.418 +- 0.077 | half an orbit later  0.084 (9) | neighbour fits better than target: False
+  mean: target                   0.075 +- 0.049  (chi2 3.4 / 7; plain scatter of sectors 0.047)
+  mean: neighbour                0.434 +- 0.054  (chi2 8.0 / 7; plain scatter of sectors 0.059)
+  mean: total, all on neighbour  0.523 +- 0.029  (chi2 13.1 / 7; plain scatter of sectors 0.028)
+  half an orbit later 0.033 +- 0.021
+field b ('target', 'northeast') light of the neighbour / target in the TESS band 0.0560; Gaia depth says 1.002 % of the target's light must go missing
+S9    4 eclipses, misfit 12.6%: lost by target -0.612 +- 0.319, by neighbour  1.535 +- 0.245 | all on neighbour 0.954 +- 0.088 | half an orbit later -0.083 (5) | neighbour fits better than target: True
+S10   5 eclipses, misfit 12.4%: lost by target  0.789 +- 0.240, by neighbour  0.176 +- 0.254 | all on neighbour 0.905 +- 0.102 | half an orbit later -0.016 (4) | neighbour fits better than target: False
+S36   5 eclipses, misfit 11.5%: lost by target -0.368 +- 0.121, by neighbour  1.379 +- 0.114 | all on neighbour 1.045 +- 0.051 | half an orbit later -0.023 (4) | neighbour fits better than target: True
+S37   4 eclipses, misfit 13.5%: lost by target -0.653 +- 0.323, by neighbour  1.608 +- 0.385 | all on neighbour 0.981 +- 0.094 | half an orbit later -0.177 (5) | neighbour fits better than target: True
+S63   6 eclipses, misfit 12.1%: lost by target -0.040 +- 0.204, by neighbour  1.069 +- 0.184 | all on neighbour 1.032 +- 0.066 | half an orbit later  0.026 (4) | neighbour fits better than target: True
+S64   5 eclipses, misfit 16.3%: lost by target -0.719 +- 0.286, by neighbour  1.624 +- 0.307 | all on neighbour 0.936 +- 0.084 | half an orbit later  0.060 (6) | neighbour fits better than target: True
+S90   6 eclipses, misfit 12.8%: lost by target -0.484 +- 0.349, by neighbour  1.411 +- 0.329 | all on neighbour 0.947 +- 0.072 | half an orbit later  0.039 (5) | neighbour fits better than target: True
+S99   4 eclipses, misfit 13.5%: lost by target  0.935 +- 0.392, by neighbour  0.165 +- 0.446 | all on neighbour 1.052 +- 0.095 | half an orbit later  0.125 (4) | neighbour fits better than target: False
+S111  4 eclipses, misfit 12.0%: lost by target  0.530 +- 0.319, by neighbour  0.558 +- 0.287 | all on neighbour 1.054 +- 0.102 | half an orbit later  0.057 (4) | neighbour fits better than target: True
+  mean: target                   -0.113 +- 0.188  (chi2 38.9 / 8; plain scatter of sectors 0.218)
+  mean: neighbour                1.140 +- 0.165  (chi2 33.4 / 8; plain scatter of sectors 0.201)
+  mean: total, all on neighbour  0.999 +- 0.026  (chi2 3.9 / 8; plain scatter of sectors 0.019)
+  half an orbit later 0.000 +- 0.026

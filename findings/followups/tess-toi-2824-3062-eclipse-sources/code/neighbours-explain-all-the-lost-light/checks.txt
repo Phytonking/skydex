@@ -1,0 +1,27 @@
+blind, Gaia only: field a target     best period 1.25198 d strength 4.3; next best elsewhere 4.2 at 3.5474; at the TESS period 2.7 (67715 periods)
+blind, Gaia only: field a west       best period 2.21540 d strength 26.6; next best elsewhere 21.0 at 4.4311; at the TESS period 26.6 (67713 periods)
+blind, Gaia only: field a south      best period 1.30174 d strength 6.1; next best elsewhere 6.0 at 6.3888; at the TESS period 3.8 (67715 periods)
+blind, Gaia only: field a sw 13.9"   best period 9.82182 d strength 5.0; next best elsewhere 5.0 at 2.8672; at the TESS period 3.3 (67715 periods)
+blind, Gaia only: field a n 16.5"    best period 1.79236 d strength 5.8; next best elsewhere 5.5 at 3.0852; at the TESS period 3.4 (67713 periods)
+blind, Gaia only: field a sw 23.6"   best period 2.24263 d strength 4.1; next best elsewhere 3.9 at 2.4031; at the TESS period 2.5 (67715 periods)
+blind, Gaia only: field b target     best period 5.16470 d strength 16.1; next best elsewhere 15.2 at 4.1715; at the TESS period 14.5 (67601 periods)
+blind, Gaia only: field b northeast  best period 4.86525 d strength 23.0; next best elsewhere 21.7 at 5.6757; at the TESS period 23.0 (67601 periods)
+blind, Gaia only: field b se 16.9"   best period 4.36078 d strength 7.7; next best elsewhere 7.7 at 8.7213; at the TESS period 4.2 (67603 periods)
+blind, Gaia only: field b sw 23.0"   best period 5.68909 d strength 9.6; next best elsewhere 9.6 at 2.8445; at the TESS period 6.4 (67603 periods)
+blind, Gaia only: field b n 29.7"    best period 9.22282 d strength 9.2; next best elsewhere 8.3 at 7.8962; at the TESS period 4.3 (67603 periods)
+other phases: field a target     strongest 1.6 sigma (0.62 %) at phase 0.61; at half 1.6 sigma
+other phases: field a west       strongest 6.7 sigma (1.50 %) at phase 0.51; at half 6.6 sigma
+other phases: field a south      strongest 2.0 sigma (0.29 %) at phase 0.23; at half -0.4 sigma
+other phases: field a sw 13.9"   strongest 2.2 sigma (0.49 %) at phase 0.17; at half 0.1 sigma
+other phases: field a n 16.5"    strongest 2.7 sigma (0.68 %) at phase 0.93; at half -0.3 sigma
+other phases: field a sw 23.6"   strongest 1.5 sigma (0.06 %) at phase 0.48; at half 1.1 sigma
+other phases: field b target     strongest 8.1 sigma (1.68 %) at phase 0.28; at half -1.8 sigma
+other phases: field b northeast  strongest 4.0 sigma (3.45 %) at phase 0.83; at half 0.2 sigma
+other phases: field b se 16.9"   strongest 3.7 sigma (0.17 %) at phase 0.87; at half -3.2 sigma
+other phases: field b sw 23.0"   strongest 3.5 sigma (1.19 %) at phase 0.83; at half -0.9 sigma
+other phases: field b n 29.7"    strongest 2.6 sigma (0.66 %) at phase 0.83; at half -1.3 sigma
+[('a', 'west', [(np.float64(-0.06), np.float64(9.3)), (np.float64(-0.048), np.float64(9.3)), (np.float64(-0.036), np.float64(9.7)), (np.float64(-0.024), np.float64(9.8)), (np.float64(-0.012), np.float64(9.5)), (np.float64(0.0), np.float64(9.3)), (np.float64(0.012), np.float64(8.9)), (np.float64(0.024), np.float64(8.6)), (np.float64(0.036), np.float64(8.0)), (np.float64(0.048), np.float64(7.2)), (np.float64(0.06), np.float64(6.7))]), ('b', 'northeast', [(np.float64(-0.06), np.float64(15.8)), (np.float64(-0.048), np.float64(16.5)), (np.float64(-0.036), np.float64(16.2)), (np.float64(-0.024), np.float64(15.8)), (np.float64(-0.012), np.float64(16.7)), (np.float64(0.0), np.float64(17.9)), (np.float64(0.012), np.float64(18.0)), (np.float64(0.024), np.float64(16.6)), (np.float64(0.036), np.float64(13.9)), (np.float64(0.048), np.float64(11.4)), (np.float64(0.06), np.float64(9.3))])]
+waves: field a target     scatter 0.95 %, best period 4.087 d holds 0.37 of the scatter; shuffled dates reach 0.22
+waves: field b target     scatter 2.02 %, best period 3.910 d holds 0.10 of the scatter; shuffled dates reach 0.12
+waves: field a west       scatter 0.84 %, best period 1.108 d holds 0.34 of the scatter; shuffled dates reach 0.27
+waves: field b northeast  scatter 2.70 %, best period 3.012 d holds 0.21 of the scatter; shuffled dates reach 0.20

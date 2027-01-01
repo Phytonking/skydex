@@ -1,0 +1,2 @@
+sector 8: days 1517.37 to 1541.99, 968 pictures, 951 with a clean flag, median light -0.0, camera 2 chip 1, star at pixel [6.2 6.9]
+columns with light: 3 of 13; zero pixels 0 of 169

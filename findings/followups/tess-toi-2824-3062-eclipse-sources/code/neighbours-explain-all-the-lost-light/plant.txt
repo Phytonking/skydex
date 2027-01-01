@@ -1,0 +1,4 @@
+field a planted on the target 0.56 %: found on target [0.62 0.52 0.46 0.6 ] on neighbour [ 0.01  0.02  0.12 -0.04] total if all on it [0.62 0.54 0.57 0.57]
+field a planted on the neighbour 0.56 %: found on target [ 0.06 -0.04 -0.1   0.04] on neighbour [0.57 0.58 0.68 0.52] total if all on it [0.62 0.54 0.58 0.56]
+field b planted on the target 1.0 %: found on target [0.92 1.01 1.   1.13] on neighbour [ 0.18 -0.02 -0.02 -0.2 ] total if all on it [1.09 0.99 0.98 0.94]
+field b planted on the neighbour 1.0 %: found on target [-0.08  0.01  0.    0.13] on neighbour [1.18 0.98 0.98 0.8 ] total if all on it [1.1  0.99 0.98 0.92]
