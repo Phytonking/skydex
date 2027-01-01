@@ -41,7 +41,7 @@ identifiers:
 summary_rows:
 - label: Companions
   value: 13, near types M8 to L2
-  dim: from absolute G magnitude, compared with about 1,200 dwarfs of known type
+  dim: from absolute G magnitude, compared with 1,353 dwarfs of known type
 - label: Coolest
   value: "near L2, 2.8 arcsec from Gaia DR3 492483631886051328, 47 pc"
   dim: seen by Gaia only
