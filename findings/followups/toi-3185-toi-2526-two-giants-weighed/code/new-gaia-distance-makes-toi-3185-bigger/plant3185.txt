@@ -1,0 +1,4 @@
+3185 all part of a planted speed that comes back: 0.965 +- 0.049 left over 8.5 m/s
+3185 blue part of a planted speed that comes back: 0.999 +- 0.045 left over 8.7 m/s
+3185 middle part of a planted speed that comes back: 0.964 +- 0.035 left over 6.2 m/s
+3185 red part of a planted speed that comes back: 0.894 +- 0.089 left over 14.0 m/s

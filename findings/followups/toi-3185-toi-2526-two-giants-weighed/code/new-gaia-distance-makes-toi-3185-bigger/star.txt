@@ -1,0 +1,2 @@
+TOI-3185 distance 641 pc (TESS catalogue 555), width 2.20 +- 0.06 Suns; catalogue 1.93, the same moved to the new distance 2.23; density for 1.50 Suns of mass 0.141 +- 0.015
+TOI-2526 distance 305 pc (TESS catalogue 302), width 1.31 +- 0.04 Suns; catalogue 1.29, the same moved to the new distance 1.30; density for 1.03 Suns of mass 0.456 +- 0.056

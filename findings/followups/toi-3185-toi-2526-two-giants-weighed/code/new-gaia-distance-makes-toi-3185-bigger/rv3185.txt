@@ -1,0 +1,18 @@
+3185 runs: [6, 11, 7] hours of the day span 4.0 h
+entry speeds     one level K 92.4 +- 6.6 (extra 20.3, gain 22.8) | level per run K 98.8 +- 4.7 (extra 11.9, gain 29.1, levels -48 -5 8) | free phase off by 0.013 +- 0.027 d
+entry line list  one level K 95.0 +- 8.6 (extra 25.3, gain 19.6) | level per run K 106.9 +- 6.1 (extra 13.2, gain 29.1, levels -44 -11 31) | free phase off by 0.012 +- 0.032 d
+own, all         one level K 83.9 +- 6.5 (extra 20.3, gain 23.3) | level per run K 89.6 +- 5.0 (extra 13.2, gain 29.4, levels -29 -4 17) | free phase off by -0.016 +- 0.031 d
+own, blue        one level K 87.0 +- 8.3 (extra 25.3, gain 19.9) | level per run K 96.9 +- 5.4 (extra 11.9, gain 29.0, levels -34 -5 31) | free phase off by -0.014 +- 0.031 d
+own, middle      one level K 85.4 +- 5.9 (extra 13.2, gain 24.6) | level per run K 90.1 +- 5.2 (extra 6.9, gain 29.2, levels -38 -5 11) | free phase off by -0.015 +- 0.033 d
+own, red         one level K 76.3 +- 5.6 (extra 9.5, gain 22.2) | level per run K 74.9 +- 6.1 (extra 9.5, gain 20.9, levels -10 -0 -6) | free phase off by -0.013 +- 0.046 d
+entry speeds gains: real period 29.2; twice 0.3; half 0.1; one-day copies (phase free): 0.7790 d 8.7 1.3853 d 14.8 0.7807 d 15.6 1.3906 d 23.5
+   best periods: 3.5599 d (+27.1) 1.3930 d (+22.0) 0.7807 d (+16.0) 1.4052 d (+10.4) 3.3350 d (+9.8)
+own, all gains: real period 29.5; twice 0.1; half 0.3; one-day copies (phase free): 0.7790 d 9.7 1.3853 d 16.4 0.7807 d 17.6 1.3906 d 23.7
+   best periods: 3.5599 d (+23.5) 1.4028 d (+19.4) 1.3906 d (+17.7) 0.7807 d (+16.8) 3.3486 d (+11.6)
+entry speeds shuffled: as good 0 of 4000, best 8.3, real 22.8
+stretched orbit, entry speeds best e 0.04 gain 0.3, below 0.10 (95%)
+stretched orbit, entry line list best e 0.02 gain 0.5, below 0.11 (95%)
+stretched orbit, own, all best e 0.00 gain -0.0, below 0.11 (95%)
+drift 6.2 +- 1.3 m/s per year
+line lean with speed r -0.01 p 0.97; planet out r 0.15 p 0.49
+line width with speed r 0.07 p 0.78; planet out r 0.33 p 0.11

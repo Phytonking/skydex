@@ -1,0 +1,7 @@
+3185 small_2_star size ratio 0.0732 (0.0718 to 0.0747) radius 17.56 (16.91 to 18.15)
+   entry speeds, level per run mass 313 (294 to 333) density 0.32 (0.28 to 0.36)
+   entry speeds, one level mass 302 (284 to 321) density 0.31 (0.27 to 0.35)
+   own speeds, level per run mass 294 (273 to 315) density 0.30 (0.26 to 0.34)
+levels against 2022, entry speeds: 2015 -43 +- 11, 2024 13 +- 7 m/s
+levels against 2022, entry line list: 2015 -33 +- 17, 2024 42 +- 10 m/s
+levels against 2022, own: 2015 -25 +- 10, 2024 21 +- 8 m/s

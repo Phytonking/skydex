@@ -1,0 +1,6 @@
+2526 small_2_star size ratio 0.0843 (0.0834 to 0.0852) radius 12.05 (11.66 to 12.43)
+   entry speeds mass 86 (77 to 96) density 0.27 (0.23 to 0.31)
+   own speeds mass 70 (58 to 81) density 0.22 (0.18 to 0.26)
+2526 small_2_free size ratio 0.0852 (0.0839 to 0.0863) radius 12.17 (11.77 to 12.57)
+   entry speeds mass 86 (77 to 96) density 0.26 (0.23 to 0.31)
+   own speeds mass 70 (58 to 81) density 0.21 (0.17 to 0.26)

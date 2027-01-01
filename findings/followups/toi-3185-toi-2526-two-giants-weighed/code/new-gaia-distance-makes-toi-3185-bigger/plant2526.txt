@@ -1,0 +1,4 @@
+2526 all part of a planted speed that comes back: 0.943 +- 0.027 left over 6.0 m/s
+2526 blue part of a planted speed that comes back: 0.952 +- 0.026 left over 5.8 m/s
+2526 middle part of a planted speed that comes back: 0.962 +- 0.026 left over 5.8 m/s
+2526 red part of a planted speed that comes back: 0.904 +- 0.042 left over 10.4 m/s

@@ -1,0 +1,8 @@
+3185 ('small', 2, 0.32) size ratio 0.0731 track 0.894 density 0.150
+3185 ('small', 1, 0.32) size ratio 0.0732 track 0.895 density 0.149
+3185 ('small', 3, 0.32) size ratio 0.0731 track 0.894 density 0.149
+3185 ('small', 2, 0.256) size ratio 0.0727 track 0.891 density 0.153
+3185 ('large', 2, 0.32) size ratio 0.0750 track 0.895 density 0.151
+3185 ('huge', 2, 0.32) size ratio 0.0766 track 0.895 density 0.150
+3185 planted size 0.0642 density 0.145, 12 places, density used : size 0.0642 scatter 0.0010; density 0.13 0.13 0.13 0.14 0.14 0.14 0.14 0.14 0.15 0.15 0.15 0.15
+3185 planted size 0.0642 density 0.145, 12 places, density free : size 0.0641 scatter 0.0010; density 0.13 0.13 0.13 0.13 0.14 0.14 0.14 0.14 0.16 0.17 0.17 0.18
