@@ -1,0 +1,17 @@
+[[-29.36, 0.65, -50.61, 42.17, -6.72, 23.03, 58.01, -38.16], [-5.87, 0.26, 43.86, 42.46, 43.91, 19.25, -67.65, 44.51], [55.41, 0.43, -34.92, 20.22, 23.24, 8.12, -39.59, 26.05], [119.88, 0.82, -17.48, 31.57, -32.86, 7.2, 53.63, -35.28], [152.61, 0.06, -20.77, 54.33, 9.35, 14.23, -27.37, 18.0], [311.29, 0.87, 54.2, 52.63, -23.74, 6.9, 40.09, -26.37]]
+pulls A 1.18 B 1.16 median errors 39.37820141346979 8.923593948230769
+kept for chart 8 25
+('faint', np.float64(0.052), np.float64(21.2), np.float64(9.5), np.float64(-5.1))
+('bright', np.float64(0.052), np.float64(1.6), np.float64(3.5), np.float64(18.8))
+('faint', np.float64(0.209), np.float64(-10.1), np.float64(12.1), np.float64(-73.8))
+('bright', np.float64(0.209), np.float64(-0.9), np.float64(3.2), np.float64(41.0))
+('faint', np.float64(0.383), np.float64(1.6), np.float64(8.9), np.float64(-53.1))
+('bright', np.float64(0.383), np.float64(-2.1), np.float64(3.3), np.float64(33.9))
+('faint', np.float64(0.555), np.float64(4.1), np.float64(9.5), np.float64(21.7))
+('bright', np.float64(0.555), np.float64(0.7), np.float64(3.1), np.float64(-10.9))
+('faint', np.float64(0.716), np.float64(5.9), np.float64(8.7), np.float64(73.6))
+('bright', np.float64(0.716), np.float64(-2.3), np.float64(3.1), np.float64(-46.8))
+('faint', np.float64(0.867), np.float64(-0.0), np.float64(7.0), np.float64(40.7))
+('bright', np.float64(0.867), np.float64(-0.0), np.float64(2.7), np.float64(-26.8))
+('faint', np.float64(0.961), np.float64(1.0), np.float64(10.6), np.float64(7.2))
+('bright', np.float64(0.961), np.float64(1.5), np.float64(3.8), np.float64(-2.6))

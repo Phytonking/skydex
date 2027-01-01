@@ -1,0 +1,21 @@
+     P planted 14.674 got 14.675 scatter 0.003
+ ecosw planted 0.067 got 0.074 scatter 0.029
+ esinw planted -0.073 got -0.079 scatter 0.031
+     L planted 1002.916 got 1002.913 scatter 0.080
+    KA planted 68.032 got 66.313 scatter 6.114
+    KB planted 44.757 got 45.254 scatter 1.681
+    K3 planted 9.378 got 8.962 scatter 1.964
+    KC planted 130.390 got 127.952 scatter 16.816
+    KD planted 320.128 got 332.788 scatter 11.826
+     g planted -27.484 got -27.517 scatter 1.544
+    mA planted 0.853 got 0.808 scatter 0.096
+    mB planted 1.297 got 1.203 scatter 0.238
+    M3 planted 2.173 got 2.107 scatter 0.323
+ Mpair planted 1.138 got 1.055 scatter 0.447
+     q planted 1.520 got 1.470 scatter 0.157
+    sA planted 0.210 got 0.202 scatter 0.019
+    sB planted 0.560 got 0.545 scatter 0.019
+    sC planted 0.140 got 0.116 scatter 0.025
+    sD planted 0.100 got 0.100 scatter 0.015
+share third 0.77171644369998 0.024988387023374973
+planted K3 -17.9 -> got [-18.3 -16.1 -19.4 -17.6 -16.1 -17.9 -17.4 -21.8 -18.1]

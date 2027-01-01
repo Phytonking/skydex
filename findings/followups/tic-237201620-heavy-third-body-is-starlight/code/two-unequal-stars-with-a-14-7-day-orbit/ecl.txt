@@ -1,0 +1,5 @@
+points 232716 scatter 0.002999398092254546
+lowest 1.8-h bins (ppm) [(np.float64(0.56), -371), (np.float64(0.21), -343), (np.float64(0.535), -300), (np.float64(0.035), -299)] scatter of bins 133
+planted 500 ppm found [ 144. -177. -502.   88.] lowest bin 60
+planted 1000 ppm found [  144.  -677. -1002.    88.] lowest bin 60
+planted 2000 ppm found [  144. -1677. -2002.    88.] lowest bin 60

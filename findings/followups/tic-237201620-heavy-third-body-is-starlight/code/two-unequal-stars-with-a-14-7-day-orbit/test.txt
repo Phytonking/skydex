@@ -1,0 +1,13 @@
+all four                                       27897.4
+no A (weak star)                               28008.2
+no B (strong star)                             28008.2
+no pair                                        27963.1
+pair: larger star only                         27937.1
+pair: smaller star only                        27925.9
+lines move with the eclipsing pair, K3=-17.9   28069.2
+K3=0                                           27928.8
+K3=12.2                                        27900.1
+gain of the pair lines by eclipse phase offset 0,.05.. [np.float64(68.1), np.float64(53.0), np.float64(28.7), np.float64(14.4), np.float64(9.1), np.float64(6.6), np.float64(4.9), np.float64(8.5), np.float64(15.6), np.float64(17.2), np.float64(14.5), np.float64(15.6), np.float64(16.4), np.float64(8.2), np.float64(6.9), np.float64(7.9), np.float64(11.5), np.float64(22.8), np.float64(35.2), np.float64(49.9)]
+
+real	0m5.330s
+user	0m22.870s
