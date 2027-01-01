@@ -1,0 +1,7 @@
+A TIC 38843858: giant 1.25+-0.07 M_G 1.78 | dark: 1.38+-0.04 | light free: 1.44 light 2.2+-0.7% | pair would give 2.3%, one dwarf 25% | dark off by 3.1 sigma, pair -0.1, dark costs 9.2
+B TIC 150247346: giant 1.32+-0.10 M_G 2.55 | dark: 1.35+-0.05 | light free: 1.41 light 1.7+-1.1% | pair would give 4.0%, one dwarf 39% | dark off by 1.5 sigma, pair -2.0, dark costs 2.3
+C TIC 167525114: giant 1.49+-0.08 M_G 0.84 | dark: 1.67+-0.06 | light free: 1.60 light -2.4+-2.0% | pair would give 1.7%, one dwarf 13% | dark off by -1.2 sigma, pair -2.0, dark costs 1.6
+D TIC 401623248: giant 1.22+-0.11 M_G 1.11 | dark: 1.61+-0.07 | light free: 1.66 light 1.3+-1.2% | pair would give 2.6%, one dwarf 16% | dark off by 1.1 sigma, pair -1.1, dark costs 1.3
+E TIC 193159062: giant 1.40+-0.13 M_G 0.60 | dark: 2.04+-0.10 | light free: 2.10 light 1.3+-2.0% | pair would give 5.8%, one dwarf 11% | dark off by 0.7 sigma, pair -2.3, dark costs 0.5
+four of the entry mean light 1.63+-0.52%; chi2 if dark 14.7, if pairs 9.3 (n=4)
+all five mean light 1.61+-0.50%; chi2 if dark 15.1, if pairs 14.7 (n=5)

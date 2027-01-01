@@ -1,0 +1,20 @@
+stars 3101 usable 2574 Gaia own correction 0.05905874328060126
+companion 0-0.5                    n  482 offset mean +0.0527 +- 0.0016 median +0.0524 chi2/n 1.00 plx median 0.90
+companion 0.5-0.7                  n  533 offset mean +0.0487 +- 0.0014 median +0.0486 chi2/n 1.11 plx median 0.80
+companion 0.7-0.9                  n  424 offset mean +0.0312 +- 0.0018 median +0.0280 chi2/n 1.44 plx median 0.75
+companion 0.9-1.2                  n  571 offset mean -0.0101 +- 0.0025 median -0.0094 chi2/n 3.00 plx median 0.68
+companion 1.2-1.7                  n  360 offset mean -0.0524 +- 0.0036 median -0.0362 chi2/n 3.88 plx median 0.60
+companion<0.65, G 8-10             n  178 offset mean +0.0509 +- 0.0028 median +0.0505 chi2/n 0.94 plx median 1.42
+companion<0.65, G 10-11            n  251 offset mean +0.0491 +- 0.0025 median +0.0476 chi2/n 1.12 plx median 0.95
+companion<0.65, G 11-12            n  260 offset mean +0.0516 +- 0.0022 median +0.0509 chi2/n 1.11 plx median 0.75
+companion<0.65, G 12-13            n  210 offset mean +0.0524 +- 0.0018 median +0.0547 chi2/n 0.89 plx median 0.56
+companion<0.65, parallax 0-0.8     n  395 offset mean +0.0538 +- 0.0015 median +0.0555 chi2/n 1.07 plx median 0.58
+companion<0.65, parallax 0.8-1.5   n  349 offset mean +0.0467 +- 0.0020 median +0.0472 chi2/n 1.04 plx median 1.03
+companion<0.65, parallax 1.5-3     n  144 offset mean +0.0430 +- 0.0038 median +0.0439 chi2/n 0.87 plx median 1.78
+companion<0.65, parallax 3-20      n   11 offset mean +0.0640 +- 0.0196 median +0.0935 chi2/n 1.32 plx median 3.13
+controls below 0.5 Msun: n 482 below -3.1 sigma: 2  above +3.1: 0  scatter (MAD) 1.05
+companions 1.35-1.7: n 206 within 1.5 sigma of dark: 45
+4677064873898524800 offset -0.031+-0.028  z from dark -3.0 usable True Gaia light 0.028787179 0.020229299 0.03768671
+5478052665165275776 offset 0.007+-0.031  z from dark -1.5 usable True Gaia light 0.018890327 0.007462952 0.030904915
+6362128458495488512 offset 0.038+-0.013  z from dark -1.1 usable True Gaia light 0.023235805 0.011126212 0.035289288
+5468674518174169984 offset 0.038+-0.016  z from dark -0.9 usable True Gaia light 0.026751991 0.0058724713 0.048203975
