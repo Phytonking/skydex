@@ -1,0 +1,2 @@
+Ba shift from orbit: pulls 0.94 median error 4.4
+C shift from constant speed + scan shift: pulls 0.94 median error 5.4
