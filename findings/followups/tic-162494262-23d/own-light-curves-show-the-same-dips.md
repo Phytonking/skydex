@@ -140,7 +140,7 @@ With any turning period from 2.2 to 2.4 days, the highest value is 2.8.
 
 - **Sector 78.** TESS lists this sector for the star, and the entry does not mention it. We hoped for a blind test. But the star falls just off the edge of the camera chip, and the data start a week after the predicted dip.
 - **Odd and even dips** have 915 ± 133 and 1169 ± 107 ppm. This is a difference of 1.5 sigma, which is not significant. In the entry they are equal.
-- **Star density.** For a round orbit the dips ask for a star of 2.25 (0.75 to 3.17) Suns in density. The star itself has 0.67. These are just compatible if the planet crosses far from the middle of the star, or if the orbit is stretched.
+- **Star density.** For a round orbit the dips ask for a star of 0.54 (0.18 to 0.76) Suns in density. The star itself has 0.67. These agree. (Corrected on 1 January 2027: our formula was wrong by a factor of 4.19, and we first gave 2.25 (0.75 to 3.17).)
 
 ## Limits
 

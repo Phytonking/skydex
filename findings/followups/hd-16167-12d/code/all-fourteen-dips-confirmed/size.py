@@ -30,7 +30,7 @@ if __name__=='__main__':
                 v=lp(q)
                 if np.log(r.random())<v-V[j]+f: P[j],V[j]=q,v
         if it>70: O.append(P.copy())
-    O=np.array(O); h=len(O)//2; print('two halves of the chain differ by (sigma)',np.round((O[:h].mean((0,1))-O[h:].mean((0,1)))/O.std((0,1)),2)); Z=O.reshape(-1,4); q=lambda x,f='%.2f':(f+' (%s to %s)'%(f,f))%tuple(np.percentile(x,[50,16,84])); k,b,L,dt=Z.T; v=np.sqrt((1+k)**2-b*b)/(L/48); rho=(v*D.P/2/np.pi)**3*4*np.pi**2/(6.674e-11*(D.P*86400)**2)/(1.98847e30/(4/3*np.pi*6.957e8**3))
+    O=np.array(O); h=len(O)//2; print('two halves of the chain differ by (sigma)',np.round((O[:h].mean((0,1))-O[h:].mean((0,1)))/O.std((0,1)),2)); Z=O.reshape(-1,4); q=lambda x,f='%.2f':(f+' (%s to %s)'%(f,f))%tuple(np.percentile(x,[50,16,84])); k,b,L,dt=Z.T; v=np.sqrt((1+k)**2-b*b)/(L/48); rho=(v*D.P/2/np.pi)**3*3*np.pi/(6.674e-11*(D.P*86400)**2)/(1.98847e30/(4/3*np.pi*6.957e8**3))
     Rs=r.normal(CF['R'],.05,len(k)); print('better than no dip by lnL %.1f'%V.max(),'| ratio',q(k,'%.4f'),'width (Earths, the star)',q(k*Rs*109.08),'track',q(b),'length h',q(L),'clock off by h',q(dt*24),'| star density if the orbit is round',q(rho),'; star itself %.2f'%(CF['M']/CF['R']**3)); m=np.median(Z,0); print('depth in the middle %.0f ppm'%tr(np.array([0.]),*m[:3])[0])
     # folded light: smooth star curve taken off with the noise model, dip kept
     import csv; X=[];Y=[]

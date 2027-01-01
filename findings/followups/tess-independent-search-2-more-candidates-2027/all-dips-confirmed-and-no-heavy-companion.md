@@ -166,7 +166,7 @@ Gaia DR4 lists single speeds of both stars, 38 and 73 usable ones. A star or bro
 ## Tests that did not settle anything
 
 - **Blind search.** For TIC 155169961 it works: 36.258 days comes first with 11.1 sigma, and 60 shuffled copies reach 9.9 at most. For TIC 403992654 it fails. The period comes only fourth (11.2 sigma). Stray light in this crowded field makes false signals that are just as strong (up to 15.9 in shuffled copies). So we can confirm this clock, but we would not have found it on our own.
-- **Star density.** For a round orbit the dips ask for stars of 1.8 (0.5 to 2.3) and 3.2 (1.1 to 4.7) Suns in density. The stars have 0.42 and 0.35. This fits if the planets cross far from the middle of the star, or if the orbits are stretched. For the second star the mismatch is about 2 sigma.
+- **Star density.** For a round orbit the dips ask for stars of 0.42 (0.13 to 0.55) and 0.76 (0.26 to 1.11) Suns in density. The stars have 0.42 and 0.35. Both fit. The mismatch for the second star that we reported at first was our mistake. (Corrected on 1 January 2027: our formula was wrong by a factor of 4.19, and we first gave 1.8 and 3.2.)
 - **Place of the dips.** The 4.5″ shift for TIC 403992654 is 3 sigma from zero. We think stray light causes it, because single dips scatter by up to 9″. But the nearest neighbour of some weight (19″ away) is not ruled out by this shift alone. It would have to fade by 22%.
 
 ## Limits

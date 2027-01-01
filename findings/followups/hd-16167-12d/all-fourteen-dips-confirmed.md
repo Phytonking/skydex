@@ -140,7 +140,7 @@ The entry says that sectors 3, 30 and 97 alone could not find the period, becaus
 
 - **A second blind search** asks that every single dip is above 1.5 sigma in both methods. It misses 12.42 days and finds twice that, 24.84 days, at 6.8 sigma (shuffled copies reach 6.7). The reason is one dip in sector 104, which has only 1.0 sigma in the second method. The rule is too strict for dips this weak. At a period of 24.84 days the dips in between would be unexplained, and they are there.
 - **One strong dip.** The dip in sector 107 on BJD 2461275.72 is deeper than the rest (646 ± 78 ppm) and the next one is shallower (214 ± 78). In the small aperture all the dips agree well. We think this is noise. Without that one dip the others still add up to 12 to 13 sigma.
-- **Star density.** For a round orbit the dips ask for 1.4 (0.35 to 2.1) times the Sun's density. The star has 0.49. That fits, but it is a weak test.
+- **Star density.** For a round orbit the dips ask for 0.34 (0.08 to 0.50) times the Sun's density. The star has 0.49. That fits, but it is a weak test. (Corrected on 1 January 2027: our formula was wrong by a factor of 4.19, and we first gave 1.4 (0.35 to 2.1).)
 
 ## Limits
 
