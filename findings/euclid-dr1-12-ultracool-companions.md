@@ -95,6 +95,14 @@ reproduce:
     label: The first motion test
   - path: findings/code/euclid-dr1-12-ultracool-companions/final.py
     label: Fits the motions with every survey
+  - path: findings/code/euclid-dr1-12-ultracool-companions/dates.py
+    label: Looks up the date of each Euclid image
+  - path: findings/code/euclid-dr1-12-ultracool-companions/dates.json
+    label: The dates, in years
+  - path: findings/code/euclid-dr1-12-ultracool-companions/vcal.py
+    label: Ties the VISTA positions to Gaia
+  - path: findings/code/euclid-dr1-12-ultracool-companions/vcal.json
+    label: The VISTA offsets, in milliarcseconds
   - path: findings/code/euclid-dr1-12-ultracool-companions/sp.py
     label: Fetches the Euclid spectra
   - path: findings/code/euclid-dr1-12-ultracool-companions/spl.py
@@ -134,13 +142,13 @@ viewer_data:
       - label: "RA"
         style: points
         points:
-          [[112.6, 123.8, 5.7], [15.8, 16.8, 6.8], [41.4, 40.6, 5.1], [29.3, 29.2, 5.4], [-15.4, -2.3, 10], [21.9, 21.3, 4.5], [-43.7, -41.6, 8], [-58.8, -51.9, 6.5],
-           [-14, -14.4, 3.6], [66.5, 72.3, 4.2], [58.3, 62, 4.1], [-47.7, -54.7, 4.5]]
+          [[112.6, 114.3, 5.3], [15.8, 11.7, 6.8], [41.4, 42.2, 5.3], [29.3, 26.3, 5.4], [-15.4, -2.1, 9], [21.9, 21.8, 4.6], [-43.7, -40, 7.7], [-58.8, -49.9, 6.3],
+           [-14, -15.6, 3.7], [66.5, 70.7, 4.2], [58.3, 59.2, 4.1], [-47.7, -50.7, 4.1]]
       - label: "Dec"
         style: points
         points:
-          [[51.7, 53.2, 5.7], [37.7, 36, 6.8], [35, 29.5, 5.1], [-8.9, -0.1, 5.4], [-53.6, -74.8, 10], [-32.1, -30.7, 4.5], [-86.5, -93, 8], [69.7, 69.2, 6.5],
-           [40.1, 39.4, 3.6], [60.3, 64.3, 4.2], [23.2, 27.3, 4.1], [65.5, 74.8, 4.5]]
+          [[51.7, 51.1, 5.3], [37.7, 37.1, 6.8], [35, 30.3, 5.3], [-8.9, -0.4, 5.4], [-53.6, -67.1, 9], [-32.1, -32.3, 4.6], [-86.5, -89.6, 7.7], [69.7, 66.6, 6.3],
+           [40.1, 40.4, 3.7], [60.3, 64.3, 4.2], [23.2, 25.9, 4.1], [65.5, 68.3, 4.1]]
 ---
 
 ## Plain-language summary
@@ -150,12 +158,12 @@ Twelve faint red objects travel through space in step with nearby stars, far eno
 A companion shares the distance and age of its star. Those are hard to measure for a lone brown dwarf, so such pairs are used to test models. Chen et al. (arXiv:2612.17138) searched Euclid DR1 around white dwarfs. We found no such search around ordinary stars.
 
 ## Methods
-We took 35,374 Gaia DR4 stars within about 150 pc that move faster than 30 mas/yr, and looked within 60 arcsec and 5,000 au of each for Euclid point sources with the colours and brightness of an ultracool dwarf at the star's distance. We did the same around positions shifted by 0.1 degrees. Older positions, mostly from DECam, then showed which objects move with the star. VISTA, and 2MASS for the brightest, gave further dates.
+We took 35,374 Gaia DR4 stars within about 150 pc that move faster than 30 mas/yr, and looked within 60 arcsec and 5,000 au of each for Euclid point sources with the colours and brightness of an ultracool dwarf at the star's distance. We did the same around positions shifted by 0.1 degrees. Older positions, mostly from DECam, then showed which objects move with the star. VISTA, and 2MASS for the brightest, gave further dates. Each Euclid position has the date of its own image (from IRSA), and the VISTA positions are tied to Gaia with nearby stars.
 
 We then fetched the Euclid spectra and compared each with 123 dwarfs of known type. In a test where each known dwarf was typed from the others, 68 percent came out within 1.4 subtypes.
 
 ## Results
-Twenty objects moved with real stars and none with the 30,138 shifted ones. Eight were known or visible to Gaia, including three from Kiwy et al. (2022), which leaves twelve. Each differs from standing still by 5 to 24 sigma and from its star's motion by 0.3 to 2.6 sigma.
+Twenty objects moved with real stars and none with the 30,138 shifted ones. Eight were known or visible to Gaia, including three from Kiwy et al. (2022), which leaves twelve. Each differs from standing still by 5 to 24 sigma and from its star's motion by 0 to 2.1 sigma.
 
 | Companion | Type from spectrum | Distance (pc) | Separation (au) | Host star (Gaia DR4) |
 |---|---|---|---|---|
@@ -179,4 +187,8 @@ Two checks are independent of the motion. For the T2 and T0 dwarfs, the distance
 ## Discussion
 We tightened the colour cuts after seeing the first counts, so the search was not fully blind. Giving the objects near shifted stars the motions of other stars produced a match in 1.2 percent of cases, or about one false pair in the whole list. The slowest pairs, J0439-3925 and J0319-4640, are the most exposed. J0606-4840 rests on a single older detection.
 
-The public catalogue gives no date for each Euclid image. We assumed mid-2024, and an error of 0.7 years would change the motions by up to about 10 percent. The types M8 to L2 straddle the limit between stars and brown dwarfs, so those objects may be either. A second Euclid or ground-based position, and a spectrum of J0320-3656, are the most useful next steps.
+The types M8 to L2 straddle the limit between stars and brown dwarfs, so those objects may be either. A second Euclid or ground-based position, and a spectrum of J0320-3656, are the most useful next steps.
+
+## Corrections
+
+- 2027-01-01: The first version assumed that every Euclid image was taken in mid-2024 and used the VISTA positions as published. The motions now use the real date of each image and VISTA positions tied to Gaia. The largest difference from the motion of a star fell from 2.6 to 2.1 sigma; no object was added or removed.
