@@ -1,0 +1,11 @@
+ring 0.2-0.5 arcsec =  293- 731 km above the edge: 24.9 +- 1.7 nW/m2/sr, column 4.1e+13 per cm2
+ring 0.5-0.8 arcsec =  731-1170 km above the edge: 21.7 +- 1.3 nW/m2/sr, column 3.6e+13 per cm2
+ring 0.8-1.2 arcsec = 1170-1755 km above the edge: 14.9 +- 0.9 nW/m2/sr, column 2.5e+13 per cm2
+ring 1.2-1.6 arcsec = 1755-2341 km above the edge: 13.6 +- 1.2 nW/m2/sr, column 2.2e+13 per cm2
+opacity of the 2.679 line, speeds spread over 0.3 km/s, column 5e13: 0.027
+opacity of the 2.679 line, speeds spread over 0.5 km/s, column 5e13: 0.016
+[(-6, 48), (-114, -96), (-216, -202)]
+straight outflow at 0.5 km/s through the ring at 982 km from the centre: 24 kg/s
+straight outflow at 0.5 km/s through the ring at 1421 km from the centre: 31 kg/s
+straight outflow at 0.5 km/s through the ring at 1933 km from the centre: 29 kg/s
+straight outflow at 0.5 km/s through the ring at 2518 km from the centre: 33 kg/s
