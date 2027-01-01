@@ -1,0 +1,4 @@
+RVBank K 11.32 +- 0.92, left over 2.7 m/s, gain 22.5 | free phase K 11.31, off by 0.004 +- 0.057 d | level per season K 11.34 +- 0.92 step -0.7 | drift -2.1 +- 2.2 m/s per year
+   shuffled: best of 5000 gains 9.5
+ESO K 11.14 +- 1.04, left over 3.0 m/s, gain 22.0 | free phase K 11.09, off by 0.020 +- 0.065 d | level per season K 11.15 +- 1.04 step -0.4 | drift -2.5 +- 3.3 m/s per year
+   shuffled: best of 5000 gains 8.5

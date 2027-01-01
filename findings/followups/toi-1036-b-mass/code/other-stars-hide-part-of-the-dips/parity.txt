@@ -1,0 +1,18 @@
+('small', 2, 0.33) even minus odd 199 +- 58 ppm
+('small', 1, 0.22) even minus odd 122 +- 50 ppm
+('small', 3, 0.33) even minus odd 198 +- 59 ppm
+('large', 2, 0.33) even minus odd 185 +- 72 ppm
+('large', 1, 0.22) even minus odd 151 +- 65 ppm
+('large', 3, 0.33) even minus odd 160 +- 73 ppm
+('huge', 2, 0.33) even minus odd 207 +- 99 ppm
+('huge', 1, 0.22) even minus odd 128 +- 88 ppm
+('huge', 3, 0.33) even minus odd 175 +- 99 ppm
+single dips about one depth: chi2 91.2 for 45
+random splits as far apart: 165 of 20000
+by sector: s9 320+-165 s36 390+-180 s63 161+-145 s90 225+-138 s100 135+-147 s110 -33+-186 s111 270+-181
+18 empty places: even minus odd mean 7 scatter 81 largest 144
+speeds: chi2 flat 177.0, 3.78 d 25.3, 7.56 d alone 174.1, both 24.6 (swing at 7.56 d 0.9 +- 0.9 m/s), stretched orbit 24.0 (e 0.10 +- 0.10)
+star 0.94 Suns heavy, 1.080 wide: longest possible dip 3.28 h (round orbit)
+star 1.03 Suns heavy, 1.080 wide: longest possible dip 3.18 h (round orbit)
+star 0.94 Suns heavy, 1.182 wide: longest possible dip 3.59 h (round orbit)
+star 1.03 Suns heavy, 1.176 wide: longest possible dip 3.46 h (round orbit)

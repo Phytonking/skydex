@@ -1,0 +1,14 @@
+even cycles: 22 dips, size^2 2583 +- 42 ppm
+odd cycles: 24 dips, size^2 2383 +- 41 ppm
+sector 9 size^2 2519 +- 70 ppm
+sector 36 size^2 2650 +- 88 ppm
+sector 63 size^2 2483 +- 71 ppm
+sector 90 size^2 2470 +- 68 ppm
+sector 100 size^2 2503 +- 73 ppm
+sector 110 size^2 2369 +- 93 ppm
+sector 111 size^2 2331 +- 89 ppm
+dip times minus steady (min): -395:5.0+-2.7 -394:-4.6+-3.1 -393:1.6+-2.3 -391:-3.3+-5.1 -390:13.6+-5.5 -389:-1.4+-3.9 -200:-12.6+-5.8 -199:-0.5+-3.4 -198:-1.5+-2.6 -197:1.1+-3.3 -196:0.9+-3.6 -195:1.8+-2.6 -194:0.7+-3.2 -6:0.5+-1.9 -5:-1.1+-1.9 -4:1.8+-3.0 -3:4.5+-2.6 -2:-0.1+-2.3 -1:-2.1+-2.8 0:3.8+-2.5 188:0.1+-3.8 189:3.0+-2.6 190:2.3+-3.2 191:1.3+-2.5 192:1.1+-2.3 193:-4.2+-2.9 194:0.2+-2.7 195:0.5+-5.4 275:8.7+-3.7 276:-1.0+-2.1 277:0.5+-3.3 278:4.3+-2.7 279:4.6+-4.5 280:0.1+-2.1 281:-5.0+-4.4 347:1.1+-3.7 348:1.4+-2.5 349:3.4+-3.2 350:-9.2+-3.6 351:4.6+-2.4 352:8.5+-2.6 353:-2.6+-3.6 354:2.4+-2.6 355:-1.7+-2.4 356:1.4+-3.6 357:2.1+-2.4
+   scatter about a steady clock: chi2 59.4 for 44
+mid-orbit: 44 windows, size^2 -27 +- 30 ppm
+16 empty places: size^2 mean 10, scatter 30, mean error 31 ppm
+lost light minus all light, 47 dips: toward the neighbour -0.82 +- 0.32 arcsec, sideways -0.52 +- 0.34; expected about -0.7 if TOI-1036 dims, +4.8 if the neighbour dims

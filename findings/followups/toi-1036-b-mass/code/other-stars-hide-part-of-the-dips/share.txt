@@ -1,0 +1,8 @@
+TESS magnitudes: star 10.304, neighbour 12.309, red star 13.194; neighbour/star 0.1577, red/star 0.0698
+sector 9 blur 0.54 model misfit 16.5% | share of the star in small/large/huge: 0.838 0.802 0.790 | neighbour 0.128 red 0.019 in small | neighbour/star left free: 0.000
+sector 36 blur 0.47 model misfit 13.8% | share of the star in small/large/huge: 0.829 0.798 0.778 | neighbour 0.128 red 0.027 in small | neighbour/star left free: 0.081
+sector 63 blur 0.44 model misfit 10.0% | share of the star in small/large/huge: 0.816 0.799 0.785 | neighbour 0.127 red 0.039 in small | neighbour/star left free: 0.223
+sector 90 blur 0.35 model misfit 12.4% | share of the star in small/large/huge: 0.829 0.800 0.783 | neighbour 0.129 red 0.026 in small | neighbour/star left free: 0.243
+sector 100 blur 0.60 model misfit 11.9% | share of the star in small/large/huge: 0.826 0.802 0.787 | neighbour 0.125 red 0.033 in small | neighbour/star left free: 0.335
+sector 110 blur 0.49 model misfit 18.6% | share of the star in small/large/huge: 0.834 0.805 0.780 | neighbour 0.130 red 0.022 in small | neighbour/star left free: 0.293
+sector 111 blur 0.49 model misfit 20.9% | share of the star in small/large/huge: 0.841 0.803 0.781 | neighbour 0.130 red 0.016 in small | neighbour/star left free: 0.249
