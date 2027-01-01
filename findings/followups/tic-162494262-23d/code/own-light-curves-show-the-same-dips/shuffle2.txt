@@ -1,0 +1,2 @@
+no shift, dips taken out: 6.7 sigma
+135 shuffled copies without the dips: median 6.7, highest 8.2

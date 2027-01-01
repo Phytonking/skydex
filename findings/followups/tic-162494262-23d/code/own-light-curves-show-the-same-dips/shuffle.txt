@@ -1,0 +1,1 @@
+180 copies with every sector shifted at random: median 8.0, highest 10.3

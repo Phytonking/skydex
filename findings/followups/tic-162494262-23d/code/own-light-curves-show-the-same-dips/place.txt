@@ -1,0 +1,12 @@
+stars within 75 arcsec: [(35.9, 16.6), (0.5, 9.9)]
+S16 at 1754.42: depth on the star 1384 +- 252 ppm
+S23 at 1937.77: depth on the star 1170 +- 367 ppm
+S24 at 1960.69: depth on the star 1410 +- 481 ppm
+S25 at 2006.52: depth on the star 456 +- 329 ppm
+S50 at 2671.14: depth on the star 1087 +- 212 ppm
+S51 at 2694.06: depth on the star 541 +- 292 ppm
+S51 at 2716.98: depth on the star 1079 +- 292 ppm
+S52 at 2739.90: depth on the star 1102 +- 217 ppm
+S77 at 3404.52: depth on the star 756 +- 436 ppm
+all dips: strength 1.07 +- 0.10 of 967 ppm; missing light -5.0 +- 2.1 arcsec east, -1.5 +- 2.1 north
+fit quality gained (chi2) if the light is lost at: 36 arcsec G 16.6: 22 | the star, 1 arcsec G 9.9: 123

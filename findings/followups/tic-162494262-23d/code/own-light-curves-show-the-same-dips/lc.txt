@@ -1,0 +1,8 @@
+S16  BJD-2457000 1738.66 to 1763.30, 1121 points (1118 clean), step 1798 s, light 23433, sky 72 to 326, our clock minus archive -0.47 min | dips of the 22.918-d period inside: [1754.42]
+S23  BJD-2457000 1928.12 to 1954.87, 1238 points (1235 clean), step 1798 s, light 23348, sky 75 to 688, our clock minus archive 0.10 min | dips of the 22.918-d period inside: [1937.77]
+S24  BJD-2457000 1955.80 to 1982.26, 1226 points (1224 clean), step 1798 s, light 23158, sky 74 to 189, our clock minus archive -0.55 min | dips of the 22.918-d period inside: [1960.69]
+S25  BJD-2457000 1983.66 to 2009.28, 1169 points (1167 clean), step 1798 s, light 21718, sky 70 to 231, our clock minus archive 0.75 min | dips of the 22.918-d period inside: [2006.52]
+S50  BJD-2457000 2665.28 to 2691.51, 3623 points (3346 clean), step 600 s, light 23150, sky 76 to 1203, our clock minus archive 0.18 min | dips of the 22.918-d period inside: [2671.14]
+S51  BJD-2457000 2692.95 to 2717.53, 3399 points (2821 clean), step 600 s, light 23312, sky 74 to 817, our clock minus archive 0.16 min | dips of the 22.918-d period inside: [2694.06, 2716.98]
+S52  BJD-2457000 2718.64 to 2743.07, 3354 points (3343 clean), step 600 s, light 22184, sky 68 to 265, our clock minus archive 0.64 min | dips of the 22.918-d period inside: [2739.9]
+S77  BJD-2457000 3395.48 to 3423.55, 7705 points (6524 clean), step 200 s, light 23065, sky 74 to 510, our clock minus archive -0.74 min | dips of the 22.918-d period inside: [3404.52]

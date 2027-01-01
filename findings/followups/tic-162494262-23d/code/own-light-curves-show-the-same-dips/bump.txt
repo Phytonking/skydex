@@ -1,0 +1,9 @@
+-6 h: as seen -259 +- 83 ppm; with the dips taken out -0
+-5 h: as seen -446 +- 83 ppm; with the dips taken out -12
+-4 h: as seen -89 +- 83 ppm; with the dips taken out 52
++4 h: as seen -140 +- 93 ppm; with the dips taken out 44
++5 h: as seen -450 +- 93 ppm; with the dips taken out 3
++6 h: as seen -96 +- 93 ppm; with the dips taken out 175
+200 planted clocks: depth back 1085 ppm, scatter 107 (error we use 97); made beside the dips by the method: -437 at -5 h, -440 at +5 h
+even dips: 1169 +- 107 ppm (5)
+odd dips: 915 +- 133 ppm (4)
