@@ -118,6 +118,6 @@ The brown dwarf and the binary differ by 5 mas/yr, about 1 sigma, out of a motio
 Three other facts agree. The spectrum has deep water and methane bands; the five best-matching known dwarfs are of types T4 to T8.5. The colour W1 - W2 = 2.46 is that of a late T dwarf. The brightness gives the normal value for about T6 to T7 at 31 pc, and Schneider et al. had estimated 36 pc from W2 alone.
 
 ## Discussion
-In the same search, positions shifted away from real stars gave no T dwarf with a matching motion, spectrum and brightness. A chance match within a few mas/yr of this fast motion, at the right distance, is very unlikely.
+As a control, we repeated the search at positions shifted away from the real stars. Eight false pairs there passed the motion test for nearby stars. In three, the object has a usable spectrum, of a late M dwarf. The other five could not be typed. A chance match within a few mas/yr of this fast motion, at the right distance, is very unlikely.
 
 No parallax or radial velocity of the brown dwarf exists, and its spectrum is too noisy for a finer type. SIMBAD lists the star as M0.5Vke, with emission lines that can mark activity and sometimes youth; its age is not known to us. An age for the star, and a better spectrum of the brown dwarf, are the next steps.
