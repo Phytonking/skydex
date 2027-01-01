@@ -1,0 +1,11 @@
+year,telescope,direction,star_path_arcsec,dwarf_arcsec,error_arcsec
+2013.1033,Hubble,east,0.5138,0.517,0.006
+2013.1033,Hubble,north,0.6274,0.6324,0.006
+2013.2693,Hubble,east,0.5202,0.5224,0.006
+2013.2693,Hubble,north,0.6684,0.6711,0.006
+2013.2691,Hubble,east,0.5201,0.5197,0.006
+2013.2691,Hubble,north,0.6683,0.6743,0.006
+2018.6459,Hubble,east,0.3931,0.3917,0.006
+2018.6459,Hubble,north,0.373,0.3611,0.006
+2024.4615,Euclid,east,0.1342,0.1191,0.012
+2024.4615,Euclid,north,0.1355,0.1282,0.012
