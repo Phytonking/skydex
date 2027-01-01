@@ -1,0 +1,8 @@
+A nitrogen lines of the star: full width 41 km/s (the instrument alone: 26); so the star turns at no more than about 20 km/s
+   turning once per orbit, a star of 75 / 57 Suns would show 10 km/s
+   before the middle: nitrogen absorbs 4.22 A (outside eclipse 1.48), hydrogen 14 2.57 A (outside 1.63)
+   after the middle: nitrogen absorbs 2.67 A (outside eclipse 1.48), hydrogen 14 2.12 A (outside 1.63)
+B nitrogen lines of the star: full width 44 km/s (the instrument alone: 26); so the star turns at no more than about 22 km/s
+   turning once per orbit, a star of 75 / 57 Suns would show 10 km/s
+   before the middle: nitrogen absorbs 3.51 A (outside eclipse 1.54), hydrogen 14 3.77 A (outside 2.71)
+   after the middle: nitrogen absorbs 3.29 A (outside eclipse 1.54), hydrogen 14 3.49 A (outside 2.71)

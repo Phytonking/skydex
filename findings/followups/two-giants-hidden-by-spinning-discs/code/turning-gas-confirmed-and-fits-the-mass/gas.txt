@@ -1,0 +1,45 @@
+A HN gain in eclipse: median 64 (6 to 475); outside: median 4, highest 23
+   day   -64 gas   +80 (-4 to +160) width 25 depth 0.15 gain 7  (outside)
+   day   -53 gas   +68 (+56 to +80) width 25 depth 0.13 gain 9  (outside)
+   day   -48 gas   +88 (+48 to +104) width 25 depth 0.14 gain 11
+   day   -23 gas   +84 (+84 to +84) width 25 depth 0.76 gain 475
+   day   -16 gas   +80 (+72 to +84) width 25 depth 0.80 gain 110
+   day    -8 gas   +64 (+44 to +96) width 40 depth 0.52 gain 44
+   day    +1 gas   -12 (-36 to +12) width 60 depth 0.22 gain 50
+   day   +30 gas   -52 (-56 to -48) width 25 depth 0.32 gain 79
+   day   +30 gas   -48 (-56 to -44) width 25 depth 0.34 gain 80
+   day   +43 gas  -172 (-200 to -20) width 25 depth 0.14 gain 6
+   day   +55 gas  -156 (-176 to -136) width 25 depth 0.09 gain 7  (outside)
+   day   +55 gas  +168 (+152 to +200) width 25 depth 0.17 gain 18  (outside)
+   day   +68 gas  +176 (-200 to +200) width 25 depth 0.07 gain 4  (outside)
+A H gain in eclipse: median 27 (1 to 187); outside: median 3, highest 19
+A N gain in eclipse: median 34 (3 to 238); outside: median 5, highest 18
+B HN gain in eclipse: median 334 (35 to 737); outside: median 4, highest 64
+   day   -74 gas   +96 (-200 to +200) width 25 depth 0.07 gain 4  (outside)
+   day   -59 gas   +84 (+68 to +100) width 25 depth 0.11 gain 10  (outside)
+   day   -55 gas  +112 (+68 to +124) width 25 depth 0.12 gain 23  (outside)
+   day   -54 gas  +112 (+100 to +124) width 40 depth 0.22 gain 64  (outside)
+   day   -34 gas  +140 (+136 to +144) width 25 depth 0.29 gain 131
+   day   -33 gas  +132 (+128 to +140) width 25 depth 0.34 gain 93
+   day   -16 gas  +128 (+120 to +132) width 60 depth 0.41 gain 667
+   day   -16 gas  +128 (+120 to +132) width 40 depth 0.52 gain 349
+   day   -10 gas  +112 (+108 to +120) width 60 depth 0.47 gain 737
+   day    -9 gas  +112 (+104 to +124) width 60 depth 0.46 gain 247
+   day    -7 gas  +108 (+104 to +112) width 60 depth 0.40 gain 642
+   day    +0 gas   +60 (+52 to +64) width 40 depth 0.39 gain 316
+   day    +9 gas    +4 (-4 to +16) width 60 depth 0.35 gain 318
+   day   +23 gas    +0 (+0 to +0) width 25 depth 0.63 gain 613
+   day   +32 gas    +0 (+0 to +0) width 25 depth 0.56 gain 505
+   day   +32 gas    -4 (-4 to +0) width 25 depth 0.60 gain 410
+   day   +34 gas   +52 (+32 to +68) width 60 depth 0.28 gain 87
+   day   +34 gas    -4 (-8 to +4) width 25 depth 0.19 gain 35
+   day   +44 gas    -8 (-28 to +20) width 25 depth 0.09 gain 8  (outside)
+   day   +54 gas  -168 (-200 to +200) width 60 depth 0.04 gain 3  (outside)
+   day   +54 gas   -60 (-84 to -8) width 25 depth 0.08 gain 9  (outside)
+   day   +65 gas  -132 (-200 to +200) width 25 depth 0.04 gain 3  (outside)
+   day   +69 gas   +72 (-200 to +200) width 25 depth 0.04 gain 3  (outside)
+   day   +69 gas  -200 (-200 to -152) width 60 depth 0.04 gain 7  (outside)
+   day   +72 gas  -196 (-200 to -164) width 25 depth 0.06 gain 6  (outside)
+   day   +72 gas  -172 (-200 to +200) width 25 depth 0.02 gain 0  (outside)
+B H gain in eclipse: median 146 (17 to 379); outside: median 4, highest 29
+B N gain in eclipse: median 103 (11 to 256); outside: median 6, highest 48

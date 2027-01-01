@@ -1,0 +1,10 @@
+A blind, 87 Gaia visits: best period 391.0 d explains 0.85 of the scatter; next different 766.5 d 0.51
+   BP fainter in the middle (+-12 d) by 0.60 mag (4 visits)
+   RP fainter in the middle (+-12 d) by 0.60 mag (4 visits)
+   period 391.70 +- 0.13, middle 379.3 +- 0.5, first to last contact 77 +- 1 d, way in 23 +- 1 d {'Gaia G': (np.float64(0.56), '+-0.02', 87, 'scatter 0.039'), 'ASAS-SN V': (np.float64(0.58), '+-0.01', 108, 'scatter 0.041'), 'ASAS-SN g': (np.float64(0.55), '+-0.02', 429, 'scatter 0.064')}
+   next middle 09 Oct 2027 +- 1.5 d
+B blind, 108 Gaia visits: best period 302.7 d explains 0.83 of the scatter; next different 101.6 d 0.50
+   BP fainter in the middle (+-12 d) by 0.23 mag (12 visits)
+   RP fainter in the middle (+-12 d) by 0.24 mag (12 visits)
+   period 299.46 +- 0.10, middle 170.2 +- 0.7, first to last contact 56 +- 3 d, way in 25 +- 3 d {'Gaia G': (np.float64(0.31), '+-0.02', 108, 'scatter 0.034'), 'ASAS-3 V': (np.float64(0.33), '+-0.03', 316, 'scatter 0.090')}
+   next middle 13 Sep 2027 +- 1.7 d

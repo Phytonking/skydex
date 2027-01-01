@@ -1,0 +1,12 @@
+A centre of the speeds in Gaia's own table: 9 (swing 48)
+A system speed from hydrogen -19, from nitrogen 10, used 10 km/s
+  used: gain above 25, 6 visits of 8 in eclipse; outside eclipse 0 of 17 pass
+   [(-23, 74), (-16, 70), (-8, 54), (1, -22), (30, -62), (30, -58)]
+   ours minus the entry: median 3, scatter 8 km/s (6 visits)
+   fall of the speed with time: correlation -0.96; shuffled dates do as well in 290 of 100000
+B centre of the speeds in Gaia's own table: 57 (swing 48)
+B system speed from hydrogen 50, from nitrogen 73, used 73 km/s
+  used: gain above 25, 14 visits of 14 in eclipse; outside eclipse 1 of 32 pass
+   [(-34, 67), (-33, 59), (-16, 55), (-16, 55), (-10, 39), (-9, 39), (-7, 35), (0, -13), (9, -69), (23, -73), (32, -73), (32, -77), (34, -21), (34, -77)]
+   ours minus the entry: median -5, scatter 14 km/s (14 visits)
+   fall of the speed with time: correlation -0.91; shuffled dates do as well in 2 of 100000

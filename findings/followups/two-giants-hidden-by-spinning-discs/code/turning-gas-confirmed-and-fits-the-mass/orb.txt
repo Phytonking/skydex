@@ -1,0 +1,8 @@
+A noCa  17 spectra: swing 57.6 (68%: 57.1 to 58.2) km/s, stretch 0.03 (0.02 to 0.04), squares left 4010 of 7514, standing still 7326 | mass function 7.7, 95% above 7.4 [ 5.759e+01 -1.000e-02  2.000e-02 -3.880e+00]
+A Ca    17 spectra: swing 29.5 (68%: 28.3 to 30.3) km/s, stretch 0.06 (0.05 to 0.12), squares left 763 of 901, standing still 2980 | mass function 1.0, 95% above 0.7 [ 2.95e+01  2.00e-02  6.00e-02 -2.56e+00]
+A N     17 spectra: swing 55.7 (68%: 55.2 to 56.7) km/s, stretch 0.13 (0.12 to 0.15), squares left 689 of 1139, standing still 1572 | mass function 6.8, 95% above 6.4 [ 5.566e+01  2.000e-02  1.300e-01 -1.320e+00]
+A H     17 spectra: swing 58.6 (68%: 57.6 to 58.9) km/s, stretch 0.04 (0.02 to 0.05), squares left 1436 of 2839, standing still 2575 | mass function 8.1, 95% above 7.5 [ 5.857e+01 -2.000e-02  3.000e-02  2.200e-01]
+B noCa  32 spectra: swing 58.1 (68%: 57.9 to 58.7) km/s, stretch 0.37 (0.36 to 0.39), squares left 8592 of 14144, standing still 18668 | mass function 4.9, 95% above 4.7 [58.08 -0.31 -0.21  4.39]
+B Ca    32 spectra: swing 43.9 (68%: 42.5 to 44.4) km/s, stretch 0.33 (0.33 to 0.37), squares left 2217 of 1696, standing still 4509 | mass function 2.2, 95% above 1.4 [ 4.395e+01 -3.200e-01 -3.000e-02  8.810e+00]
+B N     32 spectra: swing 58.8 (68%: 57.9 to 60.6) km/s, stretch 0.35 (0.35 to 0.38), squares left 1497 of 2144, standing still 5293 | mass function 5.2, 95% above 4.7 [58.77 -0.3  -0.19  2.83]
+B H     32 spectra: swing 57.2 (68%: 56.9 to 58.2) km/s, stretch 0.29 (0.29 to 0.31), squares left 2832 of 5344, standing still 6051 | mass function 5.1, 95% above 4.9 [57.19 -0.28 -0.06  2.12]
