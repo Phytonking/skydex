@@ -1,0 +1,3 @@
+real: gain 1465 at 396.6 d | shuffled 180 times: best 501, median 339
+error per point 12.5 s, scatter around joint orbit 10.1 s
+joint with e 0.415: chi2 +70.0

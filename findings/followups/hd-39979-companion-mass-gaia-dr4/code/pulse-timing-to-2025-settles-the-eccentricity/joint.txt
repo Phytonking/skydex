@@ -1,0 +1,9 @@
+points 70 64
+extra scatter per mode (s) {np.float64(25.97): np.float64(23.0), np.float64(21.33): np.float64(27.0), np.float64(16.55): np.float64(47.0), np.float64(17.74): np.float64(0.0), np.float64(23.96): np.float64(19.0), np.float64(19.96): np.float64(360.0), np.float64(23.14): np.float64(31.0), np.float64(20.6): np.float64(5.0), np.float64(19.62): np.float64(179.0), np.float64(22.66): np.float64(0.0), np.float64(21.01): np.float64(0.0), np.float64(33.38): np.float64(0.0), np.float64(37.14): np.float64(71.0), np.float64(18.67): np.float64(0.0), np.float64(22.11): np.float64(113.0), np.float64(38.51): np.float64(0.0), np.float64(29.07): np.float64(0.0), np.float64(33.66): np.float64(0.0), np.float64(24.0): np.float64(90.0)}
+pulsations                     chi2 947.8 P 397.24+-0.80 e 0.543+-0.064 w 1.4+-4.5 T 0.950 A 105.2+-7.0 s
+pulsations, S1-39              chi2 572.2 P 396.95+-2.80 e 0.496+-0.072 w 357.3+-6.1 T 0.941 A 103.2+-6.8 s
+pulsations, S61-97             chi2 256.1 P 1145.15+-417.24 e 0.730+-0.091 w 32.9+-15.9 T 1.265 A 213.8+-94.1 s
+extra noise 0.012
+positions                      chi2 51.9 P 398.83+-0.36 e 0.558+-0.018 w 188.7+-2.5 T 0.962  tilt 125.9+-1.1 O 143.7 a 1.968+-0.026 plx 7.489
+both                           chi2 1005.7 P 398.27+-0.26 e 0.551+-0.016 w 5.5+-2.1 T 0.954 A 106.1+-3.2 s tilt 125.4+-1.0 O 322.9 a 1.967+-0.025 plx 7.480
+sum of separate chi2 999.7028344531782 joint 1005.7363534504312

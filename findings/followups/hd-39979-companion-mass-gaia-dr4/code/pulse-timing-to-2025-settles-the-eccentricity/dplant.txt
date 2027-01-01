@@ -1,0 +1,7 @@
+S1-39 P 397.25 e 0.423 w 351.8 T 0.935 A 101.4
+S61-97 P 422.90 e 0.693 w 0.4 T 0.533 A 135.4
+odd sectors P 396.58 e 0.545 w 359.3 T 0.953 A 113.1
+even sectors P 392.85 e 0.430 w 13.7 T 1.037 A 91.3
+planted e 0.2 found 0.199 +- 0.050 size 107.0 +- 2.7 s (true 105.8)
+planted e 0.42 found 0.415 +- 0.052 size 106.9 +- 4.8 s (true 105.8)
+planted e 0.55 found 0.548 +- 0.052 size 107.3 +- 6.1 s (true 105.8)

@@ -1,0 +1,21 @@
+25.97445 /d amp 538 ppm (44) err 16.0 s | phase scatter 69.4 s
+21.33122 /d amp 425 ppm (29) err 24.9 s | phase scatter 68.2 s
+16.55249 /d amp 362 ppm (25) err 37.4 s | phase scatter 79.5 s
+17.73867 /d amp 315 ppm (12) err 39.5 s | phase scatter 62.8 s
+23.95610 /d amp 247 ppm (21) err 46.1 s | phase scatter 85.1 s
+19.95674 /d amp 277 ppm (106) err 42.6 s | phase scatter 346.5 s
+23.13808 /d amp 241 ppm (31) err 41.0 s | phase scatter 77.5 s
+20.59748 /d amp 169 ppm (17) err 66.0 s | phase scatter 82.9 s
+19.61645 /d amp 173 ppm (44) err 69.1 s | phase scatter 188.6 s
+22.65844 /d amp 158 ppm (10) err 62.3 s | phase scatter 69.1 s
+21.00667 /d amp 152 ppm (12) err 70.8 s | phase scatter 71.7 s
+33.37851 /d amp 147 ppm (30) err 46.2 s | phase scatter 61.6 s
+37.14281 /d amp 162 ppm (41) err 40.2 s | phase scatter 101.9 s
+18.66621 /d amp 140 ppm (12) err 83.3 s | phase scatter 77.0 s
+22.10884 /d amp 141 ppm (36) err 75.5 s | phase scatter 148.4 s
+38.50937 /d amp 131 ppm (11) err 45.0 s | phase scatter 62.9 s
+29.07213 /d amp 112 ppm (12) err 67.4 s | phase scatter 84.3 s
+33.66148 /d amp 117 ppm (12) err 58.4 s | phase scatter 56.2 s
+24.00477 /d amp 122 ppm (33) err 98.6 s | phase scatter 174.4 s
+3.58853 /d amp 100 ppm (27) err 638.7 s | phase scatter 1190.4 s
+left over 479 ppm 70
