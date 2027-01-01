@@ -1,0 +1,16 @@
+hep 212 nights; spot numbers [ 2.94 32.91 22.02  0.38  1.63  1.27  0.05]
+b: K 2.15+-0.16 = 13.7 sigma; 9000 wrong orbits: best 10.3, as good 0, their spread 2.52
+   quarter-phase part 0.06+-0.16 m/s; swing peaks 0.005+-0.012 of an orbit from the transit clock
+c: K 1.94+-0.18 = 10.8 sigma; 9000 wrong orbits: best 7.7, as good 0, their spread 2.00
+   quarter-phase part 0.10+-0.19 m/s; swing peaks 0.008+-0.015 of an orbit from the transit clock
+d: K 0.71+-0.23 = 3.1 sigma; 9000 wrong orbits: best 3.6, as good 35, their spread 1.15
+   quarter-phase part 0.11+-0.22 m/s; swing peaks 0.024+-0.051 of an orbit from the transit clock
+e: K 1.29+-0.55 = 2.3 sigma; 9000 wrong orbits: best 2.9, as good 95, their spread 0.98
+   quarter-phase part -0.45+-0.57 m/s; swing peaks -0.053+-0.070 of an orbit from the transit clock
+f: K 0.59+-0.35 = 1.7 sigma; 9000 wrong orbits: best 2.8, as good 337, their spread 0.96
+   quarter-phase part 0.04+-0.33 m/s; swing peaks 0.010+-0.090 of an orbit from the transit clock
+free search 2-15 d, none of b, c in the model : 3.7945 d (177), 6.2026 d (105), 3.8321 d (96), 3.7591 d (95), 3.7125 d (73), 3.8818 d (65)
+free search 2-15 d, b in the model : 6.2026 d (116), 6.2995 d (60), 6.4261 d (57), 6.0806 d (46), 5.9903 d (34), 6.5625 d (30)
+free search 2-15 d, c in the model : 3.7960 d (187), 3.7591 d (111), 3.8321 d (101), 3.7125 d (71), 3.8818 d (67), 3.7379 d (48)
+planted 1.8 m/s: got 1.80, scatter 0.21, claimed error 0.19
+planted 2.1 m/s: got 2.10, scatter 0.21, claimed error 0.19

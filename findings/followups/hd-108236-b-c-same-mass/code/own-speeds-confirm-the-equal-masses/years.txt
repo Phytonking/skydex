@@ -1,0 +1,9 @@
+HARPS before the 2020 closure       43 nights K_b 2.27+-0.39  K_c 1.21+-0.51  turn 22.0 d
+HARPS late 2020 - Apr 2021          57 nights K_b 2.11+-0.27  K_c 2.08+-0.28  turn 20.7 d
+HARPS later 2021                    31 nights K_b 1.92+-0.42  K_c 1.03+-0.37  turn 11.7 d
+HARPS after the closure             88 nights K_b 2.40+-0.25  K_c 2.04+-0.28  turn 21.1 d
+ESPRESSO 2020                        8 nights K_b 2.88+-1.33  K_c 4.07+-0.88  turn 15.9 d
+ESPRESSO 2024                       40 nights K_b 2.11+-0.35  K_c 2.50+-0.52  turn 19.9 d
+all, first part                     88 nights K_b 2.10+-0.22  K_c 1.75+-0.27  turn 22.1 d
+all, second part                   124 nights K_b 2.24+-0.23  K_c 2.14+-0.24  turn 21.9 d
+simulated ESPRESSO minus HARPS for c: scatter 0.58 m/s; claimed errors 0.24 and 0.42

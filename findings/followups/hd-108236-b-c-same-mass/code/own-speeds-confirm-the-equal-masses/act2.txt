@@ -1,0 +1,10 @@
+width: 179 nights, turn 20.6 d
+   strongest 2-15 d: 2.8622 d (12.6)
+   b: in step with the speed -1.4 sigma, quarter phase +0.1 sigma, chi2 gain 2.0; 0.460 of nearby and 0.381 of all other periods do as well
+   c: in step with the speed +0.7 sigma, quarter phase -1.9 sigma, chi2 gain 3.9; 0.219 of nearby and 0.146 of all other periods do as well
+S: 178 nights, turn 46.0 d
+   strongest 2-15 d: 5.6095 d (13.2)
+   b: in step with the speed -0.8 sigma, quarter phase -0.0 sigma, chi2 gain 0.6; 0.758 of nearby and 0.708 of all other periods do as well
+   c: in step with the speed +0.3 sigma, quarter phase -1.0 sigma, chi2 gain 1.0; 0.623 of nearby and 0.592 of all other periods do as well
+h width per m/s 0.00165, width scatter 0.0111, r 0.64
+e width per m/s 0.00103, width scatter 0.0095, r 0.39

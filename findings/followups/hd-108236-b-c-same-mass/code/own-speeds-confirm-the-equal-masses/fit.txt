@@ -1,0 +1,12 @@
+all three, whole colour     212 nights | b 2.15+-0.16 c 1.94+-0.19 d 0.73+-0.26 e 1.31+-0.59 f 0.55+-0.39 | spots 3.0 m/s, life 29 d, turn 21.9 d, smooth 0.37, extra err 1.53 1.24 0.11
+HARPS alone                 131 nights | b 2.37+-0.22 c 1.81+-0.25 d 0.82+-0.31 e 1.39+-0.76 f 0.56+-0.44 | spots 3.0 m/s, life 34 d, turn 21.5 d, smooth 0.38, extra err 1.24
+ESPRESSO alone               48 nights | b 2.07+-0.41 c 2.43+-0.54 d 1.19+-0.76 e 0.32+-0.84 f -1.11+-1.04 | spots 2.9 m/s, life 15 d, turn 24.1 d, smooth 0.21, extra err 0.77
+PFS alone                    33 nights | b 1.88+-0.29 c 2.01+-0.45 d 0.30+-1.12 e 3.12+-2.13 f 2.10+-1.74 | spots 4.3 m/s, life 127 d, turn 19.6 d, smooth 0.55, extra err 0.15
+without HARPS                81 nights | b 1.92+-0.24 c 2.21+-0.34 d 0.61+-0.56 e 1.52+-0.92 f 0.12+-0.87 | spots 3.3 m/s, life 21 d, turn 20.9 d, smooth 0.34, extra err 1.19 0.13
+without ESPRESSO            164 nights | b 2.20+-0.17 c 1.93+-0.21 d 0.58+-0.29 e 1.58+-0.66 f 0.64+-0.42 | spots 3.0 m/s, life 32 d, turn 21.8 d, smooth 0.38, extra err 1.24 0.15
+without PFS                 179 nights | b 2.24+-0.20 c 1.87+-0.23 d 0.88+-0.28 e 1.07+-0.59 f 0.35+-0.42 | spots 2.8 m/s, life 27 d, turn 21.6 d, smooth 0.34, extra err 1.47 1.16
+ESPRESSO with one zero point  212 nights | b 2.17+-0.16 c 1.93+-0.19 d 0.73+-0.26 e 1.28+-0.57 f 0.51+-0.40 | spots 3.0 m/s, life 31 d, turn 21.9 d, smooth 0.37, extra err 1.56 1.25 0.12
+HARPS zero point split too  212 nights | b 2.15+-0.16 c 1.93+-0.20 d 0.69+-0.27 e 1.33+-0.56 f 0.42+-0.41 | spots 2.9 m/s, life 28 d, turn 21.7 d, smooth 0.37, extra err 1.49 1.27 0.15
+blue (<4900 A)              179 nights | b 2.23+-0.21 c 1.80+-0.22 d 0.85+-0.30 e 0.88+-0.61 f 0.15+-0.42 | spots 2.9 m/s, life 33 d, turn 21.4 d, smooth 0.38, extra err 1.33 1.27
+middle                      179 nights | b 2.13+-0.23 c 1.82+-0.28 d 0.71+-0.33 e 1.17+-0.65 f 0.09+-0.45 | spots 3.0 m/s, life 25 d, turn 21.1 d, smooth 0.30, extra err 0.94 0.75
+red (>5500 A)               179 nights | b 2.46+-0.35 c 2.29+-0.37 d 1.12+-0.41 e 1.25+-0.54 f 0.20+-0.48 | spots 2.7 m/s, life 62 d, turn 22.4 d, smooth 0.42, extra err 2.39 1.84
