@@ -1,0 +1,20 @@
+entry times: 27 times, steady chi2 53.2, changing 23.0, bend 1.55e-07 +- 2.8e-08
+ours, sun-corrected: 27 times, steady chi2 115.2, changing 23.1, bend 1.41e-07 +- 1.5e-08
+  only A steady 54.7 changing 12.5 bend 1.26e-07 +- 1.9e-08
+  only B steady 60.5 changing 9.2 bend 1.61e-07 +- 2.2e-08
+  sector 12 late by 3.13 +- 0.56 min (A 3.25, B 2.25)
+  sector 39 late by -1.70 +- 0.47 min (A -0.76, B -2.41)
+  sector 65 late by -2.48 +- 0.48 min (A -1.79, B -3.62)
+  sector 103 late by 2.19 +- 0.51 min (A 1.21, B 2.00)
+Gaia points in eclipse:
+  BTJD 802.66 cycle -296 phase 4.554 flux -0.013 model -0.002 slope 0.0005 per min; best shift near 0: -14.5 min
+  BTJD 956.82 cycle -276 phase 4.719 flux -0.374 model -0.372 slope -0.0023 per min; best shift near 0: 0.8 min
+  BTJD 982.89 cycle -272 phase -0.009 flux -0.523 model -0.526 slope 0.0026 per min; best shift near 0: 1.1 min
+  BTJD 1056.75 cycle -263 phase 4.559 flux -0.002 model -0.007 slope 0.0007 per min; best shift near 0: 7.9 min
+  BTJD 1772.90 cycle -170 phase 4.632 flux -0.192 model -0.198 slope 0.0025 per min; best shift near 0: 2.4 min
+  BTJD 1772.97 cycle -170 phase 4.706 flux -0.410 model -0.410 slope -0.0016 per min; best shift near 0: 0.4 min
+ASAS-SN BTJD -1500 to 500: nights in eclipse 0, shift -40 min (-40 to 40)
+ASAS-SN BTJD 500 to 1500: nights in eclipse 16, shift 5 min (-1 to 12)
+ASAS-SN BTJD 1500 to 2500: nights in eclipse 18, shift 7 min (1 to 12)
+ASAS-SN BTJD 2500 to 3500: nights in eclipse 14, shift 11 min (3 to 19)
+ASAS-SN BTJD 3500 to 4600: nights in eclipse 19, shift 0 min (-9 to 10)

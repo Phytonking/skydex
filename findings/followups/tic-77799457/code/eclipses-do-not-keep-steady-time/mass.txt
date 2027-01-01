@@ -1,0 +1,25 @@
+best total mass 5.91 T1 7746 dust AV 2.22; misses in sigma [-0.6  0.5  1.2  0.  -0.5]
+total mass 6.146 95% 4.784 to 7.938
+T1 7590.000 95% 6050.000 to 8941.472
+T2 7245.415 95% 5766.070 to 8567.334
+AV 2.102 95% 1.061 to 2.747
+R1 1.921 95% 1.765 to 2.085
+R2 1.859 95% 1.705 to 2.019
+distance between stars 30.059 95% 27.651 to 32.735
+K1+K2 200.585 95% 184.516 to 218.444
+mass fixed 1.6: misfit 828.6 T1 10776 AV 2.00; normal dwarf at T1 2.18 Msun 2.19 Rsun, here R1 1.23
+mass fixed 2.0: misfit 859.1 T1 7590 AV 1.10; normal dwarf at T1 1.81 Msun 1.75 Rsun, here R1 1.32
+mass fixed 2.4: misfit 318.7 T1 10267 AV 2.38; normal dwarf at T1 2.18 Msun 2.19 Rsun, here R1 1.40
+mass fixed 2.8: misfit 187.9 T1 10341 AV 2.53; normal dwarf at T1 2.18 Msun 2.19 Rsun, here R1 1.48
+mass fixed 3.4: misfit 72.5 T1 10192 AV 2.71; normal dwarf at T1 2.18 Msun 2.19 Rsun, here R1 1.58
+normal dwarfs: total 4.13 T1 9500 AV 2.74 misfit 26.6
+   M1 2.115 95% 1.815 to 2.115
+   M2 2.013 95% 1.810 to 2.038
+   T1 9500.000 95% 7872.479 to 9500.000
+   T2 9038.644 95% 7590.000 to 9215.496
+   R1 1.678 95% 1.593 to 1.703
+   R2 1.617 95% 1.544 to 1.660
+   AV 2.660 95% 1.827 to 2.888
+   distance between stars 26.324 95% 25.208 to 26.377
+   K1+K2 175.664 95% 168.215 to 176.017
+   normal radius at T1 2.164 95% 1.769 to 2.164
