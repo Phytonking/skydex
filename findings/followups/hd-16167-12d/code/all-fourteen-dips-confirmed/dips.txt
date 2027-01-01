@@ -1,0 +1,60 @@
+S3 mid   dip at 1393.999: poly   411 +- 109 | gp   424 +- 115 (own error 152) | memory 1142 ppm, 0.72 d, fast 187
+S3 mid   dip at 1406.421: poly   nan +- 109 | gp   nan +- 115 (own error 1000000) | memory 1142 ppm, 0.72 d, fast 187
+S3 small dip at 1393.999: poly   564 +- 149 | gp   466 +- 159 (own error 223) | memory 1087 ppm, 0.48 d, fast 242
+S3 small dip at 1406.421: poly   nan +- 149 | gp   nan +- 159 (own error 531) | memory 1087 ppm, 0.48 d, fast 242
+S3 large dip at 1393.999: poly   312 +-  91 | gp   299 +- 114 (own error 167) | memory 2481 ppm, 1.02 d, fast 175
+S3 large dip at 1406.421: poly   nan +-  91 | gp   nan +- 114 (own error 1000000) | memory 2481 ppm, 1.02 d, fast 175
+S30 mid   dip at 2126.851: poly   581 +- 119 | gp   534 +- 118 (own error 136) | memory 1216 ppm, 1.60 d, fast 266
+S30 mid   dip at 2139.272: poly   477 +- 119 | gp   483 +- 118 (own error 136) | memory 1216 ppm, 1.60 d, fast 266
+S30 small dip at 2126.851: poly   578 +- 152 | gp   459 +- 158 (own error 200) | memory 4022 ppm, 1.92 d, fast 321
+S30 small dip at 2139.272: poly   457 +- 152 | gp   409 +- 158 (own error 200) | memory 4022 ppm, 1.92 d, fast 321
+S30 large dip at 2126.851: poly   578 +- 113 | gp   358 +- 134 (own error 179) | memory 1121 ppm, 0.65 d, fast 224
+S30 large dip at 2139.272: poly   429 +- 113 | gp   409 +- 134 (own error 179) | memory 1121 ppm, 0.65 d, fast 224
+S97 mid   dip at 3940.348: poly   429 +- 115 | gp   483 +- 112 (own error 160) | memory 1503 ppm, 1.04 d, fast 238
+S97 mid   dip at 3952.769: poly   478 +- 115 | gp   406 +- 112 (own error 160) | memory 1503 ppm, 1.04 d, fast 238
+S97 mid   dip at 3965.190: poly   383 +- 115 | gp   440 +- 112 (own error 160) | memory 1503 ppm, 1.04 d, fast 238
+S97 mid   dip at 3977.611: poly   301 +- 115 | gp   238 +- 112 (own error 160) | memory 1503 ppm, 1.04 d, fast 238
+S97 small dip at 3940.348: poly   374 +- 126 | gp   494 +- 121 (own error 200) | memory 1447 ppm, 0.77 d, fast 270
+S97 small dip at 3952.769: poly   492 +- 126 | gp   397 +- 121 (own error 200) | memory 1447 ppm, 0.77 d, fast 270
+S97 small dip at 3965.190: poly   371 +- 126 | gp   413 +- 121 (own error 200) | memory 1447 ppm, 0.77 d, fast 270
+S97 small dip at 3977.611: poly   353 +- 126 | gp   294 +- 121 (own error 200) | memory 1447 ppm, 0.77 d, fast 270
+S97 large dip at 3940.348: poly   381 +- 106 | gp   413 +- 104 (own error 141) | memory 1154 ppm, 1.11 d, fast 235
+S97 large dip at 3952.769: poly   448 +- 106 | gp   407 +- 104 (own error 141) | memory 1154 ppm, 1.11 d, fast 235
+S97 large dip at 3965.190: poly   338 +- 106 | gp   385 +- 104 (own error 141) | memory 1154 ppm, 1.11 d, fast 235
+S97 large dip at 3977.611: poly   346 +- 106 | gp   286 +- 104 (own error 141) | memory 1154 ppm, 1.11 d, fast 235
+S104 mid   dip at 4188.772: poly   343 +- 128 | gp   163 +- 164 (own error 275) | memory 3439 ppm, 0.80 d, fast 242
+S104 mid   dip at 4201.193: poly   387 +- 128 | gp   305 +- 164 (own error 275) | memory 3439 ppm, 0.80 d, fast 242
+S104 small dip at 4188.772: poly   302 +- 166 | gp   197 +- 164 (own error 232) | memory 2419 ppm, 1.11 d, fast 344
+S104 small dip at 4201.193: poly   324 +- 166 | gp   296 +- 164 (own error 232) | memory 2419 ppm, 1.11 d, fast 344
+S104 large dip at 4188.772: poly   352 +- 112 | gp   224 +- 123 (own error 183) | memory 1416 ppm, 0.72 d, fast 216
+S104 large dip at 4201.193: poly   391 +- 112 | gp   285 +- 123 (own error 183) | memory 1416 ppm, 0.72 d, fast 216
+S105 mid   dip at 4213.614: poly   369 +- 119 | gp   464 +- 230 (own error 343) | memory 1516 ppm, 0.40 d, fast 326
+S105 mid   dip at 4226.035: poly   nan +- 119 | gp   nan +- 230 (own error 453) | memory 1516 ppm, 0.40 d, fast 326
+S105 small dip at 4213.614: poly   362 +- 178 | gp   423 +- 332 (own error 582) | memory 7981 ppm, 0.75 d, fast 441
+S105 small dip at 4226.035: poly   nan +- 178 | gp   nan +- 332 (own error 1573) | memory 7981 ppm, 0.75 d, fast 441
+S105 large dip at 4213.614: poly   397 +- 108 | gp   553 +- 237 (own error 338) | memory 1470 ppm, 0.35 d, fast 275
+S105 large dip at 4226.035: poly   nan +- 108 | gp   nan +- 237 (own error 438) | memory 1470 ppm, 0.35 d, fast 275
+S106 mid   dip at 4238.457: poly   378 +-  92 | gp   381 +-  87 (own error 103) | memory 867 ppm, 1.62 d, fast 206
+S106 mid   dip at 4250.878: poly   399 +-  92 | gp   387 +-  87 (own error 103) | memory 867 ppm, 1.62 d, fast 206
+S106 small dip at 4238.457: poly   386 +-  96 | gp   376 +-  91 (own error 112) | memory 974 ppm, 1.99 d, fast 238
+S106 small dip at 4250.878: poly   378 +-  96 | gp   361 +-  91 (own error 112) | memory 974 ppm, 1.99 d, fast 238
+S106 large dip at 4238.457: poly   403 +-  89 | gp   413 +-  92 (own error 119) | memory 1015 ppm, 1.47 d, fast 226
+S106 large dip at 4250.878: poly   418 +-  89 | gp   415 +-  92 (own error 119) | memory 1015 ppm, 1.47 d, fast 226
+S107 mid   dip at 4263.299: poly   nan +-  78 | gp   nan +-  82 (own error 1000000) | memory 633 ppm, 1.58 d, fast 231
+S107 mid   dip at 4275.720: poly   646 +-  78 | gp   612 +-  82 (own error 107) | memory 633 ppm, 1.58 d, fast 231
+S107 mid   dip at 4288.141: poly   214 +-  78 | gp   248 +-  82 (own error 107) | memory 633 ppm, 1.58 d, fast 231
+S107 small dip at 4263.299: poly   nan +- 106 | gp   nan +-  89 (own error 1000000) | memory 1253 ppm, 3.66 d, fast 258
+S107 small dip at 4275.720: poly   553 +- 106 | gp   460 +-  89 (own error 113) | memory 1253 ppm, 3.66 d, fast 258
+S107 small dip at 4288.141: poly   283 +- 106 | gp   296 +-  89 (own error 109) | memory 1253 ppm, 3.66 d, fast 258
+S107 large dip at 4263.299: poly   nan +-  84 | gp   nan +-  77 (own error 1000000) | memory 986 ppm, 2.40 d, fast 210
+S107 large dip at 4275.720: poly   619 +-  84 | gp   588 +-  77 (own error 96) | memory 986 ppm, 2.40 d, fast 210
+S107 large dip at 4288.141: poly   254 +-  84 | gp   279 +-  77 (own error 96) | memory 986 ppm, 2.40 d, fast 210
+mid   first sectors      poly 435 +- 43 ppm (10.0 sigma, 7 dips, chi2 3.4) | gp 427 +- 43 ppm (9.9 sigma, 7 dips, chi2 4.2)
+mid   later sectors      poly 401 +- 36 ppm (11.0 sigma, 7 dips, chi2 15.9) | gp 390 +- 39 ppm (10.0 sigma, 7 dips, chi2 12.6)
+mid   all                poly 415 +- 28 ppm (14.9 sigma, 14 dips, chi2 19.7) | gp 407 +- 29 ppm (14.0 sigma, 14 dips, chi2 17.2)
+small first sectors      poly 444 +- 51 ppm (8.7 sigma, 7 dips, chi2 2.7) | gp 413 +- 50 ppm (8.2 sigma, 7 dips, chi2 1.6)
+small later sectors      poly 384 +- 45 ppm (8.6 sigma, 7 dips, chi2 3.9) | gp 358 +- 42 ppm (8.6 sigma, 7 dips, chi2 3.0)
+small all                poly 410 +- 34 ppm (12.2 sigma, 14 dips, chi2 7.4) | gp 380 +- 32 ppm (11.9 sigma, 14 dips, chi2 5.3)
+large first sectors      poly 397 +- 40 ppm (10.0 sigma, 7 dips, chi2 4.3) | gp 365 +- 42 ppm (8.6 sigma, 7 dips, chi2 1.4)
+large later sectors      poly 410 +- 36 ppm (11.5 sigma, 7 dips, chi2 10.0) | gp 397 +- 37 ppm (10.7 sigma, 7 dips, chi2 11.8)
+large all                poly 404 +- 27 ppm (15.2 sigma, 14 dips, chi2 14.4) | gp 383 +- 28 ppm (13.7 sigma, 14 dips, chi2 13.6)

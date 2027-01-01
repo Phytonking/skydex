@@ -1,0 +1,18 @@
+S3: depth on the star 486 +- 125 ppm; lost light -3 +- 6 east, -4 +- 6 north arcsec
+S30: depth on the star 424 +- 151 ppm; lost light -15 +- 8 east, -5 +- 10 north arcsec
+S30: depth on the star 472 +- 151 ppm; lost light -8 +- 7 east, 0 +- 8 north arcsec
+S97: depth on the star 389 +- 152 ppm; lost light 4 +- 8 east, -4 +- 8 north arcsec
+S97: depth on the star 562 +- 152 ppm; lost light -2 +- 6 east, 0 +- 6 north arcsec
+S97: depth on the star 364 +- 152 ppm; lost light -0 +- 8 east, 7 +- 8 north arcsec
+S97: depth on the star 372 +- 152 ppm; lost light 11 +- 8 east, -7 +- 8 north arcsec
+S104: depth on the star 305 +- 140 ppm; lost light 9 +- 10 east, 7 +- 10 north arcsec
+S104: depth on the star 468 +- 140 ppm; lost light -1 +- 6 east, -2 +- 7 north arcsec
+S105: depth on the star 492 +- 179 ppm; lost light -12 +- 7 east, -0 +- 6 north arcsec
+S106: depth on the star 404 +- 144 ppm; lost light -6 +- 8 east, 2 +- 5 north arcsec
+S106: depth on the star 310 +- 144 ppm; lost light 3 +- 10 east, -1 +- 7 north arcsec
+S107: depth on the star 476 +- 118 ppm; lost light -6 +- 7 east, 4 +- 7 north arcsec
+S107: depth on the star 249 +- 118 ppm; lost light -7 +- 13 east, 6 +- 13 north arcsec
+all: 401 +- 38 ppm; lost light -2.5 +- 2.0 arcsec east, 0.2 +- 1.9 north of the star
+fit quality (chi2 gained): THE STAR 1" G 9.5: 121 |  25" G 17.2: 37 |  67" G 17.4: 13
+   neighbour at 25" would have to fade by 118%
+   neighbour at 67" would have to fade by 149%

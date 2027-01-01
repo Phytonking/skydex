@@ -1,0 +1,7 @@
+S3  BJD-2457000 1382.06 to 1409.37, 1288 points (1077 clean), step 1800 s, light 31856, sky 81 to 557, our clock minus archive -0.22 min | dips foretold by the entry inside: [1394.0, 1406.42]
+S30  BJD-2457000 2115.89 to 2143.22, 3783 points (3596 clean), step 600 s, light 32551, sky 81 to 9515, our clock minus archive -0.19 min | dips foretold by the entry inside: [2126.85, 2139.27]
+S97  BJD-2457000 3933.66 to 3988.29, 22988 points (20183 clean), step 200 s, light 32166, sky 0 to 3946, our clock minus archive -0.18 min | dips foretold by the entry inside: [3940.35, 3952.77, 3965.19, 3977.61]
+S104  BJD-2457000 4178.58 to 4205.20, 11227 points (10029 clean), step 200 s, light 33104, sky 0 to 4713, our clock minus archive -0.18 min | dips foretold by the entry inside: [4188.77, 4201.19]
+S105  BJD-2457000 4205.41 to 4233.02, 11652 points (9497 clean), step 200 s, light 33057, sky 85 to 20929, our clock minus archive 0.28 min | dips foretold by the entry inside: [4213.61, 4226.04]
+S106  BJD-2457000 4233.43 to 4261.88, 10982 points (9756 clean), step 200 s, light 34741, sky 0 to 16078, our clock minus archive -0.70 min | dips foretold by the entry inside: [4238.46, 4250.88]
+S107  BJD-2457000 4262.09 to 4290.78, 12123 points (10481 clean), step 200 s, light 33402, sky 0 to 10341, our clock minus archive -0.00 min | dips foretold by the entry inside: [4263.3, 4275.72, 4288.14]

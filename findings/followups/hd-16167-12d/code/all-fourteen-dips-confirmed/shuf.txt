@@ -1,0 +1,4 @@
+60 shifted copies, dips left in : usual 8.9, highest 10.0 sigma
+60 shifted copies, dips cut out : usual 7.9, highest 9.1 sigma
+60 shifted copies, older sectors alone, dips left in : usual 8.4, highest 10.2 sigma
+mean of the dip shape over its length, as a share of the middle: 0.864

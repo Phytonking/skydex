@@ -1,0 +1,2 @@
+strongest: 6.8 sigma 24.8421 d | 5.5 sigma 37.2685 d | 5.3 sigma 54.7146 d | 5.2 sigma 27.1908 d | 5.1 sigma 48.8227 d
+upside down 5.3; real dips cut out 4.8; 60 shuffled copies: usual 5.5, highest 6.7
