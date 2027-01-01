@@ -1,0 +1,12 @@
+shared 0 power 3 fit depth 1182 ppm (planted 1100: 1102 +- 238) | off the star x 0.18 y -0.20 pixels (planted: -0.11 +- 1.35, -0.00 +- 0.58) | share of planted dips as far off: 95%
+shared 0 power 3 fit, pixels weighted by their own scatter depth 1127 ppm (planted 1100: 1138 +- 490) | off the star x -0.31 y -0.30 pixels (planted: -0.06 +- 0.58, -0.01 +- 0.46) | share of planted dips as far off: 69%
+shared 0 power 3 roll depth 5136 ppm (planted 1100: 1105 +- 8729) | off the star x 73.33 y 67.42 pixels (planted: -4.28 +- 45.96, -5.34 +- 34.27) | share of planted dips as far off: 9%
+shared 3 power 3 fit depth 1246 ppm (planted 1100: 1096 +- 237) | off the star x 0.27 y -0.14 pixels (planted: -0.13 +- 1.35, -0.00 +- 0.57) | share of planted dips as far off: 96%
+shared 3 power 3 fit, pixels weighted by their own scatter depth 1255 ppm (planted 1100: 1146 +- 456) | off the star x -0.11 y -0.36 pixels (planted: -0.02 +- 0.53, 0.01 +- 0.43) | share of planted dips as far off: 65%
+shared 3 power 3 roll depth 5136 ppm (planted 1100: 1105 +- 8729) | off the star x 73.33 y 67.42 pixels (planted: -4.28 +- 45.96, -5.34 +- 34.27) | share of planted dips as far off: 9%
+shared 3 power 5 fit depth 1251 ppm (planted 1100: 1098 +- 215) | off the star x 0.07 y -0.08 pixels (planted: 0.07 +- 1.08, -0.00 +- 0.46) | share of planted dips as far off: 97%
+shared 3 power 5 fit, pixels weighted by their own scatter depth 1294 ppm (planted 1100: 1130 +- 409) | off the star x -0.21 y -0.35 pixels (planted: 0.04 +- 0.50, -0.00 +- 0.42) | share of planted dips as far off: 62%
+shared 3 power 5 roll depth 5136 ppm (planted 1100: 1105 +- 8729) | off the star x 73.33 y 67.42 pixels (planted: -4.28 +- 45.96, -5.34 +- 34.27) | share of planted dips as far off: 9%
+shared 6 power 3 fit depth 1270 ppm (planted 1100: 1092 +- 226) | off the star x 0.18 y -0.14 pixels (planted: -0.08 +- 1.26, 0.03 +- 0.55) | share of planted dips as far off: 95%
+shared 6 power 3 fit, pixels weighted by their own scatter depth 1247 ppm (planted 1100: 1137 +- 424) | off the star x -0.16 y -0.35 pixels (planted: -0.01 +- 0.50, -0.00 +- 0.42) | share of planted dips as far off: 64%
+shared 6 power 3 roll depth 5136 ppm (planted 1100: 1105 +- 8729) | off the star x 73.33 y 67.42 pixels (planted: -4.28 +- 45.96, -5.34 +- 34.27) | share of planted dips as far off: 9%

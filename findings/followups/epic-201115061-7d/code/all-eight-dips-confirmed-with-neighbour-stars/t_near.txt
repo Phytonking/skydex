@@ -1,0 +1,8 @@
+left out 201127136 FileNotFoundError(2, 'No such file or directory')
+68 neighbours at the eight dip times: strength middle 0.06, scatter 0.76, strongest 1.8
+  strongest: [('201111712', 191, np.float64(1.8)), ('201124544', 113, np.float64(1.6)), ('201111312', 337, np.float64(1.6)), ('201105290', 78, np.float64(1.1))]
+bright ones (<14.9), middle depth 21 ppm, mean weighted 11.9
+68 neighbours at the early dip: strength middle 0.66 scatter 1.15
+  like the target (14.6-15.8): 22 depths [-2031. -1490.  -861.  -593.  -552.  -193.    31.    49.   174.   270.
+   440.   456.   488.   601.   614.   724.   743.   750.   755.  1021.
+  1274.  1299.] noise 709.0

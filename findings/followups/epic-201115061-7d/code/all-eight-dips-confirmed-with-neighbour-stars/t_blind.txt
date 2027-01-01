@@ -1,0 +1,5 @@
+at the entry period: 7.437 d strength 9.0
+best period 7.437 d, strength 9.0, first dip 589.65
+best other period 11.151, strength 6.9
+upside down: strength 6.3 at 8.855
+100 scrambled copies without the dips: middle 6.5, strongest 8.0

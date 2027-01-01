@@ -1,0 +1,8 @@
+101 35 neighbours
+  part 576.3 share [0.99 0.01 0.   0.   0.  ]
+  part 576.3 share [0.95 0.04 0.   0.   0.  ]
+102 35 neighbours
+  part 582.6 share [1. 0. 0. 0. 0.]
+  part 582.6 share [0.76 0.06 0.04 0.03 0.02]
+  part 603.8 share [1. 0. 0. 0. 0.]
+  part 603.8 share [0.4  0.27 0.09 0.04 0.02]
