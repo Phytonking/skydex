@@ -1,0 +1,10 @@
+('small', 2, 0.25) even minus odd 56 +- 65 ppm
+('small', 1, 0.18) even minus odd 28 +- 57 ppm
+('large', 2, 0.25) even minus odd 203 +- 110 ppm
+('large', 1, 0.18) even minus odd 268 +- 97 ppm
+('huge', 2, 0.25) even minus odd 214 +- 178 ppm
+('huge', 1, 0.18) even minus odd 208 +- 158 ppm
+single dips about one depth: chi2 134.9 for 108
+random splits as far apart: 10217 of 20000
+by sector: s11 320+-241 s37 -13+-192 s38 -168+-159 s64 -135+-231 s65 -203+-180 s99 269+-175 s100 185+-179 s101 109+-178
+18 empty places: even minus odd mean 5 scatter 65 largest 127

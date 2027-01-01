@@ -1,0 +1,3 @@
+round 0 pieces used 63 median error 1.43 m/s, scatter 6.30
+round 1 pieces used 63 median error 1.43 m/s, scatter 6.35
+against the published speeds: scatter of the difference 1.35 m/s, r 0.982

@@ -1,0 +1,14 @@
+even cycles: 58 dips, size^2 937 +- 44 ppm
+odd cycles: 51 dips, size^2 882 +- 47 ppm
+sector 11 size^2 644 +- 104 ppm
+sector 37 size^2 872 +- 95 ppm
+sector 38 size^2 975 +- 79 ppm
+sector 64 size^2 838 +- 110 ppm
+sector 65 size^2 880 +- 89 ppm
+sector 99 size^2 1059 +- 87 ppm
+sector 100 size^2 831 +- 89 ppm
+sector 101 size^2 1065 +- 89 ppm
+sector times minus the TOI clock (min): s11 6.5+-4.1 s37 -1.7+-2.5 s38 2.6+-2.7 s64 5.7+-2.8 s65 -3.6+-2.9 s99 1.0+-2.4 s100 2.6+-2.1 s101 0.0+-2.6 | about a steady clock chi2 9.4 for 6
+mid-orbit: 112 windows, size^2 67 +- 31 ppm
+16 empty places: size^2 mean 3, scatter 34, mean error 31 ppm
+lost light minus all light, 109 dips: toward the neighbour 0.76 +- 0.67 arcsec, sideways -0.17 +- 0.61; the neighbour lies at +3.6

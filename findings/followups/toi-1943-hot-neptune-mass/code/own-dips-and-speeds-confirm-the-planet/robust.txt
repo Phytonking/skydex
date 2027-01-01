@@ -1,0 +1,19 @@
+('small', 2, 0.25, ()) size ratio 0.0301 track 0.376 density 1.360 duration 1.901 h
+('small', 2, 0.25, 'raw') size ratio 0.0283 track 0.474 density 1.177 duration 1.899 h
+('large', 2, 0.25, ()) size ratio 0.0299 track 0.049 density 2.098 duration 1.761 h
+('large', 2, 0.25, 'raw') size ratio 0.0256 track 0.000 density 2.008 duration 1.781 h
+('huge', 2, 0.25, ()) size ratio 0.0316 track 0.440 density 1.551 duration 1.769 h
+('huge', 2, 0.25, 'raw') size ratio 0.0245 track 0.415 density 1.143 duration 1.968 h
+('small', 1, 0.25, ()) size ratio 0.0307 track 0.423 density 1.265 duration 1.909 h
+('small', 3, 0.25, ()) size ratio 0.0307 track 0.562 density 0.910 duration 1.964 h
+('small', 1, 0.18, ()) size ratio 0.0308 track 0.592 density 0.860 duration 1.956 h
+('small', 2, 0.2, ()) size ratio 0.0300 track 0.370 density 1.363 duration 1.903 h
+('small', 2, 0.25, (11,)) size ratio 0.0309 track 0.500 density 1.115 duration 1.912 h
+('small', 2, 0.25, (37,)) size ratio 0.0303 track 0.476 density 1.135 duration 1.926 h
+('small', 2, 0.25, (38,)) size ratio 0.0301 track 0.446 density 1.223 duration 1.908 h
+('small', 2, 0.25, (64,)) size ratio 0.0305 track 0.518 density 1.035 duration 1.937 h
+('small', 2, 0.25, (65,)) size ratio 0.0305 track 0.488 density 1.154 duration 1.902 h
+('small', 2, 0.25, (99,)) size ratio 0.0299 track 0.514 density 0.996 duration 1.967 h
+('small', 2, 0.25, (100,)) size ratio 0.0306 track 0.502 density 1.111 duration 1.911 h
+('small', 2, 0.25, (101,)) size ratio 0.0300 track 0.472 density 1.198 duration 1.894 h
+planted 0.0303, density 1.06, duration 1.943; 16 places: size 0.0302 scatter 0.0009, density median 1.146 (0.55 to 1.71), duration 1.930 scatter 0.042; density above 1.6: 3
