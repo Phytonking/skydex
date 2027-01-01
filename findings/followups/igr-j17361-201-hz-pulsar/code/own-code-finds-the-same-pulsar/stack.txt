@@ -1,0 +1,4 @@
+igr 161 pieces, 291838 frequencies; highest: 503.014 Hz 9.7 sigma | 335.342 Hz 5.6 sigma | 200.842 Hz 5.2 sigma | 1173.693 Hz 5.0 sigma
+   mass function 1.18e-07 Suns, companion at least 0.0062 Suns = 6.5 Jupiters; if it fills its room: 49853 km wide, mean density 189 g/cm3
+axj 165 pieces, 291838 frequencies; highest: 176.869 Hz 5.4 sigma | 682.436 Hz 5.0 sigma | 953.541 Hz 4.9 sigma | 506.561 Hz 4.7 sigma
+   mass function 1.04e-07 Suns, companion at least 0.0059 Suns = 6.2 Jupiters; if it fills its room: 41662 km wide, mean density 310 g/cm3

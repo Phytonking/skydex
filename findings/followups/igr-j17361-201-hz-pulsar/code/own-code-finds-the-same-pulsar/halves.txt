@@ -1,0 +1,4 @@
+igr search in the first half : 81721 photons, Z2 140.1, P 2756.1 s, size 4.98 light-ms | other half, nothing fitted: Z2 67.9; frequency free within 1.5/span: 76.8
+igr search in the second half : 80891 photons, Z2 88.5, P 2766.2 s, size 4.92 light-ms | other half, nothing fitted: Z2 21.1; frequency free within 1.5/span: 23.8
+axj search in the first half : 30542 photons, Z2 153.0, P 2145.4 s, size 3.90 light-ms | other half, nothing fitted: Z2 159.6; frequency free within 1.5/span: 160.8
+axj search in the second half : 27871 photons, Z2 169.6, P 2149.9 s, size 3.93 light-ms | other half, nothing fitted: Z2 145.6; frequency free within 1.5/span: 146.0

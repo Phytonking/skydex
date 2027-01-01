@@ -1,0 +1,5 @@
+igr 218121 photons of 0.5-5 keV, 41238 s; 757 orbits x 1051 periods x 1049 frequencies
+at 200.844 Hz: Z2 153.9 at P 2754 s, swing 6.30 rad, offset -0.04 mHz
+   every photon, best point: Z2 169.9 f 200.8439620 Hz at the first photon, P 2753.77 s, size 4.819 light-ms
+at the frequency of the other star, 176.870 Hz: Z2 39.5
+at 15 other frequencies: middle 40.1, highest 42.1 (405.5 Hz) 41.9 (377.4 Hz) 41.4 (996.2 Hz)
