@@ -1,0 +1,10 @@
+sector 5 points 1132 clock change 10.6 s
+sector 32 points 3467 clock change 13.3 s
+sector 98 points 16130 clock change 10.9 s
+sector 109 points 10002 clock change -19.2 s
+sector 110 points 9114 clock change 12.1 s
+S5 length 0.152 d (0.151 to 0.153), depth 1.616+-0.011%
+S32 length 0.144 d (0.143 to 0.145), depth 1.649+-0.007%
+S98 length 0.144 d (0.143 to 0.145), depth 1.643+-0.019%
+S109 length 0.144 d (0.143 to 0.145), depth 1.607+-0.029%
+S110 length 0.146 d (0.145 to 0.147), depth 1.626+-0.037%

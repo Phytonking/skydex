@@ -1,0 +1,9 @@
+positions 69 extra noise 0.003
+positions alone          chi2 48.4 P2 402.9 e 0.081 w 49 T 0.521 KA 0.00 Kpair 0.00 KC 0.00 | timing half-size 0.00 min | tilt 94.2 node 153 light 0.1167 mas plx 2.037
+spectra alone            chi2 29641.5 P2 396.9 e 0.174 w 313 T -0.231 KA 19.30 Kpair 17.27 KC 20.01 | timing half-size 5.12 min
+   eclipse times against the spectra orbit: chi2 62.2 for 20, no orbit 126.8 fixed shape, free size: best swing 46 km/s (range 42 to 50)
+spectra + positions      chi2 29696.2 P2 399.4 e 0.165 w 310 T -0.242 KA 19.22 Kpair 17.24 KC 20.05 | timing half-size 5.16 min | tilt 94.4 node 156 light -0.1147 mas plx 2.040
+all three                chi2 29740.3 P2 400.3 e 0.148 w 321 T -0.220 KA 19.27 Kpair 19.01 KC 19.83 | timing half-size 5.72 min | tilt 93.5 node 156 light -0.1147 mas plx 2.040
+masses A 1.02, eclipsing body 0.187, C 1.16; gap 1.416 au
+light orbit expected -0.1027 mas for 0.524 of the light from C; seen -0.1147
+joint: eclipse chi2 40.9

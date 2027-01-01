@@ -1,0 +1,10 @@
+best chi2 22440.2, points 29857
+gamma 16.110 redrawn 16.136 +- 0.600
+KA 19.690 redrawn 19.436 +- 1.392
+Kpair 17.209 redrawn 17.881 +- 1.334
+KC 19.848 redrawn 20.255 +- 1.540
+ecosw 0.126 redrawn 0.102 +- 0.072
+esinw -0.127 redrawn -0.123 +- 0.060
+T -0.251 redrawn -0.266 +- 0.062
+lightA 0.497 redrawn 0.496 +- 0.022
+lightC 0.520 redrawn 0.523 +- 0.020

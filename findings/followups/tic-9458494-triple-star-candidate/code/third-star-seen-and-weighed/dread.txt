@@ -1,0 +1,13 @@
+runs 2250 usable 2250 eclipse points 22 straight line chi2 234.9
+angle between orbits 0-15: runs 160 best chi2 34.2, 10% 50.7, median 101.4 | 6-d tilt drifts by 2.0 deg over the run
+angle between orbits 15-30: runs 184 best chi2 33.6, 10% 58.0, median 95.5 | 6-d tilt drifts by 5.5 deg over the run
+angle between orbits 30-45: runs 205 best chi2 41.7, 10% 61.6, median 100.1 | 6-d tilt drifts by 7.8 deg over the run
+angle between orbits 45-60: runs 187 best chi2 44.8, 10% 68.5, median 119.6 | 6-d tilt drifts by 8.0 deg over the run
+angle between orbits 60-75: runs 180 best chi2 66.5, 10% 94.2, median 161.2 | 6-d tilt drifts by 5.9 deg over the run
+angle between orbits 75-90: runs 182 best chi2 83.2, 10% 111.8, median 189.2 | 6-d tilt drifts by 2.1 deg over the run
+angle between orbits 90-105: runs 202 best chi2 89.0, 10% 115.2, median 223.0 | 6-d tilt drifts by 2.2 deg over the run
+angle between orbits 105-120: runs 184 best chi2 64.6, 10% 110.5, median 201.6 | 6-d tilt drifts by 6.1 deg over the run
+angle between orbits 120-135: runs 187 best chi2 64.5, 10% 100.5, median 170.3 | 6-d tilt drifts by 7.9 deg over the run
+angle between orbits 135-150: runs 210 best chi2 48.2, 10% 92.2, median 127.9 | 6-d tilt drifts by 7.8 deg over the run
+angle between orbits 150-165: runs 210 best chi2 33.0, 10% 53.6, median 106.0 | 6-d tilt drifts by 5.7 deg over the run
+angle between orbits 165-180: runs 159 best chi2 34.2, 10% 43.8, median 80.8 | 6-d tilt drifts by 2.0 deg over the run

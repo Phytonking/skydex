@@ -1,0 +1,31 @@
+sector 5 points 1132 clock change 10.6 s
+sector 32 points 3467 clock change 13.3 s
+sector 98 points 16130 clock change 10.9 s
+sector 109 points 10002 clock change -19.2 s
+sector 110 points 9114 clock change 12.1 s
+neighbour period 0.35297, dip length 0.144 d, edge 0.045
+S5 cycle -427 0.41 +- 1.70 min depth 1.68% kept 1.00
+S5 cycle -426 1.55 +- 1.46 min depth 1.71% kept 1.00
+S5 cycle -425 -2.03 +- 1.61 min depth 1.67% kept 1.00
+S5 cycle -424 -0.79 +- 1.65 min depth 1.67% kept 1.00
+S32 cycle -305 -1.46 +- 1.31 min depth 1.65% kept 1.00
+S32 cycle -304 0.32 +- 1.33 min depth 1.65% kept 1.00
+S32 cycle -303 0.14 +- 1.30 min depth 1.67% kept 1.00
+S32 cycle -302 -4.34 +- 1.32 min depth 1.63% kept 1.00
+S98 cycle -4 5.16 +- 1.20 min depth 1.58% kept 1.00
+S98 cycle -2 6.44 +- 1.21 min depth 1.59% kept 1.00
+S98 cycle -1 5.11 +- 1.14 min depth 1.68% kept 1.00
+S98 cycle 0 5.08 +- 1.19 min depth 1.70% kept 1.00
+S98 cycle 1 2.47 +- 1.24 min depth 1.63% kept 1.00
+S98 cycle 3 6.11 +- 1.22 min depth 1.67% kept 1.00
+S109 cycle 50 -9.96 +- 1.22 min depth 1.68% kept 0.98
+S109 cycle 51 -9.92 +- 1.28 min depth 1.58% kept 1.00
+S109 cycle 52 -5.76 +- 1.28 min depth 1.55% kept 1.00
+S109 cycle 53 -2.36 +- 1.25 min depth 1.59% kept 1.00
+S110 cycle 54 -3.69 +- 1.62 min depth 1.56% kept 1.00
+S110 cycle 55 -1.81 +- 1.45 min depth 1.61% kept 1.00
+S110 cycle 56 -6.63 +- 1.47 min depth 1.74% kept 0.98
+S110 cycle 57 3.04 +- 1.52 min depth 1.64% kept 1.00
+chosen S5 -0.1+-0.8 S32 -1.3+-0.9 S98 5.1+-0.5 S109 -7.0+-1.6 S110 -2.3+-1.8
+no neighbour S5 -1.1+-3.6 S32 -2.6+-4.4 S98 8.2+-4.8 S109 -1.8+-18.5 S110 -1.2+-4.3
+stiffer trend S5 -0.0+-0.8 S32 -1.4+-1.0 S98 5.0+-0.6 S109 -7.0+-1.6 S110 -2.0+-1.8
