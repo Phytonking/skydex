@@ -1,0 +1,14 @@
+q_0088_1.fits DET_FLUX points 1250 noise per 30 min 162 ppm
+q_0089_1.fits DET_FLUX points 1251 noise per 30 min 162 ppm
+s_0008.fits PDCSAP_FLUX points 811 noise per 30 min 181 ppm
+s_0034.fits PDCSAP_FLUX points 1129 noise per 30 min 164 ppm
+s_0035.fits PDCSAP_FLUX points 911 noise per 30 min 166 ppm
+s_0061.fits PDCSAP_FLUX points 1059 noise per 30 min 168 ppm
+s_0062.fits PDCSAP_FLUX points 1109 noise per 30 min 158 ppm
+inner planet: P 1.91266 strength 33.2 depth 292 ppm
+10.87-d search (4 h dips): strongest 3.7 at P 10.858 depth 59 ppm from 108 points; deepest at any clock 59 ppm; clocks covered 1.00
+planted dip 40 ppm: found above strength 7 in 0 of 40
+planted dip 60 ppm: found above strength 7 in 0 of 40
+planted dip 100 ppm: found above strength 7 in 4 of 40
+planted dip 200 ppm: found above strength 7 in 40 of 40
+planted dip 400 ppm: found above strength 7 in 40 of 40

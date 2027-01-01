@@ -1,0 +1,10 @@
+calcium near 10.86 d: gain 9.8; shuffled: as good 0 of 900
+best calcium peak anywhere 11.5; shuffled best peak anywhere: as good 0 of 90
+  first run                  calcium wave 3.4 +- 0.9 (scatter = 5) phase 249 | speed K 7.3 +- 0.7 phase 182
+  second run                 calcium wave 1.4 +- 0.9 (scatter = 5) phase 118 | speed K 8.1 +- 0.9 phase 199
+  signal/noise above median  calcium wave 1.8 +- 0.8 (scatter = 5) phase 239 | speed K 7.1 +- 0.6 phase 185
+  below median               calcium wave 2.7 +- 1.3 (scatter = 5) phase 236 | speed K 7.6 +- 1.0 phase 181
+calcium against signal/noise: r -0.01
+speed gains: calcium as extra number +0.0, 10.86-d wave +48.2, wave when calcium is already in +50.8
+true period 10.876: 10.87 d leads by 14.8 +- 5.1; real lead 5.9; lead at least that in 96 of 99
+true period 1.098: 10.87 d leads by -14.2 +- 4.5; real lead 5.9; lead at least that in 0 of 99

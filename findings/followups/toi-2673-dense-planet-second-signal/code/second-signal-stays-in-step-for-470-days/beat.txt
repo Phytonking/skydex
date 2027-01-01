@@ -1,0 +1,8 @@
+speed 10.85 two runs: K 7.3+-0.7 phase 185+-5 | K 7.5+-1.2 phase 211+-9 own waves better by 3.1
+speed 10.863 two runs: K 7.3+-0.7 phase 183+-5 | K 7.5+-1.2 phase 197+-9 own waves better by 1.0
+speed 1.0975 two runs: K 7.4+-0.8 phase 127+-6 | K 7.1+-1.2 phase 117+-10 own waves better by 0.5
+   four pieces [21, 20, 20, 25] K 6.3+-1.1 phase 197+-10 | K 9.2+-1.1 phase 188+-7 | K 7.0+-1.2 phase 173+-9 | K 7.5+-1.1 phase 202+-8
+line list 10.85 two runs: K 7.7+-0.7 phase 179+-6 | K 8.3+-1.3 phase 206+-9 own waves better by 3.4
+line list 10.863 two runs: K 7.7+-0.7 phase 177+-6 | K 8.4+-1.3 phase 192+-9 own waves better by 1.3
+line list 1.0975 two runs: K 8.0+-0.8 phase 131+-6 | K 8.5+-1.3 phase 124+-9 own waves better by 0.3
+   four pieces [21, 20, 20, 25] K 5.7+-1.2 phase 189+-12 | K 9.1+-1.2 phase 181+-8 | K 7.9+-1.3 phase 173+-9 | K 8.5+-1.2 phase 197+-8

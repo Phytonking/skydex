@@ -1,0 +1,6 @@
+calcium 0.1247 -> S 0.154, colour B-V 0.70: log R -5.05, expected spin 33 days
+calcium 0.1247 -> S 0.154, colour B-V 0.74: log R -5.06, expected spin 37 days
+calcium 0.1247 -> S 0.154, colour B-V 0.78: log R -5.07, expected spin 42 days
+with nothing: 10.876-d wave gains 48.4, K 7.56, inner K 7.23, extra noise 3.57
+with H alpha: 10.876-d wave gains 55.0, K 7.56, inner K 6.98, extra noise 3.21
+with all four activity numbers: 10.876-d wave gains 59.7, K 7.85, inner K 6.85, extra noise 2.88

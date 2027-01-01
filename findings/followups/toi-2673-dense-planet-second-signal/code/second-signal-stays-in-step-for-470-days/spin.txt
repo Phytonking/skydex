@@ -1,0 +1,22 @@
+S8 raw: 141 bins, scatter 584 ppm, best wave 3.0 d (explains 0.15, half-size 208 ppm); at 10.9 d 0.04
+S34 raw: 186 bins, scatter 1223 ppm, best wave 28.0 d (explains 0.74, half-size 978 ppm); at 10.9 d 0.22
+S35 raw: 151 bins, scatter 3175 ppm, best wave 10.2 d (explains 0.26, half-size 1467 ppm); at 10.9 d 0.26
+S61 raw: 168 bins, scatter 3074 ppm, best wave 13.0 d (explains 0.89, half-size 3135 ppm); at 10.9 d 0.51
+S62 raw: 165 bins, scatter 669 ppm, best wave 10.2 d (explains 0.54, half-size 693 ppm); at 10.9 d 0.53
+S88 raw: 146 bins, scatter 366 ppm, best wave 6.2 d (explains 0.28, half-size 249 ppm); at 10.9 d 0.15
+S89 raw: 201 bins, scatter 528 ppm, best wave 6.5 d (explains 0.46, half-size 460 ppm); at 10.9 d 0.03
+S109 raw: 182 bins, scatter 360 ppm, best wave 14.5 d (explains 0.23, half-size 171 ppm); at 10.9 d 0.09
+S110 raw: 200 bins, scatter 496 ppm, best wave 15.8 d (explains 0.70, half-size 498 ppm); at 10.9 d 0.08
+S111 raw: 154 bins, scatter 1725 ppm, best wave 14.5 d (explains 0.76, half-size 1882 ppm); at 10.9 d 0.38
+q_0008_1.fits SAP_FLUX scatter 267 ppm, best wave 28.0 d (0.27, 556 ppm); at 10.9 d 0.11
+q_0034_1.fits SAP_FLUX scatter 246 ppm, best wave 6.2 d (0.28, 182 ppm); at 10.9 d 0.13
+q_0035_1.fits SAP_FLUX scatter 390 ppm, best wave 17.0 d (0.34, 369 ppm); at 10.9 d 0.05
+q_0061_1.fits SAP_FLUX scatter 356 ppm, best wave 11.0 d (0.34, 299 ppm); at 10.9 d 0.34
+q_0062_1.fits SAP_FLUX scatter 354 ppm, best wave 6.5 d (0.30, 270 ppm); at 10.9 d 0.13
+q_0088_1.fits SAP_FLUX scatter 594 ppm, best wave 7.2 d (0.39, 461 ppm); at 10.9 d 0.04
+q_0089_1.fits SAP_FLUX scatter 467 ppm, best wave 19.5 d (0.46, 408 ppm); at 10.9 d 0.02
+s_0008.fits SAP_FLUX scatter 418 ppm, best wave 28.0 d (0.37, 858 ppm); at 10.9 d 0.25
+s_0034.fits SAP_FLUX scatter 615 ppm, best wave 12.2 d (0.30, 269 ppm); at 10.9 d 0.20
+s_0035.fits SAP_FLUX scatter 571 ppm, best wave 28.0 d (0.25, 560 ppm); at 10.9 d 0.14
+s_0061.fits SAP_FLUX scatter 514 ppm, best wave 11.0 d (0.36, 342 ppm); at 10.9 d 0.36
+s_0062.fits SAP_FLUX scatter 422 ppm, best wave 6.5 d (0.25, 251 ppm); at 10.9 d 0.15
