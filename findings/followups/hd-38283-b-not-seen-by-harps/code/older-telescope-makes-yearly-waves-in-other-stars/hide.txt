@@ -1,0 +1,23 @@
+AAT 61 nights, scatter 8.9; HARPS 25 nights, own speeds, scatter 4.1 m/s
+extra error AAT 5.1 (with an orbit) or 8.8 (without), HARPS 4.1
+AAT alone, round: P 363 d, e 0.0, swing 9.6+-0.9, chi2 gain 101 -> HARPS at that orbit -0.61+-1.03 m/s
+    blue light -0.41+-1.05
+    middle light -1.10+-1.11
+    red light -0.50+-1.12
+AAT alone, e 0.4: P 362 d, e 0.4, swing 10.1+-1.0, chi2 gain 104 -> HARPS at that orbit 0.18+-1.08 m/s
+    blue light 0.43+-1.10
+    middle light -0.41+-1.17
+    red light 0.44+-1.18
+AAT alone, best of all: P 362 d, e 0.3, swing 9.8+-1.0, chi2 gain 104 -> HARPS at that orbit 0.00+-1.07 m/s
+    blue light 0.26+-1.09
+    middle light -0.61+-1.16
+    red light 0.28+-1.17
+HARPS alone, round orbit with any timing: 2.08+-1.47 m/s
+any orbit in both telescopes: best AAT-only gain 104; best joint gain 78
+   best joint orbit: P 356, e 0.3, swing 8.0 (AAT 9.9+-1.0, HARPS 1.5+-1.9)
+   587 orbits fit AAT within chi2 9 of its best; HARPS swing at them -11.8 to 0.9 m/s, largest HARPS/AAT ratio 0.08; lowest disagreement 4.9 sigma
+   best orbit that both accept within 2 sigma: P 354 e 0.4, AAT 8.7+-1.0, HARPS 3.7+-2.4, AAT chi2 gain 72 of 104
+planted round, 9.6 m/s: got 9.6, scatter 1.0, lowest of 4000 5.8 | no planet: scatter 1.0, highest 3.4
+planted e 0.4, 10.1 m/s: got 10.0, scatter 1.1, lowest of 4000 6.6 | no planet: scatter 1.1, highest 3.6
+HARPS speeds against Earth speed: -0.22+-0.27
+against the entry's SERVAL speeds: 25 nights, scatter of the difference 2.43 m/s, r 0.80

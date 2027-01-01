@@ -1,0 +1,32 @@
+HD38283    61 nights, 0 planets out, scatter  8.9 | year 9.6+-1.8 m/s (chi2 37, other periods 0.000), peak month 3.3 | Earth +-4 km/s, slope +2.529+-0.417 m/s per km/s, max airmass 1.8
+HD26965   112 nights, 0 planets out, scatter  4.7 | year 5.3+-0.8 m/s (chi2 52, other periods 0.000), peak month 9.2 | Earth +-26 km/s, slope +0.138+-0.023 m/s per km/s, max airmass 2.3 | HARPS 82 nights 0.3+-0.4, peak month 6.4
+HD190248  236 nights, 0 planets out, scatter  4.3 | year 3.4+-0.5 m/s (chi2 37, other periods 0.045), peak month 0.8 | Earth +-21 km/s, slope +0.011+-0.018 m/s per km/s, max airmass 1.7 | HARPS 279 nights 0.3+-0.2, peak month 2.8
+HD115617  169 nights, 2 planets out, scatter  3.7 | year 3.4+-0.5 m/s (chi2 27, other periods 0.079), peak month 3.9 | Earth +-29 km/s, slope +0.001+-0.011 m/s per km/s, max airmass 1.9 | HARPS 223 nights 0.3+-0.2, peak month 3.8
+HD1581    119 nights, 0 planets out, scatter  3.6 | year 2.4+-0.5 m/s (chi2 22, other periods 0.000), peak month 4.5 | Earth +-16 km/s, slope +0.154+-0.033 m/s per km/s, max airmass 2.0 | HARPS 262 nights 0.3+-0.3, peak month 8.4
+HD136352  169 nights, 1 planets out, scatter  4.5 | year 1.8+-0.6 m/s (chi2 19, other periods 0.127), peak month 1.7 | Earth +-26 km/s, slope +0.070+-0.016 m/s per km/s, max airmass 1.8 | HARPS 242 nights 0.6+-0.2, peak month 9.8
+HD2151    163 nights, 1 planets out, scatter  3.6 | year 2.1+-0.4 m/s (chi2 19, other periods 0.037), peak month 10.1 | Earth +-12 km/s, slope -0.162+-0.039 m/s per km/s, max airmass 2.9 | HARPS 34 nights 1.2+-0.9, peak month 11.7
+HD102365  187 nights, 0 planets out, scatter  3.4 | year 1.0+-0.4 m/s (chi2 10, other periods 0.099), peak month 11.7 | Earth +-24 km/s, slope +0.043+-0.013 m/s per km/s, max airmass 2.3 | HARPS 78 nights 0.5+-0.4, peak month 8.8
+HD160691  178 nights, 4 planets out, scatter  6.6 | year 2.4+-0.7 m/s (chi2 8, other periods 0.102), peak month 6.7 | Earth +-26 km/s, slope -0.038+-0.023 m/s per km/s, max airmass 2.0 | HARPS 161 nights 1.7+-0.7, peak month 6.4
+HD85512    31 nights, 0 planets out, scatter  4.2 | year 5.8+-2.1 m/s (chi2 8, other periods 0.000), peak month 1.8 | Earth +-18 km/s, slope +0.119+-0.059 m/s per km/s, max airmass 1.4 | HARPS 517 nights 0.4+-0.1, peak month 7.8
+HD146233   81 nights, 2 planets out, scatter  3.4 | year 1.9+-0.6 m/s (chi2 7, other periods 0.042), peak month 4.4 | Earth +-29 km/s, slope +0.006+-0.015 m/s per km/s, max airmass 2.7 | HARPS 119 nights 0.5+-0.4, peak month 7.4
+HD72673    63 nights, 0 planets out, scatter  3.1 | year 2.3+-1.4 m/s (chi2 4, other periods 0.348), peak month 6.7 | Earth +-19 km/s, slope -0.072+-0.045 m/s per km/s, max airmass 1.7 | HARPS 115 nights 0.5+-0.3, peak month 3.2
+HD196761   49 nights, 0 planets out, scatter  4.4 | year 4.5+-1.7 m/s (chi2 4, other periods 0.932), peak month 0.9 | Earth +-30 km/s, slope -0.005+-0.035 m/s per km/s, max airmass 1.8 | HARPS 27 nights 2.3+-0.7, peak month 6.0
+HD23249    95 nights, 1 planets out, scatter  2.9 | year 1.3+-0.6 m/s (chi2 4, other periods 0.159), peak month 10.5 | Earth +-26 km/s, slope +0.006+-0.017 m/s per km/s, max airmass 2.4 | HARPS 76 nights 0.6+-0.4, peak month 11.3
+HD39091    77 nights, 2 planets out, scatter  4.7 | year 1.5+-0.8 m/s (chi2 3, other periods 0.181), peak month 0.4 | Earth +-7 km/s, slope +0.073+-0.091 m/s per km/s, max airmass 1.8 | HARPS 42 nights 0.2+-0.9, peak month 11.3
+HD7570     60 nights, 0 planets out, scatter  6.4 | year 2.2+-1.3 m/s (chi2 3, other periods 0.314), peak month 5.1 | Earth +-20 km/s, slope +0.103+-0.057 m/s per km/s, max airmass 1.9
+HD20794   147 nights, 0 planets out, scatter  3.5 | year 0.8+-0.5 m/s (chi2 3, other periods 0.382), peak month 5.4 | Earth +-16 km/s, slope +0.032+-0.023 m/s per km/s, max airmass 2.1 | HARPS 187 nights 0.4+-0.2, peak month 0.0
+HD20807    99 nights, 1 planets out, scatter  3.8 | year 0.8+-0.6 m/s (chi2 2, other periods 0.652), peak month 5.4 | Earth +-9 km/s, slope +0.087+-0.058 m/s per km/s, max airmass 1.6 | HARPS 76 nights 0.4+-0.4, peak month 5.8
+HD125072   86 nights, 0 planets out, scatter  5.4 | year 1.2+-1.2 m/s (chi2 2, other periods 0.618), peak month 7.2 | Earth +-22 km/s, slope -0.054+-0.036 m/s per km/s, max airmass 1.9 | HARPS 55 nights 0.2+-0.7, peak month 7.3
+HD192310  171 nights, 1 planets out, scatter  3.7 | year 0.9+-0.5 m/s (chi2 2, other periods 0.768), peak month 1.0 | Earth +-30 km/s, slope +0.003+-0.014 m/s per km/s, max airmass 2.0 | HARPS 348 nights 0.4+-0.2, peak month 1.1
+HD114613  244 nights, 3 planets out, scatter  3.6 | year 0.5+-0.4 m/s (chi2 2, other periods 0.742), peak month 9.2 | Earth +-26 km/s, slope -0.007+-0.010 m/s per km/s, max airmass 1.9
+HD100623  104 nights, 0 planets out, scatter  6.4 | year 1.0+-0.9 m/s (chi2 1, other periods 0.674), peak month 8.1 | Earth +-25 km/s, slope -0.020+-0.022 m/s per km/s, max airmass 1.7
+HD14412    28 nights, 0 planets out, scatter  3.5 | year 2.4+-1.7 m/s (chi2 1, other periods 0.711), peak month 9.4 | Earth +-24 km/s, slope -0.006+-0.050 m/s per km/s, max airmass 1.3
+HD20766    58 nights, 0 planets out, scatter  9.5 | year 2.2+-1.8 m/s (chi2 1, other periods 0.598), peak month 5.4 | Earth +-9 km/s, slope +0.245+-0.224 m/s per km/s, max airmass 1.6 | HARPS 26 nights 6.2+-4.1, peak month 2.4
+HD140901  117 nights, 1 planets out, scatter  9.6 | year 0.8+-1.5 m/s (chi2 0, other periods 0.895), peak month 10.4 | Earth +-28 km/s, slope -0.007+-0.047 m/s per km/s, max airmass 2.6 | HARPS 27 nights 4.6+-3.7, peak month 10.5
+HD207129  123 nights, 1 planets out, scatter  4.4 | year 0.3+-0.8 m/s (chi2 0, other periods 0.895), peak month 3.4 | Earth +-25 km/s, slope +0.010+-0.024 m/s per km/s, max airmass 1.8 | HARPS 98 nights 1.4+-0.5, peak month 6.4
+planet fit failed, left out: ['HD13445']
+25 stars; yearly wave median 1.9, largest 5.8 m/s; over 4 sigma: 5; slopes: median 0.006, largest size 0.245
+HD 38283 speeds against air mass :  36.22+-8.86 | extra error 7.7 m/s
+HD 38283 speeds against Earth speed :  2.52+-0.25 | extra error 5.1 m/s
+HD 38283 speeds against both :  1.63+-7.48, 2.48+-0.31 | extra error 5.1 m/s
+ecliptic latitude -82.60757384482784
