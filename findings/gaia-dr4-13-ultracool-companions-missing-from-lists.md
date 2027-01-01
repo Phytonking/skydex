@@ -1,9 +1,9 @@
 ---
 id: gaia-dr4-13-ultracool-companions-missing-from-lists
-name: "13 faint companions of nearby stars missing from every list we checked, 11 of them very cool dwarfs"
+name: "13 faint companions of nearby stars, 11 of them very cool dwarfs; ten are in no earlier list we checked"
 batch_count: 13
 short_description: "Gaia DR4 finds 11 dwarfs near M8 to L2 and two less certain objects moving with a brighter star"
-claim: "We list 13 faint companions that share the parallax and motion of a brighter star 24 to 122 pc away. Eleven are ultracool dwarfs, near M8 to L2 by brightness; two may be white dwarfs instead. They lie 0.6 to 29 arcsec from it, or 15 to 1,800 au in projection. Ten had no parallax in Gaia DR3. A search of 7,486 dwarfs found 229 such pairs, against about one in shifted fields. Nine of the 13 also appear in images from the ground. Types are estimates; there are no spectra."
+claim: "We list 13 faint companions that share the parallax and motion of a brighter star 24 to 122 pc away. Eleven are ultracool dwarfs, near M8 to L2 by brightness; two may be white dwarfs instead. They lie 0.6 to 29 arcsec from it, or 15 to 1,800 au in projection. Three were already listed as pairs by Hartman & Lépine 2020, without a type; we found the other ten in no earlier list. Ten had no parallax in Gaia DR3. A search of 7,486 dwarfs found 229 such pairs, against about one in shifted fields. Nine of the 13 also appear in images from the ground. Types are estimates; there are no spectra."
 claim_type: new discovery
 status: candidate
 kind: ultracool-dwarf-companion-candidates
@@ -99,8 +99,9 @@ known_check:
   - "SIMBAD: objects around each pair, and titles of papers on them"
   - "E. Roske's public list, Zenodo 24956918, GitHub code search by Gaia number, all Skydex files by Gaia number"
   - "Gaia DR4's own tables of groups and resolved pairs"
+  - "Hartman & Lépine 2020 and Tian et al. 2020, by position (added 2027-01-01, after posting)"
   - "Not checked: ADS full text"
-  result: "None of the 13 was described as an ultracool companion. Eleven are in at least one of two automatic Gaia DR4 tables (groups of stars, resolved pairs), without a type."
+  result: "None of the 13 was described as an ultracool companion. Three are listed as pairs in Hartman & Lépine 2020, without a type. Eleven are in at least one of two automatic Gaia DR4 tables (groups of stars, resolved pairs), without a type."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -126,7 +127,7 @@ A cool dwarf beside a star is useful because the star tells us its distance, and
 ## Methods
 We took dwarfs in Gaia DR4 with absolute G magnitudes fainter than 15.3, red colours and parallaxes of at least ten sigma. We looked for a brighter star with the same parallax and a speed difference that allows an orbit, within 20,000 au. We repeated the search with the stars shifted by one and two degrees. The first search stopped at magnitude 16.5; we extended it to warmer dwarfs after it worked, with the same rules for a match.
 
-We then removed every pair found in the lists named under the known-object check. Types come from the absolute G magnitude and are good to about one subtype.
+We then removed every pair found in the lists named under the known-object check, except Hartman & Lépine 2020, which we checked only after posting (see Corrections). Types come from the absolute G magnitude and are good to about one subtype.
 
 ## Results
 ![Each system in the reddest image available, before and after removing the light of the star. The circle is the place where Gaia puts the companion.](findings/assets/gaia-dr4-13-ultracool-companions-missing-from-lists/gallery.webp)
@@ -157,4 +158,5 @@ Near M8 to L2 an old object is usually a very small star, and only a young one w
 Ten more good pairs are in a separate file because others listed them first. One of them may interest readers: the known third member of HD 2475, a bright double star at 32 pc, has the brightness of an L1 to L2 dwarf (absolute J of 11.9).
 
 ## Corrections
+- 2027-01-01: Three of the 13 pairs are not new. Hartman & Lépine 2020 (ApJS 247, 66), which we had not checked, already list the companions of Gaia DR3 5443893282729363712, HD 68972 and Gaia DR3 5383323798495507328 as wide pairs from Gaia DR2. The third is in a separate table of that paper. They give no type for the faint stars, so the estimates here still add something. The title and claim now say that ten are in no earlier list we checked. We also checked Tian et al. 2020 and found none of the 13 there.
 - 2027-01-01: The companions of LP 4-132 and TYC 3365-403-1 may be white dwarfs, and the page now says so. Both lie about 2.2 arcsec from a star about 8 magnitudes brighter, where Gaia's BP and RP colours are spoiled, and no other survey shows them. A second Gaia colour, the pseudocolour, is 1.47 ± 0.07 and 1.35 ± 0.07 for them, against 1.16 with a scatter of 0.04 for 1,137 cool dwarfs in the same range of brightness; white dwarfs of this brightness lie near 1.5. The test is not decisive close to a star: the companions of Gaia DR3 581485730895958784 and 3725933027483421440 also have high values (1.43 and 1.36 ± 0.08), yet Legacy Surveys images show them to be very red (i minus z of 1.5). The positions, parallaxes and motions are unchanged.

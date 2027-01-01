@@ -122,6 +122,7 @@ known_check:
   - "Bravo et al. 2025 (ultracool companions of white dwarfs): text and tables of the arXiv version, and its objects in SIMBAD"
   - "Wide ultracool companions to white dwarfs in Euclid DR1 (arXiv 2612.17138): text and tables"
   - "El-Badry et al. 2021, whole table, by Gaia number"
+  - "Hartman & Lépine 2020 and Tian et al. 2020, by position (added 2027-01-01, after posting): only GD 544, which was already marked as a known pair"
   - "Ultracool Dwarf Companion Catalogue (Baig et al. 2024); UltracoolSheet; E. Roske's public list"
   - "Kervella et al. 2022; Washington Double Star Catalog; Multiple Star Catalog, at year 2000 positions"
   - "Kiwy et al. 2022 and Rothermich et al. 2024, at year 2000 positions"
