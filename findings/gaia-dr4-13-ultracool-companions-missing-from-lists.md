@@ -1,9 +1,9 @@
 ---
 id: gaia-dr4-13-ultracool-companions-missing-from-lists
-name: "13 very cool dwarfs beside nearby stars, missing from every companion list we checked"
+name: "13 faint companions of nearby stars missing from every list we checked, 11 of them very cool dwarfs"
 batch_count: 13
-short_description: "Gaia DR4 gives faint dwarfs of types M8 to L2 the same distance and motion as a brighter star"
-claim: "We list 13 ultracool dwarfs, near M8 to L2 by brightness, that share the parallax and motion of a brighter star 24 to 122 pc away. They lie 0.6 to 29 arcsec from it, or 15 to 1,800 au in projection. Ten had no parallax in Gaia DR3. A search of 7,486 dwarfs found 229 such pairs, against about one in shifted fields. Nine of the 13 also appear in images from the ground. Types are estimates; there are no spectra."
+short_description: "Gaia DR4 finds 11 dwarfs near M8 to L2 and two less certain objects moving with a brighter star"
+claim: "We list 13 faint companions that share the parallax and motion of a brighter star 24 to 122 pc away. Eleven are ultracool dwarfs, near M8 to L2 by brightness; two may be white dwarfs instead. They lie 0.6 to 29 arcsec from it, or 15 to 1,800 au in projection. Ten had no parallax in Gaia DR3. A search of 7,486 dwarfs found 229 such pairs, against about one in shifted fields. Nine of the 13 also appear in images from the ground. Types are estimates; there are no spectra."
 claim_type: new discovery
 status: candidate
 kind: ultracool-dwarf-companion-candidates
@@ -40,7 +40,7 @@ identifiers:
 - Gaia DR4 571831365971285504
 summary_rows:
 - label: Companions
-  value: 13, near types M8 to L2
+  value: 13, of which 11 are near types M8 to L2
   dim: from absolute G magnitude, compared with 1,353 dwarfs of known type
 - label: Coolest
   value: "near L2, 2.8 arcsec from Gaia DR3 492483631886051328, 47 pc"
@@ -144,8 +144,8 @@ We then removed every pair found in the lists named under the known-object check
 | Gaia DR3 5383323798495507328 | 121.9 | 7.82 | 954 | M8 | VISTA, DECam |
 | LSPM J0700+0205 | 66.5 | 3.39 | 225 | M8 | Pan-STARRS |
 | Gaia DR3 3725933027483421440 | 106.3 | 3.51 | 373 | M8 | Legacy Surveys |
-| TYC 3365-403-1 | 70.9 | 2.22 | 157 | M8 | Gaia only |
-| LP 4-132 | 93.2 | 2.14 | 200 | M8 | Gaia only |
+| TYC 3365-403-1 | 70.9 | 2.22 | 157 | M8, or a white dwarf | Gaia only |
+| LP 4-132 | 93.2 | 2.14 | 200 | M8, or a white dwarf | Gaia only |
 
 Nine companions show in ground images, and those with colours are as red as ultracool dwarfs should be. Three others, beside TYC 3365-403-1, LP 4-132 and Gaia DR3 492483631886051328, are lost in the glare of the star there. The pair 2MASS J09511157-6318045 is too close to split. These four rest on Gaia alone.
 
@@ -155,3 +155,6 @@ The dwarf 6.2 arcsec from Gaia DR3 3749191924658742016 differs from it by 1.7 km
 Near M8 to L2 an old object is usually a very small star, and only a young one would be a brown dwarf. We do not know which these are. Spectra and sharper images are the next step.
 
 Ten more good pairs are in a separate file because others listed them first. One of them may interest readers: the known third member of HD 2475, a bright double star at 32 pc, has the brightness of an L1 to L2 dwarf (absolute J of 11.9).
+
+## Corrections
+- 2027-01-01: The companions of LP 4-132 and TYC 3365-403-1 may be white dwarfs, and the page now says so. Both lie about 2.2 arcsec from a star about 8 magnitudes brighter, where Gaia's BP and RP colours are spoiled, and no other survey shows them. A second Gaia colour, the pseudocolour, is 1.47 ± 0.07 and 1.35 ± 0.07 for them, against 1.16 with a scatter of 0.04 for 1,137 cool dwarfs in the same range of brightness; white dwarfs of this brightness lie near 1.5. The test is not decisive close to a star: the companions of Gaia DR3 581485730895958784 and 3725933027483421440 also have high values (1.43 and 1.36 ± 0.08), yet Legacy Surveys images show them to be very red (i minus z of 1.5). The positions, parallaxes and motions are unchanged.
