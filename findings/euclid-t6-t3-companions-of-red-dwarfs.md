@@ -71,7 +71,7 @@ reproduce:
   - path: findings/code/euclid-t6-t3-companions-of-red-dwarfs/figure.py
     label: Draws the picture
   repo: null
-  data_inputs: "Tables of arXiv:2611.35138; Gaia DR4; VHS DR5 and DES DR2 (VizieR); Euclid DR1 combined spectra and image dates (IRSA)"
+  data_inputs: "Tables of arXiv:2611.35138; Gaia DR4; VHS DR5 (VizieR); DECam detections in the NOIRLab Source Catalog DR2; DES DR2 (VizieR, first version only); Euclid DR1 combined spectra and image dates (IRSA)"
 credit:
   observed_by: "ESA Euclid (images and spectra); ESA Gaia / DPAC; VISTA (VHS); Dark Energy Survey"
   measured_by: "C. Dominguez-Tagle and co-authors, arXiv:2611.35138 (discovery, types and brightness distances of the three dwarfs); Gaia DPAC (stars); shifts measured for this entry"
@@ -102,15 +102,15 @@ viewer_data:
       - label: "J0334-5104"
         style: points
         points:
-          [[-1.764, -1.71, 0.1], [-1.216, -1.271, 0.1], [-1.162, -1.106, 0.1], [-0.801, -0.647, 0.1]]
+          [[-1.764, -1.71, 0.1], [-1.574, -1.615, 0.1], [-0.985, -1.046, 0.1], [-1.162, -1.106, 0.1], [-1.037, -0.973, 0.1], [-0.649, -0.624, 0.1]]
       - label: "J0134-5640"
         style: points
         points:
-          [[1.322, 1.345, 0.1], [-1.058, -1.107, 0.1]]
+          [[1.322, 1.345, 0.15], [-1.058, -1.107, 0.15]]
       - label: "J0436-6404"
         style: points
         points:
-          [[-0.067, -0.099, 0.1], [-0.057, -0.047, 0.1], [-0.666, -0.714, 0.1], [-0.566, -0.515, 0.1]]
+          [[-0.067, -0.099, 0.1], [-0.071, -0.083, 0.1], [-0.666, -0.714, 0.1], [-0.7, -0.646, 0.1]]
 ---
 
 ## Plain-language summary
@@ -120,7 +120,7 @@ Brown dwarfs are balls of gas too small to shine as stars do. Another team recen
 The age and distance of a lone brown dwarf are hard to measure. A companion star supplies both, so such pairs are used to test models of how brown dwarfs cool. Few T dwarfs are known beside stars.
 
 ## Methods
-Dominguez-Tagle et al. list the types and brightness distances of hundreds of L and T dwarfs in Euclid DR1. We paired them with Gaia DR4 stars within about 150 pc that lie within 20,000 au in projection and at a similar distance: 51 pairs. We then looked up each dwarf in the VISTA and Dark Energy surveys, which saw it 8 to 12 years earlier. VISTA positions are off by 0.1 to 0.2 arcsec in these fields, so we tied them to Gaia with the 212 to 422 nearest stars.
+Dominguez-Tagle et al. list the types and brightness distances of hundreds of L and T dwarfs in Euclid DR1. We paired them with Gaia DR4 stars within about 150 pc that lie within 20,000 au in projection and at a similar distance: 51 pairs. We then looked up each dwarf in VISTA and DECam catalogues, which saw it 7 to 12 years earlier. VISTA positions are off by 0.1 to 0.2 arcsec in these fields, so we tied them to Gaia with the 212 to 422 nearest stars.
 
 ## Results
 Of the 51 pairs, two fast ones and one slow one move together, besides two that we [published earlier](https://skydex.org/euclid-dr1-12-ultracool-companions).
@@ -132,4 +132,8 @@ The Euclid spectrum of J0334-5104 has the strong water and methane bands of a T6
 To estimate luck, we compared every dwarf with the motions of stars it is not beside. At more than 100 mas/yr, 0.3 percent of such pairs agree within 15 mas/yr. At 60 to 80 mas/yr it is 1.2 percent, or about 0.1 accidental match in the seven slow pairs.
 
 ## Discussion
-J0334-5104 is the firmest case, seen at three dates and at the expected brightness. J0134-5640 rests on a single faint VISTA detection (J = 19.94 +- 0.13), and is 0.6 to 0.8 magnitudes fainter than a normal T2 or T3 would be at 92 pc. It may be of later type, or the match may be accidental. The third pair is so wide that it would be easily pulled apart, and may be two objects that only share a motion. The DES positions have no exact date here; we used 2016.3. One more position of J0134-5640 would settle its case.
+J0334-5104 is the firmest case, seen at four dates (2012, 2013, 2017 and 2024) and at the expected brightness. J0134-5640 rests on a single faint VISTA detection (J = 19.94 +- 0.13), and is 0.6 to 0.8 magnitudes fainter than a normal T2 or T3 would be at 92 pc. It may be of later type, or the match may be accidental. The third pair is so wide that it would be easily pulled apart, and may be two objects that only share a motion. One more position of J0134-5640 would settle its case.
+
+## Corrections
+
+- 2027-01-01: The first version used Dark Energy Survey positions without an exact date. They are replaced by dated DECam detections: two for J0334-5104 (2013.87 and 2017.86) and a mean of 26 for J0436-6404 (2014.36). Both dwarfs still match their stars.
