@@ -3,7 +3,7 @@ id: euclid-dr1-12-ultracool-companions
 name: "Twelve ultracool companions of nearby stars in Euclid DR1, eleven with Euclid spectra"
 batch_count: 12
 short_description: "Twelve faint red objects, two of them T dwarfs, travel with nearby stars; Euclid spectra show water vapour in eleven"
-claim: "Twelve ultracool dwarfs in Euclid DR1 share the motion of Gaia DR4 stars at 78 to 144 pc, at projected separations of 1,270 to 4,690 au. Euclid's own public spectra show the deep water band of late M, L or T dwarfs in eleven of them, with types from about M8 to T2; the twelfth, beside a white dwarf, has no usable spectrum. The T2 and T0 dwarfs were already published as single objects with spectra; what is new is that each belongs to a star. About one of the twelve could be a chance match. None has its own parallax or radial velocity."
+claim: "Twelve ultracool dwarfs in Euclid DR1 share the motion of Gaia DR4 stars at 78 to 144 pc, at projected separations of 1,270 to 4,690 au. Euclid's own public spectra show the deep water band of late M, L or T dwarfs in eleven of them, with types from about M8 to T2; the twelfth, beside a white dwarf, has no usable spectrum. The T2 and T0 dwarfs were already published as single objects with spectra; what is new is that each belongs to a star, and for the T0 dwarf E. Roske's public list (December 2026) made that link first. About one of the twelve could be a chance match. None has its own parallax or radial velocity."
 claim_type: new discovery
 status: candidate
 kind: ultracool-dwarf-companion-candidates
@@ -129,7 +129,7 @@ known_check:
   - "By position in the text and tables of arXiv:2612.17138 (Euclid companions of white dwarfs), 2412.04597, 2604.01323, 2611.35138, 2612.08216 and 2604.08387"
   - "Skydex (names and positions) and GitHub code search for the Gaia numbers"
   - "Not checked: the object list of arXiv:2612.47151 (about 28,000 single candidates in Euclid DR1), which may hold some of the twelve as lone objects, and ADS full text"
-  result: "None was found listed as a companion. The T2 and T0 dwarfs are in arXiv:2611.35138 as single objects. Eight other movers from the same search were already known or already visible to Gaia, and are left out."
+  result: "None was found listed as a companion. The T2 and T0 dwarfs are in arXiv:2611.35138 as single objects. Found after publication: the pair of the T0 dwarf J0516-4443 and its star was already in the list of E. Roske (GitHub, ERoske/planet-brown-dwarf-candidates, 26 December 2026). Eight other movers from the same search were already known or already visible to Gaia, and are left out."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -191,4 +191,5 @@ The types M8 to L2 straddle the limit between stars and brown dwarfs, so those o
 
 ## Corrections
 
+- 2027-01-01: The link between the T0 dwarf J0516-4443 and its star is not new. E. Roske, who worked with Claude, [published it on 26 December 2026](https://github.com/ERoske/planet-brown-dwarf-candidates) from Euclid and older positions. We had missed that list. Our measurement is an independent confirmation, and eleven of the twelve links remain new as far as we know.
 - 2027-01-01: The first version assumed that every Euclid image was taken in mid-2024 and used the VISTA positions as published. The motions now use the real date of each image and VISTA positions tied to Gaia. The largest difference from the motion of a star fell from 2.6 to 2.1 sigma; no object was added or removed.
