@@ -1,0 +1,13 @@
+lithium stars 50
+Ba II     twins have 183 mA | lithium stars +3 +- 16 | single stars above 3 x scatter (91): 4/46, twins 4.1% ['1216175519498079872', '1603944339712952960', '2510450612630937472', '3782846051439305984']
+      Ba II grows by 211 mA for 1 dex more metals
+Sr II     twins have 210 mA | lithium stars +9 +- 16 | single stars above 3 x scatter (88): 3/46, twins 0.7% ['1216175519498079872', '1603944339712952960', '3782846051439305984']
+CH        twins have 34 mA | lithium stars -4 +- 3 | single stars above 3 x scatter (16): 4/46, twins 7.7% ['1488696107869527040', '1607848907365370368', '2498467555090992384', '3829323507457101824']
+      CH grows by 79 mA for 1 dex more metals
+K I       twins have 37 mA | lithium stars -3 +- 6 | single stars above 3 x scatter (28): 0/36, twins 0.9% []
+O I 7774  twins have 52 mA | lithium stars -6 +- 11 | single stars above 3 x scatter (60): 0/46, twins 0.9% []
+Ca I      twins have 266 mA | lithium stars +6 +- 12 | single stars above 3 x scatter (66): 0/46, twins 1.0% []
+fake1     twins have 3 mA | lithium stars +12 +- 7 | single stars above 3 x scatter (38): 2/46, twins 1.1% ['1216175519498079872', '3782846051439305984']
+fake5     twins have 7 mA | lithium stars -3 +- 5 | single stars above 3 x scatter (30): 0/46, twins 0.5% []
+fake8     twins have -10 mA | lithium stars +4 +- 5 | single stars above 3 x scatter (29): 2/46, twins 1.2% ['1381322372146432000', '5457403669293841280']
+fake12    twins have -2 mA | lithium stars +0 +- 5 | single stars above 3 x scatter (29): 0/46, twins 0.3% []

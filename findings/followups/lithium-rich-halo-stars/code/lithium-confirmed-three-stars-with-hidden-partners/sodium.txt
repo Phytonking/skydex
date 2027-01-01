@@ -1,0 +1,13 @@
+fast stars with gas clear of the lines: lithium 26 twins 441 | planted 100 mA comes back as 91
+  catalogue numbers only (as the entry)          extra sodium +158 +- 18 mA, higher 21/25, chance 0.00000, scatter of twins 74
+     entry first group                           extra sodium +198 +- 24 mA, higher 10/12, chance 0.00000, scatter of twins 68
+     all others                                  extra sodium +104 +- 25 mA, higher 11/13, chance 0.00005, scatter of twins 72
+  temperature, gravity + calcium, iron, magnesium extra sodium +171 +- 18 mA, higher 18/25, chance 0.00000, scatter of twins 74
+     entry first group                           extra sodium +218 +- 23 mA, higher 10/12, chance 0.00000, scatter of twins 62
+     all others                                  extra sodium +89 +- 23 mA, higher 9/13, chance 0.00045, scatter of twins 74
+  lines only, no catalogue                       extra sodium +163 +- 18 mA, higher 19/25, chance 0.00000, scatter of twins 74
+     entry first group                           extra sodium +214 +- 24 mA, higher 8/12, chance 0.00000, scatter of twins 65
+     all others                                  extra sodium +87 +- 25 mA, higher 10/13, chance 0.00030, scatter of twins 71
+lithium against extra sodium: rank correlation 0.05 chance 0.80
+single stars, second method: above +150 mA: 13 of 26 (twins 4.1%); between -150 and +90 mA: 11; below -150: 0
+sharpest spectra first: [('1915581153757684864', 137, -74), ('2240290508219727360', 110, 213), ('1216175519498079872', 98, -137), ('1603944339712952960', 97, -5), ('5742001499543511808', 93, 87), ('2964129970912879744', 87, 258), ('1371093542457534208', 80, 285), ('73427967778820992', 79, 305)]

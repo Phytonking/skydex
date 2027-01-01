@@ -1,0 +1,3 @@
+best P 2431 e 0.74 size 0.71 parallax 0.234 f(M) 0.632 chi2 100.5
+period 2087.02 (1621.51 to 5009.74) size mas 1.37 (0.78 to 2.24) parallax 0.24 (0.22 to 0.27)
+dark companion for 0.75 Suns: 4.28 (1.69 to 25.53) 95% 1.12 to 65.62

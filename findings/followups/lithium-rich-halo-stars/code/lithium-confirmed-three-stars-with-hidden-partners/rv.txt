@@ -1,0 +1,10 @@
+ordinary stars 2764 Gaia minus DESI middle 1.2
+spread in errors 1.38; beyond 3: 9.0%, beyond 4: 5.1%
+fainter than 15.2: 1180 beyond 4: 5.2% off by more than 40 km/s: 3.9%
+854185058630019840 15.60 difference -4.7 = -0.8 errors
+1124284350600568832 15.52 difference -46.0 = -4.4 errors
+1603944339712952960 14.26 difference 5.4 = 1.4 errors
+1524078288972476672 15.06 difference -4.3 = -0.7 errors
+1915581153757684864 14.31 difference -7.4 = -2.9 errors
+1207458453871817216 15.68 difference -3.3 = -0.3 errors
+1216175519498079872 14.57 difference -3.1 = -0.8 errors

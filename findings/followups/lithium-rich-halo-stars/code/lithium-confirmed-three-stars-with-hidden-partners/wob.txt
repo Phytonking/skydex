@@ -1,0 +1,4 @@
+star: passes 84 P 1735 d e 0.31 size 0.431 mas tilt 122 parallax 0.362 | gain over straight path 95.0, over bent path 38.7 | scatter 2.46 -> 1.16
+same search on 85 other stars, 47 of them lithium stars: largest gains [(119.4, '1483103545054564736'), (75.0, '1603944339712952960'), (73.1, '3634732180091872000'), (69.9, '1216175519498079872'), (49.3, '1479793461002858368'), (42.2, '3829323507457101824')] median 17.3
+120 invented single stars at the same passes: largest gain 37.4, as large as the star 0
+companion from Gaia's catalogue orbit and its errors, star of 0.75 Suns, no light from the companion: 0.50 (68%: 0.36 to 0.73; 95%: 0.26 to 1.16)

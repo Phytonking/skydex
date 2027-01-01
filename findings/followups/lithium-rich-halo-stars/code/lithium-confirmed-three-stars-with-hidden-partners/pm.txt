@@ -1,0 +1,12 @@
+ordinary 11842 lithium 55 | middle change 1.25 and 1.40 errors
+changed by more than 4 errors: lithium 4 of 55, ordinary 2.38%, matched 2.73%, chance of as many 0.0593
+changed by more than 5 errors: lithium 3 of 55, ordinary 1.56%, matched 1.56%, chance of as many 0.0512
+changed by more than 6 errors: lithium 3 of 55, ordinary 1.05%, matched 1.07%, chance of as many 0.0193
+changed by more than 7 errors: lithium 3 of 55, ordinary 0.76%, matched 0.87%, chance of as many 0.0111
+changed by more than 8 errors: lithium 1 of 55, ordinary 0.55%, matched 0.56%, chance of as many 0.2670
+   1483103545054564736 16.4 errors, change -0.29 -0.40 mas a year, G 16.3
+   1479793461002858368 8.0 errors, change -0.37 -0.18 mas a year, G 17.9
+   3776038734433750784 7.3 errors, change 0.35 -0.34 mas a year, G 16.1
+   5742001499543511808 5.0 errors, change -0.49 0.07 mas a year, G 17.2
+   1216175519498079872 3.4 errors, change -0.03 -0.06 mas a year, G 14.6
+   3782846051439305984 2.9 errors, change 0.14 -0.24 mas a year, G 16.9

@@ -1,0 +1,136 @@
+LITHIUM: star, entry, mine (error), strongest of 20 twins, strongest of 16 empty places in error bars
+25890440818007808 213 244 (36) 6.7 | twins 92 median 15 | 1.9
+73427967778820992 166 186 (22) 8.6 | twins 88 median 23 | 1.3
+77504402843502080 280 301 (46) 6.6 | twins 95 median 35 | 1.8
+597812241618605312 125 98 (31) 3.2 | twins 65 median 28 | 1.6 unclear: noise beside the line is nearly
+854185058630019840 174 204 (38) 5.4 | twins 72 median 1 | 1.1 giant
+1124284350600568832 234 272 (32) 8.5 | twins 66 median 22 | 2.5
+1198082986942969728 321 335 (43) 7.8 | twins 127 median 31 | 1.7
+1207458453871817216 232 219 (32) 6.9 | twins 76 median 24 | 1.4
+1216175519498079872 146 161 (18) 8.8 | twins 56 median 21 | 4.0
+1316897759627517952 243 279 (18) 15.9 | twins 55 median 25 | 1.5
+1371093542457534208 116 140 (27) 5.1 | twins 57 median 23 | 1.4
+1381322372146432000 293 310 (57) 5.5 | twins 97 median -4 | 3.3
+1477794858101030912 247 194 (40) 4.8 | twins 120 median -2 | 1.2
+1479793461002858368 220 234 (46) 5.1 | twins 106 median 26 | 1.3
+1483103545054564736 146 179 (29) 6.2 | twins 77 median 24 | 1.3
+1486249900656566272 225 239 (27) 8.7 | twins 94 median 52 | 1.4
+1488696107869527040 196 212 (34) 6.2 | twins 76 median 12 | 0.9
+1489443947574986496 232 263 (32) 8.2 | twins 127 median 31 | 2.3
+1507322865636628224 221 251 (31) 8.0 | twins 79 median 22 | 2.3
+1511439815128177152 154 181 (7) 26.6 | twins 35 median 18 | 3.1
+1524078288972476672 368 419 (32) 13.2 | twins 61 median 6 | 1.4 giant
+1565482667058955392 209 226 (39) 5.8 | twins 121 median 25 | 2.7
+1581236710179416576 165 186 (39) 4.7 | twins 64 median -15 | 2.3 DESI second fit disagrees; colour and di
+1595497921451983232 263 278 (31) 8.9 | twins 83 median 17 | 2.1
+1603944339712952960 231 233 (28) 8.2 | twins 45 median 9 | 3.6 DESI second fit disagrees; colour and di
+1605364496419101440 190 183 (36) 5.1 | twins 91 median 15 | 2.0 unclear: line weak in repeat spectra
+1607848907365370368 364 389 (30) 12.9 | twins 72 median 23 | 1.3
+1633652078744806016 221 191 (48) 4.0 | twins 86 median 15 | 1.4 unclear: noise beside the line is nearly
+1765730736936515200 221 249 (29) 8.5 | twins 88 median 21 | 2.4
+1915581153757684864 168 165 (33) 5.0 | twins 67 median 29 | 2.9
+2240290508219727360 179 176 (17) 10.1 | twins 59 median 38 | 2.2
+2432796401328689024 174 195 (35) 5.6 | twins 92 median 30 | 1.6
+2445765007834378496 149 175 (30) 5.7 | twins 69 median 21 | 2.1
+2498467555090992384 282 341 (30) 11.4 | twins 89 median -5 | 0.8 DESI second fit disagrees; colour and di
+2510450612630937472 421 492 (33) 15.1 | twins 130 median 3 | 2.2 giant
+2743133115888026368 158 172 (28) 6.1 | twins 79 median -4 | 1.5
+2787319636348697472 215 238 (38) 6.3 | twins 107 median 28 | 1.7
+2800418973068517760 139 152 (26) 5.9 | twins 88 median 41 | 2.7
+2857329694922770432 146 130 (27) 4.9 | twins 71 median 25 | 2.3
+2964129970912879744 159 166 (19) 8.7 | twins 38 median 11 | 1.5
+3587622161292372992 242 271 (32) 8.5 | twins 119 median 24 | 1.5
+3647954769488404480 317 359 (33) 10.9 | twins 96 median 45 | 1.4
+3711652497446744320 133 149 (18) 8.3 | twins 66 median 30 | 3.2
+3776038734433750784 247 304 (34) 8.8 | twins 108 median 21 | 2.1
+3782846051439305984 220 256 (38) 6.7 | twins 82 median 20 | 2.3
+3795495722263159040 299 352 (55) 6.4 | twins 85 median 29 | 2.0
+3804700459949585408 129 140 (22) 6.3 | twins 69 median 15 | 0.9
+3829323507457101824 384 434 (26) 17.0 | twins 99 median 14 | 2.1 amount unsafe: DESI fits disagree
+3897700314522816256 217 245 (33) 7.4 | twins 94 median 21 | 1.9
+4424535709018660480 135 108 (29) 3.7 | twins 105 median 12 | 1.8 unclear: noise beside the line is nearly
+4446522196368493952 413 446 (28) 15.7 | twins 95 median 29 | 1.7
+5457403669293841280 215 204 (27) 7.7 | twins 108 median 35 | 3.1
+5469494960008064384 151 173 (36) 4.8 | twins 78 median 29 | 2.0
+5742001499543511808 303 324 (18) 18.1 | twins 91 median 43 | 1.7
+above 4 errors 51 of 54 | mine/entry median 1.10
+
+fast, all clear: 26 stars
+  Li           +182 +-    8 mA  higher 26/26  chance 0.000
+  Na D         +118 +-   18 mA  higher 22/26  chance 0.000
+  K I            -5 +-    8 mA  higher 10/26  chance 0.470
+  Mg b          +18 +-   25 mA  higher 14/26  chance 0.550
+  Ca I          -19 +-   16 mA  higher 10/26  chance 0.209
+  Ca II        -100 +-   27 mA  higher 6/26  chance 0.000
+  Ba II         +27 +-   21 mA  higher 14/26  chance 0.205
+  Sr II         +34 +-   24 mA  higher 15/26  chance 0.136
+  Al I          +75 +-   24 mA  higher 18/26  chance 0.002
+  O I 7774       -2 +-   15 mA  higher 12/26  chance 0.890
+  Fe I          -57 +-   21 mA  higher 8/26  chance 0.003
+  H alpha       -21 +-   10 mA  higher 11/26  chance 0.031
+  CH             -7 +-    4 mA  higher 11/26  chance 0.051
+  16 empty places: middle +5.0, scatter 0.9, largest 1.9 in errors
+
+fast, entry first group: 13 stars
+  Li           +155 +-   10 mA  higher 13/13  chance 0.000
+  Na D         +172 +-   26 mA  higher 11/13  chance 0.000
+  K I            -9 +-   10 mA  higher 5/13  chance 0.311
+  Mg b          -24 +-   30 mA  higher 4/13  chance 0.351
+  Ca I          -26 +-   20 mA  higher 4/13  chance 0.185
+  Ca II        -121 +-   37 mA  higher 1/13  chance 0.000
+  Ba II         +11 +-   32 mA  higher 7/13  chance 0.787
+  Sr II         -16 +-   29 mA  higher 6/13  chance 0.628
+  Al I          +71 +-   31 mA  higher 10/13  chance 0.020
+  O I 7774       +2 +-   19 mA  higher 7/13  chance 0.894
+  Fe I          -71 +-   28 mA  higher 2/13  chance 0.004
+  H alpha        +5 +-   12 mA  higher 7/13  chance 0.656
+  CH             -7 +-    5 mA  higher 5/13  chance 0.122
+  16 empty places: middle +1.1, scatter 0.9, largest 2.2 in errors
+
+fast, entry other group: 10 stars
+  Li           +206 +-   12 mA  higher 10/10  chance 0.000
+  Na D         +145 +-   28 mA  higher 9/10  chance 0.000
+  K I            -8 +-   12 mA  higher 3/10  chance 0.510
+  Mg b          +59 +-   42 mA  higher 8/10  chance 0.151
+  Ca I           -0 +-   28 mA  higher 5/10  chance 0.844
+  Ca II         -33 +-   39 mA  higher 4/10  chance 0.440
+  Ba II         -16 +-   28 mA  higher 4/10  chance 0.557
+  Sr II         +34 +-   39 mA  higher 6/10  chance 0.397
+  Al I          +93 +-   42 mA  higher 6/10  chance 0.026
+  O I 7774       -2 +-   25 mA  higher 4/10  chance 0.976
+  Fe I           -3 +-   39 mA  higher 5/10  chance 0.910
+  H alpha       -31 +-   17 mA  higher 3/10  chance 0.052
+  CH            -13 +-    7 mA  higher 3/10  chance 0.048
+  16 empty places: middle +5.8, scatter 0.7, largest 2.1 in errors
+
+fast dwarfs/turn-off (log g>3.5): 25 stars
+  Li           +176 +-    8 mA  higher 25/25  chance 0.000
+  Na D         +125 +-   19 mA  higher 22/25  chance 0.000
+  K I            -9 +-    8 mA  higher 9/25  chance 0.210
+  Mg b          +30 +-   27 mA  higher 14/25  chance 0.295
+  Ca I          -24 +-   16 mA  higher 9/25  chance 0.113
+  Ca II         -88 +-   28 mA  higher 6/25  chance 0.000
+  Ba II         +43 +-   22 mA  higher 14/25  chance 0.037
+  Sr II         +48 +-   24 mA  higher 15/25  chance 0.019
+  Al I          +78 +-   25 mA  higher 17/25  chance 0.001
+  O I 7774       -1 +-   16 mA  higher 12/25  chance 0.954
+  Fe I          -60 +-   22 mA  higher 8/25  chance 0.003
+  H alpha       -21 +-   10 mA  higher 11/25  chance 0.037
+  CH             -7 +-    4 mA  higher 10/25  chance 0.050
+  16 empty places: middle +4.6, scatter 0.7, largest 1.6 in errors
+
+all clear (side test): 50 stars
+  Li           +209 +-    6 mA  higher 50/50  chance 0.000
+  Na D         +118 +-   16 mA  higher 37/50  chance 0.000
+  K I            -9 +-    6 mA  higher 19/50  chance 0.126
+  Mg b           -4 +-   18 mA  higher 24/50  chance 0.792
+  Ca I           -8 +-   12 mA  higher 21/50  chance 0.495
+  Ca II         -69 +-   20 mA  higher 11/50  chance 0.000
+  Ba II          -3 +-   17 mA  higher 25/50  chance 0.908
+  Sr II         +18 +-   17 mA  higher 27/50  chance 0.292
+  Al I          +73 +-   18 mA  higher 34/50  chance 0.000
+  O I 7774       -5 +-   12 mA  higher 22/50  chance 0.758
+  Fe I          -39 +-   17 mA  higher 15/50  chance 0.016
+  H alpha        -6 +-    7 mA  higher 23/50  chance 0.340
+  CH             -7 +-    3 mA  higher 20/50  chance 0.015
+  16 empty places: middle +1.5, scatter 0.7, largest 1.7 in errors
