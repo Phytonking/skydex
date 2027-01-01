@@ -1,0 +1,4 @@
+large trend 2 star density (0.353, 0.047) | dips 17 points 1395 chi2/n 0.988, one-hour noise factor 1.00, errors scaled by 0.99
+  chains agree to (in sigma) [0.06 0.04 0.04 0.04 0.03 0.07 0.04]
+  T0 BJD 2457000 + 2329.7 (+0.0013 -0.0013)  2329.73271 +- 0.00130 P 7.092502 +- 0.000006
+  size ratio 0.074674 (+0.0015 -0.0014) | track 0.82185 (+0.016 -0.017) (95% below 0.85) | star density 0.38123 (+0.041 -0.039) suns | duration h 3.3443 (+0.069 -0.064) | a/R 11.264 (+0.39 -0.4)

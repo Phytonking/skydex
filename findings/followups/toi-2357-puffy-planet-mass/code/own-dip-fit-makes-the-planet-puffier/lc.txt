@@ -1,0 +1,41 @@
+sector 10 points 1057 step 1800 s flux 3339 dips covered [-106, -105, -104]
+sector 37 points 3461 step 600 s flux 3565 dips covered [-3, -2, -1, 0]
+sector 64 points 9690 step 200 s flux 3405 dips covered [101, 102, 103]
+sector 101 points 10853 step 200 s flux 3311 dips covered [250, 251, 252, 253]
+sector 102 points 9993 step 200 s flux 3318 dips covered [254, 255, 256]
+small
+  s10 cycle -106 even depth 5653 +- 424 ppm, scatter 678
+  s10 cycle -105 odd  depth 4739 +- 342 ppm, scatter 547
+  s10 cycle -104 even depth 4792 +- 519 ppm, scatter 830
+  s37 cycle -3 odd  depth 5430 +- 517 ppm, scatter 1371
+  s37 cycle -2 even depth 5524 +- 496 ppm, scatter 1374
+  s37 cycle -1 odd  depth 6267 +- 446 ppm, scatter 1183
+  s37 cycle 0 even depth 5338 +- 437 ppm, scatter 1159
+  s64 cycle 101 odd  depth 5087 +- 427 ppm, scatter 2023
+  s64 cycle 102 even depth 5585 +- 424 ppm, scatter 2006
+  s64 cycle 103 odd  depth 6115 +- 481 ppm, scatter 2278
+  s101 cycle 250 even depth 6399 +- 370 ppm, scatter 1750
+  s101 cycle 251 odd  depth 5323 +- 374 ppm, scatter 1746
+  s101 cycle 252 even depth 5346 +- 465 ppm, scatter 2170
+  s101 cycle 253 odd  depth 4956 +- 407 ppm, scatter 1925
+  s102 cycle 254 even depth 5656 +- 405 ppm, scatter 1918
+  s102 cycle 255 odd  depth 6462 +- 495 ppm, scatter 2342
+  s102 cycle 256 even depth 5581 +- 500 ppm, scatter 2298
+large
+  s10 cycle -106 even depth 4567 +- 541 ppm, scatter 866
+  s10 cycle -105 odd  depth 3911 +- 789 ppm, scatter 1262
+  s10 cycle -104 even depth 5221 +- 763 ppm, scatter 1222
+  s37 cycle -3 odd  depth 4773 +- 830 ppm, scatter 2203
+  s37 cycle -2 even depth 5540 +- 888 ppm, scatter 2461
+  s37 cycle -1 odd  depth 6195 +- 680 ppm, scatter 1804
+  s37 cycle 0 even depth 5331 +- 577 ppm, scatter 1531
+  s64 cycle 101 odd  depth 4402 +- 744 ppm, scatter 3520
+  s64 cycle 102 even depth 6117 +- 702 ppm, scatter 3324
+  s64 cycle 103 odd  depth 6449 +- 794 ppm, scatter 3759
+  s101 cycle 250 even depth 6153 +- 505 ppm, scatter 2392
+  s101 cycle 251 odd  depth 4362 +- 457 ppm, scatter 2132
+  s101 cycle 252 even depth 4361 +- 551 ppm, scatter 2571
+  s101 cycle 253 odd  depth 5698 +- 594 ppm, scatter 2812
+  s102 cycle 254 even depth 5127 +- 532 ppm, scatter 2519
+  s102 cycle 255 odd  depth 6097 +- 664 ppm, scatter 3144
+  s102 cycle 256 even depth 5201 +- 515 ppm, scatter 2368

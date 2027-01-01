@@ -1,0 +1,1 @@
+next dip (sun time, UTC) 2027-01-02 08:02:41.216 +- 2.4 min; TOI list says 6.7 min earlier, +- 7.2

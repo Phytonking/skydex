@@ -1,0 +1,19 @@
+('small', 1, 0.25, ()) size ratio 0.0770 track 0.817 density 0.410
+('small', 1, 0.33, ()) size ratio 0.0769 track 0.817 density 0.405
+('small', 2, 0.25, ()) size ratio 0.0763 track 0.817 density 0.414
+('small', 2, 0.33, ()) size ratio 0.0766 track 0.819 density 0.406
+('small', 3, 0.25, ()) size ratio 0.0762 track 0.818 density 0.414
+('small', 3, 0.33, ()) size ratio 0.0766 track 0.820 density 0.405
+('large', 1, 0.25, ()) size ratio 0.0750 track 0.825 density 0.378
+('large', 1, 0.33, ()) size ratio 0.0748 track 0.823 density 0.381
+('large', 2, 0.25, ()) size ratio 0.0742 track 0.824 density 0.387
+('large', 2, 0.33, ()) size ratio 0.0747 track 0.823 density 0.381
+('large', 3, 0.25, ()) size ratio 0.0743 track 0.824 density 0.384
+('large', 3, 0.33, ()) size ratio 0.0748 track 0.823 density 0.381
+('small', 2, 0.33, (10,)) size ratio 0.0769 track 0.819 density 0.403
+('small', 2, 0.33, (37,)) size ratio 0.0767 track 0.821 density 0.406
+('small', 2, 0.33, (64,)) size ratio 0.0767 track 0.825 density 0.393
+('small', 2, 0.33, (101,)) size ratio 0.0765 track 0.824 density 0.394
+('small', 2, 0.33, (102,)) size ratio 0.0768 track 0.819 density 0.393
+planted 0.0711, small aperture, 16 places: mean 0.0715 scatter 0.0013, at or above .0747: 0, above .0766: 0
+planted 0.0711, large aperture, 16 places: mean 0.0716 scatter 0.0018, at or above .0747: 0, above .0766: 0

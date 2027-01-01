@@ -1,0 +1,19 @@
+entry speeds     K 16.7 +- 1.6, extra 0.3, gain 24.9 | free phase: K 16.7, off by -0.18 +- 0.11 d, gain 26.2 | level per season K 16.3 +- 1.6 (step 3.6 +- 2.3) | 14.18 d: K 0.6 gain 0.0, free phase gain 0.6
+entry line list  K 17.5 +- 2.0, extra 2.8, gain 18.9 | free phase: K 17.8, off by -0.28 +- 0.13 d, gain 21.1 | level per season K 16.0 +- 1.8 (step 10.6 +- 2.7) | 14.18 d: K -3.3 gain 0.2, free phase gain 0.5
+own, all         K 18.1 +- 2.0, extra 6.0, gain 20.3 | free phase: K 18.0, off by -0.14 +- 0.13 d, gain 20.9 | level per season K 16.6 +- 1.7 (step 9.1 +- 2.5) | 14.18 d: K 2.4 gain 0.1, free phase gain 0.3
+own, blue        K 18.9 +- 2.6, extra 7.5, gain 14.9 | free phase: K 19.3, off by -0.36 +- 0.15 d, gain 17.4 | level per season K 17.1 +- 2.4 (step 11.7 +- 3.5) | 14.18 d: K -0.8 gain 0.0, free phase gain 0.3
+own, middle      K 20.3 +- 2.4, extra 4.8, gain 19.0 | free phase: K 20.3, off by 0.03 +- 0.14 d, gain 19.0 | level per season K 19.8 +- 2.4 (step 2.8 +- 3.5) | 14.18 d: K 5.0 gain 0.5, free phase gain 0.8
+own, red         K 11.1 +- 4.1, extra 11.8, gain 3.4 | free phase: K 11.4, off by 0.18 +- 0.43 d, gain 3.5 | level per season K 9.0 +- 3.8 (step 13.6 +- 5.6) | 14.18 d: K 4.9 gain 0.5, free phase gain 1.0
+speeds shuffled over the dates: gain >= 20.3 in 0 of 4000, best 8.5
+no period given: 7.099 d (+21.2) 1.164 d (+13.7) 9.186 d (+9.5) 1.119 d (+7.6) 1.136 d (+7.2) 1.093 d (+7.0)
+  season 1 only: 9 spectra, K 17.4 +- 2.1
+  season 2 only: 21 spectra, K 16.3 +- 2.2
+  first half: 15 spectra, K 17.3 +- 2.6
+  second half: 15 spectra, K 15.7 +- 2.7
+  even cycles: 14 spectra, K 20.6 +- 2.4
+  odd cycles: 16 spectra, K 16.5 +- 2.9
+stretched orbit: best e 0.08, gain 0.4 over round; e below 0.23 (95%)
+calcium    median 0.1020 scatter 0.0143 | with speed r 0.12 p 0.54, planet out r -0.06 p 0.76 | gain at 7.09 d 0.4, at 14.18 d 0.9, best 6.8 at 1.04 d
+H alpha    median 0.3299 scatter 0.0036 | with speed r 0.24 p 0.21, planet out r -0.01 p 0.95 | gain at 7.09 d 0.7, at 14.18 d 1.9, best 8.1 at 4.65 d
+line lean  median 75.5500 scatter 11.8697 | with speed r -0.05 p 0.80, planet out r 0.07 p 0.69 | gain at 7.09 d 0.6, at 14.18 d 0.1, best 8.8 at 2.32 d
+line width median 3798.5000 scatter 8.9244 | with speed r -0.13 p 0.51, planet out r -0.14 p 0.47 | gain at 7.09 d 0.4, at 14.18 d 0.2, best 9.3 at 1.61 d
