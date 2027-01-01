@@ -1,0 +1,27 @@
+HD 71649     5542141484270194048 ruwe3 0.94 single dmu=(+0.03,-0.04) paper2D  40 mine  35.3 ->  34.9 shift 0.6
+HD 75222     5625488726258364544 ruwe3 1.01 single dmu=(+0.07,-0.06) paper2D  72 mine  68.4 ->  67.6 shift 0.8
+CD-41 4637   5524471473410215808 ruwe3 0.98 single dmu=(+0.04,-0.05) paper2D  33 mine  32.5 ->  31.9 shift 0.7
+HD 77581     5620657678322625920 ruwe3 0.88 single dmu=(+0.02,-0.06) paper2D  51 mine  49.9 ->  49.4 shift 0.6
+HD 74194     5522306019626566528 ruwe3 0.88 single dmu=(+0.05,-0.08) paper2D  38 mine  39.7 ->  39.6 shift 1.0
+HD 75860     5523827331394385536 ruwe3 2.50 orbit  dmu=(+1.11,+0.61) paper2D  25 mine  26.6 ->  13.1 shift 13.6
+HD 76031 5331660839484919936 NO DR4 MOTION
+HD 73658     5521677923616934784 ruwe3 0.89 accel  dmu=(+0.26,+0.04) paper2D  10 mine  10.1 ->   8.2 shift 2.3
+CD-44 4865   5331546765157724800 ruwe3 2.09 orbit  dmu=(+0.57,-0.20) paper2D  14 mine  15.3 ->   9.8 shift 5.6
+CD-45 4394   5522000733351648768 ruwe3 0.79 single dmu=(+0.01,-0.07) paper2D   6 mine   6.2 ->   6.4 shift 0.6
+HD 74180     5521599549054493696 ruwe3 2.56 single dmu=(+0.14,+0.34) paper2D  23 mine  26.0 ->  21.9 shift 4.4
+HD 74920     5329862966191325312 ruwe3 0.93 single dmu=(-0.03,-0.07) paper2D  50 mine  49.5 ->  49.8 shift 0.6
+CD-45 4606   5331435370884547328 ruwe3 0.85 single dmu=(+0.06,-0.02) paper2D   9 mine  10.3 ->   9.7 shift 0.6
+CD-45 4635   5331419737203575040 ruwe3 0.97 orbit  dmu=(+0.06,-0.07) paper2D   9 mine  10.9 ->  10.3 shift 1.0
+no match CD-44 4967 0.62
+HD 78927     5427179297244973184 ruwe3 1.22 single dmu=(+0.04,-0.08) paper2D  16 mine  14.5 ->  13.6 shift 0.9
+HD 75991     5328819529652913024 ruwe3 0.83 single dmu=(+0.04,-0.08) paper2D   5 mine   5.2 ->   5.1 shift 0.7
+CD-47 4551   5328579939188867200 ruwe3 1.76 orbit  dmu=(+0.08,-0.07) paper2D   2 mine   2.6 ->   2.9 shift 0.9
+CD-47 4564   5328504038525300480 ruwe3 1.41 accel  dmu=(+0.08,+1.06) paper2D   8 mine   7.9 ->   2.7 shift 8.6
+HD 78344     5327075704197383168 ruwe3 0.92 single dmu=(+0.06,-0.05) paper2D  17 mine  16.7 ->  17.4 shift 0.8
+HD 77207     5325452481440825600 ruwe3 1.34 single dmu=(-0.33,+0.08) paper2D   8 mine   7.7 ->   6.6 shift 2.8
+CPD-47 3051  5326951150144920064 ruwe3 1.61 single dmu=(-0.01,-0.08) paper2D   4 mine   5.6 ->   5.2 shift 0.7
+HD 76968     5324644031165449600 ruwe3 0.87 single dmu=(+0.04,-0.07) paper2D  53 mine  49.9 ->  50.4 shift 0.8
+HD 298310    5313479796251809664 ruwe3 0.88 single dmu=(+0.05,-0.08) paper2D  59 mine  56.1 ->  56.6 shift 0.9
+HD 85356     5409591887210580864 ruwe3 1.01 single dmu=(+0.08,-0.09) paper2D  27 mine  24.1 ->  24.6 shift 1.0
+HD 298429    5312859946571764352 ruwe3 0.99 single dmu=(+0.00,-0.04) paper2D  18 mine  15.7 ->  15.5 shift 0.4
+no match IRAS 08351-3951 12.95

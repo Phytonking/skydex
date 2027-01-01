@@ -1,0 +1,1 @@
+select source_id,ra,dec,parallax,parallax_error,tentative_parallax_bias,pmra,pmra_error,pmdec,pmdec_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity,radial_velocity_error from gaiadr4.gaia_source where 1=contains(point('ICRS',ra,dec),circle('ICRS',132.72179,-43.75149,1.0)) and parallax between 0.2 and 0.7 and parallax_error<0.05 and ruwe<1.3 and phot_g_mean_mag<15
