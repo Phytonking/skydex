@@ -1,0 +1,5 @@
+TESS alone               best period 2740 d (1 sigma 1900-6000, 2 sigma 1800-6000), stretch 0.73, delay +-28.7 min, closest BTJD 1314, chi2 93; cost at 3000 d +0, 4050 d +0
+TESS + ZTF               best period 2400 d (1 sigma 2340-2500, 2 sigma 2300-2850), stretch 0.52, delay +-9.2 min, closest BTJD 1548, chi2 598; cost at 3000 d +5, 4050 d +6
+TESS + ZTF g             best period 2280 d (1 sigma 2200-2400, 2 sigma 2150-6000), stretch 0.57, delay +-9.2 min, closest BTJD 1549, chi2 268; cost at 3000 d +4, 4050 d +4
+TESS + ZTF r             best period 2460 d (1 sigma 2390-2650, 2 sigma 2300-6000), stretch 0.50, delay +-9.2 min, closest BTJD 1550, chi2 422; cost at 3000 d +2, 4050 d +4
+TESS + ZTF + Gaia light  best period 2460 d (1 sigma 2400-2510, 2 sigma 2350-2600), stretch 0.51, delay +-9.4 min, closest BTJD 1552, chi2 599; cost at 3000 d +13, 4050 d +19

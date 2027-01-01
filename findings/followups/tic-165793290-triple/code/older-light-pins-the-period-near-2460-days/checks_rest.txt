@@ -1,0 +1,12 @@
+best: 2460 d, stretch 0.51, closest BTJD 1551.5, delay 9.35 min, secondary shift 0.14 min; TESS scatter 0.28 min
+mass function 0.0314; third star 0.45 Suns (pair 1.24 Suns, seen edge-on)
+straight clock : TESS scatter 3.47 min, light chi2 1005; third star: 529
+curved clock : TESS scatter 0.78 min, light chi2 657; third star: 529
+Gaia speeds, best : size of the outer swing 0.96+-0.13 (1 = as foretold); chi2 without third star 104, as foretold 51, 48 visits
+Gaia speeds, 3000 d : size of the outer swing 0.82+-0.13 (1 = as foretold); chi2 without third star 104, as foretold 65, 48 visits
+Gaia speeds, 4050 d : size of the outer swing 0.72+-0.13 (1 = as foretold); chi2 without third star 103, as foretold 76, 48 visits
+primary 1118 2027-01-03: 7.5 min from the straight clock (1 sigma 6.1 to 8.9; 2 sigma 3.2 to 10.0)
+primary 1194 2027-07-05: 9.9 min from the straight clock (1 sigma 9.1 to 10.9; 2 sigma 7.3 to 11.6)
+primary 1270 2028-01-04: 11.0 min from the straight clock (1 sigma 10.5 to 11.5; 2 sigma 9.4 to 11.9)
+primary 1420 2028-12-30: 10.2 min from the straight clock (1 sigma 10.1 to 10.3; 2 sigma 9.9 to 10.3)
+primary 1571 2029-12-29: 6.8 min from the straight clock (1 sigma 6.6 to 7.0; 2 sigma 6.4 to 7.3)

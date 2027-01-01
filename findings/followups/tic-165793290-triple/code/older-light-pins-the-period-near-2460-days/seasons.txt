@@ -1,0 +1,44 @@
+ZTF g depths 0.416 0.045 chi2 1087 for 1111 points
+  2018.29: O-C -11.83 +- 1.45 min, 13 points in eclipse, TESS
+  2018.50: O-C -14.56 +- 1.47 min, 11 points in eclipse, TESS
+  2019.22: O-C -19.61 +- 4.05 min, 12 points in eclipse, TESS
+  2019.48: O-C  -8.29 +- 1.64 min, 10 points in eclipse, TESS -4.17
+  2020.24: O-C   2.52 +- 1.48 min, 14 points in eclipse, TESS 1.81
+  2020.52: O-C   3.45 +- 1.06 min, 17 points in eclipse, TESS 2.38
+  2021.32: O-C   2.10 +- 6.68 min,  8 points in eclipse, TESS
+  2021.54: O-C   5.24 +- 1.51 min, 13 points in eclipse, TESS
+  2022.30: O-C  -3.83 +- 11.18 min,  5 points in eclipse, TESS 4.63
+  2022.56: O-C   2.39 +- 13.43 min,  5 points in eclipse, TESS 4.26
+ZTF r depths 0.390 0.054 chi2 1597 for 1059 points
+  2018.30: O-C -12.73 +- 0.68 min, 10 points in eclipse, TESS
+  2018.54: O-C -13.40 +- 0.86 min, 25 points in eclipse, TESS
+  2019.24: O-C  -8.79 +- 1.12 min, 12 points in eclipse, TESS
+  2019.56: O-C -11.36 +- 4.98 min,  7 points in eclipse, TESS -3.58
+  2020.16: O-C  -0.30 +- 1.48 min, 12 points in eclipse, TESS 1.80
+  2020.56: O-C   1.67 +- 0.95 min, 13 points in eclipse, TESS
+  2021.29: O-C   4.65 +- 1.52 min,  8 points in eclipse, TESS
+  2021.56: O-C   4.86 +- 2.50 min,  8 points in eclipse, TESS
+  2022.32: O-C   6.36 +- 1.17 min, 10 points in eclipse, TESS 4.63
+  2022.58: O-C   2.21 +- 1.07 min,  7 points in eclipse, TESS
+TESS S15 2019.66 O-C primary -4.13, secondary -4.04, scatter 0.29
+TESS S16 2019.73 O-C primary -3.18, secondary -3.00, scatter 0.48
+TESS S22 2020.18 O-C primary 1.19, secondary 1.32, scatter 0.28
+TESS S23 2020.25 O-C primary 1.76, secondary 2.05, scatter 0.40
+TESS S24 2020.33 O-C primary 2.22, secondary 2.39, scatter 0.29
+TESS S49 2022.20 O-C primary 4.69, secondary 4.97, scatter 0.21
+TESS S50 2022.27 O-C primary 4.55, secondary 4.69, scatter 0.15
+TESS S51 2022.35 O-C primary 4.41, secondary 4.43, scatter 0.39
+TESS S76 2024.19 O-C primary -3.41, secondary -3.20, scatter 0.31
+TESS S77 2024.27 O-C primary -3.77, secondary -3.96, scatter 0.22
+TESS S78 2024.36 O-C primary -4.26, secondary -4.05, scatter 0.20
+Gaia 2014.618 secondary -7.6 min from the clock, light 0.9193
+Gaia 2014.618 secondary 99.0 min from the clock, light 1.0016
+Gaia 2014.622 primary 58.2 min from the clock, light 0.9547
+Gaia 2015.971 secondary 70.1 min from the clock, light 1.0008
+Gaia 2016.288 secondary 43.5 min from the clock, light 0.9707
+Gaia 2016.561 primary -93.7 min from the clock, light 1.0001
+Gaia 2016.562 primary 12.8 min from the clock, light 0.6624
+Gaia 2016.739 primary -128.9 min from the clock, light 1.0013
+Gaia 2018.357 primary 74.1 min from the clock, light 0.9997
+Gaia 2019.392 primary -99.2 min from the clock, light 0.9996
+Gaia 2019.997 secondary 122.8 min from the clock, light 0.9986

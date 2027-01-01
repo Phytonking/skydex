@@ -1,0 +1,8 @@
+primary 103 eclipses, width 0.0221 d, flatness 1.02
+secondary 93 eclipses, width 0.0221 d, flatness 1.26
+196 own TESS eclipses; against the entry: 156 shared, mean 0.00, scatter 0.20 min (middle 68%: 0.13)
+depths: 0.329 and 0.095
+ZTF g 1111 points, 0 out of range; scatter outside eclipses 0.0234; inside primary 77, secondary 75; years 2018.2 to 2025.7
+ZTF r 1059 points, 143 out of range; scatter outside eclipses 0.0127; inside primary 67, secondary 70; years 2018.2 to 2025.7
+ZTF i 462 points, 1 out of range; scatter outside eclipses 0.1127; inside primary 34, secondary 30; years 2018.3 to 2024.5
+Gaia G 96 points, 0 out of range; scatter outside eclipses 0.0013; inside primary 5, secondary 4; years 2014.6 to 2020.0

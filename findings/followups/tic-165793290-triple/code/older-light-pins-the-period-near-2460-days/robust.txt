@@ -1,0 +1,4 @@
+Gaia points within 0.11 d of an eclipse: 12 ; within 0.07 d: 9
+all, Gaia light at 1% : chi2 above best: 2100 d 49, 2200 d 19, 2300 d 3, 2400 d 0, 2500 d 0, 2600 d 2, 2700 d 3, 3000 d 8, 3600 d 11, 4050 d 13, 5000 d 13
+TESS + Gaia light, no ZTF : chi2 above best: 2100 d 6, 2200 d 2, 2300 d 1, 2400 d 0, 2500 d 0, 2600 d 1, 2700 d 2, 3000 d 6, 3600 d 10, 4050 d 10, 5000 d 11
+TESS + ZTF r + Gaia light : chi2 above best: 2100 d 62, 2200 d 30, 2300 d 9, 2400 d 1, 2500 d 0, 2600 d 1, 2700 d 4, 3000 d 10, 3600 d 13, 4050 d 14, 5000 d 15

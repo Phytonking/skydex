@@ -1,0 +1,7 @@
+entry draws 2000-2250 d:  55 | own TESS times chi2 117 | ZTF 545, Gaia light 18 (medians) | clock in Apr 2018 -13.1 min, Aug 2025 3.2
+entry draws 2250-2350 d: 113 | own TESS times chi2 114 | ZTF 532, Gaia light 9 (medians) | clock in Apr 2018 -12.7 min, Aug 2025 -1.4
+entry draws 2350-2450 d:  86 | own TESS times chi2 112 | ZTF 528, Gaia light 2 (medians) | clock in Apr 2018 -12.4 min, Aug 2025 -6.0
+entry draws 2450-2600 d:  77 | own TESS times chi2 113 | ZTF 531, Gaia light 4 (medians) | clock in Apr 2018 -11.9 min, Aug 2025 -9.5
+entry draws 2600-3000 d:  63 | own TESS times chi2 115 | ZTF 540, Gaia light 20 (medians) | clock in Apr 2018 -11.1 min, Aug 2025 -11.8
+entry draws 3000-5000 d: 126 | own TESS times chi2 120 | ZTF 588, Gaia light 52 (medians) | clock in Apr 2018 -8.9 min, Aug 2025 -12.7
+entry draws weighted by all our clock data: 2420 (68%: 2373-2450, 95%: 2345-2517) d; 11 draws count

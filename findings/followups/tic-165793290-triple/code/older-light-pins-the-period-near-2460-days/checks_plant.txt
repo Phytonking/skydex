@@ -1,0 +1,2 @@
+made up with 2460 d: best grid periods [2400, 2400, 2400, 2400, 2400, 2550, 2550, 2550, 2550]; long minus short chi2: median 11, lowest 7, highest 27
+made up with 4050 d: best grid periods [2550, 3150, 3150, 3600, 3600, 4050, 4050, 4800, 4800]; long minus short chi2: median -2, lowest -10, highest 4
