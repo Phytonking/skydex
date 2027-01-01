@@ -1,0 +1,11 @@
+object,host,separation_arcsec,reason
+Gaia DR4 3402171177165530112 and 3402171177165529984,Gaia DR4 3402171172872387456,2.4,Triple already tabulated by the GitHub project (phillippro/Gaia-DR4); near L0 by M_G
+Gaia DR4 4704688557356773376,TOI-209 (confirmed planet host),2.3,Pair already in the table of Skydex gaia-dr4-exoplanet-host-companions-ruwe-audit (B. Jordan); near M8 by M_G
+Gaia DR4 2363291087311784832,HD 2475,14.9,Component C in the Multiple Star Catalog (Tokovinin; from Chulkov & Malkov 2022); L1 to L2 by M_G and M_J
+Gaia DR4 196371544069479168,Wolf 237,3.7,Known M8 companion; WDS CRC 49
+Gaia DR4 6611319063689968256,UCAC4 276-216238,15.9,Listed by Kervella et al. 2022
+Gaia DR4 6132113619559897472,Gaia DR4 6132113619561827328,2.6,Listed by Kervella et al. 2022
+Gaia DR4 4937961631499369344,UCAC2 10323760,3.9,Listed by Kervella et al. 2022
+Gaia DR4 5242654926536220032,Gaia DR4 5242654926541350912,4.7,Listed by Kervella et al. 2022
+Gaia DR4 5843480856514531072,UCAC4 093-040580,6.0,Listed by Kervella et al. 2022
+Gaia DR4 443758121263380864,HD 232838,11.4,Listed by Kervella et al. 2022
