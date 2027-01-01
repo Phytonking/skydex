@@ -1,0 +1,10 @@
+2677 closest pass at the other meeting: 1.29 (1.26-1.32) star radii; touches if below 1.20: 0%
+   windows of 6 h looked at 111 cycles [0, 1, 3, 4, 5] deepest [(-90, 1, -0.5), (-85, 5, 0.5), (-82, 1, -0.62)]
+   dip 27: 2027-02-13 17:24 UTC (barycentre) +- 0.5 h
+   dip 28: 2027-10-09 12:18 UTC (barycentre) +- 0.5 h
+   dip 29: 2028-06-03 07:12 UTC (barycentre) +- 0.5 h
+   dip 30: 2029-01-27 02:05 UTC (barycentre) +- 0.6 h
+5833 closest pass at the other meeting: 1.19 (1.04-1.36) star radii; touches if below 1.15: 39%
+   windows of 6 h looked at 486 cycles [-1, 1] deepest [(-289, 1, -7.12), (-278, 1, -7.25), (-260, -1, -4.5)]
+   dip 14: 2027-03-01 06:01 UTC (barycentre) +- 1.5 h
+   dip 15: 2028-05-14 10:07 UTC (barycentre) +- 1.7 h

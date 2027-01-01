@@ -1,0 +1,16 @@
+1. against Gaia speeds of the other stars
+249205 stars 142 smoothing 10000 raw 12.1 corrected 16.8, 68% of the other stars within 3.3
+249205 stars 142 smoothing 25 raw 12.1 corrected 15.1, 68% of the other stars within 2.8
+347109 stars 120 smoothing 10000 raw 8.2 corrected 18.6, 68% of the other stars within 3.1
+347109 stars 120 smoothing 25 raw 8.2 corrected 18.6, 68% of the other stars within 3.2
+350905 stars 114 smoothing 10000 raw 17.2 corrected 23.2, 68% of the other stars within 3.7
+350905 stars 114 smoothing 25 raw 17.2 corrected 22.8, 68% of the other stars within 3.2
+351005 stars 114 smoothing 10000 raw 15.1 corrected 20.6, 68% of the other stars within 3.9
+351005 stars 114 smoothing 25 raw 15.1 corrected 19.8, 68% of the other stars within 2.8
+2. same star, same fibre, two nights
+249205 -> 350905 stars 87 smoothing 10000 KOI-5833 change 5.8; others: 68% within 2.6; as large or larger 8, as negative as -5.5 3
+249205 -> 350905 stars 87 smoothing 25 KOI-5833 change 6.5; others: 68% within 2.5; as large or larger 6, as negative as -5.5 3
+249205 -> 351005 stars 43 smoothing 10000 KOI-5833 change 4.5; others: 68% within 2.5; as large or larger 4, as negative as -5.5 1
+249205 -> 351005 stars 43 smoothing 25 KOI-5833 change 4.9; others: 68% within 2.3; as large or larger 4, as negative as -5.5 1
+350905 -> 351005 stars 23 smoothing 10000 KOI-5833 change -1.9; others: 68% within 1.5; as large or larger 21, as negative as -5.5 0
+350905 -> 351005 stars 23 smoothing 25 KOI-5833 change -1.6; others: 68% within 1.7; as large or larger 20, as negative as -5.5 0

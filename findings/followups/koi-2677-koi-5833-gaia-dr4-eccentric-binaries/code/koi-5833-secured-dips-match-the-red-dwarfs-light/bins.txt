@@ -1,0 +1,15 @@
+2677 speeds 30 free swing 10.5 +- 2.8 (+ = star in front) | chi2, swing fixed at 10.5: star in front 59.9, companion in front 116.2, no motion 73.9
+   shuffled speeds: as strongly "star in front" in 110 of 5000; scatter 1.68
+5833 speeds 44 free swing 4.6 +- 1.2 (+ = star in front) | chi2, swing fixed at 5.6: star in front 54.2, companion in front 120.3, no motion 67.2
+   shuffled speeds: as strongly "star in front" in 4 of 5000; scatter 1.26
+   expected on 18 Sep 2014 -1.4 km/s
+   expected on 20 May 2015 4.0 km/s
+   expected on 30 May 2015 4.0 km/s
+   turn 0.07 speed 3.3 +- 1.9
+   turn 0.18 speed 2.1 +- 1.8
+   turn 0.34 speed 5.0 +- 2.3
+   turn 0.42 speed -1.5 +- 2.8
+   turn 0.56 speed 4.6 +- 4.8
+   turn 0.67 speed -2.8 +- 2.8
+   turn 0.79 speed -4.6 +- 2.4
+   turn 0.95 speed -3.5 +- 1.9

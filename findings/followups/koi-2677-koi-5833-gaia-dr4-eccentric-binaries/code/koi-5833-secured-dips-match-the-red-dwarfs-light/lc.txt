@@ -1,0 +1,59 @@
+2677 points 58333 quarters [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15), np.int64(16), np.int64(17)]
+  dip 0 day 196.97 depth 1317 +- 40 ppm points 10 noise 125
+  dip 1 day 434.76 depth 1327 +- 36 ppm points 12 noise 126
+  dip 2 day 672.55 depth 1333 +- 31 ppm points 15 noise 119
+  dip 3 day 910.33 depth 1372 +- 34 ppm points 14 noise 127
+  dip 4 day 1148.12 depth 1333 +- 29 ppm points 15 noise 114
+  dip 5 day 1385.91 depth 1417 +- 37 ppm points 15 noise 145
+   -11.5 h      -9 +- 36
+   -10.5 h      34 +- 38
+    -9.5 h     -69 +- 40
+    -8.5 h      98 +- 38
+    -7.5 h      83 +- 36
+    -6.5 h     -59 +- 40
+    -5.5 h      36 +- 36
+    -4.5 h    -330 +- 38
+    -3.5 h    -684 +- 40
+    -2.5 h   -1247 +- 38
+    -1.5 h   -1549 +- 40
+    -0.5 h   -1615 +- 38
+     0.5 h   -1587 +- 38
+     1.5 h   -1583 +- 38
+     2.5 h   -1286 +- 36
+     3.5 h    -782 +- 38
+     4.5 h    -339 +- 40
+     5.5 h     -42 +- 37
+     6.5 h     -52 +- 38
+     7.5 h     -77 +- 40
+     8.5 h     -11 +- 37
+     9.5 h      34 +- 38
+    10.5 h     -33 +- 40
+    11.5 h     -20 +- 36
+5833 points 47080 quarters [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(9), np.int64(10), np.int64(11), np.int64(13), np.int64(14), np.int64(15), np.int64(17)]
+  dip 0 day 470.35 depth 704 +- 36 ppm points 17 noise 149
+  dip 1 day 910.52 depth 694 +- 31 ppm points 15 noise 120
+  dip 2 day 1350.70 depth 630 +- 26 ppm points 16 noise 104
+   -11.5 h      63 +- 57
+   -10.5 h     -29 +- 51
+    -9.5 h     -12 +- 57
+    -8.5 h       4 +- 51
+    -7.5 h      37 +- 53
+    -6.5 h    -106 +- 51
+    -5.5 h     -78 +- 51
+    -4.5 h    -331 +- 51
+    -3.5 h    -547 +- 51
+    -2.5 h    -779 +- 56
+    -1.5 h    -719 +- 53
+    -0.5 h    -769 +- 51
+     0.5 h    -825 +- 57
+     1.5 h    -706 +- 51
+     2.5 h    -723 +- 51
+     3.5 h    -533 +- 51
+     4.5 h    -308 +- 57
+     5.5 h    -107 +- 51
+     6.5 h     -75 +- 60
+     7.5 h     -41 +- 57
+     8.5 h    -112 +- 53
+     9.5 h     -24 +- 51
+    10.5 h     -20 +- 44
+    11.5 h     -33 +- 51

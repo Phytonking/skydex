@@ -1,0 +1,10 @@
+2677 positions 81 noise 0.003 chi2 68.3 e 0.523 w(star in front) 324 h,k err [0.031 0.115] tilt 89.6+-3.3 a 0.208+-0.016 plx 0.911
+   speed swing expected from the positions if the companion is dark: 12.29
+   Gaia speeds n=30 jit 0: K 12.13 +- 3.22 (+ = star in front), mean 7.5, chi2 59.6, constant 73.9
+   Gaia speeds n=30 jit 3: K 12.38 +- 3.48 (+ = star in front), mean 7.8, chi2 51.2, constant 63.8
+   with orbit errors: K 12.49 +- 2.01
+5833 positions 79 noise 0.011 chi2 68.7 e 0.334 w(star in front) 214 h,k err [0.018 0.064] tilt 90.0+-1.8 a 0.284+-0.010 plx 1.311
+   speed swing expected from the positions if the companion is dark: 5.67
+   Gaia speeds n=44 jit 0: K 4.58 +- 1.24 (+ = star in front), mean 14.6, chi2 53.6, constant 67.2
+   Gaia speeds n=44 jit 3: K 4.41 +- 1.49 (+ = star in front), mean 14.6, chi2 43.8, constant 52.6
+   with orbit errors: K 4.57 +- 0.04

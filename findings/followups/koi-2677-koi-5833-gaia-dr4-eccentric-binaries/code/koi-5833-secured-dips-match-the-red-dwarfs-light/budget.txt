@@ -1,0 +1,12 @@
+23 F8/G0 V-Ks 1.32 Kepler-Ks (own zero) 4.60
+26 G2 V-Ks 1.58 Kepler-Ks (own zero) 4.84
+27 G5 V-Ks 1.53 Kepler-Ks (own zero) 4.78
+38 M0 V-Ks 3.67 Kepler-Ks (own zero) 6.47
+39 M1 V-Ks 3.90 Kepler-Ks (own zero) 6.62
+40 M2 V-Ks 4.13 Kepler-Ks (own zero) 6.75
+41 M2.5 V-Ks 4.42 Kepler-Ks (own zero) 6.90
+42 M3 V-Ks 4.69 Kepler-Ks (own zero) 7.06
+43 M4 V-Ks 5.31 Kepler-Ks (own zero) 7.43
+44 M5 V-Ks 6.39 Kepler-Ks (own zero) 8.24
+2677 mass 0.359 (0.341-0.375) red dwarf M_Ks 6.51 (6.4-6.64) star M_Ks 2.00 | light in Ks %: 1.57 (1.39-1.75) | light in Kepler ppm: 1.79e+03 (1.47e+03-2.15e+03), lost at the dip 1662 | mass the dip alone asks for: 0.35 (0.35-0.35)
+5833 mass 0.221 (0.207-0.237) red dwarf M_Ks 7.56 (7.41-7.71) star M_Ks 2.30 | light in Ks %: 0.79 (0.69-0.9) | light in Kepler ppm: 615 (478-768), lost at the dip 747 | mass the dip alone asks for: 0.236 (0.236-0.236)

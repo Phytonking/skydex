@@ -1,0 +1,12 @@
+2677 star in front chi2 145.5 parts [np.float64(69.4), np.float64(76.1)] K 10.53
+2677 companion in front chi2 19823.0 parts [np.float64(356.0), np.float64(19467.0)] K 16.43
+   best h,k,node,cosi,a,K [ 0.39  -0.228  3.494  0.016  0.199 10.527] +- [0.002 0.004 0.055 0.055 0.009 0.04 ] e 0.452 plx 0.911
+   e 0.452 (0.450-0.454) M2 from positions (dark) 0.373 (0.345-0.401) M2 from speeds 0.359 (0.341-0.375) K expected from positions 10.853 (10.328-11.366)
+   gap at dip [AU] 0.560 (0.546-0.573) other side 0.891 (0.869-0.912) sideways speed km/s 54.459 (53.113-55.732) other side 34.229 (33.379-35.025)
+   other meeting, days after the dip 59.918 (59.574-60.147)
+5833 star in front chi2 122.2 parts [np.float64(68.7), np.float64(53.5)] K 4.58
+5833 companion in front chi2 135.8 parts [np.float64(68.7), np.float64(67.2)] K 0.00
+   best h,k,node,cosi,a,K [-0.275 -0.188  6.02  -0.     0.284  4.582] +- [0.018 0.061 0.032 0.031 0.01  1.242] e 0.333 plx 1.310
+   e 0.334 (0.297-0.376) M2 from positions (dark) 0.221 (0.207-0.237) M2 from speeds 0.177 (0.121-0.236) K expected from positions 5.557 (5.310-5.820)
+   gap at dip [AU] 0.922 (0.847-1.000) other side 1.347 (1.274-1.424) sideways speed km/s 38.320 (35.792-41.355) other side 26.234 (24.576-28.050)
+   other meeting, days after the dip 298.034 (292.878-303.159)

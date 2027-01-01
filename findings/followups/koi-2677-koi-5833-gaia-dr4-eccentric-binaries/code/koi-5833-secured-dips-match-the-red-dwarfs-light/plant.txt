@@ -1,0 +1,18 @@
+2677 planted in front at the edge: b 1.151
+5833 planted in front at the edge: b 1.114
+2677 planted: red dwarf behind | fit with size from mass | chi2(in front)-chi2(behind): median 370, lowest 330, highest 413 | right answer in 20 of 20
+2677 planted: red dwarf behind | fit with size free | chi2(in front)-chi2(behind): median 137, lowest 100, highest 166 | right answer in 20 of 20
+2677 planted: red dwarf in front, right size, at the edge | fit with size from mass | chi2(in front)-chi2(behind): median -1, lowest -3, highest 3 | right answer in 14 of 20
+2677 planted: red dwarf in front, right size, at the edge | fit with size free | chi2(in front)-chi2(behind): median 1, lowest -4, highest 12 | right answer in 9 of 20
+2677 planted: small body in front | fit with size from mass | chi2(in front)-chi2(behind): median 164, lowest 130, highest 189 | right answer in 0 of 20
+2677 planted: small body in front | fit with size free | chi2(in front)-chi2(behind): median 16, lowest -7, highest 33 | right answer in 4 of 20
+5833 planted: red dwarf behind | fit with size from mass | chi2(in front)-chi2(behind): median 167, lowest 107, highest 228 | right answer in 20 of 20
+5833 planted: red dwarf behind | fit with size free | chi2(in front)-chi2(behind): median 22, lowest 1, highest 65 | right answer in 20 of 20
+5833 planted: red dwarf in front, right size, at the edge | fit with size from mass | chi2(in front)-chi2(behind): median 1, lowest -2, highest 8 | right answer in 4 of 20
+5833 planted: red dwarf in front, right size, at the edge | fit with size free | chi2(in front)-chi2(behind): median -0, lowest -3, highest 9 | right answer in 10 of 20
+5833 planted: small body in front | fit with size from mass | chi2(in front)-chi2(behind): median 139, lowest 107, highest 167 | right answer in 0 of 20
+5833 planted: small body in front | fit with size free | chi2(in front)-chi2(behind): median 0, lowest -8, highest 10 | right answer in 10 of 20
+
+real	3m12.770s
+user	25m55.562s
+sys	0m0.761s

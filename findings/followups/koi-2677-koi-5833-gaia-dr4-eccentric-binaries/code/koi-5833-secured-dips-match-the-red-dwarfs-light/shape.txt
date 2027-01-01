@@ -1,0 +1,12 @@
+2677 red dwarf behind size of companion from its mass points 530 chi2 654.9 (light alone 652.9) mid 0.02 h b 0.811 R1 1.71 R2 0.344 v 55.4 light 1662 ppm, fully hidden: False
+2677 red dwarf behind size of companion from its mass points 96 chi2 148.5 (light alone 147.1) mid 0.02 h b 0.815 R1 1.72 R2 0.347 v 55.2 light 1672 ppm, fully hidden: False
+2677 red dwarf behind size of companion free points 530 chi2 652.8 (light alone 652.7) mid 0.02 h b 0.829 R1 1.77 R2 0.308 v 54.6 light 1630 ppm, fully hidden: False
+2677 red dwarf behind size of companion free points 96 chi2 147.0 (light alone 146.9) mid 0.02 h b 0.828 R1 1.77 R2 0.316 v 54.6 light 1637 ppm, fully hidden: False
+2677 red dwarf in front size of companion from its mass points 96 chi2 522.4 (light alone 320.0) mid 0.00 h b 0.860 R1 2.16 R2 0.089 v 57.6
+2677 red dwarf in front size of companion free points 96 chi2 295.8 (light alone 261.8) mid 0.01 h b 0.905 R1 2.36 R2 0.102 v 52.5
+5833 red dwarf behind size of companion from its mass points 269 chi2 230.2 (light alone 229.3) mid -0.05 h b 0.814 R1 1.57 R2 0.230 v 40.7 light 747 ppm, fully hidden: True
+5833 red dwarf behind size of companion from its mass points 96 chi2 86.1 (light alone 85.3) mid -0.06 h b 0.816 R1 1.57 R2 0.230 v 40.6 light 748 ppm, fully hidden: True
+5833 red dwarf behind size of companion free points 269 chi2 229.0 (light alone 229.0) mid -0.06 h b 0.842 R1 1.60 R2 0.187 v 38.6 light 742 ppm, fully hidden: True
+5833 red dwarf behind size of companion free points 96 chi2 85.0 (light alone 85.0) mid -0.06 h b 0.841 R1 1.60 R2 0.189 v 38.7 light 742 ppm, fully hidden: True
+5833 red dwarf in front size of companion from its mass points 96 chi2 190.9 (light alone 112.8) mid -0.27 h b 1.050 R1 1.99 R2 0.182 v 19.3
+5833 red dwarf in front size of companion free points 96 chi2 110.6 (light alone 102.5) mid -0.04 h b 0.895 R1 1.82 R2 0.053 v 34.5
