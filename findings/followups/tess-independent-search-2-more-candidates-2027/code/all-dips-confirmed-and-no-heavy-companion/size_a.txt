@@ -1,0 +1,4 @@
+two halves of the chain differ by (sigma) [0.12 0.05 0.16 0.08]
+better than no dip by lnL 44.7 | ratio 0.0307 (0.0290 to 0.0332) width (Earths, the star) 4.52 (4.22 to 4.90) track 0.45 (0.15 to 0.80) length h 6.64 (6.43 to 7.00) clock off by h -0.02 (-0.10 to 0.06) | star density if the orbit is round 1.76 (0.53 to 2.32) ; star itself 0.42
+depth in the middle 1056 ppm
+next dips on Earth, UTC: ['19 Jan 05:01', '13 Feb 07:59', '10 Mar 10:56']

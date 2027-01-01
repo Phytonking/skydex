@@ -1,0 +1,2 @@
+b at the clock: 4 dips, sigma [4.6 4.6 5.3 8.6] weakest 4.6
+   1175 other starting times with 3 dips or more: weakest dip above 2 sigma in 0, highest 0.8

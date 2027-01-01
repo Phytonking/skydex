@@ -1,0 +1,10 @@
+blind, all: strongest 14.5 sigma at P 85.7205 d (35571 periods tried)
+   next peaks: 14.5 sigma 85.721 d | 13.6 sigma 65.972 d | 13.5 sigma 32.473 d | 13.4 sigma 28.647 d | 13.2 sigma 45.413 d | 13.1 sigma 32.072 d
+upside down: 16.5 sigma; with the dips cut out: 14.5 sigma
+first sectors alone: strongest 15.9 sigma at 23.484 d; near the entry 5.0 at 25.247 d
+   at the clock of the entry the other half has 7.0 sigma; highest at 400 other phases 6.8
+later sectors alone: strongest 10.3 sigma at 37.055 d; near the entry 8.1 at 24.995 d
+   at the clock of the entry the other half has 6.8 sigma; highest at 400 other phases 8.7
+clock: strength against time offset (hours): -6.0:-6.5 -5.0:-4.4 -4.0:-2.4 -3.0:0.2 -2.0:3.6 -1.0:6.4 +0.0:9.8 +1.0:7.4 +2.0:1.7 +3.0:0.4 +4.0:-0.8 +5.0:-2.6 +6.0:-4.4
+shorter periods: half an orbit later: -0.1 sigma, -8 ppm, 5
+periods P/2, P/3, P/4, P/5, extra moments only: -0.1 1.5 0.7 1.6 | odd / even dips: 1063 / 717 ppm

@@ -1,0 +1,1 @@
+b 73 visits, scatter 0.92 km/s, own error 1.16; swing 0.23 +- 0.18 km/s (random visits 0.16, other clocks 0.17); below 0.53 km/s -> below 8 Jupiters (95%, round orbit, small companion)

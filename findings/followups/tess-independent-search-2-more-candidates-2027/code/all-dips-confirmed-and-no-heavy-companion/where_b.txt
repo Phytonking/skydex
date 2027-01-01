@@ -1,0 +1,12 @@
+S16: depth on the star 1168 +- 317 ppm; lost light 1 +- 4 east, -2 +- 4 north arcsec
+S57: depth on the star 1346 +- 185 ppm; lost light -0 +- 3 east, -0 +- 3 north arcsec
+S83: depth on the star 1356 +- 182 ppm; lost light -2 +- 3 east, -0 +- 3 north arcsec
+S84: depth on the star 1109 +- 239 ppm; lost light 0 +- 5 east, 4 +- 5 north arcsec
+all: 1280 +- 108 ppm; lost light -0.4 +- 1.7 arcsec east, -0.1 +- 1.7 north of the star
+fit quality (chi2 gained): THE STAR 0" G 10.9: 143 |  16" G 17.4: 84 |  23" G 16.3: 44 |  31" G 16.7: 27 |  45" G 17.4: 21 |  44" G 16.8: 21
+   neighbour at 16" would have to fade by 40%
+   neighbour at 23" would have to fade by 14%
+   neighbour at 31" would have to fade by 20%
+   neighbour at 44" would have to fade by 23%
+   neighbour at 45" would have to fade by 39%
+   neighbour at 48" would have to fade by 34%
