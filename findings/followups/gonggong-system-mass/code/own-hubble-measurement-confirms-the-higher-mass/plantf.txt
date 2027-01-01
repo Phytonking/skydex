@@ -1,0 +1,15 @@
+W 2017-10-03 12 mean E N 2.9 20.5 rms E N 21.5 43.8 along mean -29.4 rms 47.7 across mean -1.3 rms 10.3 light 1.34 0.00 max miss 115
+W 2017-10-11 14 mean E N -0.8 0.7 rms E N 6.2 5.1 along mean 2.5 rms 5.8 across mean 1.2 rms 5.5 light 0.98 0.00 max miss 14
+W 2017-10-18 13 mean E N -0.0 0.2 rms E N 4.5 4.1 along mean 0.2 rms 4.4 across mean -0.8 rms 4.2 light 1.00 0.00 max miss 9
+W 2017-12-05 14 mean E N -0.3 0.2 rms E N 4.5 6.1 along mean 1.8 rms 6.8 across mean 1.5 rms 3.3 light 0.96 0.00 max miss 12
+W 2019-07-24 12 mean E N -1.9 -0.1 rms E N 5.6 4.4 along mean 0.2 rms 5.1 across mean -1.1 rms 5.0 light 1.00 0.00 max miss 11
+W 2019-07-30 14 mean E N -1.2 -0.0 rms E N 5.8 7.6 along mean 0.8 rms 5.6 across mean -2.2 rms 7.7 light 1.03 0.00 max miss 20
+W 2019-08-12 12 mean E N 0.5 2.2 rms E N 4.1 4.5 along mean -0.3 rms 4.2 across mean 0.7 rms 4.3 light 1.02 0.00 max miss 10
+N 2017-10-03 12 mean E N 0.1 1.6 rms E N 15.8 11.9 along mean -0.4 rms 13.7 across mean -0.1 rms 14.3 light 1.15 0.00 max miss 31
+N 2017-10-11 14 mean E N 3.0 1.1 rms E N 7.2 5.4 along mean -2.9 rms 6.3 across mean 1.1 rms 6.3 light 0.93 0.00 max miss 18
+N 2017-10-18 14 mean E N -1.1 3.5 rms E N 8.5 7.8 along mean -0.7 rms 7.3 across mean 2.4 rms 8.9 light 1.07 0.00 max miss 19
+N 2017-12-05 14 mean E N 2.4 -5.5 rms E N 12.0 16.3 along mean -5.1 rms 11.1 across mean 8.2 rms 16.9 light 1.02 0.00 max miss 38
+N 2019-07-24 13 mean E N -2.6 -1.3 rms E N 10.1 7.1 along mean -1.2 rms 9.0 across mean -3.7 rms 8.4 light 1.04 0.00 max miss 28
+N 2019-07-30 14 mean E N -0.6 2.3 rms E N 5.4 6.1 along mean 0.7 rms 6.3 across mean -0.1 rms 5.2 light 0.99 0.00 max miss 14
+N 2019-08-12 13 mean E N 5.5 -3.2 rms E N 13.1 7.7 along mean -3.5 rms 11.2 across mean 3.1 rms 10.3 light 1.07 0.00 max miss 26
+12.73355770111084

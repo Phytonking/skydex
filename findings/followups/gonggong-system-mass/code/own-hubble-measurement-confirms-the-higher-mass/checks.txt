@@ -1,0 +1,35 @@
+main residuals (mas), prograde:
+  2009-11-06 [2.2 0.6] chi2 0.4
+  2010-09-18 [-1.5  7.1] chi2 1.7
+  2017-10-03 [ 6.2 21.7] chi2 4.3
+  2017-10-11 [0.3 3.3] chi2 0.4
+  2017-10-18 [-3.8 -3.2] chi2 2.6
+  2017-12-05 [4.3 4.2] chi2 2.4
+  2019-07-24 [-4.3 -3.9] chi2 1.8
+  2019-07-30 [-4.4  1.2] chi2 0.9
+  2019-08-12 [-1.2  2.3] chi2 0.3
+errors inflated by 1.17 -> mass error 0.043
+paper places, paper errors; prograde: mass 1.747 +- 0.059, chi2 8.1 for 5, P 25.2207, a 24113, e 0.292
+paper places, paper errors; retrograde: mass 1.763 +- 0.061, chi2 3.9 for 5, P 25.2231, a 24189, e 0.290
+paper places, errors at least 7 mas; prograde: mass 1.774 +- 0.091, chi2 4.5 for 5, P 25.2209, a 24241, e 0.299
+paper places, errors at least 7 mas; retrograde: mass 1.752 +- 0.090, chi2 3.0 for 5, P 25.2228, a 24138, e 0.294
+mass held at 1.75 chi2 144.9
+mass held at 1.85 chi2 84.2
+mass held at 1.95 chi2 43.7
+mass held at 2.05 chi2 21.3
+mass held at 2.11 chi2 15.7
+mass held at 2.14 chi2 15.0
+forecast from my 2017 places N mass 2.16 miss 2019 (mas) [21.  6.  1.] forecast error [ 9.  5. 16.]
+forecast from my 2017 places S mass 2.14 miss 2019 (mas) [24.  8. 10.] forecast error [ 8.  5. 19.]
+forecast from paper 2017 places N mass 1.77 miss 2019 (mas) [25. 20. 78.] forecast error [13.  7. 24.]
+forecast from paper 2017 places S mass 1.75 miss 2019 (mas) [28. 29. 84.] forecast error [11.  7. 24.]
+simulated true mass 1.75 : recovered median 1.749 scatter 0.038 max 1.860 min 1.627; runs kept 450 of 450
+simulated true mass 2.14 : recovered median 2.139 scatter 0.044 max 2.266 min 1.999; runs kept 450 of 450
+  2017-10-03 distance F350LP 234 +- 48, other 258 +- 14, diff -23 (-0.5 sigma)
+  2017-10-11 distance F350LP 505 +- 6, other 479 +- 6, diff 26 (3.1 sigma)
+  2017-10-18 distance F350LP 366 +- 4, other 383 +- 7, diff -17 (-2.0 sigma)
+  2017-12-05 distance F350LP 466 +- 7, other 452 +- 11, diff 15 (1.1 sigma)
+  2019-07-24 distance F350LP 324 +- 5, other 328 +- 9, diff -3 (-0.3 sigma)
+  2019-07-30 distance F350LP 510 +- 6, other 494 +- 6, diff 16 (1.9 sigma)
+  2019-08-12 distance F350LP 307 +- 4, other 315 +- 11, diff -7 (-0.6 sigma)
+chi2 of equal distances 19.2 for 7

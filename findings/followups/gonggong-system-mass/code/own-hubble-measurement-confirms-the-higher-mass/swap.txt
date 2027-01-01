@@ -1,0 +1,14 @@
+paper, all four mass 1.77 +- 0.09 chi2 4.5 for 5
+paper, mine on 2017-10-03 mass 1.77 +- 0.09 chi2 3.6 for 5
+paper, mine on 2017-10-11 mass 1.96 +- 0.08 chi2 4.9 for 5
+paper, mine on 2017-10-18 mass 1.97 +- 0.09 chi2 14.7 for 5
+paper, mine on 2017-12-05 mass 1.84 +- 0.09 chi2 6.6 for 5
+mine 2017, all filters mass 2.16 +- 0.07 chi2 6.0 for 5
+mine 2017, F606W/F814W only mass 1.87 +- 0.12 chi2 2.3 for 5
+mine 2017, F350LP only mass 2.30 +- 0.09 chi2 6.7 for 5
+mine all years, F606W/F814W only mass 2.02 +- 0.07 chi2 6.7 for 11
+mine all years, F350LP only mass 2.19 +- 0.04 chi2 25.4 for 11
+2017-10-03 paper minus mine [ 10. -14.] distance 225 242
+2017-10-11 paper minus mine [-9. 24.] distance 480 496
+2017-10-18 paper minus mine [ -5. -19.] distance 387 371
+2017-12-05 paper minus mine [ 1. 14.] distance 448 463
