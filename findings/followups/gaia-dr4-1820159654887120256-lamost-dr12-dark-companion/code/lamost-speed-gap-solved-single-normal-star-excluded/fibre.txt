@@ -1,0 +1,15 @@
+LAMOST pipeline  whole plate     : target -20.8, other stars come out right within 4.6 (68%: 5.6); in units of that: off from -19.8 by -0.2
+LAMOST pipeline  fibres within  25: target -16.8, other stars come out right within 3.1 (68%: 3.0); in units of that: off from -19.8 by 1.0
+LAMOST pipeline  fibres within  12: target -16.8, other stars come out right within 3.0 (68%: 3.1); in units of that: off from -19.8 by 1.0
+my blue          whole plate     : target -21.3, other stars come out right within 5.4 (68%: 5.8); in units of that: off from -19.8 by -0.3
+my blue          fibres within  25: target -17.8, other stars come out right within 3.3 (68%: 3.0); in units of that: off from -19.8 by 0.7
+my blue          fibres within  12: target -17.7, other stars come out right within 3.4 (68%: 3.1); in units of that: off from -19.8 by 0.7
+my magnesium     whole plate     : target -22.4, other stars come out right within 4.9 (68%: 5.4); in units of that: off from -19.8 by -0.5
+my magnesium     fibres within  25: target -19.0, other stars come out right within 4.9 (68%: 4.8); in units of that: off from -19.8 by 0.2
+my magnesium     fibres within  12: target -19.0, other stars come out right within 5.6 (68%: 5.0); in units of that: off from -19.8 by 0.2
+my red           whole plate     : target -18.7, other stars come out right within 3.6 (68%: 3.7); in units of that: off from -19.8 by 0.3
+my red           fibres within  25: target -17.9, other stars come out right within 3.2 (68%: 3.1); in units of that: off from -19.8 by 0.6
+my red           fibres within  12: target -19.1, other stars come out right within 3.5 (68%: 3.2); in units of that: off from -19.8 by 0.2
+my infrared      whole plate     : target -16.9, other stars come out right within 2.7 (68%: 3.1); in units of that: off from -19.8 by 0.9
+my infrared      fibres within  25: target -16.3, other stars come out right within 2.9 (68%: 3.1); in units of that: off from -19.8 by 1.1
+my infrared      fibres within  12: target -16.3, other stars come out right within 3.1 (68%: 3.1); in units of that: off from -19.8 by 1.1

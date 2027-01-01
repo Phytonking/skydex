@@ -1,0 +1,36 @@
+patterns on top of the mean giant: 0
+  A2  target -0.003 | 18 giants: median +0.003 scatter 0.014 sd 0.015 largest +0.022 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.491, in target .10 -> 0.099 | left over 0.013
+  A6  target -0.004 | 18 giants: median +0.005 scatter 0.017 sd 0.020 largest +0.028 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.493, in target .10 -> 0.099 | left over 0.013
+  A7  target -0.004 | 18 giants: median +0.006 scatter 0.022 sd 0.026 largest +0.036 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.495, in target .10 -> 0.100 | left over 0.013
+  F0  target -0.005 | 18 giants: median +0.007 scatter 0.028 sd 0.031 largest +0.046 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.495, in target .10 -> 0.100 | left over 0.013
+  F5  target -0.006 | 18 giants: median +0.009 scatter 0.036 sd 0.038 largest +0.059 | planted .05 .10 .50 come back (extra) 0.050 0.100 0.498, in target .10 -> 0.100 | left over 0.013
+  F7  target -0.008 | 18 giants: median +0.013 scatter 0.040 sd 0.044 largest +0.068 | planted .05 .10 .50 come back (extra) 0.050 0.101 0.503, in target .10 -> 0.100 | left over 0.013
+  G3  target -0.007 | 18 giants: median +0.010 scatter 0.058 sd 0.059 largest +0.094 | planted .05 .10 .50 come back (extra) 0.051 0.102 0.508, in target .10 -> 0.100 | left over 0.013
+  G5  target -0.004 | 18 giants: median +0.026 scatter 0.089 sd 0.085 largest +0.175 | planted .05 .10 .50 come back (extra) 0.051 0.103 0.514, in target .10 -> 0.101 | left over 0.013
+patterns on top of the mean giant: 2
+  A2  target -0.009 | 18 giants: median +0.001 scatter 0.008 sd 0.010 largest +0.022 | planted .05 .10 .50 come back (extra) 0.050 0.098 0.485, in target .10 -> 0.097 | left over 0.012
+  A6  target -0.012 | 18 giants: median +0.001 scatter 0.011 sd 0.013 largest +0.028 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.487, in target .10 -> 0.097 | left over 0.012
+  A7  target -0.016 | 18 giants: median +0.002 scatter 0.013 sd 0.017 largest +0.039 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.488, in target .10 -> 0.097 | left over 0.012
+  F0  target -0.021 | 18 giants: median +0.003 scatter 0.016 sd 0.022 largest +0.051 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.487, in target .10 -> 0.096 | left over 0.012
+  F5  target -0.028 | 18 giants: median +0.005 scatter 0.021 sd 0.028 largest +0.064 | planted .05 .10 .50 come back (extra) 0.050 0.100 0.490, in target .10 -> 0.096 | left over 0.012
+  F7  target -0.033 | 18 giants: median +0.006 scatter 0.023 sd 0.032 largest +0.072 | planted .05 .10 .50 come back (extra) 0.051 0.101 0.495, in target .10 -> 0.095 | left over 0.012
+  G3  target -0.043 | 18 giants: median +0.016 scatter 0.034 sd 0.045 largest +0.106 | planted .05 .10 .50 come back (extra) 0.051 0.102 0.502, in target .10 -> 0.094 | left over 0.012
+  G5  target -0.067 | 18 giants: median +0.016 scatter 0.059 sd 0.070 largest +0.160 | planted .05 .10 .50 come back (extra) 0.052 0.103 0.514, in target .10 -> 0.089 | left over 0.012
+patterns on top of the mean giant: 3
+  A2  target -0.002 | 18 giants: median -0.001 scatter 0.007 sd 0.008 largest +0.021 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.476, in target .10 -> 0.098 | left over 0.010
+  A6  target -0.002 | 18 giants: median -0.001 scatter 0.011 sd 0.010 largest +0.026 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.477, in target .10 -> 0.099 | left over 0.010
+  A7  target -0.003 | 18 giants: median -0.001 scatter 0.015 sd 0.014 largest +0.036 | planted .05 .10 .50 come back (extra) 0.050 0.098 0.477, in target .10 -> 0.099 | left over 0.010
+  F0  target -0.005 | 18 giants: median -0.001 scatter 0.016 sd 0.019 largest +0.049 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.472, in target .10 -> 0.099 | left over 0.010
+  F5  target -0.006 | 18 giants: median -0.001 scatter 0.021 sd 0.024 largest +0.062 | planted .05 .10 .50 come back (extra) 0.050 0.098 0.474, in target .10 -> 0.099 | left over 0.010
+  F7  target -0.009 | 18 giants: median -0.001 scatter 0.027 sd 0.028 largest +0.070 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.475, in target .10 -> 0.099 | left over 0.010
+  G3  target -0.005 | 18 giants: median +0.002 scatter 0.033 sd 0.040 largest +0.108 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.481, in target .10 -> 0.101 | left over 0.010
+  G5  target -0.020 | 18 giants: median -0.007 scatter 0.063 sd 0.064 largest +0.155 | planted .05 .10 .50 come back (extra) 0.049 0.099 0.485, in target .10 -> 0.099 | left over 0.010
+patterns on top of the mean giant: 5
+  A2  target -0.002 | 18 giants: median -0.001 scatter 0.008 sd 0.008 largest +0.022 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.476, in target .10 -> 0.098 | left over 0.010
+  A6  target -0.002 | 18 giants: median -0.002 scatter 0.010 sd 0.011 largest +0.028 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.477, in target .10 -> 0.099 | left over 0.010
+  A7  target -0.003 | 18 giants: median -0.002 scatter 0.013 sd 0.015 largest +0.040 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.477, in target .10 -> 0.099 | left over 0.010
+  F0  target -0.006 | 18 giants: median -0.002 scatter 0.019 sd 0.021 largest +0.053 | planted .05 .10 .50 come back (extra) 0.049 0.097 0.473, in target .10 -> 0.099 | left over 0.010
+  F5  target -0.007 | 18 giants: median -0.003 scatter 0.024 sd 0.027 largest +0.067 | planted .05 .10 .50 come back (extra) 0.049 0.098 0.474, in target .10 -> 0.100 | left over 0.010
+  F7  target -0.009 | 18 giants: median -0.003 scatter 0.030 sd 0.031 largest +0.078 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.478, in target .10 -> 0.100 | left over 0.010
+  G3  target -0.008 | 18 giants: median +0.001 scatter 0.039 sd 0.045 largest +0.114 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.482, in target .10 -> 0.102 | left over 0.010
+  G5  target -0.021 | 18 giants: median -0.001 scatter 0.069 sd 0.073 largest +0.181 | planted .05 .10 .50 come back (extra) 0.050 0.099 0.487, in target .10 -> 0.101 | left over 0.010

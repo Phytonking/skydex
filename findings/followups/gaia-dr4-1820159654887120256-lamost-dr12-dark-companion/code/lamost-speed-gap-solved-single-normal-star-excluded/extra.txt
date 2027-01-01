@@ -1,0 +1,12 @@
+planted A2 at 0.10, looked for A6: comes back 0.120 (0.118 to 0.123)
+planted A7 at 0.10, looked for A2: comes back 0.059 (0.058 to 0.061)
+planted F0 at 0.10, looked for A7: comes back 0.079 (0.077 to 0.082)
+planted F5 at 0.10, looked for F7: comes back 0.112 (0.107 to 0.121)
+planted F7 at 0.10, looked for F5: comes back 0.081 (0.078 to 0.084)
+planted G3 at 0.10, looked for F7: comes back 0.065 (0.061 to 0.071)
+planted G3 at 0.10, looked for G5: comes back 0.148 (0.128 to 0.182)
+zero point 0.048 giant M_B 1.58 : seen at 3 sd from 1.21 ; brighter than every false reading from 1.2
+zero point none giant M_B 1.32 : seen at 3 sd from 1.26 ; brighter than every false reading from 1.24
+B light of 1.04 alone/pair [np.float64(0.036), np.float64(0.072)]
+radius 21.5, Gaia DR4 log g 1.748: giant mass 0.94
+radius 21.5, LAMOST log g 2.293: giant mass 3.31
