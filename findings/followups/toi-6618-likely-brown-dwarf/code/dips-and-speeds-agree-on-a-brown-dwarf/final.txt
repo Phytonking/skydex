@@ -1,0 +1,5 @@
+our star (1.30 +- 0.10 heavy, 1.79 +- 0.07 wide): mass 38.9 (36.8 to 40.9), radius 0.89 (0.85 to 0.93) Jupiters; density for the dips 0.288
+star of the entry (1.20 +- 0.14 heavy, 1.90 +- 0.09 wide): mass 36.9 (33.9 to 39.7), radius 0.94 (0.90 to 0.99) Jupiters; density for the dips 0.222
+Gaia DR3 star (1.36 +- 0.06 heavy, 1.82 +- 0.04 wide): mass 40.1 (38.7 to 41.4), radius 0.90 (0.88 to 0.93) Jupiters; density for the dips 0.287
+next dip BJD 2457000 + 4428.9999 +- 3.7 min; TOI list later by 35 min, error 69
+left over 69 m/s rms

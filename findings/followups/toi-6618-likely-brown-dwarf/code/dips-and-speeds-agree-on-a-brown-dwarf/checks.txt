@@ -1,0 +1,14 @@
+('small', 2, 0.62) size ratio 0.0511 track 0.34 density 0.306
+('small', 1, 0.62) size ratio 0.0506 track 0.35 density 0.306
+('small', 3, 0.62) size ratio 0.0513 track 0.34 density 0.307
+('small', 2, 0.5) size ratio 0.0502 track 0.35 density 0.310
+('large', 2, 0.62) size ratio 0.0505 track 0.34 density 0.310
+('huge', 2, 0.62) size ratio 0.0510 track 0.36 density 0.303
+planted 0.0514 at 16 places: back as 0.0515, scatter 0.0005
+20 empty places: depth (size^2) mean 19 scatter 58 error 41 ppm; half an orbit later -20 +- 45
+dips used: 27 [-46, -45, -43, -42, -40, -39, -38, -37, -26, -25, -24, -22, -21, -19, -18, -17, 0, 1, 2, 5, 19, 20, 21, 25, 26, 28, 29]
+all dips size^2 2624 +- 41, single dips chi2 51.4 for 26
+even 2646 +- 58, odd 2602 +- 58
+light lost at TOI-6618: 2779 +- 89; at the star 30 arcsec away: -49 +- 91 (ppm of TOI-6618)
+speeds: chi2 of the real order 12.8; best of 1000 shuffled orders 364
+

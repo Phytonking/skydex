@@ -1,0 +1,3 @@
+distance 535 pc (TESS catalogue 511), width 1.75 +- 0.05 Suns; catalogue 1.90, moved to the new distance 1.99
+density for 1.20 Suns of mass: 0.222 +- 0.033
+density for 1.36 Suns of mass: 0.252 +- 0.025

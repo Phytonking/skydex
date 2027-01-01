@@ -1,0 +1,7 @@
+our speeds minus the entry: scatter 0.122 km/s; median own error 0.037; zero points [ 0.139  0.073  0.278  0.072  0.049  0.013 -0.009 -0.054 -0.099 -0.004
+ -0.263 -0.195] | true sun correction minus header [0.    0.002 0.004 0.005 0.012 0.015 0.02  0.022 0.022 0.019 0.022 0.018]
+zero points of the entry (sign turned) [ 0.206  0.043  0.155  0.12   0.087  0.144  0.024 -0.131 -0.125 -0.095
+ -0.193 -0.232]
+planted speeds: part that comes back 1.0007, left over 0.0082 km/s
+planted speeds: part that comes back 1.0002, left over 0.0059 km/s
+planted speeds: part that comes back 0.9990, left over 0.0066 km/s

@@ -1,0 +1,9 @@
+distance of the main star from rest (km/s): [ 1.75  0.79 -1.05 -0.93  0.72  2.57 -1.48  0.11  2.62 -0.47 -1.14 -0.14]
+light of a still star 0%: line widening per D^2 = -0.0091 +- 0.0315 (expected about f(1-f) = 0.000), extra noise 0.20
+light of a still star 2%: line widening per D^2 = 0.0095 +- 0.0313 (expected about f(1-f) = 0.020), extra noise 0.20; the swing would shrink to 0.961 of the real one
+light of a still star 5%: line widening per D^2 = 0.0472 +- 0.0242 (expected about f(1-f) = 0.048), extra noise 0.14; the swing would shrink to 0.920 of the real one
+light of a still star 10%: line widening per D^2 = 0.0677 +- 0.0413 (expected about f(1-f) = 0.090), extra noise 0.29; the swing would shrink to 0.846 of the real one
+light of a still star 15%: line widening per D^2 = 0.0891 +- 0.0410 (expected about f(1-f) = 0.128), extra noise 0.29; the swing would shrink to 0.787 of the real one
+light of a still star 20%: line widening per D^2 = 0.0646 +- 0.0570 (expected about f(1-f) = 0.160), extra noise 0.43; the swing would shrink to 0.723 of the real one
+light of a still star 30%: line widening per D^2 = 0.0634 +- 0.0676 (expected about f(1-f) = 0.210), extra noise 0.52; the swing would shrink to 0.609 of the real one
+widths (km2/s2): [4.22 4.2  4.39 2.97 3.88 3.34 4.21 4.35 4.49 4.18 4.15 4.34]

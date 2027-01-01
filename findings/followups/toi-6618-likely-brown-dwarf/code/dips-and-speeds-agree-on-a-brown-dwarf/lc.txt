@@ -1,0 +1,64 @@
+sector 1 points 1267 step 1800 s flux 4693 dip [-46]
+sector 3 points 1077 step 1800 s flux 4462 dip [-45]
+sector 4 points 1027 step 1800 s flux 4694 dip [-44]
+sector 5 points 1176 step 1800 s flux 4819 dip [-43]
+sector 7 points 1086 step 1800 s flux 4752 dip [-42]
+sector 9 points 1084 step 1800 s flux 4277 dip [-40]
+sector 11 points 1180 step 1800 s flux 4551 dip [-39]
+sector 12 points 1234 step 1800 s flux 4471 dip [-38]
+sector 13 points 1283 step 1800 s flux 4452 dip [-37]
+sector 28 points 3449 step 600 s flux 4620 dip [-26]
+sector 29 points 3572 step 600 s flux 4484 dip [-25]
+sector 30 points 3681 step 600 s flux 4582 dip [-24]
+sector 33 points 3485 step 600 s flux 4407 dip [-22]
+sector 34 points 3474 step 600 s flux 4599 dip [-21]
+sector 36 points 3467 step 600 s flux 4435 dip [-20]
+sector 37 points 3461 step 600 s flux 4515 dip [-19]
+sector 38 points 3693 step 600 s flux 4584 dip [-18]
+sector 39 points 3865 step 600 s flux 4464 dip [-17]
+sector 62 points 10811 step 200 s flux 4580 dip [0]
+sector 63 points 10942 step 200 s flux 4756 dip [1]
+sector 65 points 11662 step 200 s flux 4270 dip [2]
+sector 66 points 11141 step 200 s flux 4499 dip [3]
+sector 67 points 11490 step 200 s flux 4775 dip [4]
+sector 68 points 11532 step 200 s flux 4626 dip [5]
+sector 87 points 11168 step 200 s flux 4566 dip [19]
+sector 88 points 11625 step 200 s flux 4487 dip [20]
+sector 90 points 11560 step 200 s flux 4157 dip [21]
+sector 94 points 10356 step 200 s flux 4889 dip [24]
+sector 95 points 10118 step 200 s flux 4752 dip [25]
+sector 96 points 10730 step 200 s flux 4381 dip [26]
+sector 97 points 22640 step 200 s flux 4384 dip [27]
+sector 98 points 24068 step 200 s flux 4363 dip [28, 29]
+s1 cycle -46 depth in three apertures 2817 2036 1892 ppm, scatter 469, sky change 0.8% of the star
+s3 cycle -45 depth in three apertures 2112 1978 1708 ppm, scatter 527, sky change 0.3% of the star
+s4 cycle -44 depth in three apertures 2311 1866 1267 ppm, scatter 925, sky change 355.9% of the star
+s5 cycle -43 depth in three apertures 2358 2698 2916 ppm, scatter 365, sky change 0.4% of the star
+s7 cycle -42 depth in three apertures 2724 2788 3027 ppm, scatter 536, sky change 0.3% of the star
+s9 cycle -40 depth in three apertures 2367 2198 2300 ppm, scatter 656, sky change 0.2% of the star
+s11 cycle -39 depth in three apertures 2501 2390 2527 ppm, scatter 752, sky change 65.5% of the star
+s12 cycle -38 depth in three apertures 2495 2229 2026 ppm, scatter 592, sky change 0.4% of the star
+s13 cycle -37 depth in three apertures 2381 1528 255 ppm, scatter 931, sky change 47.2% of the star
+s28 cycle -26 depth in three apertures 2609 2315 2492 ppm, scatter 790, sky change 20.0% of the star
+s29 cycle -25 depth in three apertures 1741 1789 1666 ppm, scatter 1020, sky change 0.5% of the star
+s30 cycle -24 depth in three apertures 2496 2339 2207 ppm, scatter 746, sky change 0.4% of the star
+s33 cycle -22 depth in three apertures 2696 2399 2430 ppm, scatter 731, sky change 0.4% of the star
+s34 cycle -21 depth in three apertures 2260 2051 2326 ppm, scatter 926, sky change 0.6% of the star
+s36 cycle -20 depth in three apertures 3065 3690 3670 ppm, scatter 1246, sky change 547.9% of the star
+s37 cycle -19 depth in three apertures 2668 2364 2317 ppm, scatter 811, sky change 0.5% of the star
+s38 cycle -18 depth in three apertures 2586 2403 2131 ppm, scatter 1200, sky change 25.2% of the star
+s39 cycle -17 depth in three apertures 3213 2877 2863 ppm, scatter 1067, sky change 38.5% of the star
+s62 cycle 0 depth in three apertures 2362 2201 2286 ppm, scatter 1336, sky change 0.8% of the star
+s63 cycle 1 depth in three apertures 2310 2189 2019 ppm, scatter 1815, sky change 0.6% of the star
+s65 cycle 2 depth in three apertures 1700 1812 2019 ppm, scatter 1509, sky change 3.1% of the star
+s66 cycle 3 depth in three apertures 263 1713 1454 ppm, scatter 1587, sky change 77.7% of the star
+s67 cycle 4 depth in three apertures 3692 2886 2752 ppm, scatter 1831, sky change 165.1% of the star
+s68 cycle 5 depth in three apertures 2689 2275 2108 ppm, scatter 1393, sky change 0.6% of the star
+s87 cycle 19 depth in three apertures 2215 1946 2370 ppm, scatter 1480, sky change 40.2% of the star
+s88 cycle 20 depth in three apertures 2575 2243 2091 ppm, scatter 1305, sky change 0.7% of the star
+s90 cycle 21 depth in three apertures 1975 1934 2090 ppm, scatter 1445, sky change 1.8% of the star
+s95 cycle 25 depth in three apertures 2608 2445 2955 ppm, scatter 1215, sky change 0.8% of the star
+s96 cycle 26 depth in three apertures 2331 2122 2207 ppm, scatter 1424, sky change 0.7% of the star
+s97 cycle 27 depth in three apertures 3037 2513 2298 ppm, scatter 1508, sky change 76.0% of the star
+s98 cycle 28 depth in three apertures 2860 2778 2777 ppm, scatter 1484, sky change 0.7% of the star
+s98 cycle 29 depth in three apertures 2103 1420 1005 ppm, scatter 1640, sky change 57.6% of the star
