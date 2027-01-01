@@ -1,0 +1,6 @@
+dips                    1765 +- 106 ppm (214)
+odd                     1438 +- 138 ppm (109)
+even                    2009 +- 133 ppm (106)
+half an orbit later     -144 +- 105 ppm (216)
+first half              1960 +- 152 ppm (102)
+second half             1584 +- 147 ppm (112)

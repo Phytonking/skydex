@@ -1,0 +1,5 @@
+1196 stars, G 17.6-18.0
+ruwe                         target 0.952 median 1.005, higher than the target: 95%
+ipd_frac_multi_peak          target 0.000 median 0.000, higher than the target: 7%
+ipd_gof_harmonic_amplitude   target 0.060 median 0.050, higher than the target: 38%
+astrometric_excess_noise     target 0.000 median 0.000, higher than the target: 25%

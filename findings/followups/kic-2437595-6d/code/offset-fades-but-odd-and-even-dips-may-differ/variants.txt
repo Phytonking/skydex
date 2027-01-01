@@ -1,0 +1,35 @@
+star images widened by 0.15 pixel, radius 4.3 | quarters 17 dips 214
+loss on the target 1.71 +- 0.10 e/s = 1769 ppm; free place east +0.3 north +0.2, better by 3.0
+   star 0.0 arcsec G 17.80 loses 1.71 +- 0.10 e/s, chi2 worse than target by 0.0
+   star 2.5 arcsec G 19.10 loses 1.36 +- 0.10 e/s, chi2 worse than target by 107.3
+planted on the target: place east -0.01 +- 0.25 north -0.00 +- 0.25; gain of the free place median 2.3, at least as big as seen in 42%; target minus member chi2 139 (80 to 210)
+planted on the member: place east +2.22 +- 0.20 north -1.17 +- 0.19; gain of the free place median 219.0, at least as big as seen in 100%; target minus member chi2 -216 (-311 to -149)
+quarters and dips drawn again: east +0.31 +- 0.33 north +0.22 +- 0.30
+star images widened by 0.0 pixel, radius 3.3 | quarters 17 dips 215
+loss on the target 1.66 +- 0.10 e/s = 1769 ppm; free place east +0.2 north +0.3, better by 2.5
+   star 0.0 arcsec G 17.80 loses 1.66 +- 0.10 e/s, chi2 worse than target by 0.0
+   star 2.5 arcsec G 19.10 loses 1.28 +- 0.11 e/s, chi2 worse than target by 109.4
+planted on the target: place east +0.03 +- 0.25 north -0.01 +- 0.25; gain of the free place median 1.9, at least as big as seen in 39%; target minus member chi2 117 (70 to 168)
+planted on the member: place east +2.21 +- 0.20 north -1.19 +- 0.16; gain of the free place median 200.1, at least as big as seen in 100%; target minus member chi2 -198 (-271 to -143)
+quarters and dips drawn again: east +0.21 +- 0.35 north +0.34 +- 0.30
+star images widened by 0.3 pixel, radius 4.3 | quarters 17 dips 214
+loss on the target 1.87 +- 0.11 e/s = 1801 ppm; free place east +0.4 north +0.2, better by 3.2
+   star 0.0 arcsec G 17.80 loses 1.87 +- 0.11 e/s, chi2 worse than target by 0.0
+   star 2.5 arcsec G 19.10 loses 1.49 +- 0.11 e/s, chi2 worse than target by 100.1
+planted on the target: place east -0.02 +- 0.27 north -0.00 +- 0.27; gain of the free place median 2.3, at least as big as seen in 38%; target minus member chi2 126 (70 to 188)
+planted on the member: place east +2.21 +- 0.22 north -1.18 +- 0.23; gain of the free place median 185.8, at least as big as seen in 100%; target minus member chi2 -183 (-265 to -121)
+quarters and dips drawn again: east +0.35 +- 0.30 north +0.17 +- 0.28
+star images widened by 0.0 pixel, radius 4.3 | quarters 17 dips 215
+loss on the target 1.83 +- 0.11 e/s = 1950 ppm; free place east +0.5 north +0.3, better by 4.1
+   star 0.0 arcsec G 17.80 loses 1.83 +- 0.11 e/s, chi2 worse than target by 0.0
+   star 2.5 arcsec G 19.10 loses 1.47 +- 0.11 e/s, chi2 worse than target by 100.8
+planted on the target: place east +0.02 +- 0.27 north +0.01 +- 0.25; gain of the free place median 2.5, at least as big as seen in 30%; target minus member chi2 137 (81 to 206)
+planted on the member: place east +2.21 +- 0.22 north -1.18 +- 0.17; gain of the free place median 227.1, at least as big as seen in 100%; target minus member chi2 -223 (-304 to -148)
+quarters and dips drawn again: east +0.44 +- 0.35 north +0.23 +- 0.33
+star images widened by 0.0 pixel, radius 5.3 | quarters 17 dips 212
+loss on the target 1.69 +- 0.09 e/s = 1810 ppm; free place east +0.5 north +0.4, better by 7.1
+   star 0.0 arcsec G 17.80 loses 1.69 +- 0.09 e/s, chi2 worse than target by 0.0
+   star 2.5 arcsec G 19.10 loses 1.39 +- 0.10 e/s, chi2 worse than target by 117.3
+planted on the target: place east +0.03 +- 0.26 north -0.02 +- 0.26; gain of the free place median 3.3, at least as big as seen in 22%; target minus member chi2 173 (86 to 273)
+planted on the member: place east +2.22 +- 0.21 north -1.17 +- 0.16; gain of the free place median 285.5, at least as big as seen in 100%; target minus member chi2 -283 (-417 to -189)
+quarters and dips drawn again: east +0.53 +- 0.35 north +0.32 +- 0.35

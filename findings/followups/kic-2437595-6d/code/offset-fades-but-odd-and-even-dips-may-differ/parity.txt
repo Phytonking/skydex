@@ -1,0 +1,12 @@
+pixels, radius 4.3, half length 0.065 d  even 1992 odd 1531 ppm, difference +461 +- 273 (1.7 sigma), chance of a difference this big 10.3%; medians differ by +694
+  first half of the mission              even 2200 odd 1699 ppm, difference +502 +- 384 (1.3 sigma), chance of a difference this big 19.4%; medians differ by +574
+  second half                            even 1825 odd 1396 ppm, difference +429 +- 386 (1.1 sigma), chance of a difference this big 27.8%; medians differ by +890
+  detector place 0                       even 1956 odd 1555 ppm, difference +401 +- 472 (0.8 sigma), chance of a difference this big 39.5%; medians differ by +589
+  detector place 1                       even 2210 odd 1615 ppm, difference +595 +- 480 (1.2 sigma), chance of a difference this big 21.8%; medians differ by +962
+  detector place 2                       even 1330 odd 1273 ppm, difference  +57 +- 507 (0.1 sigma), chance of a difference this big 91.3%; medians differ by +142
+  detector place 3                       even 2220 odd 1700 ppm, difference +520 +- 774 (0.7 sigma), chance of a difference this big 50.0%; medians differ by +952
+  without the 8 most extreme dips        even 2043 odd 1492 ppm, difference +550 +- 262 (2.1 sigma), chance of a difference this big 4.5%; medians differ by +716
+pixels, radius 3.3, half length 0.065 d  even 2044 odd 1469 ppm, difference +575 +- 250 (2.3 sigma), chance of a difference this big 2.7%; medians differ by +517
+pixels, radius 5.3, half length 0.065 d  even 1956 odd 1651 ppm, difference +305 +- 286 (1.1 sigma), chance of a difference this big 32.9%; medians differ by +441
+pixels, radius 4.3, half length 0.050 d  even 2129 odd 1768 ppm, difference +360 +- 276 (1.3 sigma), chance of a difference this big 19.6%; medians differ by +252
+the entry's own light curve              even 1788 odd 1331 ppm, difference +458 +- 259 (1.8 sigma), chance of a difference this big 7.7%; medians differ by +291

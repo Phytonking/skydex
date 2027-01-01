@@ -1,0 +1,16 @@
+exposure middles, hours from the predicted mid-dip: {'ln': -0.55, 'lp': -0.17, 'm0': 0.99, 'm2': 1.38, 'm6': 2.58, 'm8': 2.98}
+chance that each lies inside the dip (within 1.5 h): [0.98 0.99 0.87 0.63 0.02 0.  ]
+  KIC 2437595     all six        after minus in +0.44% +- 0.26%  (158 stars; 6% of them higher)
+  KIC 2437595     without ln     after minus in +0.43% +- 0.31%  (158 stars; 7% of them higher)
+  KIC 2437595     without lp     after minus in +0.47% +- 0.27%  (158 stars; 8% of them higher)
+  KIC 2437595     without m0     after minus in +0.44% +- 0.25%  (158 stars; 6% of them higher)
+  KIC 2437595     without m2     after minus in +0.43% +- 0.24%  (158 stars; 8% of them higher)
+  KIC 2437595     without m6     after minus in +0.53% +- 0.30%  (158 stars; 7% of them higher)
+  KIC 2437595     without m8     after minus in +0.35% +- 0.29%  (158 stars; 8% of them higher)
+  cluster member  all six        after minus in +0.06% +- 0.19%  (163 stars; 37% of them higher)
+  cluster member  without ln     after minus in +0.02% +- 0.22%  (163 stars; 46% of them higher)
+  cluster member  without lp     after minus in +0.34% +- 0.22%  (163 stars; 9% of them higher)
+  cluster member  without m0     after minus in -0.01% +- 0.21%  (163 stars; 50% of them higher)
+  cluster member  without m2     after minus in -0.09% +- 0.20%  (163 stars; 66% of them higher)
+  cluster member  without m6     after minus in +0.11% +- 0.23%  (163 stars; 34% of them higher)
+  cluster member  without m8     after minus in +0.02% +- 0.22%  (163 stars; 44% of them higher)

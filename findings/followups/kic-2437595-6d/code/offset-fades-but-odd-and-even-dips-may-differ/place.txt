@@ -1,0 +1,32 @@
+star images widened by 0 pixel, radius 4.3 | quarters 17 dips 214
+  Q1 dips 5 misfit 6.4% shift -0.20 -0.09 target 1057 e/s (Gaia 835) member 295 pixels 1.02
+  Q2 dips 13 misfit 10.0% shift -0.23 -0.09 target 933 e/s (Gaia 835) member 317 pixels 1.00
+  Q3 dips 14 misfit 5.9% shift -0.23 -0.08 target 958 e/s (Gaia 835) member 307 pixels 1.00
+  Q4 dips 14 misfit 4.5% shift -0.25 -0.13 target 851 e/s (Gaia 835) member 353 pixels 1.02
+  Q5 dips 15 misfit 5.4% shift -0.23 -0.06 target 1064 e/s (Gaia 835) member 298 pixels 1.00
+  Q6 dips 16 misfit 11.4% shift -0.24 -0.07 target 912 e/s (Gaia 835) member 307 pixels 1.00
+  Q7 dips 13 misfit 6.5% shift -0.22 -0.07 target 944 e/s (Gaia 835) member 302 pixels 1.00
+  Q8 dips 12 misfit 4.5% shift -0.23 -0.14 target 848 e/s (Gaia 835) member 355 pixels 1.02
+  Q9 dips 14 misfit 5.6% shift -0.21 -0.05 target 1055 e/s (Gaia 835) member 299 pixels 1.00
+  Q10 dips 15 misfit 11.9% shift -0.25 -0.05 target 900 e/s (Gaia 835) member 304 pixels 1.00
+  Q11 dips 15 misfit 6.7% shift -0.20 -0.07 target 933 e/s (Gaia 835) member 301 pixels 1.00
+  Q12 dips 10 misfit 4.4% shift -0.26 -0.13 target 844 e/s (Gaia 835) member 353 pixels 1.02
+  Q13 dips 13 misfit 5.8% shift -0.21 -0.06 target 1044 e/s (Gaia 835) member 296 pixels 1.00
+  Q14 dips 15 misfit 12.2% shift -0.26 -0.06 target 894 e/s (Gaia 835) member 301 pixels 1.00
+  Q15 dips 14 misfit 6.0% shift -0.21 -0.14 target 920 e/s (Gaia 835) member 305 pixels 1.00
+  Q16 dips 12 misfit 4.4% shift -0.23 -0.17 target 831 e/s (Gaia 835) member 354 pixels 1.02
+  Q17 dips 4 misfit 5.5% shift -0.20 -0.09 target 1057 e/s (Gaia 835) member 294 pixels 1.00
+loss on the target 1.65 +- 0.10 e/s = 1765 ppm; free place east +0.3 north +0.3, better by 2.3
+   star 0.0 arcsec G 17.80 loses 1.65 +- 0.10 e/s, chi2 worse than target by 0.0
+   star 2.5 arcsec G 19.10 loses 1.31 +- 0.10 e/s, chi2 worse than target by 109.5
+   star 6.3 arcsec G 20.55 loses 0.33 +- 0.09 e/s, chi2 worse than target by 266.8
+   star 6.9 arcsec G 19.64 loses 0.35 +- 0.10 e/s, chi2 worse than target by 267.9
+   star 7.7 arcsec G 19.75 loses 0.28 +- 0.10 e/s, chi2 worse than target by 271.0
+   star 7.3 arcsec G 18.33 loses 0.28 +- 0.11 e/s, chi2 worse than target by 272.2
+planted on the target: place east -0.01 +- 0.25 north +0.00 +- 0.24; gain of the free place median 2.3, at least as big as seen in 50%; target minus member chi2 144 (84 to 216)
+planted on the member: place east +2.21 +- 0.20 north -1.18 +- 0.18; gain of the free place median 233.9, at least as big as seen in 100%; target minus member chi2 -231 (-326 to -157)
+quarters and dips drawn again: east +0.28 +- 0.38 north +0.24 +- 0.33
+   detector place 0 quarters [4, 8, 12, 16]: east +0.9 north +0.2 (gain 5.1), target minus member 14, loss 1988 ppm
+   detector place 1 quarters [1, 5, 9, 13, 17]: east +0.0 north -0.5 (gain 1.0), target minus member 71, loss 1741 ppm
+   detector place 2 quarters [2, 6, 10, 14]: east -0.6 north +0.0 (gain 1.6), target minus member 14, loss 1355 ppm
+   detector place 3 quarters [3, 7, 11, 15]: east +0.2 north +1.1 (gain 4.9), target minus member 11, loss 1971 ppm
