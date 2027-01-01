@@ -1,0 +1,2 @@
+ZTF r 508 points, scatter 12.3 ppt; depth in the middle 14.0 +- 3.5 ppt (10 points inside); other phases: middle -0.6, scatter 5.6, highest 12.4
+ZTF i 221 points, scatter 12.9 ppt; depth in the middle 25.5 +- 11.0 ppt (1 points inside); other phases: middle -0.3, scatter 13.2, highest 54.1
