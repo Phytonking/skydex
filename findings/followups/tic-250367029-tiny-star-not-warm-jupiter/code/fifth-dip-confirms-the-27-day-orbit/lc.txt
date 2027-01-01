@@ -1,0 +1,6 @@
+S11  BJD-2457000 1596.79 to 1623.87, 1248 points (1145 clean), step 1800 s, light 5645, sky 248 to 1669, our clock minus archive 0.20 min | dips of the 27.268-d period inside: [1618.54]
+S38  BJD-2457000 2333.86 to 2360.55, 3705 points (3693 clean), step 600 s, light 6032, sky 248 to 322, our clock minus archive 0.31 min | dips of the 27.268-d period inside: [2354.78]
+S65  BJD-2457000 3068.74 to 3096.59, 11759 points (11549 clean), step 200 s, light 5899, sky 240 to 370, our clock minus archive 0.45 min | dips of the 27.268-d period inside: [3091.03]
+S102  BJD-2457000 4127.02 to 4151.78, 10442 points (10239 clean), step 200 s, light 6340, sky 240 to 1459, our clock minus archive 0.42 min | dips of the 27.268-d period inside: [4127.22]
+S103  BJD-2457000 4152.03 to 4178.37, 10964 points (9596 clean), step 200 s, light 5654, sky 0 to 1629, our clock minus archive -0.46 min | dips of the 27.268-d period inside: [4154.49]
+S65: gap 3090.26 to 3090.48 before the dip, earlier light not used

@@ -1,0 +1,12 @@
+fixed-period search 10-40 d, best: [(27.25, 14.3), (27.5, 140.6), (27.0, 226.2), (27.75, 556.6)] | at the listed 22.31 d: chi2 347224
+speeds alone: P 27.275 +- 0.019 d, chi2 12.6 for 10 (with 10 m/s added) left over 10.6 m/s
+   dip -78 predicted 1618.00 +- 1.52; reference 1618.53
+   dip -51 predicted 2354.43 +- 1.00; reference 2354.76
+   dip -24 predicted 3090.87 +- 0.47; reference 3091.01
+   dip 14 predicted 4127.33 +- 0.27; reference 4127.22
+   dip 15 predicted 4154.60 +- 0.29; reference 4154.49
+all     P fixed: K 6.105 +- 0.008 km/s, stretch 0.5604 +- 0.0008, angle 198.4, chi2 17.4 for 11, left over 10.7 m/s, dip at 4154.495 +- 0.009, density factor 0.980 +- 0.003, mass for 1.10/1.20/1.30 Suns: 83.6 88.5 93.2 Jupiters
+blue    P fixed: K 6.112 +- 0.013 km/s, stretch 0.5613 +- 0.0013, angle 198.5, chi2 8.8 for 11, left over 13.7 m/s, dip at 4154.507 +- 0.013, density factor 0.980 +- 0.004, mass for 1.10/1.20/1.30 Suns: 83.6 88.5 93.3 Jupiters
+middle  P fixed: K 6.098 +- 0.010 km/s, stretch 0.5596 +- 0.0012, angle 198.5, chi2 11.9 for 11, left over 11.3 m/s, dip at 4154.484 +- 0.012, density factor 0.978 +- 0.004, mass for 1.10/1.20/1.30 Suns: 83.6 88.4 93.2 Jupiters
+red     P fixed: K 6.107 +- 0.015 km/s, stretch 0.5602 +- 0.0018, angle 198.3, chi2 18.4 for 11, left over 26.4 m/s, dip at 4154.498 +- 0.020, density factor 0.984 +- 0.006, mass for 1.10/1.20/1.30 Suns: 83.7 88.5 93.3 Jupiters
+Gaia: 25 speeds, chi2 with our orbit 29.0, steady star 153.6, orbit moved to 500 wrong times: lowest 54.5 | swing seen by Gaia / ours 0.97 +- 0.09

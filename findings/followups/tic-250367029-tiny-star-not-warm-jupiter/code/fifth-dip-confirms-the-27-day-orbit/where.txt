@@ -1,0 +1,4 @@
+S11 lost light peak S/N 6, centre off the star by 0.09 +- 0.09 pixel (2.0 arcsec) | best star: the target next best worse by chi2 58
+S38 lost light peak S/N 12, centre off the star by 0.16 +- 0.08 pixel (3.3 arcsec) | best star: the target next best worse by chi2 137
+S65 lost light peak S/N 13, centre off the star by 0.56 +- 0.11 pixel (11.7 arcsec) | best star: another G 15.9 next best worse by chi2 5
+S103 lost light peak S/N 13, centre off the star by 0.12 +- 0.07 pixel (2.6 arcsec) | best star: the target next best worse by chi2 221

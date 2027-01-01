@@ -1,0 +1,6 @@
+"""Mass and radius; plot data"""
+import csv,numpy as np
+from orb import mass,mod
+Z=np.load('d/post_star.npy')[:,2]; R=np.load('d/R.npy'); i=np.random.default_rng(1).integers(0,len(R),len(Z)); x=Z*R[i]*9.731; M=np.random.default_rng(2).normal(1.2,.1,20000); m=np.array([mass(6.105,27.2683,.5604,a) for a in M]); print('radius %.3f +- %.3f Jupiters | mass %.4f +- %.4f Suns, %.1f +- %.1f Jupiters, chance of less than 0.080 Suns %.2f, less than 0.075 %.2f'%(x.mean(),x.std(),m.mean(),m.std(),1047.57*m.mean(),1047.57*m.std(),(m<.08).mean(),(m<.075).mean()))
+p=np.load('d/orb.npy')[:6]; T=4154.4955; P=p[0]; r=list(csv.DictReader(open('sp.csv'))); t=np.array([float(a['t']) for a in r]); v=np.array([float(a['v']) for a in r])-p[5]; e=list(csv.DictReader(open('entry/harps_velocities.csv'))); u=np.array([float(a['velocity_km_s']) for a in e]); g=np.array([float(a['snr']) for a in e])>8; u=u-u[g].mean()+v[g].mean(); f=lambda t:((t-T)/P)%1
+for n,a,b in (('p_our',f(t),v),('p_entry',f(t),u),('p_orbit',np.linspace(0,1,120),mod(p,T+P*np.linspace(0,1,120))-p[5])): w=csv.writer(open(n+'.csv','w'),lineterminator='\n'); w.writerow(['phase','km_s']); [w.writerow(['%.4f'%x,'%.3f'%y]) for x,y in sorted(zip(a,b))]

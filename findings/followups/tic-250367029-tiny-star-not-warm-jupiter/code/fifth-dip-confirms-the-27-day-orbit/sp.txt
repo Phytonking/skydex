@@ -1,0 +1,5 @@
+frames {('BARYCENT', None)}
+ours minus the entry: scatter 8.2 m/s (spectra with S/N above 8), all 25.8; our median error 9.7 m/s; times differ by at most 0.0 s (spectrum 9)
+time difference, each (min): [ 0.  0. -0.  0. -0.  0. -0. -0. -0.  0. -0.  0.  0. -0. -0.  0.]
+planted speeds: part that comes back 1.0000, left over 0.6 m/s
+planted speeds: part that comes back 1.0001, left over 0.7 m/s

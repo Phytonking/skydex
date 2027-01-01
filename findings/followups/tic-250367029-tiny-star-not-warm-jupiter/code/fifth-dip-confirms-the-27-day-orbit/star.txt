@@ -1,0 +1,4 @@
+no dust                   width 2.075 +- 0.059 Suns; density for 1.2 +- 0.1 Suns: 0.135 +- 0.016
+dust 0.17 mag (Gaia DR3)  width 2.045 +- 0.059 Suns; density for 1.2 +- 0.1 Suns: 0.140 +- 0.017
+dust 0.35 mag             width 2.008 +- 0.059 Suns; density for 1.2 +- 0.1 Suns: 0.149 +- 0.018
+distance 393.4 pc (TESS catalogue 389.6)

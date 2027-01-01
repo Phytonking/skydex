@@ -1,0 +1,1 @@
+radius 1.131 +- 0.039 Jupiters | mass 0.0844 +- 0.0046 Suns, 88.4 +- 4.8 Jupiters, chance of less than 0.080 Suns 0.17, less than 0.075 0.02

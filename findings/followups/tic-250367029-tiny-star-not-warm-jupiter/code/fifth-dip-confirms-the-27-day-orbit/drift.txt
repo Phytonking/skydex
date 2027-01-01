@@ -1,0 +1,3 @@
+S38 real dip: 0.16 pixel off, target worse than the best star by chi2 0.0 (best: G 11.3) | 60 dips planted on the target: middle 0.10 pixel off, 9 of them at least as far off as the real one; another star fits better in 1, by at least as much in 0
+S65 real dip: 0.51 pixel off, target worse than the best star by chi2 18.8 (best: G 16.9) | 58 dips planted on the target: middle 0.10 pixel off, 1 of them at least as far off as the real one; another star fits better in 1, by at least as much in 1
+S103 real dip: 0.15 pixel off, target worse than the best star by chi2 0.0 (best: G 11.3) | 46 dips planted on the target: middle 0.07 pixel off, 8 of them at least as far off as the real one; another star fits better in 2, by at least as much in 0

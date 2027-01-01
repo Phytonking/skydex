@@ -1,0 +1,2 @@
+chains agree to 0.13 sigma | noise per point, %: S11 0.053 (x1.20) S38 0.080 (x1.04) S65 0.067 (x1.61) S102 0.106 (x1.00) S103 0.075 (x1.28)
+star density used T(S65) 3091.0047 +- 0.0018 P 27.26829 +- 0.00005 | ratio 0.0569 (0.0558 to 0.0579) track 0.50 (0.42 to 0.57) length 9.87 (9.76 to 9.99) h; star density 0.140 (0.120 to 0.160)
