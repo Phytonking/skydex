@@ -3,7 +3,7 @@ id: five-infrared-faint-white-dwarfs-near-the-sun
 name: "Five infrared-faint white dwarf candidates within 100 parsecs"
 batch_count: 5
 short_description: "Five rare dead stars that fade in red light where others stay bright; four get a first distance"
-claim: "Gaia DR4 shows five faint stars, 79 to 99 pc away, with the unusual colours of infrared-faint white dwarfs: J2251-4224, J1417-1747, J2119-2625, J0539+0516 and J0310+2725. Each is brighter in r than in i, at an absolute g magnitude near 16. At that magnitude ordinary cold white dwarfs are about 0.3 to 0.4 magnitude brighter in i. Their places match the 105 infrared-faint white dwarfs of Bergeron et al. (2022), and none of the five is in that sample. DR3 gives no parallax for any of them; DR2 gave one for J1417-1747 only. They have no spectra yet."
+claim: "Gaia DR4 shows five faint stars, 79 to 99 pc away, with the unusual colours of infrared-faint white dwarfs: J2251-4224, J1417-1747, J2119-2625, J0539+0516 and J0310+2725. Each is brighter in r than in i, at an absolute g magnitude near 16. At that magnitude ordinary cold white dwarfs are about 0.3 magnitude brighter in i than in r. Their places match the 105 infrared-faint white dwarfs of Bergeron et al. (2022), and none of the five is in that sample. DR3 gives no parallax for any of them; DR2 gave one for J1417-1747 only. They have no spectra yet."
 claim_type: new discovery
 status: candidate
 kind: white-dwarf-candidates
