@@ -1,0 +1,8 @@
+speeds: constant chi2 572, best gain 533 at 1242 d; shuffled: highest gain of 300 361, median 195
+start [ 1.27   0.294 -1.205  3.07   0.69   0.839  2.14   9.065  1.13 ]
+planted share 0.0 found [-0.043 -0.007  0.045] M3 [2.01 2.56 3.2 ]
+planted share 0.05 found [0.008 0.043 0.095] M3 [1.95 2.54 3.27]
+planted share 0.1 found [0.06  0.094 0.145] M3 [1.9  2.53 3.37]
+planted share 0.2 found [0.16  0.196 0.243] M3 [1.75 2.49 3.67]
+planted share 0.4 found [0.364 0.399 0.447] M3 [ 0.92  2.35 11.36]
+truth M3 2.604649163345525

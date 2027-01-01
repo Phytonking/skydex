@@ -1,0 +1,7 @@
+== TIC 259168350
+eclipse-time orbit K 9.45 +- 0.41 gain 521.6 | shuffled: same side and as good 0.00000, scatter of K 1.72
+Gaia DR4 orbit K 8.83 +- 0.38 gain 538.4 | shuffled: same side and as good 0.00000, scatter of K 1.58
+positions: free e 0.226 chi2 55.0 | published e 0.34 chi2 59.7
+== TIC 199632809
+eclipse-time orbit K 5.65 +- 1.55 gain 13.2 | shuffled: same side and as good 0.00075, scatter of K 1.92
+positions: free e 0.487 chi2 43.7 | published e 0.33 chi2 592.8

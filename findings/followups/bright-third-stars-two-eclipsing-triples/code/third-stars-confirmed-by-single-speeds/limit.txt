@@ -1,0 +1,11 @@
+F9 best [3.965e+00 1.300e+02 7.000e+01 1.190e-02 1.480e-02 6.700e-03 8.800e-03
+ 2.670e-02 1.350e-02] | sum of both: over all swings from 0.0063 to 0.0286, error 0.0137, highest 3-sigma limit 0.0784
+G8 best [6.2094e+00 1.3000e+02 7.0000e+01 1.5800e-02 2.2600e-02 7.5000e-03
+ 1.0000e-02 3.8400e-02 1.5400e-02] | sum of both: over all swings from 0.0081 to 0.0399, error 0.0156, highest 3-sigma limit 0.0983
+K3 best [6.1894e+00 1.3000e+02 7.0000e+01 1.4600e-02 1.9100e-02 6.6000e-03
+ 8.8000e-03 3.3600e-02 1.3600e-02] | sum of both: over all swings from 0.0043 to 0.0336, error 0.0137, highest 3-sigma limit 0.0807
+planted 2 x 0.00 gains [np.float64(0.7), np.float64(0.9), np.float64(0.2), np.float64(5.7), np.float64(6.7), np.float64(3.5)] sum [np.float64(0.011), np.float64(-0.01), np.float64(0.001), np.float64(0.03), np.float64(0.029), np.float64(-0.007)]
+planted 2 x 0.01 gains [np.float64(4.5), np.float64(3.0), np.float64(2.6), np.float64(13.9), np.float64(12.7), np.float64(4.7)] sum [np.float64(0.031), np.float64(0.029), np.float64(0.024), np.float64(0.049), np.float64(0.049), np.float64(0.019)]
+planted 2 x 0.02 gains [np.float64(12.0), np.float64(8.9), np.float64(8.6), np.float64(26.1), np.float64(21.7), np.float64(10.5)] sum [np.float64(0.049), np.float64(0.047), np.float64(0.044), np.float64(0.068), np.float64(0.07), np.float64(0.038)]
+planted 2 x 0.04 gains [np.float64(39.2), np.float64(31.8), np.float64(32.8), np.float64(62.2), np.float64(51.0), np.float64(32.6)] sum [np.float64(0.086), np.float64(0.084), np.float64(0.082), np.float64(0.106), np.float64(0.102), np.float64(0.076)]
+planted 2 x 0.07 gains [np.float64(111.3), np.float64(97.1), np.float64(100.4), np.float64(146.1), np.float64(126.1), np.float64(96.7)] sum [np.float64(0.145), np.float64(0.141), np.float64(0.143), np.float64(0.167), np.float64(0.159), np.float64(0.132)]

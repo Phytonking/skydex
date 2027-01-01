@@ -1,0 +1,11 @@
+all 61 e free -> 0.487 P 1283 tilt 38.2 a 4.37 chi2 43.7
+all 61 e 0.33 -> 0.330 P 1280 tilt 39.2 a 4.23 chi2 592.8
+odd 31 e free -> 0.489 P 1286 tilt 40.2 a 4.38 chi2 19.1
+odd 31 e 0.33 -> 0.330 P 1284 tilt 42.2 a 4.21 chi2 324.7
+even 30 e free -> 0.477 P 1281 tilt 36.9 a 4.37 chi2 8.0
+even 30 e 0.33 -> 0.330 P 1279 tilt 37.3 a 4.26 chi2 191.3
+without first quarter 46 e free -> 0.483 P 1289 tilt 38.7 a 4.41 chi2 23.2
+without first quarter 46 e 0.33 -> 0.330 P 1325 tilt 42.9 a 4.35 chi2 325.3
+without last quarter 45 e free -> 0.500 P 1271 tilt 37.9 a 4.33 chi2 33.5
+without last quarter 45 e 0.33 -> 0.330 P 1382 tilt 41.7 a 4.68 chi2 321.4
+259168350 pair/third [0.859 0.891 0.923 0.96  0.991]

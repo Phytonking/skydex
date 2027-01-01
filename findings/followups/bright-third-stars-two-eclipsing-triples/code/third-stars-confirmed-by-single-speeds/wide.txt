@@ -1,0 +1,20 @@
+positions 71 speeds 45
+extra noise 0.231 mas 0.00 km/s
+a chi2 54.9 P 1308 e 0.226 w 172 tilt 34.1 a 2.126 K3 9.00
+v chi2 30.4 P 1277 e 0.310 w 157 tilt 36.9 a 2.100 K3 8.85
+av chi2 91.6 P 1291 e 0.275 w 164 tilt 34.1 a 2.140 K3 8.82
+ave chi2 100.3 P 1300 e 0.294 w 176 tilt 32.9 a 2.140 K3 9.06
+parallax 1.3137125944084653 M3, pair, tilt, a3, a_light, L [ 2.605  2.387 32.923  1.905  1.566  0.085]
+redrawn M3 [1.571 2.    2.577 3.598 5.68 ]
+redrawn Mpair [1.451 1.83  2.388 3.334 5.117]
+redrawn tilt [24.786 29.308 33.157 36.645 40.286]
+redrawn a3 [1.625 1.75  1.919 2.161 2.468]
+redrawn a_light [1.469 1.517 1.57  1.624 1.667]
+redrawn L [0.003 0.041 0.085 0.139 0.188]
+redrawn K3 [8.52  8.83  9.126 9.51  9.813]
+redrawn plx [1.234 1.266 1.307 1.356 1.4  ]
+pair gives 0%: chi2 103.0 plx 1.317 M3 1.69 pair 1.49 tilt 38.5
+pair gives 2%: chi2 101.9 plx 1.316 M3 1.85 pair 1.65 tilt 37.2
+pair gives 5%: chi2 100.8 plx 1.315 M3 2.14 pair 1.94 tilt 35.3
+pair gives 10%: chi2 100.4 plx 1.313 M3 2.85 pair 2.62 tilt 31.9
+pair gives 15%: chi2 101.5 plx 1.312 M3 4.05 pair 3.77 tilt 28.1
