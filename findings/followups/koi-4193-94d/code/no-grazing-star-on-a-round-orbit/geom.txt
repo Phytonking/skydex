@@ -1,0 +1,24 @@
+orbit 49.0 star radii (45.3-53.2)
+small planet           central dip would last 15.1 h; 7.4 h needs track at 0.90 (0.87-0.93) of the star radius; grazing if above 0.97; share of crossing round orbits that are this short 13%
+     speed-up needed for a central track: 2.0 times round-orbit speed -> stretch at least 0.61
+entry, 8 Earth radii   central dip would last 15.8 h; 7.4 h needs track at 0.95 (0.92-0.97) of the star radius; grazing if above 0.93; share of crossing round orbits that are this short 12%
+     speed-up needed for a central track: 2.1 times round-orbit speed -> stretch at least 0.64
+0.3 Sun star           central dip would last 16.9 h; 7.4 h needs track at 1.03 (1.00-1.06) of the star radius; grazing if above 0.85; share of crossing round orbits that are this short 10%
+     speed-up needed for a central track: 2.3 times round-orbit speed -> stretch at least 0.68
+0.5 Sun star           central dip would last 18.2 h; 7.4 h needs track at 1.13 (1.11-1.15) of the star radius; grazing if above 0.76; share of crossing round orbits that are this short 9%
+     speed-up needed for a central track: 2.5 times round-orbit speed -> stretch at least 0.72
+companion 0.013 Suns: star swings 2 s, 0.4 km/s
+companion 0.080 Suns: star swings 11 s, 2.6 km/s
+companion 0.200 Suns: star swings 27 s, 6.3 km/s
+companion 0.300 Suns: star swings 39 s, 9.1 km/s
+companion 0.400 Suns: star swings 51 s, 11.7 km/s
+companion 0.500 Suns: star swings 61 s, 14.2 km/s
+companion 0.600 Suns: star swings 71 s, 16.5 km/s
+companion 0.800 Suns: star swings 90 s, 20.8 km/s
+companion 1.000 Suns: star swings 106 s, 24.6 km/s
+companion 1.300 Suns: star swings 129 s, 29.8 km/s
+companion 1.600 Suns: star swings 148 s, 34.3 km/s
+star of 0.1 Suns (0.12 radii): full depth 3577 ppm; loses only 750 ppm at track 1.022, then lasts 4.1 h
+star of 0.2 Suns (0.22 radii): full depth 11080 ppm; loses only 750 ppm at track 1.075, then lasts 3.8 h
+star of 0.3 Suns (0.31 radii): full depth 22000 ppm; loses only 750 ppm at track 1.121, then lasts 3.6 h
+star of 0.5 Suns (0.47 radii): full depth 50571 ppm; loses only 750 ppm at track 1.201, then lasts 3.5 h

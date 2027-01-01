@@ -1,0 +1,9 @@
+20992 points
+60 waves, PDCSAP_FLUX, planted 0 s phase 0.0: delay cos -46 sin +21 s, formal 22, left-over 229 ppm ; other periods scatter 36 (cos) 28 (sin), largest 94
+100 waves, PDCSAP_FLUX, planted 0 s phase 0.0: delay cos -32 sin +10 s, formal 20, left-over 211 ppm ; other periods scatter 25 (cos) 25 (sin), largest 74
+150 waves, PDCSAP_FLUX, planted 0 s phase 0.0: delay cos -35 sin +13 s, formal 20, left-over 201 ppm ; other periods scatter 20 (cos) 25 (sin), largest 59
+200 waves, PDCSAP_FLUX, planted 0 s phase 0.0: delay cos -24 sin +10 s, formal 20, left-over 196 ppm ; other periods scatter 20 (cos) 26 (sin), largest 66
+150 waves, SAP_FLUX, planted 0 s phase 0.0: delay cos -37 sin +22 s, formal 30, left-over 304 ppm ; other periods scatter 27 (cos) 26 (sin), largest 75
+150 waves, PDCSAP_FLUX, planted 60 s phase 0.0: delay cos +25 sin +13 s, formal 20, left-over 201 ppm
+150 waves, PDCSAP_FLUX, planted 120 s phase 0.0: delay cos +58 sin +21 s, formal 21, left-over 201 ppm
+150 waves, PDCSAP_FLUX, planted 60 s phase 1.6: delay cos -35 sin +73 s, formal 20, left-over 201 ppm

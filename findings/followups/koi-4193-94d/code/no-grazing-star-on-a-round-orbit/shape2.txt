@@ -1,0 +1,80 @@
+
+80 waves out, PDCSAP_FLUX: no dip 329, best 24.5 for 30 points
+  body 0.022 =  5.0 Earth = 0.05 Suns: +88.0 (orbit 56) | any speed: +78.1 at orbit 65
+  body 0.026 =  5.9 Earth = 0.05 Suns: +41.6 (orbit 56) | any speed: +33.0 at orbit 65
+  body 0.030 =  6.8 Earth = 0.06 Suns: +11.2 (orbit 53) | any speed: +8.0 at orbit 65
+  body 0.035 =  8.0 Earth = 0.07 Suns: +0.0 (orbit 47) | any speed: +0.0 at orbit 41
+  body 0.040 =  9.1 Earth = 0.08 Suns: +8.5 (orbit 41) | any speed: +3.6 at orbit 35
+  body 0.045 = 10.3 Earth = 0.09 Suns: +13.9 (orbit 38) | any speed: +5.4 at orbit 35
+  body 0.050 = 11.4 Earth = 0.10 Suns: +14.4 (orbit 38) | any speed: +6.3 at orbit 35
+  body 0.055 = 12.5 Earth = 0.11 Suns: +15.2 (orbit 35) | any speed: +3.7 at orbit 35
+  body 0.060 = 13.7 Earth = 0.13 Suns: +18.0 (orbit 35) | any speed: +3.3 at orbit 32
+  body 0.075 = 17.1 Earth = 0.16 Suns: +22.2 (orbit 32) | any speed: +4.9 at orbit 32
+  body 0.090 = 20.5 Earth = 0.19 Suns: +30.1 (orbit 32) | any speed: +8.5 at orbit 28
+  body 0.110 = 25.1 Earth = 0.23 Suns: +24.6 (orbit 32) | any speed: +4.8 at orbit 28
+  body 0.150 = 34.2 Earth = 0.31 Suns: +27.1 (orbit 32) | any speed: +9.9 at orbit 32
+  body 0.200 = 45.6 Earth = 0.42 Suns: +42.2 (orbit 28) | any speed: +15.4 at orbit 28
+  body 0.250 = 57.0 Earth = 0.52 Suns: +34.0 (orbit 28) | any speed: +7.2 at orbit 28
+  body 0.300 = 68.4 Earth = 0.63 Suns: +30.6 (orbit 28) | any speed: +3.8 at orbit 28
+  body 0.400 = 91.2 Earth = 0.84 Suns: +28.0 (orbit 32) | any speed: +6.1 at orbit 28
+   planted 8 Earth radii on a round orbit, same average loss (150 times): chi2 of stars above 0.15 Suns minus small bodies: median +25, 2.5% +13, 97.5% +38; as high as the real dip (+22) in 76.7%; best size median 0.035
+   planted star of 0.16 Sun radii on a round orbit, same average loss (150 times): chi2 of stars above 0.15 Suns minus small bodies: median -4, 2.5% -11, 97.5% +1; as high as the real dip (+22) in 0.0%; best size median 0.075
+   planted star of 0.31 Sun radii on a round orbit, same average loss (150 times): chi2 of stars above 0.15 Suns minus small bodies: median -7, 2.5% -13, 97.5% -2; as high as the real dip (+22) in 0.0%; best size median 0.150
+   planted star of 0.52 Sun radii on a round orbit, same average loss (150 times): chi2 of stars above 0.15 Suns minus small bodies: median -12, 2.5% -20, 97.5% -5; as high as the real dip (+22) in 0.0%; best size median 0.250
+
+40 waves out, PDCSAP_FLUX: no dip 258, best 27.2 for 30 points
+  body 0.022 =  5.0 Earth = 0.05 Suns: +74.0 (orbit 56) | any speed: +65.4 at orbit 65
+  body 0.026 =  5.9 Earth = 0.05 Suns: +37.9 (orbit 53) | any speed: +30.5 at orbit 65
+  body 0.030 =  6.8 Earth = 0.06 Suns: +12.6 (orbit 53) | any speed: +9.4 at orbit 65
+  body 0.035 =  8.0 Earth = 0.07 Suns: +0.0 (orbit 47) | any speed: +0.0 at orbit 41
+  body 0.040 =  9.1 Earth = 0.08 Suns: +6.2 (orbit 41) | any speed: +0.7 at orbit 38
+  body 0.045 = 10.3 Earth = 0.09 Suns: +9.7 (orbit 38) | any speed: +2.5 at orbit 38
+  body 0.050 = 11.4 Earth = 0.10 Suns: +12.2 (orbit 38) | any speed: +1.6 at orbit 35
+  body 0.055 = 12.5 Earth = 0.11 Suns: +14.2 (orbit 35) | any speed: +2.2 at orbit 32
+  body 0.060 = 13.7 Earth = 0.13 Suns: +19.1 (orbit 35) | any speed: +3.1 at orbit 32
+  body 0.075 = 17.1 Earth = 0.16 Suns: +23.3 (orbit 32) | any speed: +5.7 at orbit 32
+  body 0.090 = 20.5 Earth = 0.19 Suns: +23.5 (orbit 35) | any speed: +7.6 at orbit 32
+  body 0.110 = 25.1 Earth = 0.23 Suns: +25.6 (orbit 32) | any speed: +3.9 at orbit 28
+  body 0.150 = 34.2 Earth = 0.31 Suns: +24.0 (orbit 32) | any speed: +4.0 at orbit 28
+  body 0.200 = 45.6 Earth = 0.42 Suns: +32.3 (orbit 32) | any speed: +14.6 at orbit 32
+  body 0.250 = 57.0 Earth = 0.52 Suns: +35.3 (orbit 28) | any speed: +8.2 at orbit 28
+  body 0.300 = 68.4 Earth = 0.63 Suns: +31.1 (orbit 28) | any speed: +4.0 at orbit 28
+  body 0.400 = 91.2 Earth = 0.84 Suns: +27.0 (orbit 32) | any speed: +2.0 at orbit 28
+
+20 waves out, PDCSAP_FLUX: no dip 122, best 21.2 for 30 points
+  body 0.022 =  5.0 Earth = 0.05 Suns: +33.6 (orbit 53) | any speed: +29.5 at orbit 65
+  body 0.026 =  5.9 Earth = 0.05 Suns: +17.8 (orbit 53) | any speed: +14.2 at orbit 65
+  body 0.030 =  6.8 Earth = 0.06 Suns: +6.0 (orbit 50) | any speed: +4.9 at orbit 65
+  body 0.035 =  8.0 Earth = 0.07 Suns: +0.0 (orbit 47) | any speed: +0.2 at orbit 41
+  body 0.040 =  9.1 Earth = 0.08 Suns: +4.5 (orbit 44) | any speed: +0.0 at orbit 38
+  body 0.045 = 10.3 Earth = 0.09 Suns: +8.2 (orbit 38) | any speed: +1.0 at orbit 35
+  body 0.050 = 11.4 Earth = 0.10 Suns: +10.1 (orbit 38) | any speed: +0.6 at orbit 35
+  body 0.055 = 12.5 Earth = 0.11 Suns: +12.8 (orbit 38) | any speed: +1.5 at orbit 32
+  body 0.060 = 13.7 Earth = 0.13 Suns: +13.6 (orbit 38) | any speed: +2.3 at orbit 32
+  body 0.075 = 17.1 Earth = 0.16 Suns: +16.6 (orbit 35) | any speed: +3.6 at orbit 32
+  body 0.090 = 20.5 Earth = 0.19 Suns: +17.6 (orbit 35) | any speed: +2.4 at orbit 32
+  body 0.110 = 25.1 Earth = 0.23 Suns: +22.5 (orbit 32) | any speed: +2.9 at orbit 28
+  body 0.150 = 34.2 Earth = 0.31 Suns: +21.3 (orbit 32) | any speed: +1.8 at orbit 28
+  body 0.200 = 45.6 Earth = 0.42 Suns: +23.9 (orbit 32) | any speed: +4.8 at orbit 28
+  body 0.250 = 57.0 Earth = 0.52 Suns: +28.7 (orbit 32) | any speed: +4.8 at orbit 28
+  body 0.300 = 68.4 Earth = 0.63 Suns: +26.3 (orbit 32) | any speed: +2.7 at orbit 28
+  body 0.400 = 91.2 Earth = 0.84 Suns: +23.5 (orbit 32) | any speed: +1.2 at orbit 28
+
+40 waves out, SAP_FLUX: no dip 264, best 27.0 for 30 points
+  body 0.022 =  5.0 Earth = 0.05 Suns: +76.9 (orbit 56) | any speed: +68.0 at orbit 65
+  body 0.026 =  5.9 Earth = 0.05 Suns: +40.0 (orbit 53) | any speed: +32.2 at orbit 65
+  body 0.030 =  6.8 Earth = 0.06 Suns: +13.7 (orbit 53) | any speed: +9.9 at orbit 65
+  body 0.035 =  8.0 Earth = 0.07 Suns: +0.0 (orbit 47) | any speed: +0.0 at orbit 47
+  body 0.040 =  9.1 Earth = 0.08 Suns: +5.4 (orbit 41) | any speed: +0.5 at orbit 38
+  body 0.045 = 10.3 Earth = 0.09 Suns: +8.9 (orbit 38) | any speed: +1.6 at orbit 38
+  body 0.050 = 11.4 Earth = 0.10 Suns: +11.0 (orbit 38) | any speed: +1.1 at orbit 35
+  body 0.055 = 12.5 Earth = 0.11 Suns: +13.6 (orbit 35) | any speed: +1.6 at orbit 35
+  body 0.060 = 13.7 Earth = 0.13 Suns: +18.4 (orbit 35) | any speed: +3.0 at orbit 32
+  body 0.075 = 17.1 Earth = 0.16 Suns: +23.0 (orbit 35) | any speed: +5.2 at orbit 32
+  body 0.090 = 20.5 Earth = 0.19 Suns: +21.8 (orbit 35) | any speed: +6.9 at orbit 32
+  body 0.110 = 25.1 Earth = 0.23 Suns: +24.8 (orbit 32) | any speed: +4.1 at orbit 28
+  body 0.150 = 34.2 Earth = 0.31 Suns: +22.7 (orbit 32) | any speed: +4.1 at orbit 28
+  body 0.200 = 45.6 Earth = 0.42 Suns: +30.7 (orbit 32) | any speed: +12.9 at orbit 32
+  body 0.250 = 57.0 Earth = 0.52 Suns: +35.3 (orbit 28) | any speed: +8.0 at orbit 28
+  body 0.300 = 68.4 Earth = 0.63 Suns: +31.0 (orbit 28) | any speed: +3.6 at orbit 28
+  body 0.400 = 91.2 Earth = 0.84 Suns: +25.5 (orbit 32) | any speed: +1.7 at orbit 28
