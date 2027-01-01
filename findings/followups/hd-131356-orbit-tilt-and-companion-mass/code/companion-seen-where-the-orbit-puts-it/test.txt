@@ -1,0 +1,25 @@
+v pulsation None chi2 15.4 noise 6.5 P 1444 e 0.323 w 168 K 18.14
+v pulsation 37.1 chi2 19.9 noise 3.1 P 1479 e 0.419 w 179 K 20.21
+av pulsation 37.1 chi2 97.1 noise 4.1 P 1467 e 0.309 w 156 K 17.05
+avo pulsation 37.1 chi2 101.0 noise 4.0 P 1483 e 0.308 w 156 K 16.49
+tilt 135.34 (134.13 to 136.37) node 32.30 (30.48 to 34.16) K 16.51 (15.94 to 17.14) light orbit 1.02 (1.00 to 1.04) parallax 0.34 (0.33 to 0.36) star orbit au 3.04 (2.92 to 3.17)
+2021: companion expected at 204.72 (203.35 to 205.80) deg; seen at 203.08 (202.27 to 203.82) | seen gap 1.79 (1.76 to 1.83) mas; star from centre of mass 1.23 (1.19 to 1.27)
+      star seen from the middle of the disc rim (image): 1.41 (1.33 to 1.49) mas at 47.89 (44.52 to 51.31) deg, expected from centre of mass 24.72 (23.35 to 25.80)
+2014: star expected at 235.16 (232.63 to 237.72) deg, 0.66 (0.64 to 0.68) mas; seen at 259.80 (238.71 to 273.97) 0.28 (0.18 to 0.39)
+disc image 2021 angle to the orbit, north-west side far: 7.72 (3.95 to 11.70) | if it were near: 85.25 (81.75 to 89.60)
+disc model 2021 angle to the orbit, north-west side far: 14.35 (12.76 to 16.03) | if it were near: 76.30 (74.64 to 78.18)
+disc model 2014 angle to the orbit, north-west side far: 18.09 (10.96 to 25.20) | if it were near: 83.67 (76.38 to 92.11)
+masses from orbit sizes: gap error 0.05 and 0.20 mas; L = share of light from the companion
+  gap error 0.05 L 0.00 ratio 2.17 (1.91 to 2.54) star 1.67 (1.22 to 2.24) companion 3.64 (3.05 to 4.34)
+  gap error 0.05 L 0.02 ratio 2.40 (2.08 to 2.86) star 1.44 (1.03 to 1.90) companion 3.44 (2.86 to 4.06)
+  gap error 0.05 L 0.05 ratio 2.80 (2.44 to 3.31) star 1.12 (0.82 to 1.46) companion 3.17 (2.68 to 3.66)
+  gap error 0.05 L 0.09 ratio 3.50 (2.96 to 4.22) star 0.81 (0.59 to 1.11) companion 2.82 (2.42 to 3.34)
+  gap error 0.20 L 0.00 ratio 2.22 (1.54 to 3.33) star 1.62 (0.82 to 3.02) companion 3.63 (2.70 to 4.71)
+  gap error 0.20 L 0.02 ratio 2.40 (1.72 to 3.85) star 1.42 (0.65 to 2.54) companion 3.41 (2.52 to 4.47)
+  gap error 0.20 L 0.05 ratio 2.79 (2.02 to 4.52) star 1.13 (0.53 to 1.92) companion 3.16 (2.43 to 4.00)
+  gap error 0.20 L 0.09 ratio 3.55 (2.38 to 6.23) star 0.78 (0.37 to 1.47) companion 2.81 (2.20 to 3.56)
+companion for a star of 0.6: 2.59 (2.37 to 2.84) gap it needs (no light): 1.51 (1.45 to 1.58)
+parallax +0.000: light orbit 3.00 (2.86 to 3.16) au; star minus light 0.03 (-0.18 to 0.25)
+parallax +0.053: light orbit 2.60 (2.48 to 2.72) au; star minus light 0.44 (0.26 to 0.63)
+all sizes, parallax +0.000: light of companion 0.01 (-0.04 to 0.07) star 1.57 (0.98 to 2.20) companion 3.53 (3.05 to 4.13)
+all sizes, parallax +0.053: light of companion 0.12 (0.07 to 0.18) star 0.65 (0.38 to 1.02) companion 2.66 (2.30 to 3.06)

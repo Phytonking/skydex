@@ -1,0 +1,14 @@
+light: points 120 scatter 0.139 mag
+best pulsation periods (d), part of the scatter explained: [(np.float64(37.12), np.float64(0.73), np.float64(0.182)), (np.float64(61.64), np.float64(0.21), np.float64(0.088)), (np.float64(61.66), np.float64(0.21), np.float64(0.088))]
+all                                tilt 135.3 node 32.4 e 0.31 -> companion at 204.8 deg, star 1.23 mas out
+odd positions                      tilt 135.2 node 31.2 e 0.33 -> companion at 204.6 deg, star 1.27 mas out
+even positions                     tilt 136.0 node 37.0 e 0.27 -> companion at 205.1 deg, star 1.16 mas out
+first 60%                          tilt 134.0 node 38.3 e 0.32 -> companion at 206.1 deg, star 1.26 mas out
+last 60%                           tilt 139.7 node 35.1 e 0.30 -> companion at 201.5 deg, star 1.21 mas out
+positions only                     tilt 136.0 node 30.0 e 0.31 -> companion at 202.3 deg, star 1.21 mas out
+positions + Gaia speeds            tilt 136.0 node 32.0 e 0.31 -> companion at 202.9 deg, star 1.20 mas out
+positions + published orbit        tilt 135.3 node 30.8 e 0.31 -> companion at 204.5 deg, star 1.23 mas out
+if the nights were around MJD 59254 companion at 207.8 deg, star 1.25 mas out
+if the nights were around MJD 58917 companion at 243.5 deg, star 1.17 mas out
+planted tilt 135.3 node 32.4 direction 204.8 star 1.23; found [135.25  33.23 204.89   1.22] +- [1.65 2.1  2.76 0.04]
+random disc within 8 / 14 deg of the orbit: 0.0046 0.0156
