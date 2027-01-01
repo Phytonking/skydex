@@ -1,0 +1,25 @@
+sector 11 1599.9 to 1623.9, star minus chip correction -0.14 min
+    BA 1604.50015 +- 0.2 min depth 28.7% noise 0.14% | model 1604.49993, late 0.3 min
+    AB 1611.731 not complete
+    CB 1612.751 not complete
+    CA 1615.28080 +- 2.7 min depth 4.3% noise 0.16% | model 1615.28154, late -1.1 min
+    BA 1618.99073 +- 0.2 min depth 28.7% noise 0.11% | model 1618.99016, late 0.8 min
+sector 37 2307.3 to 2332.6, star minus chip correction -0.19 min
+    BA 2310.00741 +- 0.2 min depth 26.9% noise 0.22% | model 2310.00702, late 0.6 min
+    CA 2311.18152 +- 2.1 min depth 5.2% noise 0.23% | model 2311.18176, late -0.3 min
+    CB 2314.00332 +- 22.2 min depth 0.4% noise 0.22% | model 2314.01474, late -16.4 min
+    AB 2317.27067 +- 0.2 min depth 19.4% noise 0.24% | model 2317.27025, late 0.6 min
+    BA 2324.46918 +- 0.2 min depth 26.2% noise 0.24% | model 2324.46875, late 0.6 min
+    AB 2331.63487 +- 0.5 min depth 19.3% noise 0.24% | model 2331.63391, late 1.4 min
+sector 64 3042.1 to 3065.3, star minus chip correction -0.04 min
+    BA 3044.22802 +- 0.1 min depth 28.6% noise 0.30% | model 3044.22853, late -0.7 min
+    BC 3047.29758 +- 27.0 min depth 0.6% noise 0.36% | model 3047.31054, late -18.7 min
+    AC 3050.15536 +- 10.1 min depth 1.0% noise 0.35% | model 3050.15231, late 4.4 min
+    AB 3051.50855 +- 0.5 min depth 20.0% noise 0.36% | model 3051.50904, late -0.7 min
+    BA 3058.76395 +- 0.1 min depth 28.6% noise 0.33% | model 3058.76344, late 0.7 min
+sector 102 4127.0 to 4151.6, star minus chip correction 0.36 min
+    AB 4131.24199 +- 0.8 min depth 20.6% noise 0.40% | model 4131.24249, late -0.7 min
+    AC 4134.23291 +- 4.3 min depth 2.6% noise 0.43% | model 4134.23804, late -7.4 min
+    BC 4137.00244 +- 24.5 min depth 0.7% noise 0.43% | model 4137.00759, late -7.4 min
+    BA 4138.517 not complete
+    AB 4145.74708 +- 0.1 min depth 21.0% noise 0.47% | model 4145.74804, late -1.4 min

@@ -1,0 +1,2 @@
+made-up spectra with scale 0.85: found 0.854 +- 0.012; share B 0.177 +- 0.014 share C 0.122 +- 0.018 (put in 0.178 0.118)
+made-up spectra with scale 1.15: found 1.147 +- 0.012; share B 0.177 +- 0.010 share C 0.120 +- 0.013 (put in 0.178 0.118)

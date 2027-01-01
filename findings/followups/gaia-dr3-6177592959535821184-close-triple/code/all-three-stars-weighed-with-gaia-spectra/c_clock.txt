@@ -1,0 +1,13 @@
+dates moved by +0.0 d: 32605.6 scale 1.02
+dates moved by -20.0 d: 32919.1 scale 0.59
+dates moved by -10.0 d: 33095.8 scale 0.25
+dates moved by -7.2 d: 32678.0 scale 0.80
+dates moved by -3.0 d: 33090.7 scale 0.27
+dates moved by -1.0 d: 32814.8 scale 1.02
+dates moved by +1.0 d: 32718.4 scale 0.94
+dates moved by +3.0 d: 33039.6 scale 0.42
+dates moved by +7.2 d: 32671.4 scale 0.89
+dates moved by +10.0 d: 33029.2 scale 0.38
+dates moved by +14.4 d: 32773.5 scale 0.98
+dates moved by +20.0 d: 33034.0 scale 0.45
+dates moved by +38.8 d: 33015.5 scale 0.41

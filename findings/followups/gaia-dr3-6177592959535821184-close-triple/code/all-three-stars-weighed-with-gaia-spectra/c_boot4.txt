@@ -1,0 +1,6 @@
+scale of A around B 1.009 (95%: 0.951 to 1.071)
+scale of B 1.109 (95%: 0.866 to 1.394)
+scale of the pair around C 0.921 (95%: 0.739 to 1.225)
+scale of C 1.052 (95%: 0.662 to 1.226)
+B/A mass, spectra only 0.727 (95%: 0.558 to 0.971)
+C/pair mass, spectra only 0.350 (95%: 0.244 to 0.575)

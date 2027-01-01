@@ -1,0 +1,5 @@
+even dates                           16929.0 scale 1.042 pair mass 2.26 shares 0.176 0.123
+odd dates                            15668.5 scale 1.007 pair mass 2.04 shares 0.178 0.131
+first half (to 1191)                 16019.2 scale 0.994 pair mass 1.96 shares 0.171 0.145
+second half                          16575.5 scale 1.022 pair mass 2.13 shares 0.180 0.087
+small widths of B and C fixed at 12  32607.8 scale 1.011 pair mass 2.07 shares 0.199 0.112
