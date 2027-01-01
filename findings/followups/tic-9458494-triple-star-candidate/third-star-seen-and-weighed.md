@@ -59,6 +59,8 @@ reproduce:
       label: "Three-body simulation"
     - path: findings/followups/tic-9458494-triple-star-candidate/code/third-star-seen-and-weighed/outer.txt
       label: "Output, orbits from spectra and positions"
+    - path: findings/followups/tic-9458494-triple-star-candidate/code/third-star-seen-and-weighed/dread.py
+      label: "Angle between the orbits"
     - path: findings/followups/tic-9458494-triple-star-candidate/code/third-star-seen-and-weighed/dread.txt
       label: "Output, angle between the orbits"
     - path: findings/followups/tic-9458494-triple-star-candidate/code/third-star-seen-and-weighed/fore.py
