@@ -1,0 +1,5 @@
+axj 58413 photons of 0.5-5 keV, 42245 s; 757 orbits x 1076 periods x 1049 frequencies
+at 176.870 Hz: Z2 277.5 at P 2144 s, swing 4.20 rad, offset 0.23 mHz
+   every photon, best point: Z2 319.3 f 176.8702258 Hz at the first photon, P 2147.85 s, size 3.918 light-ms
+at the frequency of the other star, 200.844 Hz: Z2 37.3
+at 15 other frequencies: middle 40.1, highest 44.7 (377.4 Hz) 44.5 (1055.9 Hz) 42.7 (944.3 Hz)

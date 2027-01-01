@@ -1,0 +1,13 @@
+axj star on column 38 | all photons, all energies 0.5-5 keV: Z2 319.3
+their energy range, our columns: 58413 photons, Z2 319.3 | f 176.8702258 +- 0.0000007 Hz, P 2147.85 +- 1.28 s, size 3.918 +- 0.072 light-ms, one node at MJD 55637.50942 +- 0.00015 TDB | swing of all photons 10.4%
+by energy (keV): 0.3-1.0: 3506, Z2 2.5, 1.7% | 1.0-1.5: 8734, Z2 26.6, 7.5% | 1.5-2.0: 14398, Z2 113.4, 12.4% | 2.0-2.5: 10429, Z2 57.3, 10.3% | 2.5-5.0: 22537, Z2 138.2, 11.0% | 5.0-10.0: 9220, Z2 1.3, 0.0%
+by distance from the star (columns): 0-1: 38605, Z2 250.5 | 2-3: 15807, Z2 72.5 | 4-6: 9397, Z2 12.1 | 7-11: 10327, Z2 4.8 | 12-40: 27975, Z2 3.5
+one-pixel events Z2 266.2, two-pixel 55.2
+harmonics 1/2, 2, 3: 0.2 10.1 1.1
+   spacecraft clock as it is: Z2 36.5 at the best of 15728 frequencies
+   only the Earth taken off: Z2 36.4 at the best of 15728 frequencies
+   only the telescope around the Earth taken off: Z2 304.1 at the best of 15728 frequencies
+first half -> second: fit Z2 153.3 (P 2145.4 s), other half with nothing fitted Z2 159.4 | second half -> first: fit Z2 169.3 (P 2149.9 s), other half with nothing fitted Z2 146.0 |
+phase in 16 pieces: chi2 20.4 for 11; swing in each (%): 8.6 9.1 12.0 5.8 12.3 11.2 10.4 7.9 13.5 12.6 13.5 11.7 8.7 3.0 10.0 12.9
+delay round the orbit: chi2 16.2 for 16 points
+same frequency, 300 made-up orbits with the wrong period or phase: highest Z2 27.7
