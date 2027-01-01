@@ -1,0 +1,13 @@
+system M_G [2.38, 2.393, 2.405] pair stars M_G each [3.183, 3.199, 3.216] normal star of that light [1.344, 1.349, 1.354]
+third star M_G [5.477, 5.678, 5.918] normal mass [0.81, 0.854, 0.887]
+dark pair 2.6 third star [0.613, 0.628, 0.643] centre swing km/s [3.153, 3.591, 4.029] third star swing [13.076, 14.87, 16.662]
+dark pair 2.8 third star [0.642, 0.657, 0.673] centre swing km/s [3.153, 3.591, 4.029] third star swing [13.452, 15.297, 17.14]
+dark pair 3.2 third star [0.697, 0.714, 0.731] centre swing km/s [3.153, 3.591, 4.029] third star swing [14.152, 16.096, 18.033]
+measured light pair 2.6 third star [0.776, 0.819, 0.862] centre swing km/s [3.931, 4.496, 5.078] third star swing [12.57, 14.311, 16.035]
+measured light pair 2.8 third star [0.816, 0.861, 0.908] centre swing km/s [3.948, 4.517, 5.102] third star swing [12.933, 14.724, 16.499]
+measured light pair 3.2 third star [0.892, 0.943, 0.995] centre swing km/s [3.981, 4.556, 5.149] third star swing [13.61, 15.496, 17.363]
+pair: M sin3i [0.933, 0.957, 0.98] [0.95, 0.963, 0.982] sum [1.883, 1.921, 1.961] ratio [0.997, 1.01, 1.023] e [0.244, 0.248, 0.252] w [82.809, 84.109, 86.307]
+tilt of the pair for 2.6 [63.899, 64.702, 65.545]
+tilt of the pair for 2.8 [61.176, 61.889, 62.632]
+tilt of the pair for 3.2 [56.926, 57.527, 58.148]
+centre swing measured [5.361, 6.021, 6.889] std 0.796659121985737
