@@ -1,0 +1,2 @@
+bright visits 33 typical miss 5.4 km/s within 25 km/s: 33 by luck expected 5
+faint visits 33 typical miss 15.7 km/s within 25 km/s: 22 by luck expected 5

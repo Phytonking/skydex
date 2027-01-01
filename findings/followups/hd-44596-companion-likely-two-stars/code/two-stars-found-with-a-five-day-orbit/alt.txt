@@ -1,0 +1,16 @@
+two stars: chi2 25697.5
+none chi2 27028 at the pulse swing, best 26845 at K1 25
+still F7 12 chi2 26886 K1 30 K2 40 Ka 0 share 0.028
+still F7 40 chi2 26870 K1 32 K2 30 Ka 0 share 0.057
+still F7 80 chi2 26808 K1 34 K2 20 Ka 0 share 0.137
+still F7 110 chi2 26785 K1 34 K2 10 Ka 0 share 0.215
+still F7 140 chi2 26798 K1 34 K2 10 Ka 0 share 0.254
+still G2 12 chi2 26883 K1 30 K2 40 Ka 0 share 0.030
+still G2 40 chi2 26864 K1 32 K2 30 Ka 0 share 0.060
+still G2 80 chi2 26801 K1 34 K2 20 Ka 0 share 0.139
+still G2 110 chi2 26781 K1 34 K2 10 Ka 0 share 0.214
+still G2 140 chi2 26795 K1 34 K2 10 Ka 0 share 0.249
+swing F7 12 chi2 25872 K1 30 K2 25 Ka 63 share 0.121
+swing F7 25 chi2 25898 K1 30 K2 25 Ka 63 share 0.127
+swing F9 12 chi2 25898 K1 30 K2 25 Ka 63 share 0.120
+swing F9 25 chi2 25923 K1 32 K2 40 Ka 63 share 0.125
