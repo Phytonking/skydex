@@ -1,0 +1,16 @@
+P = 141.45687 +- 0.00010 d, dip 20 at 2461274.18335 +- 0.00134, chi2 0.81 for 1 free
+entry: dip 20 at 2461274.18200 +- 0.00300; seen minus said 2.5 +- 4.8 min
+dip 21 BJD_TDB 2461415.64021 +- 0.00141 (2.0 min) = 2027-01-10 03:16:43 UTC on Earth, sun light time 241.6 s
+dip 22 BJD_TDB 2461557.09708 +- 0.00148 (2.1 min) = 2027-05-31 14:23:46 UTC on Earth, sun light time -308.2 s
+dip 23 BJD_TDB 2461698.55395 +- 0.00156 (2.2 min) = 2027-10-20 01:13:09 UTC on Earth, sun light time 202.3 s
+dip 24 BJD_TDB 2461840.01081 +- 0.00164 (2.4 min) = 2028-03-09 12:14:53 UTC on Earth, sun light time -28.5 s
+dip 25 BJD_TDB 2461981.46768 +- 0.00172 (2.5 min) = 2028-07-28 23:15:27 UTC on Earth, sun light time -189.5 s
+periods 282.917/m: dips expected inside good data, away from the three seen
+ m=1 P=282.914: 0 expected dips
+ m=2 P=141.457: 0 expected dips
+ m=3 P=94.305: 1 expected dips S32 0.13%
+ m=4 P=70.728: 1 expected dips S109 -0.08%
+ m=5 P=56.583: 2 expected dips S32 0.02%, S109 0.04%
+ m=6 P=47.152: 3 expected dips S32 0.13%, S98 0.00%, S109 0.17%
+ m=7 P=40.416: 2 expected dips S106 0.85%, S108 -0.07%
+ m=8 P=35.364: 5 expected dips S32 0.03%, S98 -0.02%, S106 -0.01%, S108 -0.12%, S109 -0.08%

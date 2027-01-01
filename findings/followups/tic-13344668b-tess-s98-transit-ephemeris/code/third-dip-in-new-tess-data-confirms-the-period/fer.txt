@@ -1,0 +1,5 @@
+which frame: oxygen lines at [ 0.29 -0.01 -0.2  -0.13 -0.11 -0.26 -0.02  0.14  0.27  0.2   0.29  0.06
+ -0.15  0.18  0.08  0.21 -0.05 -0.41  0.11 -0.08  0.56  0.06 -0.52 -0.09
+ -0.41]
+planted speeds (good spectra): part that comes back 0.9997, left over 0.005 km/s; all others left over 0.217
+planted speeds (good spectra): part that comes back 1.0007, left over 0.005 km/s; all others left over 0.055

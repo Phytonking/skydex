@@ -1,0 +1,8 @@
+TESS magnitude 12.69
+S5 blur 0.74 misfit 12.6% share [1.009 1.008 1.012]
+S32 blur 0.69 misfit 11.5% share [1.009 1.009 1.013]
+S98 blur 0.66 misfit 12.2% share [1.004 1.001 0.995]
+S106 blur 0.34 misfit 14.8% share [1.001 1.001 0.991]
+S107 blur 0.59 misfit 11.3% share [1.001 1.001 0.998]
+S108 blur 0.42 misfit 5.6% share [1.    1.001 0.993]
+S109 blur 0.73 misfit 13.1% share [1.003 1.004 1.003]

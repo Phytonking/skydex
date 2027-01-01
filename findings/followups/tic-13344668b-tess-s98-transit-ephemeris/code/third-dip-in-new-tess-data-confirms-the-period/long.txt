@@ -1,0 +1,7 @@
+main chains agree to 0.11 sigma
+main            S5 1445.04607+-0.00110 S98 3991.26600+-0.00421 S107 4274.18371+-0.00092 | size ratio 0.1422 (0.1387 to 0.1460) track 0.43 (0.18 to 0.58) length 3.266 (3.171 to 3.398) density if round 28.9 (20.8 to 37.0)
+straight trend  S5 1445.04599+-0.00127 S98 3991.26686+-0.00400 S107 4274.18370+-0.00078 | size ratio 0.1413 (0.1378 to 0.1446) track 0.42 (0.16 to 0.57) length 3.241 (3.150 to 3.363) density if round 29.5 (22.0 to 38.0)
+bent trend      S5 1445.04583+-0.00100 S98 3991.26657+-0.00443 S107 4274.18365+-0.00084 | size ratio 0.1430 (0.1398 to 0.1462) track 0.46 (0.20 to 0.59) length 3.290 (3.170 to 3.421) density if round 27.2 (20.1 to 36.9)
+S5 alone        S5 1445.04581+-0.00113 | size ratio 0.1425 (0.1380 to 0.1469) track 0.36 (0.12 to 0.57) length 3.318 (3.206 to 3.471) density if round 29.7 (20.4 to 36.1)
+S107 alone      S107 4274.18369+-0.00091 | size ratio 0.1406 (0.1366 to 0.1448) track 0.41 (0.16 to 0.59) length 3.214 (3.114 to 3.374) density if round 30.7 (21.0 to 39.2)
+S5 and S107     S5 1445.04622+-0.00110 S107 4274.18366+-0.00093 | size ratio 0.1423 (0.1386 to 0.1461) track 0.44 (0.17 to 0.60) length 3.274 (3.171 to 3.413) density if round 28.4 (19.9 to 37.4)

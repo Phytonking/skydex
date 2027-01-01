@@ -1,0 +1,3 @@
+S5 real dip: depth 1.018 of the joint depth | 260 planted: time off 0.0 min, scatter 1.7 (68%: 2.0), over 15 min off 0 | depth 1.005, scatter 0.037
+S98 real dip: depth 1.039 of the joint depth | 263 planted: time off 0.0 min, scatter 1.8 (68%: 2.0), over 15 min off 0 | depth 1.000, scatter 0.043
+S107 real dip: depth 0.984 of the joint depth | 257 planted: time off 0.0 min, scatter 1.8 (68%: 2.0), over 15 min off 0 | depth 1.000, scatter 0.037

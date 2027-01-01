@@ -1,0 +1,12 @@
+FEROS                            K 1.541 (1.197 to 9.704) km/s, stretch 0.301 (0.045 to 0.823), angle 129 (103 to 163), extra noise 0.249, mass 29.9 (24.0 to 121.0) Jupiters | dips should show the star denser by 2.3 (1.1 to 13.8)
+FEROS and Gaia speeds            K 1.581 (1.224 to 2.854) km/s, stretch 0.318 (0.073 to 0.574), angle 122 (104 to 141), extra noise 0.249, mass 30.4 (24.5 to 48.3) Jupiters | dips should show the star denser by 2.5 (1.2 to 5.3)
+Gaia speeds alone                K 2.380 (1.224 to 5.374) km/s, stretch 0.602 (0.199 to 0.888), angle 147 (83 to 276), extra noise 0.000, mass nan (nan to nan) Jupiters | dips should show the star denser by 3.4 (0.7 to 27.1)
+FEROS without air zero           K 6.277 (2.228 to 22.253) km/s, stretch 0.742 (0.450 to 0.914), angle 148 (128 to 163), extra noise 0.077, mass 89.7 (40.7 to 220.3) Jupiters | dips should show the star denser by 8.9 (3.5 to 30.1)
+no air zero + Gaia speeds        K 2.414 (1.861 to 3.408) km/s, stretch 0.484 (0.371 to 0.599), angle 130 (123 to 138), extra noise 0.077, mass 43.4 (35.2 to 57.0) Jupiters | dips should show the star denser by 3.9 (2.8 to 5.5)
+no air zero + Gaia speeds + orbit K 3.596 (2.986 to 4.451) km/s, stretch 0.610 (0.551 to 0.667), angle 139 (135 to 143), extra noise 0.077, mass 59.3 (51.2 to 69.9) Jupiters | dips should show the star denser by 5.5 (4.6 to 6.8)
+FEROS S/N above 8                K 1.164 (1.055 to 3.865) km/s, stretch 0.125 (0.061 to 0.633), angle 155 (132 to 203), extra noise 0.186, mass 23.4 (21.1 to 61.8) Jupiters | dips should show the star denser by 1.2 (0.9 to 5.3)
+FEROS + Gaia speeds + Gaia orbit K 3.498 (2.862 to 4.407) km/s, stretch 0.615 (0.546 to 0.686), angle 140 (135 to 145), extra noise 0.249, mass 57.3 (48.8 to 68.2) Jupiters | dips should show the star denser by 5.5 (4.3 to 7.5)
+   K x sqrt(1-e^2): {'FEROS': '1.47 (1.19 to 5.53)', 'FEROS and Gaia speeds': '1.50 (1.22 to 2.35)', 'Gaia speeds alone': '1.89 (1.02 to 2.99)', 'FEROS without air zero': '4.17 (1.99 to 9.23)', 'no air zero + Gaia speeds': '2.11 (1.73 to 2.74)', 'no air zero + Gaia speeds + orbit': '2.85 (2.49 to 3.32)', 'FEROS S/N above 8': '1.16 (1.05 to 2.98)', 'FEROS + Gaia speeds + Gaia orbit': '2.75 (2.37 to 3.24)'}
+best (array([3.47171812, 0.07049585, 0.67471564]), array([6.00000000e-01, 1.38000000e+02, 7.72873934e-02]))
+FEROS left over 0.102 km/s, chi2 25.3 for 23
+Gaia left over 6.600 km/s, chi2 72.4 for 51

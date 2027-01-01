@@ -1,0 +1,2 @@
+joint depth in the middle 2.29%, size ratio 0.1422, chi2 per point: S5 0.74 S98 0.79 S107 1.07
+width in Jupiters 0.971 +- 0.048

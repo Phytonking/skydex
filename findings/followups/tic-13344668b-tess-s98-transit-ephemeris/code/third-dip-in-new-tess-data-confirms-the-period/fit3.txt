@@ -1,0 +1,15 @@
+mid noise per point (%): S5 0.09 (x1.48) S98 0.68 (x1.24) S107 0.17 (x1.14) | chains agree to 0.13 sigma
+  times: S5 2458445.04595 +- 0.00111 S98 2460991.26624 +- 0.00417 S107 2461274.18380 +- 0.00092
+  size ratio 0.1421 (0.1384 to 0.1457) track 0.4114 (0.1637 to 0.5737) length h 3.2562 (3.1632 to 3.3815)
+  star density if the orbit were round 29.7573 (21.5657 to 37.3079)
+  sector 107 against the clock of the other two: 6.1 +- 6.8 min late
+small noise per point (%): S5 0.12 (x1.02) S98 0.61 (x1.24) S107 0.16 (x1.28) | chains agree to 0.16 sigma
+  times: S5 2458445.04687 +- 0.00110 S98 2460991.26743 +- 0.00421 S107 2461274.18280 +- 0.00099
+  size ratio 0.1439 (0.1400 to 0.1474) track 0.5442 (0.3429 to 0.6437) length h 3.3242 (3.2008 to 3.4649)
+  star density if the orbit were round 23.4626 (17.6020 to 32.8421)
+  sector 107 against the clock of the other two: 2.8 +- 6.9 min late
+large noise per point (%): S5 0.13 (x1.06) S98 1.12 (x1.00) S107 0.24 (x1.00) | chains agree to 0.10 sigma
+  times: S5 2458445.04685 +- 0.00118 S98 2460991.26281 +- 0.00562 S107 2461274.18419 +- 0.00114
+  size ratio 0.1415 (0.1376 to 0.1453) track 0.4804 (0.2510 to 0.6257) length h 3.2821 (3.1688 to 3.4381)
+  star density if the orbit were round 26.6875 (18.4107 to 35.8696)
+  sector 107 against the clock of the other two: 12.2 +- 9.1 min late
