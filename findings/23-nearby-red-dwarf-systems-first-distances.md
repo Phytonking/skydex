@@ -229,4 +229,4 @@ The 176 stars known to SIMBAD without a parallax are not on this list. Many were
 - J0018+0622, J0429-2930 and J2341-0709 are not split but have a poor fit. They are probably double too.
 - Colours of close pairs are blended, so the brightness test is only good to about a factor of two.
 - None has a spectrum that we know of.
-- Three objects that look like L dwarfs at 29 to 32 pc are held back until we can read one more list of candidates.
+- Three objects that look like L dwarfs at 29 to 32 pc are not in the table. Two of them now have [their own page](/findings/four-likely-l-dwarfs-crowded-milky-way); the third was already on a public list.
