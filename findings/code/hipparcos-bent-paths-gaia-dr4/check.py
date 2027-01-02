@@ -58,7 +58,7 @@ if old is None:
     with open(H / "chart.csv", "w", newline="") as f: csv.writer(f).writerows([["group", "V", "percent_with_sign", "error", "stars"]] + rows)
 else: assert [[str(x) for x in r] for r in rows] == old, "chart.csv differs"
 g = T["G"]; x = T["X"]
-assert (len(g), sum(r["sign"] for r in g), len(x), sum(r["sign"] for r in x)) == (2604, 1464, 1528, 468)
+assert (len(g), sum(r["sign"] for r in g), len(x), sum(r["sign"] for r in x)) == (2604, 1577, 1528, 488)
 print("all counts reproduced")
 
 # the DR4 orbit of each bent-path star, run back to the years of Hipparcos, against the bend published in 1997
@@ -83,6 +83,6 @@ for lo, hi in ((0, 600), (600, 1000), (1000, 1500), (1500, 2200), (2200, 1e6)):
     z = (res[:, 1] < .1) & (res[:, 0] > lo) & (res[:, 0] <= hi); print("   period %g to %g days: %d of %d within 45 degrees (%.0f%%)" % (lo, hi, near[z].sum(), z.sum(), 100 * near[z].mean()))
 for lo, hi in ((0, 4), (4, 7), (7, 99)):
     z = use & (res[:, 5] >= lo) & (res[:, 5] < hi); print("   bend of %g to %g errors: %d of %d (%.0f%%)" % (lo, hi, near[z].sum(), z.sum(), 100 * near[z].mean()))
-assert (int(use.sum()), int((near & use).sum())) == (878, 757)
+assert (int(use.sum()), int((near & use).sum())) == (982, 846)
 q = list(csv.DictReader(open(H / "no_sign.csv"))); want = {r["hip"] for r in T["G"] + T["X"] if r["status"] == "quiet" and r["pm_change_chi2"] and not r["other"]}
 assert {r["hip"] for r in q} == want; print("no_sign.csv:", sum(r["list"] == "bent path" for r in q), "bent,", sum(r["list"] == "noisy" for r in q), "noisy")

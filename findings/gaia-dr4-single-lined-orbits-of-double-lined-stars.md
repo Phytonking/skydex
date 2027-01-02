@@ -2,7 +2,7 @@
 id: gaia-dr4-single-lined-orbits-of-double-lined-stars
 name: "Gaia DR4 Single-Lined Orbits of Double-Lined Binaries Show a Smaller Velocity Swing Than Published"
 short_description: "When DR4 fits a double-lined binary with one set of velocities, the swing is typically 10 to 15 per cent low"
-claim: "For 145 binaries that ground-based work lists with two sets of spectral lines and that Gaia DR4 solves as single-lined, the median DR4 velocity swing is 0.85 times the published one (95 per cent interval 0.78 to 0.91), against 0.992 for 1101 binaries with one set of lines. For the 54 with well-graded published orbits it is 0.90 (0.84 to 0.95)."
+claim: "For 145 binaries that ground-based work lists with two sets of spectral lines and that Gaia DR4 solves as single-lined, the median DR4 velocity swing is 0.85 times the published one (95 per cent interval 0.78 to 0.91), against 0.992 for 1111 binaries with one set of lines. For the 54 with well-graded published orbits it is 0.90 (0.84 to 0.95)."
 claim_type: audit
 kind: literature-correction
 uat:
@@ -24,23 +24,23 @@ summary_rows:
     dim: "54 binaries with SB9 grade 4 or 5"
   - label: "Same ratio, single-lined stars"
     value: "0.992"
-    dim: "1101 binaries"
+    dim: "1111 binaries"
   - label: "Lines barely separated"
     value: "0.55"
     dim: "56 binaries with swing sum under twice the line width"
   - label: "Low cases that a DR4 column warns of"
-    value: "44 per cent"
+    value: "41 per cent"
     dim: "goodness of fit or line width"
 reproduce:
   command: "python3 findings/code/gaia-dr4-single-lined-orbits-of-double-lined-stars/check.py"
   files:
     - path: findings/code/gaia-dr4-single-lined-orbits-of-double-lined-stars/pairs.csv
-      label: "1604 SB9 systems (1591 stars) with the published and DR4 periods and velocity swings"
+      label: "1615 SB9 systems (1602 stars) with the published and DR4 periods and velocity swings"
     - path: findings/code/gaia-dr4-single-lined-orbits-of-double-lined-stars/check.py
       label: "Recomputes every number (Python standard library)"
     - path: findings/code/gaia-dr4-single-lined-orbits-of-double-lined-stars/chart.csv
       label: The numbers in the chart
-  data_inputs: "SB9, the ninth catalogue of spectroscopic binary orbits (VizieR B/sb9); Gaia DR4 two-body, velocity-only orbit and source tables (ESA Gaia archive); identifiers from SIMBAD"
+  data_inputs: "SB9, the ninth catalogue of spectroscopic binary orbits (VizieR B/sb9); Gaia DR4 two-body orbits with the supplementary table, velocity-only orbits and source table (ESA Gaia archive); identifiers from SIMBAD"
 credit:
   observed_by: "ESA Gaia and the observers behind the SB9 orbits"
   measured_by: "ESA Gaia DPAC; the authors of the SB9 orbits"
@@ -86,10 +86,10 @@ We matched SB9 orbits to Gaia DR4 orbits of the same star with periods agreeing 
 | SB9 type | DR4 solution | Binaries | Median ratio |
 |---|---|---|---|
 | Double-lined | one set of velocities | 145 | 0.850 |
-| Double-lined | two sets | 316 | 0.998 |
-| Single-lined | one set | 1101 | 0.992 |
+| Double-lined | two sets | 317 | 0.998 |
+| Single-lined | one set | 1111 | 0.992 |
 
-The size depends on which orbits are kept. The median is 0.90 (0.84 to 0.95) for the 54 double-lined systems with SB9 grade 4 or 5, 0.88 when periods agree within 1 per cent, and 0.93 for the 84 whose DR4 swing has an error under 5 per cent. The control stays at 0.992 to 0.994 in each case.
+The size depends on which orbits are kept. The median is 0.90 (0.84 to 0.95) for the 54 double-lined systems with SB9 grade 4 or 5, 0.88 when periods agree within 1 per cent, and 0.92 for the 83 whose DR4 swing has an error under 5 per cent. The control stays at 0.992 to 0.994 in each case.
 
 The control shows no trend with brightness. Its own 0.8 per cent shortfall is statistically clear (0.990 to 0.995) and we have no explanation for it. Against the control, the double-lined ratio is 0.857.
 
@@ -98,10 +98,10 @@ The shortfall varies most with how far apart the lines get compared with their w
 Over all 145, the median mass function is 0.61 of the published one. For a primary of one solar mass seen edge-on, the smallest companion mass comes out at 0.81 of its value.
 
 ## Warning signs
-Of 81 systems with a ratio below 0.9, a poor goodness of fit flags 26 per cent and a large line width 38 per cent; either flags 44 per cent. The thresholds flag about 7 per cent of the single-lined control. Most affected orbits show no warning.
+Of 81 systems with a ratio below 0.9, a poor goodness of fit flags 25 per cent and a large line width 32 per cent; either flags 41 per cent. The thresholds flag about 7 per cent of the single-lined control. Most affected orbits show no warning.
 
 ## Limits
-- The sample is selected by the effect itself: DR4 uses one set of velocities mainly when the lines overlap (38 of 53 systems with a swing sum under 40 km/s, 68 of 322 above 80). The numbers apply to a DR4 single-lined orbit already known to hide a second set of lines. They are no correction for DR4 single-lined orbits in general.
+- The sample is selected by the effect itself: DR4 uses one set of velocities mainly when the lines overlap (38 of 53 systems with a swing sum under 40 km/s, 68 of 323 above 80). The numbers apply to a DR4 single-lined orbit already known to hide a second set of lines. They are no correction for DR4 single-lined orbits in general.
 - SB9 pairs are mostly bright.
 - Gaia's line width is itself widened by a blend, so the trend with it is partly circular.
 - The published orbits are taken as correct; 10 per cent of the control also falls below 0.9.
@@ -113,3 +113,4 @@ See also: [orbits taken from Hipparcos](https://skydex.org/hipparcos-orbits-agai
 ## Corrections
 
 - 2 January 2027: Added links to related entries. Nothing else changed.
+- 2 January 2027: The supplementary orbit table of Gaia DR4 had been left out. It adds 11 binaries, and for 78 others a solution it lists replaces the one used before. The single-lined control is now 1111 binaries (was 1101), and the share of low cases with a warning is 41 per cent (was 44). The main result, 0.85 for 145 binaries, is unchanged.

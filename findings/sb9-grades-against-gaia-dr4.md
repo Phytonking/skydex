@@ -1,8 +1,8 @@
 ---
 id: sb9-grades-against-gaia-dr4
 name: "Periods in the SB9 Orbit Catalogue Tested with Gaia DR4, Grade by Grade"
-short_description: "Periods of grade 1 and 2 orbits agree with Gaia in 64 per cent of cases, grades 3 to 5 in 96 to 98"
-claim: "Among orbits of the SB9 catalogue with periods of 20 to 2000 days for which Gaia DR4 also gives an orbit, the two periods agree within 5 per cent for 64 +/- 6 per cent of grade 1 and 2 orbits (39 of 61), 95.5 +/- 2.3 per cent of grade 3 (85 of 89) and 97.9 +/- 0.7 per cent of grades 4 and 5 (426 of 435). Orbits with no grade agree in 94.9 +/- 0.9 per cent (632 of 666). One SB9 orbit, number 685, belongs to the star V346 Cen and is filed under HIP 57173, 47 degrees away."
+short_description: "Periods of grade 1 and 2 orbits agree with Gaia in 65 per cent of cases, grades 3 to 5 in 96 to 98"
+claim: "Among orbits of the SB9 catalogue with periods of 20 to 2000 days for which Gaia DR4 also gives an orbit, the two periods agree within 5 per cent for 65 +/- 5 per cent of grade 1 and 2 orbits (51 of 78), 96.2 +/- 2.0 per cent of grade 3 (101 of 105) and 98.1 +/- 0.7 per cent of grades 4 and 5 (459 of 468). Orbits with no grade agree in 94.9 +/- 0.9 per cent (647 of 682). One SB9 orbit, number 685, belongs to the star V346 Cen and is filed under HIP 57173, 47 degrees away."
 claim_type: audit
 kind: literature-correction
 uat:
@@ -18,14 +18,14 @@ identifiers:
   - "Gaia DR4 3572539679255763200"
 summary_rows:
   - label: "Grades 1 and 2"
-    value: "64 +/- 6 per cent"
-    dim: "39 of 61 periods agree with Gaia DR4"
+    value: "65 +/- 5 per cent"
+    dim: "51 of 78 periods agree with Gaia DR4"
   - label: "Grade 3"
-    value: "95.5 +/- 2.3 per cent"
-    dim: "85 of 89"
+    value: "96.2 +/- 2.0 per cent"
+    dim: "101 of 105"
   - label: "Grades 4 and 5"
-    value: "97.9 +/- 0.7 per cent"
-    dim: "426 of 435"
+    value: "98.1 +/- 0.7 per cent"
+    dim: "459 of 468"
   - label: "Control"
     value: "2.6 per cent"
     dim: "agreement after shuffling the SB9 periods"
@@ -37,14 +37,14 @@ reproduce:
     - path: findings/code/sb9-grades-against-gaia-dr4/check.py
       label: "Recomputes the numbers in the text (Python with numpy and pandas, under a minute)"
     - path: findings/code/sb9-grades-against-gaia-dr4/systems.csv
-      label: "2227 SB9 systems with their grade, period and Gaia DR4 periods"
+      label: "2354 SB9 systems with their grade, period and Gaia DR4 periods"
     - path: findings/code/sb9-grades-against-gaia-dr4/wrong_star.csv
       label: "The records showing whose orbit SB9 685 is"
     - path: findings/code/sb9-grades-against-gaia-dr4/positions.csv
       label: "Four SB9 positions that are far from the star"
     - path: findings/code/sb9-grades-against-gaia-dr4/build.py
       label: "How systems.csv was made from the catalogues (needs downloads)"
-  data_inputs: "SB9 (VizieR B/sb9); Gaia DR4 nss_two_body_orbit and rvs_two_body_orbit; identifiers and positions from SIMBAD; SB8 (VizieR V/64); VSX"
+  data_inputs: "SB9 (VizieR B/sb9); Gaia DR4 nss_two_body_orbit, nss_two_body_orbit_supp and rvs_two_body_orbit; identifiers and positions from SIMBAD; SB8 (VizieR V/64); VSX"
 credit:
   observed_by: "ESA Gaia; the observers of each SB9 orbit"
   measured_by: "The authors of the SB9 orbits; ESA Gaia DPAC"
@@ -75,7 +75,7 @@ viewer_data:
       - label: "graded"
         style: points
         points:
-          [[1, 47.4, 11.5], [2, 71.4, 7], [3, 95.5, 2.3], [4, 96.5, 1.6], [5, 98.6, 0.7]]
+          [[1, 50, 9.8], [2, 73.1, 6.2], [3, 96.2, 2], [4, 96.9, 1.4], [5, 98.7, 0.7]]
       - label: "no grade"
         style: points
         points:
@@ -94,7 +94,7 @@ The SB9 paper (Pourbaix et al. 2004) says that the grades rest on the judgement 
 
 One SB9 orbit per system was taken (highest grade, then newest) and matched to Gaia DR4 through SIMBAD. A system agrees if any DR4 two-body orbit of that source has a period within 5 per cent of the SB9 period. Orbits that Gaia marks as poorly constrained were left out. The pass rule was written before the count; Gaia's table of orbits from speeds alone was added after a first run.
 
-With the SB9 periods shuffled, 2.6 per cent agree by chance. A second count with separate code, matched by position, gave 69 per cent for grades 1 and 2 and 99 for grades 4 and 5.
+With the SB9 periods shuffled, 2.6 per cent agree by chance. A second count with separate code, matched by position, gave 66 per cent for grades 1 and 2 and 98 for grades 4 and 5.
 
 ## Results
 
@@ -102,14 +102,14 @@ Periods of 20 to 2000 days:
 
 | SB9 grade | Agree | Per cent |
 |---|---|---|
-| 1 | 9 of 19 | 47 +/- 12 |
-| 2 | 30 of 42 | 71 +/- 7 |
-| 3 | 85 of 89 | 95.5 +/- 2.3 |
-| 4 | 139 of 144 | 96.5 +/- 1.6 |
-| 5 | 287 of 291 | 98.6 +/- 0.7 |
-| none | 632 of 666 | 94.9 +/- 0.9 |
+| 1 | 13 of 26 | 50 +/- 10 |
+| 2 | 38 of 52 | 73 +/- 6 |
+| 3 | 101 of 105 | 96.2 +/- 2.0 |
+| 4 | 155 of 160 | 96.9 +/- 1.4 |
+| 5 | 304 of 308 | 98.7 +/- 0.7 |
+| none | 647 of 682 | 94.9 +/- 0.9 |
 
-"None" means that SB9 gives no grade. With a limit of 20 per cent instead of 5, grades 1 and 2 reach 75 per cent and grades 3 to 5 reach 98. The gap also appears among bright and faint stars, short and long periods, and older and newer orbits.
+"None" means that SB9 gives no grade. With a limit of 20 per cent instead of 5, grades 1 and 2 reach 77 per cent and grades 3 to 5 reach 98. The gap also appears among bright and faint stars, short and long periods, and older and newer orbits.
 
 ### One orbit under the wrong star
 
@@ -119,8 +119,12 @@ Three further SB9 positions, for GK Per, SS Cyg and T Aur, are 0.3 to 0.5 degree
 
 ### Limits
 
-- Agreement is not proof that a period is right, and a difference does not say which one is wrong. In a triple star, Gaia may have measured the other pair: 9 of the 22 differing orbits of grades 1 and 2 are more than a factor of 5 apart. Without such cases the share for grades 1 and 2 is 75 per cent.
+- Agreement is not proof that a period is right, and a difference does not say which one is wrong. In a triple star, Gaia may have measured the other pair: 10 of the 27 differing orbits of grades 1 and 2 are more than a factor of 5 apart. Without such cases the share for grades 1 and 2 is 75 per cent.
 - Only stars for which Gaia found an orbit are counted, so the shares need not hold for all of SB9.
-- Grades 1 and 2 rest on 61 systems.
+- Grades 1 and 2 rest on 78 systems.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: The supplementary orbit table of Gaia DR4 had been left out. With it, grades 1 and 2 agree for 51 of 78 (65 per cent; was 39 of 61, 64 per cent), grade 3 for 101 of 105 (was 85 of 89), grades 4 and 5 for 459 of 468 (was 426 of 435) and ungraded orbits for 647 of 682 (was 632 of 666). The second count was done again with new code. The conclusions are unchanged.

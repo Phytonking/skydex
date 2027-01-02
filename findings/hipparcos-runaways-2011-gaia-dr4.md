@@ -2,7 +2,7 @@
 id: hipparcos-runaways-2011-gaia-dr4
 name: "Gaia DR4 Finds 114 Fast Stars Missing from a 2011 Runaway List"
 short_description: "Most 2011 runaway flags hold; 114 stars it missed are fast in Gaia DR4 under ten Galaxy models"
-claim: "Tetzlaff et al. (2011) searched 7663 Hipparcos stars they took as young for runaways. With Gaia DR4, 114 stars that are not among their 2547 candidates move faster than their 20 km/s tangential limit by more than three measurement errors under each of ten models of Galactic rotation and solar motion, with no sign of a binary in DR4. Of the stars they flagged on tangential velocity, 1087 of 1340 with a DR4 motion (81 per cent) are still above the limit."
+claim: "Tetzlaff et al. (2011) searched 7663 Hipparcos stars they took as young for runaways. With Gaia DR4, 114 stars that are not among their 2547 candidates move faster than their 20 km/s tangential limit by more than three measurement errors under each of ten models of Galactic rotation and solar motion, with no orbit in DR4. Of the stars they flagged on tangential velocity, 1087 of 1340 with a DR4 motion (81 per cent) are still above the limit."
 claim_type: audit
 kind: literature-correction
 batch_count: 114
@@ -107,7 +107,7 @@ Distance is the cause: with the Gaia parallax and the old Hipparcos motion, 91 p
 ## Limits
 - A tangential speed just above 20 km/s is no proof of ejection; the 2011 authors expected 9 per cent ordinary stars at this limit.
 - "Young" was the 2011 judgement, made with the same parallaxes. At twice the distance a star is four times brighter, so those ages need redoing. We make no claim on age or origin.
-- Of the other 198 stars, many are less certain: of the 312, 43 have RUWE above 1.4, 60 have no RUWE and 82 have a DR4 orbit.
+- Of the other 198 stars, many are less certain: of the 312, 43 have RUWE above 1.4, 60 have no RUWE and 84 have a DR4 orbit.
 - No parallax zero point was applied to the main counts.
 - The test rule for the flags was set on the first match alone (82 per cent held); the wider match was added later.
 
@@ -116,3 +116,4 @@ Distance is the cause: with the Gaia parallax and the old Hipparcos motion, 91 p
 ## Corrections
 
 - 1 January 2027: Added batch_count: 114, the number of objects that carry the finding. Nothing else changed.
+- 2 January 2027: The supplementary orbit table of Gaia DR4 had been left out. With it, 84 of the 312 stars have a DR4 orbit (was 82); the two are HIP 25048 and HIP 103360. Neither is among the 114, and the main numbers are unchanged.

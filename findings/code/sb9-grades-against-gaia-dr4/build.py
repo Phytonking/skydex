@@ -1,6 +1,6 @@
 # Makes systems.csv. Inputs, not attached: viz/sb9_main.tsv and viz/sb9_orbits.tsv (VizieR B/sb9), simsb9.csv
 # (SIMBAD: SBC9 number against Gaia identifier), tbo.fits (gaiadr4.nss_two_body_orbit), rvs.fits
-# (gaiadr4.rvs_two_body_orbit). Writes s17.csv; systems.csv is that file with fewer columns.
+# (gaiadr4.rvs_two_body_orbit), tbs.fits (gaiadr4.nss_two_body_orbit_supp). Writes s17.csv; systems.csv is that file with fewer columns.
 import pandas as pd,numpy as np,csv,re
 from astropy.io import fits
 def read(f):  # VizieR tab-separated download
@@ -20,7 +20,7 @@ def take(path,typ=None):
     sub={c:np.array(d[c][I]) for c in cols}
     sub['type']=np.array(d['solution_type'][I]).astype(str) if typ is None else np.array([typ]*len(I))
     return pd.DataFrame({k:(v.astype(v.dtype.newbyteorder('=')) if v.dtype.kind in 'if' else v) for k,v in sub.items()})
-D=pd.concat([take('tbo.fits'),take('rvs.fits','RVS')])
+D=pd.concat([take('tbo.fits'),take('rvs.fits','RVS'),take('tbs.fits')])
 D=D[D.type.str.strip()!='OrbitalPoorlyConstrained']; D=D[D.period>0]
 D['type']=D.type.str.strip()
 rank={'AstroSpectroSB2':0,'AstroSpectroSB1':1,'RVS':2,'Orbital':3}
