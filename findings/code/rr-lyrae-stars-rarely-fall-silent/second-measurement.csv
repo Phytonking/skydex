@@ -1,0 +1,858 @@
+star,group,year,year_in_question,share_of_full_beat,error,word
+OGLE-BLG-RRLYR-34900,steady,2010,no,0.989,0.042,beats
+OGLE-BLG-RRLYR-34900,steady,2011,no,0.948,0.041,beats
+OGLE-BLG-RRLYR-34900,steady,2012,no,0.987,0.041,beats
+OGLE-BLG-RRLYR-34900,steady,2013,no,1.010,0.042,beats
+OGLE-BLG-RRLYR-34900,steady,2014,no,0.995,0.041,beats
+OGLE-BLG-RRLYR-34900,steady,2015,no,0.998,0.042,beats
+OGLE-BLG-RRLYR-34900,steady,2016,no,0.997,0.041,beats
+OGLE-BLG-RRLYR-34900,steady,2017,no,0.977,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2002,no,0.954,0.042,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2003,no,0.951,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2004,no,1.017,0.043,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2005,no,0.966,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2006,no,0.982,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2007,no,1.009,0.042,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2008,no,0.988,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2010,no,0.980,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2011,no,0.986,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2012,yes,0.227,0.034,quiet
+OGLE-BLG-RRLYR-07140,weakened year put in,2013,no,0.993,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2014,no,0.993,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2015,no,0.980,0.040,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2016,no,0.991,0.041,beats
+OGLE-BLG-RRLYR-07140,weakened year put in,2017,no,1.013,0.041,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2002,no,0.875,0.053,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2003,no,0.976,0.050,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2004,no,1.009,0.058,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2005,no,0.293,0.063,unclear
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2007,no,1.284,0.074,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2008,no,0.527,0.057,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2009,no,0.886,0.085,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2010,no,1.162,0.053,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2011,no,0.967,0.044,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2012,no,0.557,0.048,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2013,no,0.578,0.047,beats
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2014,yes,0.101,0.038,quiet
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2015,yes,0.334,0.038,unclear
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2016,yes,0.140,0.042,quiet
+OGLE-BLG-RRLYR-14936,nearly silent in the count,2017,no,0.384,0.042,unclear
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2003,no,1.070,0.052,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2004,no,0.864,0.052,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2005,no,0.921,0.051,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2006,no,1.009,0.056,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2007,no,0.877,0.052,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2008,no,1.073,0.070,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2010,no,0.892,0.043,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2011,no,0.821,0.041,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2012,no,0.776,0.046,beats
+OGLE-LMC-RRLYR-17338,nearly silent in the count,2015,yes,0.248,0.058,unclear
+OGLE-BLG-RRLYR-28260,steady,2010,no,0.998,0.042,beats
+OGLE-BLG-RRLYR-28260,steady,2011,no,0.976,0.041,beats
+OGLE-BLG-RRLYR-28260,steady,2012,no,0.969,0.042,beats
+OGLE-BLG-RRLYR-28260,steady,2013,no,0.985,0.043,beats
+OGLE-BLG-RRLYR-28260,steady,2014,no,1.010,0.045,beats
+OGLE-BLG-RRLYR-28260,steady,2015,no,0.986,0.046,beats
+OGLE-BLG-RRLYR-28260,steady,2016,no,0.992,0.042,beats
+OGLE-BLG-RRLYR-35080,weakened year put in,2010,no,0.965,0.041,beats
+OGLE-BLG-RRLYR-35080,weakened year put in,2011,no,0.992,0.043,beats
+OGLE-BLG-RRLYR-35080,weakened year put in,2012,no,0.986,0.042,beats
+OGLE-BLG-RRLYR-35080,weakened year put in,2013,no,0.966,0.042,beats
+OGLE-BLG-RRLYR-35080,weakened year put in,2014,no,0.937,0.041,beats
+OGLE-BLG-RRLYR-35080,weakened year put in,2015,yes,0.215,0.042,quiet
+OGLE-BLG-RRLYR-35080,weakened year put in,2016,no,1.023,0.046,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2001,no,1.060,0.096,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2002,no,0.838,0.084,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2003,no,0.970,0.072,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2004,no,0.990,0.069,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2005,no,0.949,0.089,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2006,no,0.966,0.086,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2007,no,0.846,0.085,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2010,no,1.013,0.050,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2011,no,1.000,0.048,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2012,no,0.892,0.049,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2013,no,0.976,0.071,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2014,no,1.021,0.078,beats
+OGLE-LMC-RRLYR-02090,weakened year put in,2015,yes,0.243,0.098,unclear
+OGLE-BLG-RRLYR-12210,steady,2002,no,1.042,0.044,beats
+OGLE-BLG-RRLYR-12210,steady,2003,no,0.994,0.044,beats
+OGLE-BLG-RRLYR-12210,steady,2010,no,1.005,0.041,beats
+OGLE-BLG-RRLYR-12210,steady,2011,no,0.957,0.040,beats
+OGLE-BLG-RRLYR-12210,steady,2012,no,0.993,0.040,beats
+OGLE-BLG-RRLYR-12210,steady,2013,no,1.001,0.041,beats
+OGLE-BLG-RRLYR-12210,steady,2014,no,0.937,0.039,beats
+OGLE-BLG-RRLYR-12210,steady,2015,no,0.991,0.040,beats
+OGLE-BLG-RRLYR-12210,steady,2016,no,0.970,0.041,beats
+OGLE-BLG-RRLYR-12210,steady,2017,no,0.904,0.040,beats
+OGLE-BLG-RRLYR-21390,weakened year put in,2010,no,0.956,0.042,beats
+OGLE-BLG-RRLYR-21390,weakened year put in,2011,yes,0.109,0.035,quiet
+OGLE-BLG-RRLYR-21390,weakened year put in,2012,no,0.975,0.041,beats
+OGLE-BLG-RRLYR-21390,weakened year put in,2013,no,0.999,0.045,beats
+OGLE-BLG-RRLYR-21390,weakened year put in,2014,no,1.005,0.043,beats
+OGLE-BLG-RRLYR-21390,weakened year put in,2015,no,0.993,0.041,beats
+OGLE-BLG-RRLYR-21390,weakened year put in,2016,no,0.986,0.041,beats
+OGLE-BLG-RRLYR-21390,weakened year put in,2017,no,1.003,0.041,beats
+OGLE-BLG-RRLYR-13350,steady,2002,no,1.016,0.054,beats
+OGLE-BLG-RRLYR-13350,steady,2005,no,1.025,0.060,beats
+OGLE-BLG-RRLYR-13350,steady,2007,no,0.929,0.041,beats
+OGLE-BLG-RRLYR-13350,steady,2008,no,0.969,0.043,beats
+OGLE-BLG-RRLYR-13350,steady,2009,no,1.012,0.078,beats
+OGLE-BLG-RRLYR-13350,steady,2010,no,0.926,0.039,beats
+OGLE-BLG-RRLYR-13350,steady,2011,no,0.943,0.039,beats
+OGLE-BLG-RRLYR-13350,steady,2012,no,0.942,0.040,beats
+OGLE-BLG-RRLYR-13350,steady,2013,no,0.914,0.040,beats
+OGLE-BLG-RRLYR-13350,steady,2014,no,0.993,0.042,beats
+OGLE-BLG-RRLYR-13350,steady,2015,no,0.983,0.042,beats
+OGLE-BLG-RRLYR-13350,steady,2016,no,0.919,0.042,beats
+OGLE-BLG-RRLYR-13350,steady,2017,no,0.996,0.044,beats
+OGLE-BLG-RRLYR-17920,weakened year put in,2010,no,1.008,0.042,beats
+OGLE-BLG-RRLYR-17920,weakened year put in,2011,no,0.991,0.042,beats
+OGLE-BLG-RRLYR-17920,weakened year put in,2012,no,0.996,0.042,beats
+OGLE-BLG-RRLYR-17920,weakened year put in,2013,no,0.966,0.044,beats
+OGLE-BLG-RRLYR-17920,weakened year put in,2014,no,0.984,0.040,beats
+OGLE-BLG-RRLYR-17920,weakened year put in,2015,yes,0.196,0.035,quiet
+OGLE-BLG-RRLYR-17920,weakened year put in,2016,no,1.004,0.043,beats
+OGLE-BLG-RRLYR-17920,weakened year put in,2017,no,0.961,0.040,beats
+OGLE-BLG-RRLYR-08000,steady,2002,no,0.477,0.099,unclear
+OGLE-BLG-RRLYR-08000,steady,2003,no,0.944,0.045,beats
+OGLE-BLG-RRLYR-08000,steady,2004,no,0.941,0.042,beats
+OGLE-BLG-RRLYR-08000,steady,2005,no,0.901,0.041,beats
+OGLE-BLG-RRLYR-08000,steady,2006,no,0.914,0.038,beats
+OGLE-BLG-RRLYR-08000,steady,2007,no,0.974,0.040,beats
+OGLE-BLG-RRLYR-08000,steady,2008,no,0.974,0.040,beats
+OGLE-BLG-RRLYR-08000,steady,2009,no,0.960,0.045,beats
+OGLE-BLG-RRLYR-08000,steady,2010,no,0.964,0.039,beats
+OGLE-BLG-RRLYR-08000,steady,2011,no,0.983,0.040,beats
+OGLE-BLG-RRLYR-08000,steady,2012,no,1.003,0.040,beats
+OGLE-BLG-RRLYR-08000,steady,2013,no,0.993,0.040,beats
+OGLE-BLG-RRLYR-08000,steady,2014,no,1.003,0.040,beats
+OGLE-BLG-RRLYR-08000,steady,2015,no,1.024,0.041,beats
+OGLE-BLG-RRLYR-08000,steady,2016,no,1.000,0.041,beats
+OGLE-BLG-RRLYR-08000,steady,2017,no,1.018,0.041,beats
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2010,no,1.035,0.053,beats
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2011,no,1.038,0.043,beats
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2012,no,0.999,0.044,beats
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2013,no,0.928,0.042,beats
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2014,no,0.842,0.038,beats
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2015,no,0.662,0.064,beats
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2016,no,0.383,0.044,unclear
+OGLE-BLG-RRLYR-33866,nearly silent in the count,2017,yes,0.180,0.048,quiet
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2002,no,0.978,0.045,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2003,no,1.039,0.047,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2004,no,0.855,0.043,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2005,no,1.015,0.048,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2006,no,0.949,0.044,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2007,no,0.797,0.047,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2008,no,0.580,0.059,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2010,no,0.517,0.049,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2011,yes,0.213,0.047,quiet
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2012,no,0.321,0.048,unclear
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2013,no,0.977,0.044,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2014,no,0.962,0.039,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2015,no,0.995,0.040,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2016,no,0.999,0.041,beats
+OGLE-BLG-RRLYR-07074,nearly silent in the count,2017,no,1.012,0.041,beats
+OGLE-LMC-RRLYR-27040,steady,2010,no,0.923,0.041,beats
+OGLE-LMC-RRLYR-27040,steady,2011,no,0.944,0.041,beats
+OGLE-LMC-RRLYR-27040,steady,2012,no,0.985,0.049,beats
+OGLE-LMC-RRLYR-27040,steady,2013,no,0.995,0.058,beats
+OGLE-LMC-RRLYR-27040,steady,2014,no,0.954,0.055,beats
+OGLE-LMC-RRLYR-27040,steady,2015,no,1.019,0.052,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2002,yes,0.217,0.044,quiet
+OGLE-BLG-RRLYR-16590,weakened year put in,2003,no,1.001,0.043,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2010,no,0.984,0.041,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2011,no,0.995,0.041,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2012,no,0.977,0.041,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2013,no,0.974,0.041,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2014,no,0.977,0.040,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2015,no,0.975,0.040,beats
+OGLE-BLG-RRLYR-16590,weakened year put in,2016,no,1.020,0.042,beats
+OGLE-BLG-RRLYR-12490,steady,2002,no,0.943,0.055,beats
+OGLE-BLG-RRLYR-12490,steady,2003,no,0.938,0.049,beats
+OGLE-BLG-RRLYR-12490,steady,2004,no,0.997,0.045,beats
+OGLE-BLG-RRLYR-12490,steady,2005,no,0.973,0.052,beats
+OGLE-BLG-RRLYR-12490,steady,2006,no,1.042,0.048,beats
+OGLE-BLG-RRLYR-12490,steady,2007,no,1.067,0.057,beats
+OGLE-BLG-RRLYR-12490,steady,2008,no,0.978,0.049,beats
+OGLE-BLG-RRLYR-12490,steady,2009,no,0.949,0.052,beats
+OGLE-BLG-RRLYR-12490,steady,2010,no,0.956,0.040,beats
+OGLE-BLG-RRLYR-12490,steady,2011,no,0.984,0.042,beats
+OGLE-BLG-RRLYR-12490,steady,2012,no,0.969,0.040,beats
+OGLE-BLG-RRLYR-12490,steady,2013,no,0.975,0.040,beats
+OGLE-BLG-RRLYR-12490,steady,2014,no,0.965,0.040,beats
+OGLE-BLG-RRLYR-12490,steady,2015,no,0.967,0.041,beats
+OGLE-BLG-RRLYR-12490,steady,2016,no,0.986,0.042,beats
+OGLE-BLG-RRLYR-12490,steady,2017,no,1.013,0.042,beats
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2002,no,0.901,0.052,beats
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2003,yes,0.202,0.044,quiet
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2004,no,1.095,0.047,beats
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2005,no,0.422,0.046,beats
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2006,no,0.978,0.041,beats
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2007,yes,0.184,0.035,quiet
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2008,no,0.972,0.041,beats
+OGLE-BLG-RRLYR-10831,nearly silent in the count,2009,no,0.955,0.054,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2001,no,1.022,0.044,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2002,no,0.977,0.049,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2003,no,0.959,0.051,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2004,no,0.937,0.046,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2005,no,1.000,0.045,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2006,no,0.985,0.043,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2007,no,0.977,0.043,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2008,yes,0.133,0.039,quiet
+OGLE-BLG-RRLYR-05270,weakened year put in,2009,no,0.944,0.050,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2010,no,0.977,0.040,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2011,no,0.983,0.040,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2012,no,0.993,0.040,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2013,no,1.002,0.041,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2014,no,1.002,0.041,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2015,no,0.998,0.040,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2016,no,0.982,0.043,beats
+OGLE-BLG-RRLYR-05270,weakened year put in,2017,no,1.005,0.042,beats
+OGLE-BLG-RRLYR-08530,steady,2002,no,1.021,0.051,beats
+OGLE-BLG-RRLYR-08530,steady,2003,no,0.992,0.048,beats
+OGLE-BLG-RRLYR-08530,steady,2004,no,0.959,0.044,beats
+OGLE-BLG-RRLYR-08530,steady,2005,no,0.965,0.048,beats
+OGLE-BLG-RRLYR-08530,steady,2006,no,1.000,0.042,beats
+OGLE-BLG-RRLYR-08530,steady,2007,no,0.977,0.042,beats
+OGLE-BLG-RRLYR-08530,steady,2008,no,0.997,0.044,beats
+OGLE-BLG-RRLYR-08530,steady,2009,no,0.996,0.049,beats
+OGLE-BLG-RRLYR-08530,steady,2010,no,0.977,0.041,beats
+OGLE-BLG-RRLYR-08530,steady,2011,no,0.970,0.040,beats
+OGLE-BLG-RRLYR-08530,steady,2012,no,0.994,0.041,beats
+OGLE-BLG-RRLYR-08530,steady,2013,no,1.029,0.044,beats
+OGLE-BLG-RRLYR-08530,steady,2014,no,0.938,0.039,beats
+OGLE-BLG-RRLYR-08530,steady,2015,no,0.968,0.041,beats
+OGLE-BLG-RRLYR-08530,steady,2016,no,0.977,0.042,beats
+OGLE-BLG-RRLYR-08530,steady,2017,no,0.965,0.041,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2002,no,1.012,0.048,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2003,no,0.985,0.043,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2010,no,0.965,0.047,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2011,no,0.977,0.042,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2012,no,0.959,0.042,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2013,no,0.980,0.043,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2014,yes,0.123,0.038,quiet
+OGLE-BLG-RRLYR-16470,weakened year put in,2015,no,1.011,0.043,beats
+OGLE-BLG-RRLYR-16470,weakened year put in,2016,no,0.992,0.041,beats
+OGLE-BLG-RRLYR-17290,steady,2010,no,0.942,0.051,beats
+OGLE-BLG-RRLYR-17290,steady,2011,no,1.031,0.059,beats
+OGLE-BLG-RRLYR-17290,steady,2012,no,0.916,0.052,beats
+OGLE-BLG-RRLYR-17290,steady,2013,no,1.003,0.057,beats
+OGLE-BLG-RRLYR-17290,steady,2014,no,1.001,0.045,beats
+OGLE-BLG-RRLYR-17290,steady,2015,no,0.919,0.048,beats
+OGLE-BLG-RRLYR-17290,steady,2016,no,0.965,0.047,beats
+OGLE-BLG-RRLYR-17290,steady,2017,no,0.907,0.048,beats
+OGLE-BLG-RRLYR-09535,nearly silent in the count,2002,yes,0.172,0.055,quiet
+OGLE-BLG-RRLYR-09535,nearly silent in the count,2004,no,0.104,0.126,quiet
+OGLE-BLG-RRLYR-09535,nearly silent in the count,2005,no,0.931,0.043,beats
+OGLE-BLG-RRLYR-09535,nearly silent in the count,2006,no,1.077,0.046,beats
+OGLE-BLG-RRLYR-09535,nearly silent in the count,2007,no,0.992,0.042,beats
+OGLE-BLG-RRLYR-09535,nearly silent in the count,2008,no,0.616,0.044,beats
+OGLE-BLG-RRLYR-09535,nearly silent in the count,2009,no,0.432,0.051,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2002,no,0.503,0.058,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2003,no,1.040,0.049,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2004,no,0.556,0.051,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2005,yes,0.271,0.038,unclear
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2006,no,0.957,0.039,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2007,no,0.870,0.036,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2008,no,0.769,0.032,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2009,no,0.932,0.040,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2010,no,0.629,0.044,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2011,no,1.132,0.046,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2012,no,0.423,0.036,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2013,no,0.758,0.031,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2014,no,0.703,0.044,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2015,no,1.187,0.048,beats
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2016,yes,0.291,0.034,unclear
+OGLE-BLG-RRLYR-07227,nearly silent in the count,2017,no,1.069,0.044,beats
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2010,yes,0.145,0.034,quiet
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2011,no,1.032,0.042,beats
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2012,no,0.478,0.041,beats
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2013,no,0.772,0.034,beats
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2014,no,1.111,0.047,beats
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2015,yes,0.276,0.037,unclear
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2016,no,1.085,0.045,beats
+OGLE-BLG-RRLYR-31911,nearly silent in the count,2017,yes,0.269,0.038,quiet
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2004,no,1.018,0.051,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2005,no,0.916,0.064,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2006,no,1.112,0.056,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2007,no,0.627,0.056,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2008,yes,0.202,0.046,quiet
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2009,no,0.377,0.089,unclear
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2010,no,1.045,0.045,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2011,no,0.591,0.041,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2012,no,0.577,0.047,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2013,no,0.778,0.035,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2014,no,1.463,0.061,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2015,no,0.460,0.044,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2016,no,0.493,0.039,beats
+OGLE-BLG-RRLYR-09095,nearly silent in the count,2017,no,0.909,0.040,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2004,no,0.914,0.043,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2005,no,0.927,0.044,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2006,no,1.118,0.049,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2007,no,0.436,0.057,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2008,no,0.792,0.045,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2009,no,0.837,0.047,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2010,no,0.483,0.041,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2011,no,0.817,0.034,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2012,no,1.087,0.044,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2013,no,0.836,0.034,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2014,no,0.908,0.037,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2015,no,0.966,0.039,beats
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2016,yes,0.232,0.033,quiet
+OGLE-BLG-RRLYR-11496,nearly silent in the count,2017,no,1.106,0.046,beats
+OGLE-BLG-RRLYR-20290,weakened year put in,2010,no,1.000,0.045,beats
+OGLE-BLG-RRLYR-20290,weakened year put in,2011,no,1.006,0.044,beats
+OGLE-BLG-RRLYR-20290,weakened year put in,2012,no,0.979,0.046,beats
+OGLE-BLG-RRLYR-20290,weakened year put in,2013,yes,0.117,0.039,quiet
+OGLE-BLG-RRLYR-20290,weakened year put in,2014,no,0.991,0.047,beats
+OGLE-BLG-RRLYR-20290,weakened year put in,2015,no,1.002,0.053,beats
+OGLE-BLG-RRLYR-20290,weakened year put in,2016,no,0.973,0.046,beats
+OGLE-BLG-RRLYR-20290,weakened year put in,2017,no,0.982,0.041,beats
+OGLE-BLG-RRLYR-34650,weakened year put in,2011,no,0.935,0.052,beats
+OGLE-BLG-RRLYR-34650,weakened year put in,2012,yes,0.194,0.041,quiet
+OGLE-BLG-RRLYR-34650,weakened year put in,2013,no,1.028,0.054,beats
+OGLE-BLG-RRLYR-34650,weakened year put in,2014,no,0.995,0.051,beats
+OGLE-BLG-RRLYR-34650,weakened year put in,2015,no,0.965,0.044,beats
+OGLE-BLG-RRLYR-34650,weakened year put in,2016,no,0.977,0.043,beats
+OGLE-BLG-RRLYR-13600,steady,2002,no,0.988,0.053,beats
+OGLE-BLG-RRLYR-13600,steady,2003,no,0.995,0.047,beats
+OGLE-BLG-RRLYR-13600,steady,2010,no,0.993,0.043,beats
+OGLE-BLG-RRLYR-13600,steady,2011,no,1.006,0.044,beats
+OGLE-BLG-RRLYR-13600,steady,2012,no,0.980,0.041,beats
+OGLE-BLG-RRLYR-13600,steady,2013,no,1.007,0.043,beats
+OGLE-BLG-RRLYR-13600,steady,2014,no,0.971,0.041,beats
+OGLE-BLG-RRLYR-13600,steady,2015,no,0.999,0.043,beats
+OGLE-BLG-RRLYR-13600,steady,2016,no,0.961,0.043,beats
+OGLE-BLG-RRLYR-13600,steady,2017,no,0.965,0.043,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2002,yes,0.143,0.333,unclear
+OGLE-LMC-RRLYR-07860,weakened year put in,2003,no,0.907,0.067,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2004,no,0.796,0.054,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2005,no,1.065,0.073,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2006,no,0.930,0.077,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2007,no,0.957,0.105,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2010,no,1.031,0.049,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2011,no,0.942,0.045,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2012,no,0.947,0.048,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2013,no,1.074,0.061,beats
+OGLE-LMC-RRLYR-07860,weakened year put in,2015,no,0.851,0.057,beats
+OGLE-BLG-RRLYR-12420,steady,2003,no,0.961,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2004,no,0.953,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2005,no,0.960,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2006,no,0.963,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2007,no,0.948,0.042,beats
+OGLE-BLG-RRLYR-12420,steady,2008,no,0.953,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2010,no,0.999,0.042,beats
+OGLE-BLG-RRLYR-12420,steady,2011,no,1.003,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2012,no,0.992,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2013,no,0.977,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2014,no,0.966,0.040,beats
+OGLE-BLG-RRLYR-12420,steady,2015,no,1.000,0.041,beats
+OGLE-BLG-RRLYR-12420,steady,2016,no,1.016,0.043,beats
+OGLE-BLG-RRLYR-12420,steady,2017,no,1.006,0.041,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2002,no,1.041,0.050,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2003,no,0.792,0.038,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2004,no,0.400,0.045,unclear
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2005,no,0.979,0.044,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2006,no,0.581,0.049,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2007,no,0.808,0.040,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2008,no,0.982,0.041,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2010,no,0.688,0.072,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2011,no,0.715,0.049,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2012,no,0.953,0.042,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2013,no,0.868,0.039,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2014,no,1.052,0.044,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2015,no,0.954,0.044,beats
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2016,yes,0.196,0.045,quiet
+OGLE-BLG-RRLYR-13108,nearly silent in the count,2017,no,1.043,0.044,beats
+OGLE-BLG-RRLYR-10790,steady,2002,no,1.016,0.045,beats
+OGLE-BLG-RRLYR-10790,steady,2003,no,0.935,0.039,beats
+OGLE-BLG-RRLYR-10790,steady,2004,no,0.923,0.039,beats
+OGLE-BLG-RRLYR-10790,steady,2005,no,0.967,0.040,beats
+OGLE-BLG-RRLYR-10790,steady,2006,no,1.078,0.044,beats
+OGLE-BLG-RRLYR-10790,steady,2007,no,0.997,0.041,beats
+OGLE-BLG-RRLYR-10790,steady,2008,no,0.968,0.040,beats
+OGLE-BLG-RRLYR-10790,steady,2009,no,0.916,0.042,beats
+OGLE-BLG-RRLYR-10790,steady,2010,no,0.969,0.039,beats
+OGLE-BLG-RRLYR-10790,steady,2011,no,1.019,0.041,beats
+OGLE-BLG-RRLYR-10790,steady,2012,no,0.960,0.038,beats
+OGLE-BLG-RRLYR-10790,steady,2013,no,0.939,0.038,beats
+OGLE-BLG-RRLYR-10790,steady,2014,no,0.974,0.039,beats
+OGLE-BLG-RRLYR-10790,steady,2015,no,1.024,0.041,beats
+OGLE-BLG-RRLYR-10790,steady,2016,no,0.970,0.039,beats
+OGLE-BLG-RRLYR-10790,steady,2017,no,0.907,0.037,beats
+OGLE-LMC-RRLYR-17970,steady,2001,no,0.935,0.047,beats
+OGLE-LMC-RRLYR-17970,steady,2002,no,1.010,0.057,beats
+OGLE-LMC-RRLYR-17970,steady,2003,no,1.005,0.065,beats
+OGLE-LMC-RRLYR-17970,steady,2004,no,1.034,0.059,beats
+OGLE-LMC-RRLYR-17970,steady,2005,no,1.022,0.064,beats
+OGLE-LMC-RRLYR-17970,steady,2006,no,0.976,0.059,beats
+OGLE-LMC-RRLYR-17970,steady,2007,no,0.914,0.049,beats
+OGLE-LMC-RRLYR-17970,steady,2008,no,0.987,0.056,beats
+OGLE-LMC-RRLYR-17970,steady,2010,no,0.754,0.037,beats
+OGLE-LMC-RRLYR-17970,steady,2011,no,0.802,0.036,beats
+OGLE-LMC-RRLYR-17970,steady,2012,no,0.824,0.038,beats
+OGLE-LMC-RRLYR-17970,steady,2013,no,0.793,0.042,beats
+OGLE-LMC-RRLYR-17970,steady,2014,no,0.657,0.072,beats
+OGLE-LMC-RRLYR-17970,steady,2015,no,0.755,0.058,beats
+OGLE-LMC-RRLYR-13971,nearly silent in the count,2002,yes,0.111,0.102,quiet
+OGLE-LMC-RRLYR-13971,nearly silent in the count,2003,no,0.581,0.058,beats
+OGLE-LMC-RRLYR-13971,nearly silent in the count,2004,no,0.993,0.069,beats
+OGLE-LMC-RRLYR-13971,nearly silent in the count,2007,no,0.941,0.064,beats
+OGLE-LMC-RRLYR-13971,nearly silent in the count,2010,no,0.879,0.050,beats
+OGLE-LMC-RRLYR-13971,nearly silent in the count,2011,no,0.992,0.051,beats
+OGLE-LMC-RRLYR-13971,nearly silent in the count,2012,no,1.015,0.051,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2002,no,1.029,0.049,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2003,no,1.034,0.048,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2004,no,0.864,0.042,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2005,no,0.474,0.066,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2006,no,0.814,0.038,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2007,no,0.187,0.062,quiet
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2010,no,0.656,0.061,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2011,no,0.532,0.056,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2012,no,0.719,0.056,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2013,no,1.026,0.045,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2014,no,1.072,0.044,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2015,no,1.047,0.045,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2016,yes,0.458,0.054,beats
+OGLE-BLG-RRLYR-01944,nearly silent in the count,2017,no,0.532,0.071,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2001,no,0.773,0.031,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2002,no,0.620,0.078,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2003,no,0.322,0.045,unclear
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2004,no,0.573,0.047,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2005,yes,0.098,0.035,quiet
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2006,no,0.941,0.038,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2007,no,0.616,0.042,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2008,no,0.550,0.042,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2009,no,0.917,0.045,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2010,no,1.059,0.043,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2011,no,0.893,0.036,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2012,no,1.132,0.045,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2013,no,1.152,0.046,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2014,no,1.058,0.042,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2015,no,0.865,0.035,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2016,no,0.720,0.043,beats
+OGLE-BLG-RRLYR-07011,nearly silent in the count,2017,no,0.346,0.034,unclear
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2002,yes,0.000,0.145,quiet
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2004,no,0.183,0.074,quiet
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2005,no,0.660,0.096,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2007,no,1.043,0.052,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2008,no,1.040,0.049,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2010,no,0.974,0.048,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2011,no,0.963,0.042,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2012,no,0.993,0.043,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2013,no,0.958,0.041,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2014,no,1.015,0.044,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2015,no,0.977,0.044,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2016,no,0.924,0.048,beats
+OGLE-BLG-RRLYR-04949,nearly silent in the count,2017,no,0.913,0.041,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2002,no,1.091,0.068,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2005,no,1.345,0.060,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2006,no,0.941,0.048,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2010,no,1.129,0.056,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2011,yes,0.283,0.042,unclear
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2012,no,0.839,0.041,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2013,no,0.618,0.053,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2014,no,0.354,0.044,unclear
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2015,no,0.739,0.052,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2016,no,0.519,0.058,beats
+OGLE-BLG-RRLYR-06998,nearly silent in the count,2017,no,0.612,0.050,beats
+OGLE-BLG-RRLYR-11690,weakened year put in,2002,no,0.983,0.049,beats
+OGLE-BLG-RRLYR-11690,weakened year put in,2003,no,1.025,0.047,beats
+OGLE-BLG-RRLYR-11690,weakened year put in,2010,yes,0.053,0.033,quiet
+OGLE-BLG-RRLYR-11690,weakened year put in,2011,no,0.931,0.048,beats
+OGLE-BLG-RRLYR-11690,weakened year put in,2012,no,0.992,0.047,beats
+OGLE-BLG-RRLYR-11690,weakened year put in,2013,no,0.922,0.044,beats
+OGLE-BLG-RRLYR-07910,steady,2002,no,0.904,0.050,beats
+OGLE-BLG-RRLYR-07910,steady,2003,no,0.985,0.053,beats
+OGLE-BLG-RRLYR-07910,steady,2004,no,0.970,0.052,beats
+OGLE-BLG-RRLYR-07910,steady,2010,no,1.044,0.057,beats
+OGLE-BLG-RRLYR-07910,steady,2011,no,0.943,0.050,beats
+OGLE-BLG-RRLYR-07910,steady,2012,no,0.938,0.054,beats
+OGLE-BLG-RRLYR-07910,steady,2013,no,0.942,0.048,beats
+OGLE-LMC-RRLYR-14760,steady,2002,no,1.040,0.076,beats
+OGLE-LMC-RRLYR-14760,steady,2003,no,0.992,0.060,beats
+OGLE-LMC-RRLYR-14760,steady,2004,no,1.004,0.057,beats
+OGLE-LMC-RRLYR-14760,steady,2005,no,0.924,0.079,beats
+OGLE-LMC-RRLYR-14760,steady,2007,no,0.871,0.059,beats
+OGLE-LMC-RRLYR-14760,steady,2010,no,1.002,0.048,beats
+OGLE-LMC-RRLYR-14760,steady,2011,no,0.973,0.044,beats
+OGLE-LMC-RRLYR-14760,steady,2012,no,0.973,0.046,beats
+OGLE-LMC-RRLYR-14760,steady,2013,no,0.920,0.065,beats
+OGLE-LMC-RRLYR-14760,steady,2014,no,0.953,0.086,beats
+OGLE-LMC-RRLYR-14760,steady,2015,no,1.002,0.061,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2003,no,0.967,0.046,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2004,no,0.951,0.048,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2005,no,0.954,0.052,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2006,no,0.965,0.043,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2007,no,0.936,0.043,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2008,no,0.905,0.041,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2009,no,0.930,0.058,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2010,no,0.974,0.040,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2011,yes,0.193,0.034,quiet
+OGLE-BLG-RRLYR-07960,weakened year put in,2012,no,0.993,0.040,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2013,no,1.001,0.041,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2014,no,1.018,0.042,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2015,no,1.025,0.042,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2016,no,1.000,0.042,beats
+OGLE-BLG-RRLYR-07960,weakened year put in,2017,no,0.988,0.041,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2004,no,0.973,0.042,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2005,no,0.939,0.049,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2010,yes,0.079,0.040,quiet
+OGLE-BLG-RRLYR-04220,weakened year put in,2011,no,0.972,0.046,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2012,no,1.020,0.052,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2013,no,0.984,0.054,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2014,no,0.974,0.044,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2015,no,0.984,0.049,beats
+OGLE-BLG-RRLYR-04220,weakened year put in,2016,no,1.012,0.048,beats
+OGLE-BLG-RRLYR-10750,steady,2002,no,0.937,0.048,beats
+OGLE-BLG-RRLYR-10750,steady,2003,no,0.948,0.047,beats
+OGLE-BLG-RRLYR-10750,steady,2004,no,0.951,0.044,beats
+OGLE-BLG-RRLYR-10750,steady,2005,no,1.013,0.046,beats
+OGLE-BLG-RRLYR-10750,steady,2006,no,0.976,0.042,beats
+OGLE-BLG-RRLYR-10750,steady,2007,no,1.005,0.043,beats
+OGLE-BLG-RRLYR-10750,steady,2008,no,0.932,0.041,beats
+OGLE-BLG-RRLYR-10750,steady,2009,no,1.073,0.052,beats
+OGLE-BLG-RRLYR-10750,steady,2010,no,0.951,0.039,beats
+OGLE-BLG-RRLYR-10750,steady,2011,no,0.969,0.039,beats
+OGLE-BLG-RRLYR-10750,steady,2012,no,0.996,0.040,beats
+OGLE-BLG-RRLYR-10750,steady,2013,no,0.983,0.040,beats
+OGLE-BLG-RRLYR-10750,steady,2014,no,1.004,0.041,beats
+OGLE-BLG-RRLYR-10750,steady,2015,no,0.983,0.040,beats
+OGLE-BLG-RRLYR-10750,steady,2016,no,0.998,0.040,beats
+OGLE-BLG-RRLYR-10750,steady,2017,no,0.952,0.039,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2002,no,0.696,0.071,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2003,no,0.904,0.043,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2004,no,0.909,0.040,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2006,no,1.169,0.061,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2010,no,1.323,0.057,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2011,no,1.019,0.057,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2012,no,0.428,0.050,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2013,no,0.884,0.042,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2014,no,0.832,0.044,beats
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2015,yes,0.158,0.042,quiet
+OGLE-BLG-RRLYR-07153,nearly silent in the count,2016,no,0.774,0.039,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2002,no,0.995,0.055,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2003,no,0.616,0.072,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2004,no,0.752,0.082,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2005,no,0.556,0.094,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2006,yes,0.000,0.149,quiet
+OGLE-LMC-RRLYR-03150,weakened year put in,2007,no,0.954,0.097,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2010,no,1.157,0.058,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2011,no,0.937,0.044,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2012,no,1.035,0.052,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2013,no,0.426,0.081,unclear
+OGLE-LMC-RRLYR-03150,weakened year put in,2014,no,0.570,0.126,beats
+OGLE-LMC-RRLYR-03150,weakened year put in,2015,no,1.016,0.083,beats
+OGLE-BLG-RRLYR-35590,steady,2010,no,0.972,0.043,beats
+OGLE-BLG-RRLYR-35590,steady,2011,no,1.024,0.053,beats
+OGLE-BLG-RRLYR-35590,steady,2012,no,0.937,0.043,beats
+OGLE-BLG-RRLYR-35590,steady,2013,no,0.977,0.046,beats
+OGLE-BLG-RRLYR-35590,steady,2014,no,0.995,0.046,beats
+OGLE-BLG-RRLYR-35590,steady,2015,no,0.928,0.049,beats
+OGLE-BLG-RRLYR-35590,steady,2016,no,0.981,0.042,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2002,no,1.102,0.064,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2003,no,0.989,0.049,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2004,no,0.600,0.060,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2005,no,0.960,0.073,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2006,no,1.040,0.066,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2007,no,1.010,0.058,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2010,no,0.898,0.044,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2011,no,0.853,0.041,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2012,no,0.677,0.052,beats
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2013,yes,0.195,0.059,quiet
+OGLE-LMC-RRLYR-11053,nearly silent in the count,2015,no,0.399,0.093,unclear
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2002,no,1.009,0.048,beats
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2003,no,0.427,0.061,unclear
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2004,yes,0.251,0.039,quiet
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2005,no,0.953,0.043,beats
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2010,no,0.559,0.056,beats
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2011,yes,0.139,0.036,quiet
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2012,no,0.950,0.045,beats
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2013,no,1.239,0.055,beats
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2014,no,1.072,0.051,beats
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2015,no,0.966,0.041,beats
+OGLE-BLG-RRLYR-03883,nearly silent in the count,2016,no,0.667,0.064,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2002,no,0.998,0.044,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2003,no,1.055,0.044,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2004,no,1.059,0.044,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2005,no,1.019,0.045,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2006,no,0.890,0.038,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2007,no,0.615,0.052,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2008,no,0.366,0.039,unclear
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2009,no,0.292,0.064,unclear
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2010,no,0.722,0.044,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2011,no,0.806,0.033,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2012,no,0.623,0.040,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2013,no,0.473,0.037,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2014,yes,0.296,0.033,unclear
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2015,yes,0.195,0.033,quiet
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2016,no,0.979,0.041,beats
+OGLE-BLG-RRLYR-09235,nearly silent in the count,2017,no,1.174,0.048,beats
+OGLE-BLG-RRLYR-06180,steady,2002,no,0.995,0.041,beats
+OGLE-BLG-RRLYR-06180,steady,2003,no,1.009,0.042,beats
+OGLE-BLG-RRLYR-06180,steady,2004,no,0.984,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2005,no,1.005,0.042,beats
+OGLE-BLG-RRLYR-06180,steady,2007,no,0.997,0.042,beats
+OGLE-BLG-RRLYR-06180,steady,2008,no,0.992,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2009,no,1.001,0.047,beats
+OGLE-BLG-RRLYR-06180,steady,2010,no,0.980,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2011,no,0.981,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2012,no,0.999,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2013,no,0.990,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2014,no,0.997,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2015,no,0.997,0.040,beats
+OGLE-BLG-RRLYR-06180,steady,2016,no,0.977,0.041,beats
+OGLE-BLG-RRLYR-06180,steady,2017,no,0.998,0.041,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2001,no,0.992,0.042,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2002,no,1.003,0.051,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2003,no,1.034,0.048,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2004,no,0.988,0.050,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2005,no,0.999,0.048,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2006,no,0.984,0.041,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2007,no,0.996,0.045,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2008,no,1.004,0.044,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2009,no,1.006,0.058,beats
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2010,yes,0.096,0.032,quiet
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2011,yes,0.104,0.032,quiet
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2012,yes,0.100,0.032,quiet
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2013,yes,0.101,0.032,quiet
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2014,yes,0.088,0.032,quiet
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2015,yes,0.089,0.032,quiet
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2016,yes,0.109,0.033,quiet
+OGLE-BLG-RRLYR-06325,nearly silent in the count,2017,yes,0.098,0.033,quiet
+OGLE-BLG-RRLYR-08480,steady,2002,no,0.966,0.044,beats
+OGLE-BLG-RRLYR-08480,steady,2003,no,1.033,0.046,beats
+OGLE-BLG-RRLYR-08480,steady,2004,no,0.978,0.044,beats
+OGLE-BLG-RRLYR-08480,steady,2005,no,0.979,0.045,beats
+OGLE-BLG-RRLYR-08480,steady,2006,no,0.950,0.039,beats
+OGLE-BLG-RRLYR-08480,steady,2007,no,0.988,0.042,beats
+OGLE-BLG-RRLYR-08480,steady,2008,no,0.998,0.042,beats
+OGLE-BLG-RRLYR-08480,steady,2009,no,0.990,0.044,beats
+OGLE-BLG-RRLYR-08480,steady,2010,no,0.997,0.040,beats
+OGLE-BLG-RRLYR-08480,steady,2011,no,0.951,0.039,beats
+OGLE-BLG-RRLYR-08480,steady,2012,no,0.987,0.040,beats
+OGLE-BLG-RRLYR-08480,steady,2013,no,0.967,0.039,beats
+OGLE-BLG-RRLYR-08480,steady,2014,no,0.944,0.039,beats
+OGLE-BLG-RRLYR-08480,steady,2015,no,1.005,0.041,beats
+OGLE-BLG-RRLYR-08480,steady,2016,no,1.006,0.041,beats
+OGLE-BLG-RRLYR-08480,steady,2017,no,1.004,0.041,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2002,no,0.947,0.043,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2003,no,1.013,0.047,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2004,no,0.953,0.042,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2005,no,0.971,0.042,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2006,no,0.948,0.041,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2007,no,0.990,0.045,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2008,no,0.986,0.043,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2009,no,0.984,0.049,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2010,no,0.935,0.081,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2011,no,0.992,0.045,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2012,no,0.964,0.043,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2013,no,1.025,0.045,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2014,no,0.953,0.045,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2015,yes,0.116,0.036,quiet
+OGLE-BLG-RRLYR-12780,weakened year put in,2016,no,0.995,0.045,beats
+OGLE-BLG-RRLYR-12780,weakened year put in,2017,no,1.056,0.045,beats
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2002,yes,0.242,0.046,quiet
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2003,no,1.180,0.052,beats
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2004,no,0.574,0.059,beats
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2005,no,0.764,0.051,beats
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2006,no,0.927,0.044,beats
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2007,no,0.487,0.063,beats
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2008,no,1.129,0.049,beats
+OGLE-BLG-RRLYR-10986,nearly silent in the count,2009,yes,0.260,0.057,unclear
+OGLE-BLG-RRLYR-01760,weakened year put in,2002,no,0.947,0.050,beats
+OGLE-BLG-RRLYR-01760,weakened year put in,2003,no,0.916,0.047,beats
+OGLE-BLG-RRLYR-01760,weakened year put in,2010,no,0.915,0.044,beats
+OGLE-BLG-RRLYR-01760,weakened year put in,2011,yes,0.247,0.044,quiet
+OGLE-BLG-RRLYR-01760,weakened year put in,2012,no,1.053,0.063,beats
+OGLE-BLG-RRLYR-24620,steady,2011,no,0.992,0.052,beats
+OGLE-BLG-RRLYR-24620,steady,2012,no,0.955,0.050,beats
+OGLE-BLG-RRLYR-24620,steady,2013,no,0.975,0.053,beats
+OGLE-BLG-RRLYR-24620,steady,2014,no,0.975,0.045,beats
+OGLE-BLG-RRLYR-24620,steady,2015,no,1.004,0.044,beats
+OGLE-BLG-RRLYR-24620,steady,2016,no,1.005,0.046,beats
+OGLE-BLG-RRLYR-24620,steady,2017,no,0.973,0.042,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2002,no,1.140,0.061,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2003,no,1.165,0.054,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2010,no,0.800,0.034,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2011,no,0.412,0.051,unclear
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2012,no,0.864,0.041,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2013,no,0.996,0.046,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2014,no,0.756,0.032,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2015,no,0.804,0.034,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2016,no,0.533,0.056,beats
+OGLE-BLG-RRLYR-02211,nearly silent in the count,2017,yes,0.218,0.047,quiet
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2001,no,0.889,0.062,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2002,no,0.403,0.071,unclear
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2003,yes,0.161,0.052,quiet
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2004,no,0.696,0.064,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2005,no,0.976,0.064,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2006,no,0.886,0.057,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2007,no,0.925,0.049,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2010,no,0.987,0.045,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2011,no,0.954,0.042,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2012,no,0.927,0.045,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2013,no,1.083,0.053,beats
+OGLE-LMC-RRLYR-03787,nearly silent in the count,2015,no,1.100,0.067,beats
+OGLE-LMC-RRLYR-18893,nearly silent in the count,2003,yes,0.094,0.124,quiet
+OGLE-LMC-RRLYR-18893,nearly silent in the count,2004,no,0.181,0.066,quiet
+OGLE-LMC-RRLYR-18893,nearly silent in the count,2007,no,0.955,0.062,beats
+OGLE-LMC-RRLYR-18893,nearly silent in the count,2010,no,1.116,0.058,beats
+OGLE-LMC-RRLYR-18893,nearly silent in the count,2011,no,0.846,0.040,beats
+OGLE-LMC-RRLYR-18893,nearly silent in the count,2012,no,0.929,0.043,beats
+OGLE-BLG-RRLYR-25830,steady,2010,no,0.986,0.041,beats
+OGLE-BLG-RRLYR-25830,steady,2011,no,1.003,0.044,beats
+OGLE-BLG-RRLYR-25830,steady,2012,no,1.020,0.044,beats
+OGLE-BLG-RRLYR-25830,steady,2013,no,0.991,0.044,beats
+OGLE-BLG-RRLYR-25830,steady,2014,no,0.970,0.043,beats
+OGLE-BLG-RRLYR-25830,steady,2015,no,0.959,0.041,beats
+OGLE-BLG-RRLYR-25830,steady,2016,no,0.983,0.044,beats
+OGLE-BLG-RRLYR-25830,steady,2017,no,0.976,0.042,beats
+OGLE-BLG-RRLYR-31810,steady,2010,no,0.991,0.040,beats
+OGLE-BLG-RRLYR-31810,steady,2011,no,0.993,0.040,beats
+OGLE-BLG-RRLYR-31810,steady,2012,no,0.994,0.040,beats
+OGLE-BLG-RRLYR-31810,steady,2013,no,0.999,0.040,beats
+OGLE-BLG-RRLYR-31810,steady,2014,no,0.990,0.040,beats
+OGLE-BLG-RRLYR-31810,steady,2015,no,0.999,0.040,beats
+OGLE-BLG-RRLYR-31810,steady,2016,no,0.993,0.040,beats
+OGLE-BLG-RRLYR-31810,steady,2017,no,1.008,0.040,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2002,yes,0.226,0.048,quiet
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2003,no,0.835,0.039,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2004,no,0.963,0.040,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2005,no,1.110,0.046,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2006,no,1.057,0.044,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2007,no,0.618,0.044,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2008,yes,0.329,0.036,unclear
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2009,no,0.580,0.057,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2010,no,0.904,0.036,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2011,no,0.971,0.039,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2012,no,1.065,0.048,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2013,no,0.989,0.041,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2014,no,0.543,0.047,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2015,no,0.331,0.053,unclear
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2016,no,0.912,0.038,beats
+OGLE-BLG-RRLYR-10266,nearly silent in the count,2017,no,0.954,0.039,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2002,no,1.008,0.044,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2003,no,1.022,0.048,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2004,no,1.057,0.044,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2005,no,0.994,0.045,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2010,no,0.976,0.041,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2011,no,0.975,0.041,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2012,yes,0.068,0.034,quiet
+OGLE-BLG-RRLYR-10840,weakened year put in,2013,no,0.952,0.040,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2014,no,0.936,0.039,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2015,no,0.962,0.042,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2016,no,0.952,0.042,beats
+OGLE-BLG-RRLYR-10840,weakened year put in,2017,no,0.930,0.041,beats
+OGLE-BLG-RRLYR-07270,steady,2002,no,0.931,0.046,beats
+OGLE-BLG-RRLYR-07270,steady,2003,no,0.989,0.044,beats
+OGLE-BLG-RRLYR-07270,steady,2004,no,1.006,0.043,beats
+OGLE-BLG-RRLYR-07270,steady,2005,no,0.977,0.043,beats
+OGLE-BLG-RRLYR-07270,steady,2007,no,0.960,0.041,beats
+OGLE-BLG-RRLYR-07270,steady,2008,no,0.949,0.040,beats
+OGLE-BLG-RRLYR-07270,steady,2009,no,0.955,0.057,beats
+OGLE-BLG-RRLYR-07270,steady,2010,no,0.964,0.042,beats
+OGLE-BLG-RRLYR-07270,steady,2011,no,0.986,0.043,beats
+OGLE-BLG-RRLYR-07270,steady,2012,no,1.016,0.045,beats
+OGLE-BLG-RRLYR-07270,steady,2014,no,1.002,0.050,beats
+OGLE-BLG-RRLYR-07270,steady,2015,no,0.975,0.042,beats
+OGLE-BLG-RRLYR-07270,steady,2016,no,0.997,0.056,beats
+OGLE-BLG-RRLYR-07270,steady,2017,no,1.006,0.048,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2002,no,1.020,0.048,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2003,no,1.161,0.057,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2004,no,1.014,0.045,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2005,no,0.863,0.049,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2007,no,0.912,0.042,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2008,no,0.780,0.036,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2009,no,0.518,0.094,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2010,no,1.027,0.043,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2011,no,1.027,0.043,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2012,no,0.690,0.050,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2013,no,0.699,0.048,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2014,no,0.418,0.041,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2015,yes,0.301,0.037,unclear
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2016,no,0.533,0.046,beats
+OGLE-BLG-RRLYR-03492,nearly silent in the count,2017,no,0.817,0.036,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2001,no,1.023,0.091,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2002,no,0.988,0.050,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2003,no,0.938,0.046,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2004,no,1.033,0.057,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2005,no,0.930,0.067,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2006,yes,0.146,0.139,unclear
+OGLE-LMC-RRLYR-22030,weakened year put in,2007,no,0.963,0.075,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2010,no,0.972,0.047,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2011,no,0.970,0.046,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2012,no,0.942,0.055,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2014,no,1.017,0.049,beats
+OGLE-LMC-RRLYR-22030,weakened year put in,2015,no,0.948,0.052,beats
+OGLE-LMC-RRLYR-18550,steady,2002,no,1.086,0.094,beats
+OGLE-LMC-RRLYR-18550,steady,2003,no,1.020,0.058,beats
+OGLE-LMC-RRLYR-18550,steady,2004,no,1.023,0.068,beats
+OGLE-LMC-RRLYR-18550,steady,2005,no,0.836,0.071,beats
+OGLE-LMC-RRLYR-18550,steady,2006,no,0.957,0.073,beats
+OGLE-LMC-RRLYR-18550,steady,2007,no,0.965,0.081,beats
+OGLE-LMC-RRLYR-18550,steady,2010,no,0.918,0.046,beats
+OGLE-LMC-RRLYR-18550,steady,2011,no,0.992,0.044,beats
+OGLE-LMC-RRLYR-18550,steady,2012,no,0.942,0.047,beats
+OGLE-LMC-RRLYR-18550,steady,2013,no,0.944,0.072,beats
+OGLE-LMC-RRLYR-18550,steady,2014,no,0.930,0.073,beats
+OGLE-LMC-RRLYR-18550,steady,2015,no,0.921,0.064,beats
+OGLE-LMC-RRLYR-05000,steady,2002,no,0.989,0.065,beats
+OGLE-LMC-RRLYR-05000,steady,2003,no,1.109,0.064,beats
+OGLE-LMC-RRLYR-05000,steady,2004,no,0.991,0.062,beats
+OGLE-LMC-RRLYR-05000,steady,2005,no,0.977,0.080,beats
+OGLE-LMC-RRLYR-05000,steady,2006,no,0.944,0.065,beats
+OGLE-LMC-RRLYR-05000,steady,2007,no,1.014,0.089,beats
+OGLE-LMC-RRLYR-05000,steady,2010,no,0.962,0.047,beats
+OGLE-LMC-RRLYR-05000,steady,2011,no,0.942,0.045,beats
+OGLE-LMC-RRLYR-05000,steady,2012,no,1.005,0.050,beats
+OGLE-LMC-RRLYR-05000,steady,2013,no,0.674,0.068,beats
+OGLE-LMC-RRLYR-05000,steady,2014,no,0.947,0.074,beats
+OGLE-LMC-RRLYR-05000,steady,2015,no,0.903,0.061,beats
+OGLE-BLG-RRLYR-13870,steady,2004,no,1.050,0.045,beats
+OGLE-BLG-RRLYR-13870,steady,2005,no,0.944,0.043,beats
+OGLE-BLG-RRLYR-13870,steady,2006,no,0.971,0.047,beats
+OGLE-BLG-RRLYR-13870,steady,2007,no,0.980,0.049,beats
+OGLE-BLG-RRLYR-13870,steady,2008,no,1.001,0.043,beats
+OGLE-BLG-RRLYR-13870,steady,2010,no,0.950,0.040,beats
+OGLE-BLG-RRLYR-13870,steady,2011,no,0.921,0.037,beats
+OGLE-BLG-RRLYR-13870,steady,2012,no,0.959,0.039,beats
+OGLE-BLG-RRLYR-13870,steady,2013,no,0.972,0.040,beats
+OGLE-BLG-RRLYR-13870,steady,2014,no,0.941,0.039,beats
+OGLE-BLG-RRLYR-13870,steady,2015,no,1.001,0.041,beats
+OGLE-BLG-RRLYR-13870,steady,2016,no,1.001,0.042,beats
+OGLE-BLG-RRLYR-13870,steady,2017,no,1.017,0.042,beats
+OGLE-BLG-RRLYR-35820,steady,2010,no,1.003,0.051,beats
+OGLE-BLG-RRLYR-35820,steady,2011,no,0.976,0.050,beats
+OGLE-BLG-RRLYR-35820,steady,2012,no,0.996,0.052,beats
+OGLE-BLG-RRLYR-35820,steady,2013,no,0.964,0.056,beats
+OGLE-BLG-RRLYR-35820,steady,2014,no,0.994,0.047,beats
+OGLE-BLG-RRLYR-35820,steady,2015,no,0.974,0.048,beats
+OGLE-BLG-RRLYR-35820,steady,2016,no,1.001,0.048,beats
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2010,no,1.249,0.060,beats
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2011,no,1.007,0.049,beats
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2012,no,0.882,0.041,beats
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2013,no,0.683,0.062,beats
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2014,yes,0.185,0.045,quiet
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2015,no,0.862,0.039,beats
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2016,no,0.532,0.050,beats
+OGLE-BLG-RRLYR-17932,nearly silent in the count,2017,no,0.636,0.063,beats
+OGLE-BLG-RRLYR-26460,steady,2010,no,0.972,0.049,beats
+OGLE-BLG-RRLYR-26460,steady,2011,no,0.918,0.046,beats
+OGLE-BLG-RRLYR-26460,steady,2012,no,1.021,0.049,beats
+OGLE-BLG-RRLYR-26460,steady,2013,no,0.964,0.056,beats
+OGLE-BLG-RRLYR-26460,steady,2014,no,0.943,0.052,beats
+OGLE-BLG-RRLYR-26460,steady,2015,no,0.839,0.046,beats
+OGLE-BLG-RRLYR-26460,steady,2016,no,1.018,0.047,beats
+OGLE-BLG-RRLYR-26460,steady,2017,no,0.990,0.045,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2002,no,0.998,0.044,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2004,no,0.988,0.042,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2005,no,1.019,0.044,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2010,no,0.987,0.041,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2011,no,1.003,0.046,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2012,no,0.984,0.043,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2013,no,0.970,0.041,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2014,no,0.981,0.040,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2015,no,1.011,0.042,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2016,no,0.942,0.043,beats
+OGLE-BLG-RRLYR-02770,weakened year put in,2017,yes,0.041,0.034,quiet
