@@ -82,7 +82,7 @@ known_check:
     - "Skydex findings"
     - "Zenodo, arXiv and Crossref searches"
     - "NASA ADS through SciX"
-  result: "We found no report of these five faults. The ReadMe files give no note of them. ADS (2027-01-02) showed no erratum to these tables, and its full-text searches of citing papers showed no title about such a fault; it does not cover every remark in every paper. Paper III of the horizontal-branch series prints right values for the same stars without a note on the names. The main CDS site and the printed articles were not opened."
+  result: "We found no report of these five faults. The ReadMe files give no note of them. ADS (2027-01-02) showed no erratum to these tables, and its full-text searches of citing papers showed no title about such a fault; it does not cover every remark in every paper. Paper III of the horizontal-branch series prints right values for the same stars without a note on the names. The main CDS site was not opened."
 reported_to: "not yet"
 viewer: data-plot
 viewer_data:
@@ -324,7 +324,7 @@ One run compared 232 tables and 1,171,073 rows and gave J/ApJS/103/433, V/81 and
 - Galactic coordinates recomputed from each table's own positions raised no flag in any table.
 
 ## Limits
-- The articles. For J/ApJS/103/433 we saw paper III but not the article behind the table. For J/AJ/153/252 the arXiv version prints no galactic columns; they are in the machine-readable table, which we did not see. For J/MNRAS/473/849 the arXiv version prints three sample rows, in degrees, none of the 42; the online table was not seen. The articles behind V/81 and J/A+A/308/573 were not opened. So we do not say whether any printed or online table carries the same values.
+- The articles. For J/ApJS/103/433 we saw paper III but not the article behind the table. For J/AJ/153/252 the arXiv version prints no galactic columns; they are in the journal's machine-readable table, which has the same faulty block. For J/MNRAS/473/849 the arXiv version prints three sample rows, in degrees, none of the 42; the online table was not seen. The printed tables behind V/81 (row 14) and J/A+A/308/573 (rows 8, 16 and 44) show the same wrong values on the rows we looked at. So these three faults were not introduced by VizieR. For the other two tables we do not say where the fault arose.
 - In the run of 232 tables the reader dropped some rows, among them rows with a negative galactic longitude. Its three tables were checked again on every row by the attached script.
 - The tables tested were not a random draw of all tables. The files were read at one copy of the CDS archive (China-VO).
 - One further row of J/AJ/153/252, outside the block, disagrees and is not counted. Another flagged table, J/AJ/128/1558, is set aside and is not part of this entry. Other flags, in tables whose two positions describe different things or whose faults we could not settle, are not counted either.
