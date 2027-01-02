@@ -131,6 +131,7 @@ GCT0656,locked for 10 million years,79.920,0.5427
 GCT0771,locked for 10 million years,62.547,0.4437
 GCT0773,locked for 10 million years,47.732,0.3168
 GCT0774,locked for 10 million years,39.401,0.2926
+GCT0457,locked for 10 million years,47.736,0.3045
 GCT0351,locked most of the time or probable,47.734,0.2257
 GCT0297,locked most of the time or probable,39.404,0.1294
 GCT0365,locked most of the time or probable,39.403,0.1933
@@ -400,7 +401,6 @@ GCT0453,other survey objects,40.778,0.0995
 GCT0454,other survey objects,43.976,0.0520
 GCT0455,other survey objects,42.875,0.0287
 GCT0456,other survey objects,50.778,0.2999
-GCT0457,other survey objects,46.922,0.2826
 GCT0459,other survey objects,42.873,0.0653
 GCT0460,other survey objects,45.889,0.1807
 GCT0461,other survey objects,84.807,0.5728
