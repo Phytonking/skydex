@@ -119,4 +119,9 @@ Dindar's table holds 141,254 systems. The other 147 lists together hold 94,796, 
 ## Discussion
 The families are useful labels, not proven natural groups. Almost none of the lists can say how common triples are, and agreement between lists that use the same Gaia data is not independent proof. Our reading of the sources may contain errors: of 300 confirmed systems drawn at random, one was wrong against its source (95% range 0.01 to 1.8%), and it is corrected. This leaves out 17 of them that a newer source doubts or that their own paper calls candidates. That tests our copy of the lists, not whether a candidate is a triple. Errors in the lists themselves are likely to remain; Chapter 2 of the compendium gives an example. Authors who see one in the table are welcome to post a follow-up. Spectra of systems drawn by lot from the large lists could help show how many are real.
 
+All our astronomy papers are listed in [Read Me First](https://doi.org/10.5281/zenodo.25729698) (10.5281/zenodo.25729698).
+
 The text was drafted by Claude (Anthropic) under the Author's direction; the Author selected the research questions, proposed the contents for the paper, reviewed the drafts and approved the release. The Author highlights his limited role in composing the text and the underlying calculations, but accepts full responsibility for any inaccuracies. Claude also searched the archives, built the tables and the database, ran the tests and drew the figures. ChatGPT (OpenAI) built the mass model and the selection script of the TESS catalog, judged measurements behind the candidates and reviewed drafts. Gemini (Google) reviewed drafts of Version 1. No AI system is an Author. Not peer reviewed. Citing the work of Andrei Tokovinin and Thibault Merle does not imply that they endorse this one.
+
+## Corrections
+- 2027-01-02: added the link to the list of our papers. Nothing else has changed.

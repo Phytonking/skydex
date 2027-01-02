@@ -439,4 +439,9 @@ Before the test 7,632 systems were Firm, and now 5,774 are, mostly because the n
 ## Discussion
 In 43 candidates the pair and its neighbor differ in line-of-sight speed by 10 to 179 km/s; treat these as doubtful. In Gaia DR4 6206028013859880960 the third body has an estimated mass of only about 0.013 Suns, so it may be a planet or brown dwarf and not a star. Each search favors some kinds of systems, so the counts do not show how common triples are. Dimitrios Kapsoulis, with Claude, [scored](https://skydex.org/roberts-gaia-dr4-triples-blind-tess-forecasts-scored) 119 forecasts for 77 systems of our TESS catalog, Version 3, against later TESS data: 83% agree within 2 sigma. That supports the TESS list as a group, not any single system. Ground-based speeds of both the pair and the third star are the decisive test.
 
+All our astronomy papers are listed in [Read Me First](https://doi.org/10.5281/zenodo.25729698) (10.5281/zenodo.25729698).
+
 The text was drafted by Claude (Anthropic) under the Author's direction; the Author selected the research questions, reviewed the drafts and approved the release. The Author highlights his very limited role in composing the text, but accepts full responsibility for any inaccuracies. Claude also made the searches, wrote and ran the programs, and ran the test. ChatGPT (OpenAI) wrote an earlier document on detection methods, which was used for the rules, and reviewed drafts of the methods paper. ChatGPT and Gemini (Google) had parts in the earlier searches, described in Version 6 of the record. No AI system is an Author. Not peer reviewed.
+
+## Corrections
+- 2027-01-02: added the link to the list of our papers. Nothing else has changed.
