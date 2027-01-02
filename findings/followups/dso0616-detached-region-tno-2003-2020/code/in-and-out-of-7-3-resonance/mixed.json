@@ -1,0 +1,155 @@
+{
+ "angles": {
+  "main": [
+   {
+    "nodes": 0,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.341,
+     "pieces of 1 Myr": 0.0
+    }
+   },
+   {
+    "nodes": 2,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.341,
+     "pieces of 1 Myr": 0.0
+    }
+   },
+   {
+    "nodes": 4,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.317,
+     "pieces of 1 Myr": 0.0
+    }
+   }
+  ],
+  "moved": [
+   {
+    "nodes": 0,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.0,
+     "pieces of 1 Myr": 0.0
+    }
+   },
+   {
+    "nodes": 2,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.0,
+     "pieces of 1 Myr": 0.0
+    }
+   },
+   {
+    "nodes": 4,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.0,
+     "pieces of 1 Myr": 0.0
+    }
+   }
+  ]
+ },
+ "main_share_of_time_any_angle_locked": [
+  0.37,
+  0.43,
+  0.35,
+  0.39,
+  0.41,
+  0.54,
+  0.26,
+  0.33,
+  0.21,
+  0.29,
+  0.26,
+  0.46,
+  0.34,
+  0.44,
+  0.35,
+  0.09,
+  0.0,
+  0.43,
+  0.39,
+  0.44,
+  0.4,
+  0.38,
+  0.4,
+  0.34,
+  0.35,
+  0.41,
+  0.38,
+  0.37,
+  0.33,
+  0.44,
+  0.4,
+  0.45,
+  0.43,
+  0.24,
+  0.53,
+  0.39,
+  0.28,
+  0.07,
+  0.4,
+  0.5,
+  0.43
+ ],
+ "moved_share_of_time_any_angle_locked": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "in_and_out": {
+  "centre_au": 52.9,
+  "n_locked_now": 40,
+  "first_lock_ends_Myr": [
+   0.0,
+   0.7,
+   0.8,
+   0.8,
+   0.9
+  ],
+  "share_of_time": [
+   0.03,
+   0.42,
+   0.45,
+   0.48,
+   0.59
+  ],
+  "spells_in_10Myr": [
+   2,
+   5,
+   6
+  ],
+  "locked_share_by_distance_of_perihelion_argument_from_0_or_180": {
+   "0-15 deg": 0.97,
+   "15-30 deg": 0.91,
+   "30-45 deg": 0.65,
+   "45-60 deg": 0.09,
+   "60-75 deg": 0.0,
+   "75-90 deg": 0.0
+  },
+  "turns_of_perihelion_argument_in_10Myr": 2.08,
+  "a_swing_locked": [
+   52.79,
+   53.0
+  ],
+  "moved_orbits_locked_share": 0.0,
+  "angle_half_swing_best_first_500kyr": 164.0
+ }
+}
