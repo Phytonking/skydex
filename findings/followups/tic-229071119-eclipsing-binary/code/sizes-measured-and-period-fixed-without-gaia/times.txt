@@ -1,0 +1,15 @@
+common shape: half width 0.0491 d steepness 2.58 misfit per reading 2.01
+sector 2 turn 0: 1369.32078 +- 0.00023 depth 0.1484 +- 0.0004 readings 8, off the clock +0.03 +- 0.34 min
+sector 69 turn 85: 3199.28018 +- 0.00022 depth 0.1491 +- 0.0003 readings 70, off the clock -0.05 +- 0.31 min
+sector 96 turn 118: 3909.73500 +- 0.00022 depth 0.1477 +- 0.0004 readings 69, off the clock -0.10 +- 0.32 min
+sector 96 turn 119: 3931.26402 +- 0.00022 depth 0.1483 +- 0.0003 readings 69, off the clock +0.01 +- 0.32 min
+sector 107 turn 135: 4275.72704 +- 0.00022 depth 0.1472 +- 0.0003 readings 68, off the clock +0.11 +- 0.32 min
+clock 1369.32075 +- 0.00022 + N x 21.528935 +- 0.000002, misfit 0.3 for 3
+gap between the two eclipses in sector 96: 21.52901 +- 0.00031 d
+two-hour bins away from the eclipse 1544 scatter 0.00023 five deepest (sector, day, turn, depth): [(96.0, 3927.0459, -0.194, 0.0034), (96.0, 3926.9626, -0.1994, 0.0027), (107.0, 4262.0964, 0.3687, 0.0021), (107.0, 4268.9297, -0.3151, 0.002), (2.0, 1366.3078, -0.1385, 0.0019)]
+bins near the second line-up (turn 0.48-0.52) 93 sectors [2.0, 29.0, 69.0, 96.0, 106.0, 107.0] mean depth 0.00003 +- 0.00004 deepest 0.00107
+sector 2 depth in circles of 0.8 1.3 1.9 2.6 pixels 0.1441 0.1439 0.1441 0.1438
+sector 29 depth in circles of 0.8 1.3 1.9 2.6 pixels 0.1480 0.1464 0.1468 0.1490
+sector 69 depth in circles of 0.8 1.3 1.9 2.6 pixels 0.1430 0.1430 0.1427 0.1420
+sector 96 depth in circles of 0.8 1.3 1.9 2.6 pixels 0.1309 0.1439 0.1435 0.1429
+sector 107 depth in circles of 0.8 1.3 1.9 2.6 pixels 0.1429 0.1431 0.1433 0.1430

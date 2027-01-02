@@ -1,0 +1,6 @@
+all visits, clock of the eclipses: K 56.13 58.74 e 0.5013 w 269.2 masses x sin3i 1.120 1.070
+misfit 49.0 for 46 with 1.45 km/s added
+apart by more than 68 km/s (12): K 56.19 59.39 e 0.4966 w 269.0 masses x sin3i 1.157 1.095
+apart by less than 75 km/s (16): K 56.07 57.23 e 0.5027 w 271.7 masses x sin3i 1.059 1.037
+visits drawn with replacement K 56.42+-1.62 59.03+-1.68 e 0.5043+-0.0169 masses 1.129+-0.057 1.079+-0.054, star 1 heavier in 1.000
+planted orbits, random swaps K 56.33+-0.86 58.91+-0.96 e 0.4999+-0.0093 masses 1.133+-0.034 1.084+-0.031, star 1 heavier in 1.000

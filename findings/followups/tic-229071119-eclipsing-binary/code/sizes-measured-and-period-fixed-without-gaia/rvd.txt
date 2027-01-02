@@ -1,0 +1,49 @@
+visits with two speeds 26 with one 10 Gaia reordered flag true in 12
+Gaia labels: cost 981.9 chi2 37043.5 for 45 | P 21.5295 e 0.9419 w 277.9 K 55.77 54.47 (+-2.98 2.80) mean -2.21 | masses x sin3i 0.056 0.057 | line-ups at eclipse phase -0.4914 (1.69 a) +0.2315 (0.06 a) | scatter 33.89, worst 74.8 km/s, visits >5 errors off 16, swapped 0
+labels free: cost 31.3 chi2 105.7 for 45 | P 21.5278 e 0.5003 w 269.7 K 56.23 58.89 (+-0.83 0.74) mean -1.42 | masses x sin3i 1.130 1.079 | line-ups at eclipse phase -0.4964 (1.50 a) +0.0018 (0.50 a) | scatter 1.83, worst 4.2 km/s, visits >5 errors off 0, swapped 12
+swapped against the reordered flag: [(1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (1, 1), (1, 1), (0, 0), (0, 0), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (0, 0), (1, 1), (0, 0), (0, 0), (1, 1)]
+-45.863 turn +0.266  -33.6 31.9  SWAP left over +3.6 -0.8
+-24.113 turn +0.276  32.7 -34.6       left over +1.5 +0.9
+202.430 turn -0.201  44.6 -44.4  SWAP left over +0.8 +0.3
+329.435 turn -0.302  -28.7 26.6       left over +0.1 -0.6
+381.166 turn +0.101  -60.4 55.5  SWAP left over -0.2 +0.8
+578.480 turn +0.266  32.1 -35.1       left over -0.4 +1.9
+857.302 turn +0.217  -41.0 41.5  SWAP left over +4.0 +1.4
+857.376 turn +0.221  -46.0 38.5  SWAP left over -1.6 -1.1
+857.552 turn +0.229  -46.1 37.1  SWAP left over -3.0 -1.3
+857.626 turn +0.232  37.6 -43.3       left over -0.2 -0.9
+953.836 turn -0.299  -29.7 29.8       left over -0.3 +1.9
+954.012 turn -0.291  -30.0 25.4       left over +0.7 -3.9
+1130.487 turn -0.094  57.4 -58.6  SWAP left over -0.2 -0.8
+1224.912 turn +0.292  25.0 -32.5       left over -3.2 -0.0
+1276.068 turn -0.332  22.4 -24.7  SWAP left over -0.6 -0.0
+1326.808 turn +0.025  25.0 -29.3       left over -1.1 +0.9
+1406.328 turn -0.281  -32.5 30.9       left over -0.1 -0.1
+1406.402 turn -0.278  29.2 -36.0  SWAP left over -2.3 -3.1
+1420.907 turn +0.396  16.0 -15.1       left over +2.9 +1.5
+1493.774 turn -0.219  42.6 -43.2  SWAP left over +1.3 -1.0
+1504.028 turn +0.257  34.5 -37.1       left over +0.9 +1.0
+1652.368 turn +0.147  47.0 -57.2       left over -3.6 -1.3
+1688.433 turn -0.178  50.3 -50.8  SWAP left over +1.9 -1.8
+1786.030 turn +0.356  16.9 -19.4       left over -1.7 +3.1
+1805.479 turn +0.259  32.2 -37.1       left over -1.0 +0.5
+1836.861 turn -0.283  32.2 -28.0  SWAP left over +1.4 +4.2
+visits with one speed: turn, single speed, expected speeds
+-45.937 +0.263  7.0 +- 2.2  expected 33.3 -37.8
+5.796 -0.335  -2.4 +- 3.4  expected -23.8 22.0
+852.373 -0.012  -2.5 +- 2.4  expected -18.2 16.2
+852.549 -0.004  -0.7 +- 2.3  expected -8.6 6.1
+852.623 -0.000  -4.3 +- 3.1  expected -4.4 1.7
+1080.837 -0.400  -2.8 +- 2.2  expected -14.8 12.6
+1317.552 -0.405  -1.9 +- 2.1  expected -14.2 12.0
+1326.382 +0.006  -2.2 +- 1.9  expected 3.9 -7.0
+1326.558 +0.014  1.5 +- 2.1  expected 13.7 -17.2
+1599.205 -0.322  -2.2 +- 2.3  expected -26.2 24.6
+labels free, other periods:
+  P 3.1042 cost 252.9 e 0.74 K 150.0 145.3
+  P 10.7678 cost 227.2 e 0.43 K 49.9 47.9
+  P 14.3523 cost 204.4 e 0.10 K 59.1 58.0
+  P 43.0472 cost 106.0 e 0.11 K 54.0 52.9
+  P 32.2851 cost 310.7 e 0.40 K 75.9 76.4
+  P 20.3164 cost 300.8 e 0.10 K 54.0 51.7
+  P 22.8800 cost 269.9 e 0.13 K 45.4 47.1
