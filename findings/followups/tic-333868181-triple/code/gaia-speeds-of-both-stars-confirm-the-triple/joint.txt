@@ -1,0 +1,56 @@
+visits 19 with lines closer than 56 km/s (blended) 2
+weak 3 kept 14
+speeds 28 passes 74
+everything                         misfit 93.1 | times 28.1/58 speeds 36.4/28 sky 28.5/74 | scatter 11.7 s | mA 0.69058 mB 0.74961 mC 0.2131 Pin 15.615 ecosw -0.22022 esinw -0.11662 i_in 90.95 dnode 1.2894 Pout 2504.9 eco -0.18454 eso -0.18106 lam 174.45 i_out 71.43 Om -72.994 V0 -32.708 dT -0.00035499 | e_in 0.2492 parallax 5.797
+   mA      0.69058 +- 0.01706
+   mB      0.74961 +- 0.01826
+   mC      0.21310 +- 0.00417
+   Pin     15.61541 +- 0.00000
+   ecosw   -0.22022 +- 0.00026
+   esinw   -0.11662 +- 0.00721
+   i_in    90.94960 +- 2.37991
+   dnode   1.28940 +- 2.01634
+   Pout    2504.90022 +- 5.88894
+   eco     -0.18454 +- 0.00563
+   eso     -0.18106 +- 0.00639
+   lam     174.45429 +- 0.69589
+   i_out   71.43023 +- 0.31663
+   Om      -72.99409 +- 0.49699
+   V0      -32.70769 +- 0.41107
+   dT      -0.00035 +- 0.00048
+times + speeds, no positions       misfit 60.4 | times 24.5/58 speeds 35.5/28 sky 24645.0/74 | scatter 10.9 s | mA 0.70035 mB 0.76236 mC 0.20587 Pin 15.615 ecosw -0.21991 esinw -0.12007 i_in 92.639 dnode -2.2508 Pout 2527 eco -0.19872 eso -0.19519 lam 176.43 i_out 79.228 Om -11.611 V0 -32.667 dT 0.00051431 | e_in 0.2506 parallax 5.539
+      errors: masses 0.020 0.021 0.008 e sin w 0.007 i_in 3.51 dnode 2.50 Pout 0.1 i_out 1.62
+times + positions, no speeds       misfit 53.6 | times 25.8/58 speeds 52.3/28 sky 27.8/74 | scatter 11.4 s | mA 0.65986 mB 0.70921 mC 0.20623 Pin 15.615 ecosw -0.22055 esinw -0.10336 i_in 90.771 dnode 2.658 Pout 2507.2 eco -0.18557 eso -0.17664 lam 174.06 i_out 71.422 Om -72.925 V0 -33.489 dT -0.00039177 | e_in 0.2436 parallax 5.797
+      errors: masses 0.046 0.051 0.010 e sin w 0.009 i_in 2.90 dnode 1.93 Pout 6.3 i_out 0.32
+times + positions + raw spectra    misfit 57.1 | times 26.1/58 speeds 45.0/28 sky 27.9/74 | scatter 11.4 s | mA 0.67304 mB 0.71702 mC 0.20784 Pin 15.615 ecosw -0.22047 esinw -0.10718 i_in 90.649 dnode 2.2569 Pout 2505.8 eco -0.18528 eso -0.17865 lam 174.24 i_out 71.409 Om -72.945 V0 -32.708 dT -0.00041233 | e_in 0.2451 parallax 5.797
+      errors: masses 0.031 0.033 0.007 e sin w 0.008 i_in 2.64 dnode 1.95 Pout 6.2 i_out 0.32
+no third star                      misfit 36622.3 | times 16329.0/58 speeds 771.0/28 sky 19503.5/74 | scatter 198.2 s | mA 1.0941 mB 0.79291 mC 1e-06 Pin 15.616 ecosw -0.199 esinw -0.29251 i_in 72.826 dnode -36.683 Pout 2504.9 eco -0.18462 eso -0.18115 lam 174.45 i_out 71.433 Om -82.567 V0 -30.093 dT 0.013234 | e_in 0.3538 parallax 5.747
+      errors: masses 0.051 0.040 0.000 e sin w 0.014 i_in 2.48 dnode 1.74 Pout 0.0 i_out 0.00
+speeds + times, outer period 2000  misfit 6424.6 | times 2097.5/58 speeds 231.0/28 sky 4095.9/74 | scatter 80.1 s | mA 0.91709 mB 0.90821 mC 0.16448 Pin 15.615 ecosw -0.22115 esinw -0.054346 i_in 91.904 dnode 10.276 Pout 2000 eco 0.34316 eso -0.54123 lam 241.02 i_out 51.865 Om -63.616 V0 -31.992 dT 0.00029273 | e_in 0.2277 parallax 5.757
+      errors: masses 0.022 0.022 0.003 e sin w 0.007 i_in 1.13 dnode 0.51 Pout 0.0 i_out 0.66
+relative tilt 0                    misfit 93.5 | times 29.0/58 speeds 36.0/28 sky 28.5/74 | scatter 11.7 s | mA 0.69133 mB 0.75054 mC 0.21317 Pin 15.615 ecosw -0.22022 esinw -0.11746 i_in 89.688 dnode 0 Pout 2504.4 eco -0.18493 eso -0.18114 lam 174.5 i_out 71.41 Om -73 V0 -32.708 dT -0.00043082 | e_in 0.2496 parallax 5.797
+      errors: masses 0.017 0.018 0.004 e sin w 0.007 i_in 1.57 dnode 0.00 Pout 5.9 i_out 0.32
+eclipse 171 primary BTJD 4417.1779 +- 14.1 s  2027-01-11 16:16 minus finding 16 s
+eclipse 171 secondary BTJD 4427.1675 +- 19.5 s  2027-01-21 16:01
+eclipse 172 primary BTJD 4432.7934 +- 14.2 s  2027-01-27 07:02 minus finding 16 s
+eclipse 172 secondary BTJD 4442.7828 +- 19.7 s  2027-02-06 06:47
+eclipse 182 primary BTJD 4588.9483 +- 15.7 s  2027-07-02 10:45 minus finding 20 s
+eclipse 182 secondary BTJD 4598.9363 +- 21.4 s  2027-07-12 10:28
+eclipse 183 primary BTJD 4604.5638 +- 15.8 s  2027-07-18 01:31 minus finding 20 s
+eclipse 183 secondary BTJD 4614.5516 +- 21.6 s  2027-07-28 01:14
+eclipse 193 primary BTJD 4760.7188 +- 16.3 s  2027-12-21 05:15 minus finding 25 s
+eclipse 193 secondary BTJD 4770.7054 +- 22.3 s  2027-12-31 04:55
+eclipse 194 primary BTJD 4776.3343 +- 16.3 s  2028-01-05 20:01 minus finding 26 s
+eclipse 194 secondary BTJD 4786.3208 +- 22.4 s  2028-01-15 19:41
+eclipse 205 primary BTJD 4948.1048 +- 15.7 s  2028-06-25 14:30 minus finding 32 s
+eclipse 205 secondary BTJD 4958.0907 +- 21.9 s  2028-07-05 14:10
+eclipse 206 primary BTJD 4963.7203 +- 15.6 s  2028-07-11 05:17 minus finding 32 s
+eclipse 206 secondary BTJD 4973.7063 +- 21.9 s  2028-07-21 04:57
+eclipse 217 primary BTJD 5135.4904 +- 15.1 s  2028-12-29 23:46 minus finding 34 s
+eclipse 217 secondary BTJD 5145.4781 +- 20.9 s  2029-01-08 23:28
+eclipse 218 primary BTJD 5151.1058 +- 15.1 s  2029-01-14 14:32 minus finding 34 s
+eclipse 218 secondary BTJD 5161.0939 +- 20.9 s  2029-01-24 14:15
+eclipse 229 primary BTJD 5322.8763 +- 16.6 s  2029-07-05 09:01 minus finding 29 s
+eclipse 229 secondary BTJD 5332.8686 +- 21.0 s  2029-07-15 08:50
+eclipse 230 primary BTJD 5338.4920 +- 17.0 s  2029-07-20 23:48 minus finding 28 s
+eclipse 230 secondary BTJD 5348.4846 +- 21.0 s  2029-07-30 23:37

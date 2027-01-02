@@ -1,0 +1,11 @@
+visits 19 with lines closer than 56 km/s (blended) 2
+weak 3 kept 14
+draws 1272
+step check: eclipse times differ by 0.6062 s, speeds by 0.00011 km/s
+eclipse times with our code: scatter (s) median 11.8, 16-84% 11.4 to 12.4
+misfit of 28 speeds (added error 2 km/s): best 29, 1% 33 median 100 worst 6677
+  best draws: misfit 29 system speed -32.6 masses 0.724 0.775 0.226 e sin w -0.112
+  best draws: misfit 29 system speed -32.7 masses 0.681 0.749 0.218 e sin w -0.106
+  best draws: misfit 30 system speed -32.7 masses 0.709 0.771 0.221 e sin w -0.103
+  best draws: misfit 30 system speed -32.6 masses 0.733 0.789 0.226 e sin w -0.109
+  best draws: misfit 30 system speed -32.6 masses 0.704 0.752 0.224 e sin w -0.103

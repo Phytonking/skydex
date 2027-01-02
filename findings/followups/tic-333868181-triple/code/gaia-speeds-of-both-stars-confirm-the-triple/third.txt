@@ -1,0 +1,6 @@
+third star speed in the visits: -18.5 to 12.9 km/s
+strength of a third set of lines, 1 = as strong as A or B: 0.010, misfit gain 0.1
+visits drawn again: 0.016 +- 0.053
+speeds of the third star shuffled: 0.021 +- 0.026
+nothing planted strength put in 0.000, found -0.003 +- 0.027
+planted: third star with 25.5% of the light strength put in 0.685, found 0.692 +- 0.027

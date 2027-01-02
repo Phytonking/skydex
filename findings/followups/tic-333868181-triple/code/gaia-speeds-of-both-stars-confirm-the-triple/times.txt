@@ -1,0 +1,2 @@
+primary eclipses measured again: 18, ours minus the finding: mean 0.6 s, scatter 5.1 s, largest 12.2 s (their error, median 10 s)
+secondary eclipses measured again: 16, ours minus the finding: mean 1.7 s, scatter 6.8 s, largest 11.0 s (their error, median 15 s)
