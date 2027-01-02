@@ -1,0 +1,2 @@
+templates 609309018 684805107 [-68.76271936 -14.20467546   0.55984255] [-27.92341562]
+scatter in this piece: two stars 0.0154 one star 0.0421

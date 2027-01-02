@@ -1,0 +1,12 @@
+702713072 BR gap by template [54.6 54.  54.5 54.3 54.5 54.3 55.7 54.5 51.5 53.9] | median 54.4, slow -99.1 fast -44.5 share of the fast one 0.56 | misfit two 3758 one 7214 (best template)
+702713072 B gap by template [53.1 54.2 53.8 54.  53.2 54.1 54.  55.1 52.7 54. ] | median 54.0, slow -99.8 fast -46.0 share of the fast one 0.56 | misfit two 2013 one 3156 (best template)
+702713072 R gap by template [55.9 54.1 55.  56.1 56.8 54.3 54.8 54.5 53.7 54. ] | median 54.6, slow -98.4 fast -43.2 share of the fast one 0.56 | misfit two 1622 one 3726 (best template)
+715113072 BR gap by template [32.  30.9 36.3 29.6 32.8 30.1 30.6 29.7 29.5 31.6] | median 30.7, slow -79.4 fast -48.2 share of the fast one 0.35 | misfit two 3627 one 3699 (best template)
+715113072 B gap by template [37.8 40.9 37.6 38.  36.3 40.  38.6 39.  31.5 37.7] | median 37.9, slow -74.4 fast -36.2 share of the fast one 0.28 | misfit two 1813 one 1838 (best template)
+715113072 R gap by template [31.2 30.6 30.9 29.7 31.9 30.1 29.4 29.9 29.3 31.5] | median 30.3, slow -81.1 fast -50.4 share of the fast one 0.38 | misfit two 1797 one 1841 (best template)
+single giants fitted as pairs: 45, misfit ratio one/two: median 1.00 max 1.55; gaps with share above .3: [ 2. 11. 14. 17. 10.  2.  1.  8.  0.  9.  1.  7.  4.  0.  2. 14. 11. 14.
+  5. 11. 18. 13. 23.  1.  9.  0.  1.]
+planted gap 20: found 20.2 +- 1.7, share 0.51 +- 0.08
+planted gap 35: found 34.8 +- 1.4, share 0.48 +- 0.04
+planted gap 50: found 49.6 +- 1.1, share 0.51 +- 0.02
+planted gap 65: found 65.0 +- 0.6, share 0.51 +- 0.03

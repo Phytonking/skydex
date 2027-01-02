@@ -1,0 +1,2 @@
+light share free | real K1 25.8 K2 36.3, drawn-again errors 9.8 9.9, sum 9.4 | 24 invented sets: true scatter 1.5 1.6 sum 2.1, drawn-again errors 2.6 2.0 sum 3.2
+light share held | real K1 25.0 K2 37.2, drawn-again errors 6.0 7.9, sum 8.6 | 24 invented sets: true scatter 1.5 1.6 sum 2.1, drawn-again errors 2.5 1.9 sum 3.2
