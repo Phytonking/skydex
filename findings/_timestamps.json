@@ -19546,6 +19546,10 @@
       "at": "2027-01-02T19:00:23Z",
       "sha": "d1898fb"
     },
+    "cfht-d4tnol/light-on-the-orbit-2021-2022": {
+      "at": "2027-01-02T19:11:05Z",
+      "sha": "035ab03"
+    },
     "chandra-j004215-410649/hubble-companion-test": {
       "at": "2026-12-13T17:55:44Z",
       "sha": "f080ecc"
@@ -25775,6 +25779,9 @@
     ],
     "cfht-d4tnod/seen-again-2021-2022": [
       "findings/followups/cfht-d4tnod/assets/seen-again-2021-2022/d4tnod.png"
+    ],
+    "cfht-d4tnol/light-on-the-orbit-2021-2022": [
+      "findings/followups/cfht-d4tnol/assets/light-on-the-orbit-2021-2022/d4tnol.png"
     ],
     "chiminigagua-moon/chiminigagua-nine-dates": [
       "findings/followups/chiminigagua-moon/assets/chiminigagua-nine-dates/forecast.webp",
@@ -34146,7 +34153,8 @@
     "6949": "/jodrell-glitch-table-rows",
     "6950": "/oppenheimer-2001-white-dwarfs-gaia-dr4",
     "6951": "/vizier-position-pair-blocks",
-    "6952": "/fourteen-stars-with-deep-or-repeated-fadings#followup-asas-sn-confirms-six-one-is-faint-now"
+    "6952": "/fourteen-stars-with-deep-or-repeated-fadings#followup-asas-sn-confirms-six-one-is-faint-now",
+    "6953": "/cfht-d4tnol#followup-light-on-the-orbit-2021-2022"
   },
   "verifications": {
     "jws059": [
