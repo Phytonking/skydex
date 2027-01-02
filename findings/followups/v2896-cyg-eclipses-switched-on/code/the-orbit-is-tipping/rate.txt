@@ -1,0 +1,16 @@
+('tilt', 1, 0.3, 2.5, None) -0.373 +- 0.030 deg/yr, tilt in 2022.0 79.86, scatter 0.13
+('both', 1, 0.3, 2.5, None) -0.304 +- 0.032 deg/yr, tilt in 2022.0 79.11, scatter 0.13
+('tilt', 0, 0.3, 2.5, None) -0.419 +- 0.034 deg/yr, tilt in 2022.0 80.59, scatter 0.14
+('both', 0, 0.3, 2.5, None) -0.396 +- 0.023 deg/yr, tilt in 2022.0 79.99, scatter 0.11
+('tilt', 1, 0.15, 2.5, None) -0.377 +- 0.030 deg/yr, tilt in 2022.0 79.85, scatter 0.13
+('tilt', 1, 0.5, 2.5, None) -0.361 +- 0.029 deg/yr, tilt in 2022.0 79.71, scatter 0.12
+('tilt', 1, 0.3, 1.5, None) -0.370 +- 0.025 deg/yr, tilt in 2022.0 79.94, scatter 0.11
+('tilt', 1, 0.3, 3.5, None) -0.349 +- 0.044 deg/yr, tilt in 2022.0 79.41, scatter 0.17
+no eclipses at all below a tilt of 60.9 deg; at the present rate reached in 2073
+2019.6: tilt 80.74, whole eclipse 6.295 h, width at half depth 3.133 h
+2024.5: tilt 78.94, whole eclipse 6.153 h, width at half depth 3.133 h
+deepest main eclipse with a tilt of 90 deg and the same extra light: 0.50 mag
+straight line back to 1950: tilt 73.3 from the line of sight, main eclipse 0.12 mag
+straight line back to 1984: tilt 86.0 from the line of sight, main eclipse 0.40 mag
+straight line back to 1999: tilt 88.4 from the line of sight, main eclipse 0.46 mag
+straight line back to 2015: tilt 82.5 from the line of sight, main eclipse 0.31 mag

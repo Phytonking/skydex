@@ -1,0 +1,3 @@
+real: tilt fits better by 129
+fade made by light: tilt fits better by median -145, lowest -193, highest -78 (54 sets)
+fade made by tilt : tilt fits better by median 154, lowest 104, highest 193 (54 sets)

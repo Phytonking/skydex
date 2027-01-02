@@ -1,0 +1,2 @@
+without the 30-minute sectors, fade made by light: tilt fits better by median -44, lowest -57, highest -35 (40 sets)
+without the 30-minute sectors, fade made by tilt : tilt fits better by median 32, lowest 15, highest 51 (40 sets)

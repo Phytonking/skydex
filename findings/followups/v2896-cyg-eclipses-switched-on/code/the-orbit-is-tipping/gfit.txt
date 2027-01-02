@@ -1,0 +1,6 @@
+main g n 110 | tilt at BTJD 1000 82.39 deg, change -0.295 deg/yr, clock -37 s -17 s/yr, extra light 0.285, scatter 0.0054 | no change worse by 10.4 | extra light instead: -0.3, +0.0122/yr
+main bp n 107 | tilt at BTJD 1000 81.58 deg, change -0.234 deg/yr, clock -14 s -52 s/yr, extra light 0.252, scatter 0.0052 | no change worse by 7.9 | extra light instead: 0.1, +0.0112/yr
+main rp n 107 | tilt at BTJD 1000 81.39 deg, change -0.328 deg/yr, clock +49 s -19 s/yr, extra light 0.256, scatter 0.0063 | no change worse by 13.0 | extra light instead: -1.1, +0.0176/yr
+without the common part taken out g n 110 | tilt at BTJD 1000 85.89 deg, change -0.719 deg/yr, clock -22 s -25 s/yr, extra light 0.310, scatter 0.0051 | no change worse by 12.8 | extra light instead: -2.4, +0.0137/yr
+3.5 px g n 110 | tilt at BTJD 1000 82.37 deg, change -0.307 deg/yr, clock -36 s -21 s/yr, extra light 0.278, scatter 0.0055 | no change worse by 9.6 | extra light instead: 0.0, +0.0125/yr
+redrawn passes (60): tilt 82.47 +- 1.04, change -0.297 +- 0.105 deg/yr, >= 0 in 0; clock drift -24 +- 36 s/yr
