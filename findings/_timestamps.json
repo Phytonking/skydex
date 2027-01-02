@@ -19570,6 +19570,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "cra-recurrent-nova-1905-1948/partner-every-2-days": {
+      "at": "2027-01-02T18:38:36Z",
+      "sha": "9decd66"
+    },
     "css-j120035-3-035530-fading-eclipses/third-star-not-on-36-day-orbit": {
       "at": "2026-12-26T02:23:47Z",
       "sha": "24163b9"
@@ -23961,6 +23965,10 @@
     "six-wide-pairs-eclipsing-every-181-days-to-four-years/the-181-day-pair-is-two-giants": {
       "at": "2027-01-02T17:57:57Z",
       "sha": "2057534"
+    },
+    "sixteen-giant-stars-eclipsed-on-long-orbits/fourteen-confirmed-two-weighed": {
+      "at": "2027-01-02T18:38:56Z",
+      "sha": "9b5515e"
     },
     "sixty-stars-pattern-przybylskis-star/two-hundred-thirty-one-more-stars": {
       "at": "2027-01-01T10:35:32Z",
@@ -34097,7 +34105,9 @@
     "6934": "/toi-503-b-orbit-tilt",
     "6935": "/ngc6822-vst-new-variables-scheve",
     "6936": "/rosat-observation-log-mjd-day",
-    "6937": "/swift-lsxps-summer-time"
+    "6937": "/swift-lsxps-summer-time",
+    "6938": "/sixteen-giant-stars-eclipsed-on-long-orbits#followup-fourteen-confirmed-two-weighed",
+    "6939": "/cra-recurrent-nova-1905-1948#followup-partner-every-2-days"
   },
   "verifications": {
     "jws059": [
