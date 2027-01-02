@@ -13928,6 +13928,10 @@
       "at": "2026-12-15T17:45:10Z",
       "sha": "fe0f490"
     },
+    "rr-lyrae-stars-rarely-fall-silent": {
+      "at": "2027-01-02T19:55:14Z",
+      "sha": "46928ee"
+    },
     "rr245-companion-test": {
       "at": "2026-12-26T04:19:46Z",
       "sha": "8aad6da"
@@ -34245,7 +34249,9 @@
     "6971": "/cosmos-web-vanished-high-z-galaxies",
     "6972": "/kic-6775861-3d",
     "6973": "/hidden-third-stars-rest",
-    "6974": "/roman-1028-red-star-two-hour-variation#followup-close-pair-fits-single-star-at-break-up"
+    "6974": "/roman-1028-red-star-two-hour-variation#followup-close-pair-fits-single-star-at-break-up",
+    "6975": "/rr-lyrae-stars-rarely-fall-silent",
+    "6976": "/kic-6775861-3d"
   },
   "verifications": {
     "jws059": [
