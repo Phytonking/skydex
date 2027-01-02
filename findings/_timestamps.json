@@ -16936,6 +16936,10 @@
       "at": "2026-12-30T12:07:35Z",
       "sha": "58925de"
     },
+    "toi-503-b-orbit-tilt": {
+      "at": "2027-01-02T18:16:09Z",
+      "sha": "8152821"
+    },
     "toi-5069-b": {
       "at": "2026-12-18T14:23:11Z",
       "sha": "2606462"
@@ -34081,7 +34085,9 @@
     "6930": "/six-wide-pairs-eclipsing-every-181-days-to-four-years#followup-the-181-day-pair-is-two-giants",
     "6931": "/white-dwarf-two-masses",
     "6932": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-roman-check-of-39-luna-2024-stars",
-    "6933": "/lofar-sharp-images-candidate-hosts"
+    "6933": "/lofar-sharp-images-candidate-hosts",
+    "6934": "/toi-503-b-orbit-tilt",
+    "6935": "/ngc6822-vst-new-variables-scheve"
   },
   "verifications": {
     "jws059": [
