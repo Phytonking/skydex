@@ -6864,6 +6864,10 @@
       "at": "2026-12-10T12:24:35Z",
       "sha": "bc0a247"
     },
+    "gaia-dr4-orbit-columns": {
+      "at": "2027-01-02T17:16:57Z",
+      "sha": "c053323"
+    },
     "gaia-dr4-outer-belt-basalt-candidates": {
       "at": "2027-01-01T01:00:16Z",
       "sha": "a9c2d79"
@@ -9075,6 +9079,10 @@
     "jmrd258": {
       "at": "2026-12-17T11:43:50Z",
       "sha": "205951d"
+    },
+    "jodrell-glitch-table-rows": {
+      "at": "2027-01-02T17:16:39Z",
+      "sha": "c828c21"
     },
     "joint-pta-gaia-roman-sgwb-spectrum": {
       "at": "2026-12-12T20:51:30Z",
@@ -18076,6 +18084,10 @@
       "at": "2027-01-02T16:53:21Z",
       "sha": "c2ae0db"
     },
+    "vizier-unit-labels-eight-tables": {
+      "at": "2027-01-02T17:17:18Z",
+      "sha": "6c2f6ef"
+    },
     "vlass-askap-extragalactic-radio-variables": {
       "at": "2026-12-19T07:55:25Z",
       "sha": "eebfaf9"
@@ -18579,6 +18591,10 @@
     "white-dwarf-candidates-too-faint-for-gaia": {
       "at": "2026-12-31T15:29:38Z",
       "sha": "b18dbdd"
+    },
+    "white-dwarf-catalogue-masses-new-physics-limits": {
+      "at": "2027-01-02T17:17:37Z",
+      "sha": "2628ea4"
     },
     "white-dwarf-clocks-no-drift": {
       "at": "2026-12-29T05:24:51Z",
@@ -19686,9 +19702,21 @@
       "at": "2027-01-02T09:46:30Z",
       "sha": "6168038"
     },
+    "dso0229-tilted-scattered-tno-2009-2018/stable-for-100-million-years": {
+      "at": "2027-01-02T17:18:23Z",
+      "sha": "d3cc938"
+    },
+    "dso0235-polar-orbit-tno-2013-2022/hundred-million-year-orbit": {
+      "at": "2027-01-02T17:18:18Z",
+      "sha": "f413977"
+    },
     "dso0237-neptune-crossing-tno-2012-2025/temporary-companion-of-neptune": {
       "at": "2027-01-02T16:34:51Z",
       "sha": "2cabd2d"
+    },
+    "dso0616-detached-region-tno-2003-2020/in-and-out-of-7-3-resonance": {
+      "at": "2027-01-02T17:17:50Z",
+      "sha": "3af147f"
     },
     "dso0735-tno-near-7-3-resonance-2005-2018/locked-in-7-3-resonance": {
       "at": "2027-01-02T16:34:47Z",
@@ -19701,6 +19729,10 @@
     "dso0749-steep-tno-47-au-2006/same-body-as-dso0740": {
       "at": "2027-01-01T08:01:32Z",
       "sha": "5694680"
+    },
+    "dso0877-kuiper-belt-tno-2014-2023/locked-in-5-3-resonance": {
+      "at": "2027-01-02T17:18:03Z",
+      "sha": "556fbc3"
     },
     "dso0920-classical-tno-2007-2021/dso0920-same-object-reported-26-december": {
       "at": "2026-12-30T16:09:18Z",
@@ -24866,6 +24898,10 @@
       "at": "2026-12-28T00:33:42Z",
       "sha": "eda2ebc"
     },
+    "two-giant-stars-eclipsed-every-two-years-and-every-seven-months/both-orbits-measured-with-gaia": {
+      "at": "2027-01-02T17:16:18Z",
+      "sha": "162c73b"
+    },
     "two-giants-blue-outbursts-hendrik/first-outburst-complete-no-repeat-since-2014": {
       "at": "2026-12-27T16:03:23Z",
       "sha": "e606638"
@@ -25708,11 +25744,23 @@
     "dso0192-tno-36-56-au-2019/dso0192-first-published-as-hogmanay": [
       "findings/followups/dso0192-tno-36-56-au-2019/assets/dso0192-first-published-as-hogmanay/hogmanay-orbit-and-four-nights.webp"
     ],
+    "dso0229-tilted-scattered-tno-2009-2018/stable-for-100-million-years": [
+      "findings/followups/dso0229-tilted-scattered-tno-2009-2018/assets/stable-for-100-million-years/figure.webp"
+    ],
+    "dso0235-polar-orbit-tno-2013-2022/hundred-million-year-orbit": [
+      "findings/followups/dso0235-polar-orbit-tno-2013-2022/assets/hundred-million-year-orbit/figure.webp"
+    ],
     "dso0237-neptune-crossing-tno-2012-2025/temporary-companion-of-neptune": [
       "findings/followups/dso0237-neptune-crossing-tno-2012-2025/assets/temporary-companion-of-neptune/figure.webp"
     ],
+    "dso0616-detached-region-tno-2003-2020/in-and-out-of-7-3-resonance": [
+      "findings/followups/dso0616-detached-region-tno-2003-2020/assets/in-and-out-of-7-3-resonance/figure.webp"
+    ],
     "dso0735-tno-near-7-3-resonance-2005-2018/locked-in-7-3-resonance": [
       "findings/followups/dso0735-tno-near-7-3-resonance-2005-2018/assets/locked-in-7-3-resonance/figure.webp"
+    ],
+    "dso0877-kuiper-belt-tno-2014-2023/locked-in-5-3-resonance": [
+      "findings/followups/dso0877-kuiper-belt-tno-2014-2023/assets/locked-in-5-3-resonance/figure.webp"
     ],
     "dso1014-scattered-disc-tno-71-au-2008-2023/locked-in-11-3-resonance": [
       "findings/followups/dso1014-scattered-disc-tno-71-au-2008-2023/assets/locked-in-11-3-resonance/figure.webp"
@@ -33929,6 +33977,7 @@
     "6882": "/shcg009-subaru-decam-detached-tno#followup-which-nights-decide-the-class",
     "6883": "/tic-328034754-disappearing-eclipses#followup-eclipses-of-2026-are-late-not-shallow",
     "6884": "/hidden-third-stars-close-pairs",
+    "6885": "/white-dwarf-catalogue-masses-new-physics-limits",
     "6886": "/supergiants-of-1964-list-gaia-dr4",
     "6887": "/double-stars-1985-gaia-dr4",
     "6888": "/makemake-mk2-mutual-events",
@@ -33940,6 +33989,7 @@
     "6894": "/uranus-subaru-2008-2024",
     "6895": "/gdr4-mdwarf-astrometric-bd-candidates#followup-three-orbits-check",
     "6896": "/six-published-orbit-tilts-against-gaia-dr4#followup-tilts-from-2005",
+    "6897": "/vizier-unit-labels-eight-tables",
     "6898": "/j0821-2348-changing-look-agn-xray#followup-desi-quasar-check",
     "6899": "/exoplanet-archive-cks7-stellar-density-unit",
     "6900": "/decam-2025-four-distant-worlds",
@@ -33947,11 +33997,18 @@
     "6902": "/dso1014-scattered-disc-tno-71-au-2008-2023#followup-locked-in-11-3-resonance",
     "6903": "/dso0735-tno-near-7-3-resonance-2005-2018#followup-locked-in-7-3-resonance",
     "6904": "/dso0121-red-scattered-tno-2014-2019#followup-locked-in-5-2-resonance",
+    "6905": "/gaia-dr4-orbit-columns",
     "6906": "/star-with-two-eclipses-23-days-apart-every-513-days#followup-gaia-speeds-confirm-a-giant-and-a-warmer-star",
     "6907": "/gj-3822-b-second-telescope",
     "6908": "/vizier-position-pair-blocks",
     "6909": "/gaia-dr4-single-lined-orbits-of-double-lined-stars",
-    "6910": "/sky-hunt-itf-links-2026-12"
+    "6910": "/sky-hunt-itf-links-2026-12",
+    "6911": "/jodrell-glitch-table-rows",
+    "6912": "/two-giant-stars-eclipsed-every-two-years-and-every-seven-months#followup-both-orbits-measured-with-gaia",
+    "6913": "/dso0616-detached-region-tno-2003-2020#followup-in-and-out-of-7-3-resonance",
+    "6914": "/dso0877-kuiper-belt-tno-2014-2023#followup-locked-in-5-3-resonance",
+    "6915": "/dso0229-tilted-scattered-tno-2009-2018#followup-stable-for-100-million-years",
+    "6916": "/dso0235-polar-orbit-tno-2013-2022#followup-hundred-million-year-orbit"
   },
   "verifications": {
     "jws059": [
