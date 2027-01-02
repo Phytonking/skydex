@@ -1,0 +1,32 @@
+planted (155, 130, 2.5, 5, 5, 110, 110) free 0 found KA 123.1 KB 118.5 e 0.325 axis 183.1 shift +0.000 d masses A 4.18 B 4.34  chi2 6522.9
+planted (155, 130, 2.5, 5, 5, 110, 110) free 1 found KA 98.8 KB 143.7 e 0.325 axis 183.1 shift +0.000 d masses A 5.10 B 3.51  chi2 6731.4
+planted (155, 130, 2.5, 5, 5, 110, 110) free 2 found KA 165.7 KB 125.4 e 0.325 axis 183.1 shift +0.000 d masses A 6.42 B 8.48  chi2 6521.4
+planted (155, 130, 2.5, 5, 5, 110, 110) free 3 found KA 154.3 KB 131.4 e 0.325 axis 183.1 shift +0.000 d masses A 6.48 B 7.60  chi2 6255.9
+planted (155, 130, 2.5, 5, 5, 110, 110) same 0 found KA 135.8 KB 120.9 e 0.325 axis 183.1 shift +0.000 d masses A 4.81 B 5.41 light B/A 2.69 chi2 6741.2
+planted (155, 130, 2.5, 5, 5, 110, 110) same 1 found KA 146.8 KB 138.4 e 0.325 axis 183.1 shift +0.000 d masses A 6.80 B 7.21 light B/A 2.28 chi2 6922.9
+planted (155, 130, 2.5, 5, 5, 110, 110) same 2 found KA 182.0 KB 122.0 e 0.325 axis 183.1 shift +0.000 d masses A 6.81 B 10.16 light B/A 3.10 chi2 6668.0
+planted (155, 130, 2.5, 5, 5, 110, 110) same 3 found KA 111.5 KB 150.6 e 0.325 axis 183.1 shift +0.000 d masses A 6.24 B 4.62 light B/A 1.63 chi2 6455.3
+planted (100, 150, 2.5, 5, 5, 110, 110) free 0 found KA 121.6 KB 120.0 e 0.325 axis 183.1 shift +0.000 d masses A 4.23 B 4.29  chi2 6538.9
+planted (100, 150, 2.5, 5, 5, 110, 110) free 1 found KA 97.7 KB 145.3 e 0.325 axis 183.1 shift +0.000 d masses A 5.18 B 3.48  chi2 6714.4
+planted (100, 150, 2.5, 5, 5, 110, 110) free 2 found KA 115.1 KB 147.9 e 0.325 axis 183.1 shift +0.000 d masses A 6.17 B 4.81  chi2 6523.4
+planted (100, 150, 2.5, 5, 5, 110, 110) free 3 found KA 97.1 KB 150.9 e 0.325 axis 183.1 shift +0.000 d masses A 5.60 B 3.61  chi2 6245.2
+planted (100, 150, 2.5, 5, 5, 110, 110) same 0 found KA 68.3 KB 148.1 e 0.325 axis 183.1 shift +0.000 d masses A 4.19 B 1.93 light B/A 2.26 chi2 6770.5
+planted (100, 150, 2.5, 5, 5, 110, 110) same 1 found KA 105.3 KB 145.5 e 0.325 axis 183.1 shift +0.000 d masses A 5.52 B 4.00 light B/A 2.86 chi2 6916.4
+planted (100, 150, 2.5, 5, 5, 110, 110) same 2 found KA 151.4 KB 131.4 e 0.325 axis 183.1 shift +0.000 d masses A 6.35 B 7.31 light B/A 4.21 chi2 6686.5
+planted (100, 150, 2.5, 5, 5, 110, 110) same 3 found KA 66.2 KB 160.9 e 0.325 axis 183.1 shift +0.000 d masses A 5.01 B 2.06 light B/A 1.79 chi2 6429.2
+planted (140, 140, 1.0, 5, 5, 110, 110) free 0 found KA 127.1 KB 118.8 e 0.325 axis 183.1 shift +0.000 d masses A 4.34 B 4.64  chi2 6525.6
+planted (140, 140, 1.0, 5, 5, 110, 110) free 1 found KA 139.4 KB 139.5 e 0.325 axis 183.1 shift +0.000 d masses A 6.55 B 6.55  chi2 6728.4
+planted (140, 140, 1.0, 5, 5, 110, 110) free 2 found KA 130.7 KB 165.5 e 0.325 axis 183.1 shift +0.000 d masses A 8.76 B 6.92  chi2 6519.8
+planted (140, 140, 1.0, 5, 5, 110, 110) free 3 found KA 111.7 KB 160.9 e 0.325 axis 183.1 shift +0.000 d masses A 7.22 B 5.01  chi2 6258.6
+planted (140, 140, 1.0, 5, 5, 110, 110) same 0 found KA 133.0 KB 129.7 e 0.325 axis 183.1 shift +0.000 d masses A 5.41 B 5.55 light B/A 1.05 chi2 6744.7
+planted (140, 140, 1.0, 5, 5, 110, 110) same 1 found KA 144.5 KB 138.9 e 0.325 axis 183.1 shift +0.000 d masses A 6.74 B 7.00 light B/A 1.07 chi2 6912.6
+planted (140, 140, 1.0, 5, 5, 110, 110) same 2 found KA 154.9 KB 125.1 e 0.325 axis 183.1 shift +0.000 d masses A 5.92 B 7.33 light B/A 1.22 chi2 6688.3
+planted (140, 140, 1.0, 5, 5, 110, 110) same 3 found KA 122.6 KB 153.4 e 0.325 axis 183.1 shift +0.000 d masses A 7.05 B 5.64 light B/A 0.80 chi2 6442.8
+planted (155, 130, 2.5, 4, 1, 110, 160) free 0 found KA 123.3 KB 117.5 e 0.325 axis 183.1 shift +0.000 d masses A 4.11 B 4.31  chi2 6518.1
+planted (155, 130, 2.5, 4, 1, 110, 160) free 1 found KA 141.3 KB 139.0 e 0.325 axis 183.1 shift +0.000 d masses A 6.59 B 6.70  chi2 6733.5
+planted (155, 130, 2.5, 4, 1, 110, 160) free 2 found KA 165.7 KB 124.4 e 0.325 axis 183.1 shift +0.000 d masses A 6.32 B 8.42  chi2 6518.8
+planted (155, 130, 2.5, 4, 1, 110, 160) free 3 found KA 157.0 KB 139.0 e 0.325 axis 183.1 shift +0.000 d masses A 7.35 B 8.30  chi2 6254.3
+planted (155, 130, 2.5, 4, 1, 110, 160) same 0 found KA 214.2 KB 106.9 e 0.325 axis 183.1 shift +0.000 d masses A 6.65 B 13.33 light B/A 2.74 chi2 6824.0
+planted (155, 130, 2.5, 4, 1, 110, 160) same 1 found KA 156.2 KB 138.9 e 0.325 axis 183.1 shift +0.000 d masses A 7.30 B 8.21 light B/A 1.61 chi2 7005.2
+planted (155, 130, 2.5, 4, 1, 110, 160) same 2 found KA 214.5 KB 118.4 e 0.325 axis 183.1 shift +0.000 d masses A 7.93 B 14.36 light B/A 2.35 chi2 6760.8
+planted (155, 130, 2.5, 4, 1, 110, 160) same 3 found KA 182.3 KB 113.3 e 0.325 axis 183.1 shift +0.000 d masses A 5.97 B 9.61 light B/A 2.08 chi2 6491.5

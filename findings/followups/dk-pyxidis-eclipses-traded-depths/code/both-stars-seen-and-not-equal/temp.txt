@@ -1,0 +1,35 @@
+A template 4 width 160 | B template 1 width 160 | KA 75 KB 144 means 21 33 strength A 0.37 B 0.81 chi2 7622
+A template 4 width 220 | B template 1 width 160 | KA 56 KB 135 means 13 39 strength A 0.39 B 0.79 chi2 7624
+A template 4 width 220 | B template 1 width 110 | KA 33 KB 139 means 11 43 strength A 0.45 B 0.67 chi2 7631
+A template 4 width 110 | B template 1 width 160 | KA 92 KB 146 means 26 29 strength A 0.34 B 0.84 chi2 7639
+A template 4 width 160 | B template 1 width 110 | KA 53 KB 152 means 21 35 strength A 0.43 B 0.70 chi2 7663
+A template 4 width 110 | B template 1 width 110 | KA 76 KB 159 means 29 28 strength A 0.39 B 0.74 chi2 7702
+A template 4 width 220 | B template 1 width 40 | KA 16 KB 146 means 13 45 strength A 0.51 B 0.57 chi2 7705
+A template 4 width 40 | B template 1 width 160 | KA 114 KB 144 means 32 26 strength A 0.31 B 0.90 chi2 7706
+A template 4 width 110 | B template 1 width 220 | KA 91 KB 133 means 18 34 strength A 0.30 B 0.93 chi2 7730
+A template 4 width 160 | B template 1 width 220 | KA 82 KB 131 means 15 35 strength A 0.32 B 0.91 chi2 7733
+A template 4 width 160 | B template 1 width 40 | KA 28 KB 161 means 20 38 strength A 0.50 B 0.57 chi2 7767
+A template 1 width 220 | B template 4 width 110 | KA 47 KB 147 means -1 54 strength A 0.65 B 0.47 chi2 7768
+A template 4 width 40 | B template 1 width 220 | KA 95 KB 126 means 10 36 strength A 0.27 B 0.97 chi2 7768
+A template 4 width 220 | B template 1 width 220 | KA 78 KB 126 means 12 37 strength A 0.32 B 0.92 chi2 7770
+A template 4 width 40 | B template 1 width 110 | KA 97 KB 157 means 34 24 strength A 0.36 B 0.80 chi2 7795
+A template 1 width 160 | B template 4 width 110 | KA 82 KB 143 means -1 45 strength A 0.52 B 0.54 chi2 7805
+A template 1 width 220 | B template 4 width 160 | KA 34 KB 145 means -2 57 strength A 0.68 B 0.46 chi2 7824
+A template 1 width 220 | B template 4 width 40 | KA 26 KB 146 means -5 66 strength A 0.72 B 0.42 chi2 7832
+A template 4 width 110 | B template 1 width 40 | KA 55 KB 173 means 31 26 strength A 0.46 B 0.63 chi2 7835
+A template 5 width 110 | B template 5 width 110 | KA 154 KB 117 means -9 40 strength A 0.23 B 0.69 chi2 7841
+A template 5 width 40 | B template 5 width 110 | KA 141 KB 121 means -3 39 strength A 0.24 B 0.68 chi2 7845
+A template 5 width 160 | B template 5 width 110 | KA 153 KB 113 means -21 42 strength A 0.22 B 0.70 chi2 7848
+A template 1 width 110 | B template 4 width 110 | KA 107 KB 136 means -3 42 strength A 0.44 B 0.59 chi2 7851
+A template 1 width 160 | B template 4 width 160 | KA 65 KB 140 means -3 48 strength A 0.54 B 0.54 chi2 7856
+A template 5 width 220 | B template 5 width 110 | KA 145 KB 104 means -44 47 strength A 0.21 B 0.71 chi2 7859
+A template 4 width 110 | B template 5 width 110 | KA 185 KB 108 means -22 39 strength A 0.18 B 0.73 chi2 7895
+A template 4 width 160 | B template 5 width 110 | KA 175 KB 106 means -32 42 strength A 0.18 B 0.73 chi2 7896
+A template 4 width 40 | B template 5 width 110 | KA 203 KB 106 means -23 38 strength A 0.16 B 0.75 chi2 7899
+A template 4 width 220 | B template 5 width 110 | KA 161 KB 99 means -58 46 strength A 0.18 B 0.74 chi2 7900
+A template 1 width 110 | B template 4 width 160 | KA 96 KB 130 means -9 44 strength A 0.43 B 0.60 chi2 7901
+same template 1 (1, 220) (1, 160) [122. 145.  27.  30.] [0.5  0.92] 8083
+same template 2 (2, 40) (2, 110) [120. 113.  -7.  40.] [0.26 0.79] 8234
+same template 3 (3, 40) (3, 40) [150. 127.  -6.  30.] [0.23 0.62] 7996
+same template 4 (4, 110) (4, 110) [150. 119. -10.  38.] [0.22 0.64] 8215
+same template 5 (5, 110) (5, 110) [154. 117.  -9.  40.] [0.23 0.69] 7841

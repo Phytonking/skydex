@@ -1,0 +1,13 @@
+size ratio 0.60: turn 0.763 +- 0.047 deg/yr, tilt 75.3 +- 0.0, light B/A 2.72 +- 0.09, sizes 0.110 0.183 | first eclipse absent until 1960, second absent 2066 to 2196 | 1991.2: 0.032 0.093
+size ratio 0.65: turn 0.756 +- 0.045 deg/yr, tilt 75.1 +- 0.0, light B/A 2.31 +- 0.07, sizes 0.116 0.179 | first eclipse absent until 1960, second absent 2066 to 2198 | 1991.2: 0.031 0.094
+size ratio 1.00: turn 0.733 +- 0.043 deg/yr, tilt 74.7 +- 0.0, light B/A 0.94 +- 0.03, sizes 0.150 0.150 | first eclipse absent until 1962, second absent 2064 to 2206 | 1991.2: 0.030 0.096
+size ratio 1.30: turn 0.743 +- 0.044 deg/yr, tilt 74.9 +- 0.1, light B/A 0.55 +- 0.02, sizes 0.168 0.129 | first eclipse absent until 1960, second absent 2064 to 2202 | 1991.2: 0.031 0.095
+misfit ratio 0.65 minus equal: -5.2 +- 8.0
+edge darkening 0.15 ratio 0.65 turn 0.765 misfit 1161.0 light 2.32
+edge darkening 0.15 ratio 1.00 turn 0.739 misfit 1172.5 light 0.96
+edge darkening 0.35 ratio 0.65 turn 0.747 misfit 1155.4 light 2.29
+edge darkening 0.35 ratio 1.00 turn 0.727 misfit 1156.6 light 0.93
+free spectra: masses A 6.8 B 8.4, distance 35.1 solar radii, sizes A 4.1 B 6.3, tides against equal stars of the same total 1.15
+shared spectrum: masses A 6.6 B 7.5, distance 34.2 solar radii, sizes A 4.0 B 6.1, tides against equal stars of the same total 1.22
+B-star template 5: masses A 5.2 B 6.8, distance 32.4 solar radii, sizes A 3.8 B 5.8, tides against equal stars of the same total 1.10
+equal stars of the entry: masses A 6.5 B 6.5, distance 33.4 solar radii, sizes A 3.9 B 6.0, tides against equal stars of the same total 1.35

@@ -1,0 +1,36 @@
+KA 155 KB 130 template 5, closest approach: 10 spectra, mean speed 30, strength A 0.25 B 0.65; B stronger in 10
+KA 155 KB 130 template 5, long side: 23 spectra, mean speed 30, strength A 0.25 B 0.69; B stronger in 23
+   all spectra: B/A 2.65, misfit 7917; equal light +2549
+KA 155 KB 130 template 4, closest approach: 10 spectra, mean speed 30, strength A 0.24 B 0.61; B stronger in 10
+KA 155 KB 130 template 4, long side: 23 spectra, mean speed 30, strength A 0.22 B 0.66; B stronger in 23
+   all spectra: B/A 2.66, misfit 8300; equal light +2517
+KA 155 KB 130 template 1, closest approach: 10 spectra, mean speed 35, strength A 0.39 B 0.99; B stronger in 10
+KA 155 KB 130 template 1, long side: 23 spectra, mean speed 35, strength A 0.35 B 1.06; B stronger in 23
+   all spectra: B/A 2.65, misfit 8120; equal light +2833
+KA 150 KB 118 template 5, closest approach: 10 spectra, mean speed 45, strength A 0.26 B 0.63; B stronger in 10
+KA 150 KB 118 template 5, long side: 23 spectra, mean speed 45, strength A 0.13 B 0.78; B stronger in 23
+   all spectra: B/A 3.02, misfit 7929; equal light +2794
+KA 150 KB 118 template 4, closest approach: 10 spectra, mean speed 40, strength A 0.23 B 0.60; B stronger in 10
+KA 150 KB 118 template 4, long side: 23 spectra, mean speed 40, strength A 0.14 B 0.72; B stronger in 23
+   all spectra: B/A 3.06, misfit 8315; equal light +2754
+KA 150 KB 118 template 1, closest approach: 10 spectra, mean speed 50, strength A 0.40 B 0.96; B stronger in 10
+KA 150 KB 118 template 1, long side: 23 spectra, mean speed 50, strength A 0.19 B 1.20; B stronger in 23
+   all spectra: B/A 3.01, misfit 8175; equal light +3089
+KA 100 KB 150 template 5, closest approach: 10 spectra, mean speed 10, strength A 0.27 B 0.61; B stronger in 10
+KA 100 KB 150 template 5, long side: 23 spectra, mean speed 10, strength A 0.47 B 0.46; B stronger in 9
+   all spectra: B/A 1.65, misfit 7938; equal light +598
+KA 100 KB 150 template 4, closest approach: 10 spectra, mean speed 5, strength A 0.25 B 0.58; B stronger in 10
+KA 100 KB 150 template 4, long side: 23 spectra, mean speed 5, strength A 0.45 B 0.42; B stronger in 9
+   all spectra: B/A 1.66, misfit 8318; equal light +592
+KA 100 KB 150 template 1, closest approach: 10 spectra, mean speed 15, strength A 0.43 B 0.93; B stronger in 10
+KA 100 KB 150 template 1, long side: 23 spectra, mean speed 15, strength A 0.65 B 0.76; B stronger in 20
+   all spectra: B/A 1.70, misfit 8158; equal light +743
+KA 130 KB 145 template 5, closest approach: 10 spectra, mean speed 15, strength A 0.26 B 0.64; B stronger in 10
+KA 130 KB 145 template 5, long side: 23 spectra, mean speed 15, strength A 0.39 B 0.55; B stronger in 21
+   all spectra: B/A 2.02, misfit 7928; equal light +1350
+KA 130 KB 145 template 4, closest approach: 10 spectra, mean speed 10, strength A 0.23 B 0.60; B stronger in 10
+KA 130 KB 145 template 4, long side: 23 spectra, mean speed 10, strength A 0.38 B 0.51; B stronger in 21
+   all spectra: B/A 2.03, misfit 8308; equal light +1330
+KA 130 KB 145 template 1, closest approach: 10 spectra, mean speed 20, strength A 0.40 B 0.97; B stronger in 10
+KA 130 KB 145 template 1, long side: 23 spectra, mean speed 20, strength A 0.54 B 0.88; B stronger in 23
+   all spectra: B/A 2.05, misfit 8121; equal light +1559

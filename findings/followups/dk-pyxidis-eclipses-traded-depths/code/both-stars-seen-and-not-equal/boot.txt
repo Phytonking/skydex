@@ -1,0 +1,72 @@
+redraw free 0 KA 138.4 KB 134.1 e 0.384 axis 179.0 shift +0.102 d masses A 5.60 B 5.78  chi2 6338.8
+redraw free 1 KA 174.7 KB 126.9 e 0.372 axis 194.9 shift -0.027 d masses A 6.60 B 9.08  chi2 6261.9
+redraw free 2 KA 176.6 KB 127.5 e 0.370 axis 199.0 shift -0.052 d masses A 6.75 B 9.35  chi2 6416.4
+redraw free 3 KA 143.6 KB 126.9 e 0.364 axis 189.3 shift +0.009 d masses A 5.36 B 6.06  chi2 6583.8
+redraw free 4 KA 164.0 KB 132.0 e 0.313 axis 177.3 shift +0.014 d masses A 7.07 B 8.78  chi2 6240.0
+redraw free 5 KA 159.4 KB 120.9 e 0.356 axis 183.1 shift +0.015 d masses A 5.54 B 7.29  chi2 6288.8
+redraw free 6 KA 154.2 KB 130.2 e 0.404 axis 183.3 shift +0.018 d masses A 5.75 B 6.81  chi2 6394.2
+redraw free 7 KA 168.6 KB 131.5 e 0.336 axis 191.9 shift -0.109 d masses A 7.06 B 9.05  chi2 6344.0
+redraw free 8 KA 149.0 KB 125.7 e 0.362 axis 192.6 shift +0.016 d masses A 5.48 B 6.49  chi2 6578.1
+redraw free 9 KA 179.0 KB 142.6 e 0.396 axis 179.1 shift +0.069 d masses A 8.15 B 10.23  chi2 6286.2
+redraw free 10 KA 162.7 KB 131.0 e 0.262 axis 194.5 shift -0.090 d masses A 7.25 B 9.00  chi2 6024.2
+redraw free 11 KA 184.0 KB 132.5 e 0.343 axis 196.2 shift -0.068 d masses A 7.86 B 10.91  chi2 6316.4
+redraw free 12 KA 119.6 KB 139.6 e 0.371 axis 193.1 shift -0.006 d masses A 5.36 B 4.60  chi2 6331.7
+redraw free 13 KA 99.7 KB 154.9 e 0.348 axis 187.0 shift -0.008 d masses A 5.91 B 3.80  chi2 6366.3
+redraw free 14 KA 157.6 KB 126.4 e 0.361 axis 181.7 shift +0.026 d masses A 5.90 B 7.36  chi2 6383.9
+redraw free 15 KA 177.3 KB 140.7 e 0.341 axis 186.8 shift -0.019 d masses A 8.44 B 10.64  chi2 6359.8
+redraw free 16 KA 162.2 KB 130.0 e 0.304 axis 182.5 shift +0.031 d masses A 6.85 B 8.55  chi2 6350.9
+redraw free 17 KA 184.5 KB 133.5 e 0.318 axis 188.6 shift -0.006 d masses A 8.21 B 11.34  chi2 6290.2
+redraw free 18 KA 154.8 KB 133.8 e 0.376 axis 180.2 shift +0.071 d masses A 6.32 B 7.32  chi2 6298.2
+redraw free 19 KA 158.3 KB 131.3 e 0.411 axis 186.9 shift -0.017 d masses A 5.96 B 7.18  chi2 6390.4
+redraw free 20 KA 153.3 KB 133.0 e 0.285 axis 177.8 shift +0.004 d masses A 6.85 B 7.89  chi2 6186.0
+redraw free 21 KA 160.5 KB 123.6 e 0.326 axis 201.9 shift -0.110 d masses A 6.02 B 7.81  chi2 6492.4
+redraw free 22 KA 168.6 KB 136.1 e 0.319 axis 174.0 shift +0.016 d masses A 7.68 B 9.51  chi2 6511.6
+redraw free 23 KA 126.3 KB 154.1 e 0.409 axis 188.1 shift +0.054 d masses A 6.57 B 5.38  chi2 6310.0
+redraw free 24 KA 138.3 KB 124.9 e 0.437 axis 165.7 shift +0.150 d masses A 4.49 B 4.97  chi2 6060.0
+redraw free 25 KA 165.0 KB 124.7 e 0.342 axis 192.2 shift -0.050 d masses A 6.20 B 8.20  chi2 6084.9
+redraw free 26 KA 145.7 KB 126.9 e 0.350 axis 194.1 shift -0.032 d masses A 5.53 B 6.35  chi2 6460.7
+redraw free 27 KA 185.0 KB 124.9 e 0.418 axis 183.4 shift +0.068 d masses A 6.41 B 9.50  chi2 6355.3
+redraw free 28 KA 165.2 KB 134.0 e 0.300 axis 179.7 shift +0.023 d masses A 7.43 B 9.17  chi2 6302.8
+redraw free 29 KA 134.7 KB 117.6 e 0.381 axis 194.8 shift -0.004 d masses A 4.23 B 4.84  chi2 6113.6
+redraw free 30 KA 139.2 KB 118.1 e 0.312 axis 194.1 shift -0.032 d masses A 4.79 B 5.64  chi2 6476.3
+redraw free 31 KA 175.1 KB 123.4 e 0.374 axis 192.1 shift +0.038 d masses A 6.26 B 8.88  chi2 6500.6
+redraw free 32 KA 183.8 KB 125.6 e 0.371 axis 184.7 shift +0.064 d masses A 6.88 B 10.06  chi2 6077.2
+redraw free 33 KA 158.3 KB 135.2 e 0.314 axis 171.6 shift +0.040 d masses A 7.12 B 8.33  chi2 6477.1
+redraw free 34 KA 146.2 KB 130.3 e 0.358 axis 175.3 shift +0.086 d masses A 5.79 B 6.49  chi2 6277.7
+redraw free 35 KA 153.1 KB 131.1 e 0.428 axis 178.6 shift -0.024 d masses A 5.58 B 6.52  chi2 6198.3
+redraw same 0 KA 148.0 KB 133.6 e 0.379 axis 186.7 shift +0.043 d masses A 6.00 B 6.64 light B/A 2.42 chi2 6792.8
+redraw same 1 KA 138.1 KB 133.2 e 0.385 axis 190.4 shift -0.012 d masses A 5.50 B 5.70 light B/A 2.51 chi2 6715.2
+redraw same 2 KA 136.6 KB 142.9 e 0.357 axis 199.4 shift -0.039 d masses A 6.49 B 6.20 light B/A 2.11 chi2 6742.5
+redraw same 3 KA 161.0 KB 131.7 e 0.340 axis 188.6 shift +0.002 d masses A 6.70 B 8.18 light B/A 2.67 chi2 6939.6
+redraw same 4 KA 149.3 KB 136.4 e 0.355 axis 190.1 shift -0.008 d masses A 6.49 B 7.10 light B/A 2.51 chi2 6601.7
+redraw same 5 KA 124.3 KB 142.6 e 0.419 axis 193.4 shift -0.001 d masses A 5.43 B 4.73 light B/A 2.26 chi2 6746.5
+redraw same 6 KA 115.8 KB 144.6 e 0.327 axis 179.0 shift +0.045 d masses A 5.90 B 4.73 light B/A 1.94 chi2 6877.1
+redraw same 7 KA 153.0 KB 139.9 e 0.373 axis 192.9 shift -0.004 d masses A 6.85 B 7.48 light B/A 2.48 chi2 6734.3
+redraw same 8 KA 193.5 KB 127.8 e 0.392 axis 189.0 shift +0.010 d masses A 7.34 B 11.10 light B/A 3.16 chi2 6963.7
+redraw same 9 KA 153.1 KB 140.1 e 0.365 axis 186.3 shift -0.002 d masses A 6.94 B 7.58 light B/A 2.47 chi2 6803.7
+redraw same 10 KA 111.3 KB 152.1 e 0.384 axis 170.8 shift +0.141 d masses A 5.93 B 4.34 light B/A 1.77 chi2 6527.3
+redraw same 11 KA 128.2 KB 140.2 e 0.343 axis 176.2 shift +0.066 d masses A 5.97 B 5.46 light B/A 2.24 chi2 6771.6
+redraw same 12 KA 141.0 KB 137.6 e 0.390 axis 191.9 shift +0.007 d masses A 5.95 B 6.10 light B/A 2.40 chi2 6808.1
+redraw same 13 KA 161.3 KB 144.2 e 0.344 axis 176.5 shift +0.064 d masses A 7.95 B 8.89 light B/A 2.29 chi2 6848.4
+redraw same 14 KA 120.5 KB 138.1 e 0.350 axis 176.1 shift +0.056 d masses A 5.42 B 4.73 light B/A 2.09 chi2 6825.5
+redraw same 15 KA 163.7 KB 141.5 e 0.318 axis 192.8 shift -0.060 d masses A 8.02 B 9.27 light B/A 2.49 chi2 6707.3
+redraw same 16 KA 118.9 KB 140.0 e 0.308 axis 184.7 shift +0.021 d masses A 5.76 B 4.90 light B/A 2.07 chi2 6686.3
+redraw same 17 KA 139.7 KB 146.9 e 0.327 axis 179.4 shift +0.020 d masses A 7.26 B 6.90 light B/A 2.04 chi2 6679.4
+redraw same 18 KA 142.6 KB 146.4 e 0.342 axis 182.9 shift -0.004 d masses A 7.24 B 7.06 light B/A 2.14 chi2 6676.5
+redraw same 19 KA 148.7 KB 122.1 e 0.416 axis 193.0 shift -0.020 d masses A 4.81 B 5.86 light B/A 2.96 chi2 6908.5
+redraw same 20 KA 115.9 KB 145.8 e 0.338 axis 186.0 shift +0.014 d masses A 5.94 B 4.72 light B/A 1.82 chi2 6546.6
+redraw same 21 KA 121.1 KB 142.0 e 0.373 axis 189.7 shift -0.031 d masses A 5.61 B 4.78 light B/A 2.16 chi2 6893.8
+redraw same 22 KA 119.4 KB 132.5 e 0.378 axis 191.0 shift -0.029 d masses A 4.76 B 4.29 light B/A 2.31 chi2 6918.0
+redraw same 23 KA 113.1 KB 147.5 e 0.322 axis 182.1 shift +0.042 d masses A 6.07 B 4.65 light B/A 1.82 chi2 6711.2
+redraw same 24 KA 130.6 KB 141.5 e 0.341 axis 182.4 shift +0.029 d masses A 6.22 B 5.73 light B/A 2.19 chi2 6504.2
+redraw same 25 KA 104.5 KB 155.2 e 0.354 axis 182.4 shift +0.037 d masses A 6.11 B 4.12 light B/A 1.63 chi2 6606.2
+redraw same 26 KA 147.3 KB 143.7 e 0.351 axis 194.6 shift -0.070 d masses A 7.13 B 7.30 light B/A 2.19 chi2 6863.5
+redraw same 27 KA 140.7 KB 138.8 e 0.419 axis 173.5 shift +0.107 d masses A 5.79 B 5.87 light B/A 2.54 chi2 6733.9
+redraw same 28 KA 141.5 KB 135.7 e 0.358 axis 190.0 shift +0.018 d masses A 6.05 B 6.31 light B/A 2.25 chi2 6677.6
+redraw same 29 KA 154.7 KB 126.9 e 0.385 axis 188.8 shift +0.014 d masses A 5.64 B 6.88 light B/A 2.71 chi2 6518.6
+redraw same 30 KA 160.5 KB 137.3 e 0.354 axis 175.5 shift +0.085 d masses A 7.11 B 8.31 light B/A 2.48 chi2 6963.6
+redraw same 31 KA 99.4 KB 143.7 e 0.357 axis 188.4 shift -0.014 d masses A 4.94 B 3.42 light B/A 1.88 chi2 6879.7
+redraw same 32 KA 148.4 KB 135.7 e 0.430 axis 190.1 shift +0.042 d masses A 5.75 B 6.29 light B/A 2.46 chi2 6588.2
+redraw same 33 KA 128.2 KB 141.0 e 0.320 axis 182.5 shift +0.064 d masses A 6.20 B 5.63 light B/A 2.03 chi2 6930.0
+redraw same 34 KA 157.9 KB 120.4 e 0.436 axis 187.7 shift -0.018 d masses A 4.85 B 6.36 light B/A 3.20 chi2 6795.2
+redraw same 35 KA 121.1 KB 142.3 e 0.335 axis 182.4 shift +0.078 d masses A 5.89 B 5.01 light B/A 1.88 chi2 6595.3

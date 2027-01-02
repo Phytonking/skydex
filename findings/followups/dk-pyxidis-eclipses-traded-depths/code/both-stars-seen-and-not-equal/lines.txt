@@ -1,0 +1,17 @@
+free 36 KA middle 158.850, 16-84% 138.880 to 176.880, all 99.700 to 185.000
+free 36 KB middle 130.650, 16-84% 124.820 to 135.560, all 117.600 to 154.900
+free 36 e middle 0.359, 16-84% 0.314 to 0.399, all 0.262 to 0.437
+free 36 axis middle 186.850, 16-84% 178.280 to 194.260, all 165.700 to 201.900
+free 36 shift in days middle 0.011, 16-84% -0.039 to 0.066, all -0.110 to 0.150
+free 36 mass A middle 6.290, 16-84% 5.510 to 7.322, all 4.230 to 8.440
+free 36 mass B middle 7.850, 16-84% 5.724 to 9.504, all 3.800 to 11.340
+free 36 light B/A middle nan, 16-84% nan to nan, all nan to nan
+same 36 KA middle 140.200, 16-84% 117.700 to 155.980, all 99.400 to 193.500
+same 36 KB middle 140.150, 16-84% 132.920 to 145.080, all 120.400 to 155.200
+same 36 e middle 0.356, 16-84% 0.332 to 0.391, all 0.308 to 0.436
+same 36 axis middle 187.200, 16-84% 178.000 to 192.260, all 170.800 to 199.400
+same 36 shift in days middle 0.014, 16-84% -0.019 to 0.064, all -0.070 to 0.141
+same 36 mass A middle 5.985, 16-84% 5.472 to 7.118, all 4.760 to 8.020
+same 36 mass B middle 5.985, 16-84% 4.726 to 7.520, all 3.420 to 11.100
+same 36 light B/A middle 2.255, 16-84% 1.916 to 2.522, all 1.630 to 3.200
+light ratios of the redraws 36 1.63 3.2

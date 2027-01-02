@@ -1,0 +1,8 @@
+COMPLETED 8 20 s
+1632499034644723968 G 3.1 teff 18138 logg 3.81 width 48 speeds scatter 7.8 spectra 34 used as B0 depth 0.748
+2932263546963330176 G 4.8 teff 24346 logg 3.79 width 30 speeds scatter 3.8 spectra 70 used as B1 depth 0.900
+1932278646577186688 G 5.2 teff 22395 logg 3.76 width 48 speeds scatter 14.1 spectra 56 not used
+6204661767584359296 G 5.4 teff 15609 logg 4.18 width 12 speeds scatter 1.8 spectra 39 used as B2 depth 0.880
+240396917357085696 G 6.2 teff 16541 logg 4.04 width 66 speeds scatter 3.3 spectra 60 used as B3 depth 0.857
+2082600680879393408 G 7.0 teff 22573 logg 4.37 width 40 speeds scatter 4.7 spectra 43 used as B4 depth 0.859
+63808168751202176 G 7.1 teff 18581 logg 4.22 width 55 speeds scatter 4.6 spectra 36 used as B5 depth 0.866
