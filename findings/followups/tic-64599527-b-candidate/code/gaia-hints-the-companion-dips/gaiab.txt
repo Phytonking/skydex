@@ -1,0 +1,5 @@
+passes 97 clean kind 58
+angle window  3 deg: other passes 40 scatter 0.0162 (68% 0.0161) lowest -0.0360 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '+nan', 'nan sigma', 'lower: 0 of 40'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0392', '-2.4 sigma', 'lower: 0 of 40')]
+angle window  5 deg: other passes 48 scatter 0.0158 (68% 0.0149) lowest -0.0345 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '-0.0192', '-1.2 sigma', 'lower: 6 of 48'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0379', '-2.4 sigma', 'lower: 0 of 48')]
+angle window  8 deg: other passes 50 scatter 0.0157 (68% 0.0163) lowest -0.0307 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '-0.0212', '-1.3 sigma', 'lower: 7 of 50'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0348', '-2.2 sigma', 'lower: 0 of 50')]
+angle window 12 deg: other passes 55 scatter 0.0157 (68% 0.0166) lowest -0.0282 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '-0.0210', '-1.3 sigma', 'lower: 5 of 55'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0308', '-2.0 sigma', 'lower: 0 of 55')]

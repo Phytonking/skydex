@@ -1,0 +1,32 @@
+sector   7 aperture 1.6 px trend 3 dips 8 depth  733 +-  70 ppm (quiet times scatter 137) | best shift +0.15 h length 0.6 h depth  947 S/N 10.9 | single dips
+sector   7 aperture 2.3 px trend 3 dips 8 depth  737 +-  79 ppm (quiet times scatter 173) | best shift +0.05 h length 0.9 h depth  739 S/N 9.5 | single dips [1200, 478, 742, 194, 307, 736, 1319, 608]
+sector   7 aperture 2.3 px trend 2 dips 8 depth  877 +- 103 ppm (quiet times scatter 167) | best shift -0.05 h length 1.6 h depth  580 S/N 9.0 | single dips
+sector   7 aperture 3.2 px trend 3 dips 8 depth  790 +- 121 ppm (quiet times scatter 229) | best shift -0.15 h length 0.9 h depth  759 S/N 7.0 | single dips
+sector  33 aperture 1.6 px trend 3 dips 7 depth 1139 +- 110 ppm (quiet times scatter 116) | best shift -0.05 h length 1.2 h depth  986 S/N 10.4 | single dips
+sector  33 aperture 2.3 px trend 3 dips 7 depth  975 +- 122 ppm (quiet times scatter 152) | best shift +0.00 h length 0.9 h depth  975 S/N 8.0 | single dips [888, 992, 617, 1110, 970, 441, 1645]
+sector  33 aperture 2.3 px trend 2 dips 7 depth 1002 +- 114 ppm (quiet times scatter 148) | best shift +0.00 h length 0.9 h depth 1002 S/N 8.8 | single dips
+sector  33 aperture 3.2 px trend 3 dips 7 depth  903 +- 143 ppm (quiet times scatter 207) | best shift -0.05 h length 0.6 h depth 1198 S/N 6.7 | single dips
+sector  34 aperture 1.6 px trend 3 dips 8 depth  885 +- 107 ppm (quiet times scatter 133) | best shift +0.00 h length 0.9 h depth  885 S/N 8.3 | single dips
+sector  34 aperture 2.3 px trend 3 dips 8 depth  822 +- 105 ppm (quiet times scatter 151) | best shift -0.05 h length 0.6 h depth 1030 S/N 7.8 | single dips [961, 896, 1032, 1210, 839, 12, 809, 1003]
+sector  34 aperture 2.3 px trend 2 dips 8 depth  845 +- 109 ppm (quiet times scatter 156) | best shift +0.00 h length 0.9 h depth  845 S/N 7.8 | single dips
+sector  34 aperture 3.2 px trend 3 dips 8 depth  790 +- 139 ppm (quiet times scatter 192) | best shift -0.05 h length 0.9 h depth  802 S/N 5.8 | single dips
+sector  87 aperture 1.6 px trend 3 dips 8 depth 1069 +- 108 ppm (quiet times scatter 111) | best shift +0.00 h length 0.9 h depth 1069 S/N 9.9 | single dips
+sector  87 aperture 2.3 px trend 3 dips 8 depth 1023 +- 109 ppm (quiet times scatter 114) | best shift +0.00 h length 0.9 h depth 1023 S/N 9.3 | single dips [990, 1220, 1216, 1072, 345, 750, 1009, 1063]
+sector  87 aperture 2.3 px trend 2 dips 8 depth 1015 +- 109 ppm (quiet times scatter 113) | best shift +0.00 h length 0.9 h depth 1015 S/N 9.3 | single dips
+sector  87 aperture 3.2 px trend 3 dips 8 depth 1000 +- 136 ppm (quiet times scatter 135) | best shift +0.00 h length 0.9 h depth 1000 S/N 7.3 | single dips
+sector  88 aperture 1.6 px trend 3 dips 8 depth  867 +- 100 ppm (quiet times scatter 140) | best shift -0.05 h length 0.6 h depth 1066 S/N 8.6 | single dips
+sector  88 aperture 2.3 px trend 3 dips 8 depth  734 +-  93 ppm (quiet times scatter 132) | best shift +0.00 h length 0.9 h depth  734 S/N 7.9 | single dips [1016, 1019, 176, 923, 775, 799, 672, 676]
+sector  88 aperture 2.3 px trend 2 dips 8 depth  745 +-  93 ppm (quiet times scatter 133) | best shift +0.00 h length 0.9 h depth  745 S/N 8.0 | single dips
+sector  88 aperture 3.2 px trend 3 dips 8 depth  650 +- 117 ppm (quiet times scatter 166) | best shift +0.00 h length 0.9 h depth  650 S/N 5.6 | single dips
+sector 109 aperture 1.6 px trend 3 dips 8 depth  793 +-  91 ppm (quiet times scatter 132) | best shift -0.05 h length 0.9 h depth  795 S/N 8.7 | single dips
+sector 109 aperture 2.3 px trend 3 dips 8 depth  817 +-  97 ppm (quiet times scatter 131) | best shift -0.05 h length 0.9 h depth  822 S/N 8.4 | single dips [755, 917, 712, 922, 571, 992, 1075, 326]
+sector 109 aperture 2.3 px trend 2 dips 8 depth  824 +-  99 ppm (quiet times scatter 130) | best shift -0.05 h length 0.9 h depth  828 S/N 8.3 | single dips
+sector 109 aperture 3.2 px trend 3 dips 8 depth  769 +- 136 ppm (quiet times scatter 148) | best shift -0.05 h length 0.9 h depth  789 S/N 5.8 | single dips
+sector 110 aperture 1.6 px trend 3 dips 8 depth  475 +- 104 ppm (quiet times scatter 155) | best shift -0.10 h length 0.9 h depth  498 S/N 4.7 | single dips
+sector 110 aperture 2.3 px trend 3 dips 8 depth  477 +- 103 ppm (quiet times scatter 138) | best shift -0.10 h length 0.6 h depth  626 S/N 5.0 | single dips [633, 824, 358, 370, 1384, -42, 594, -426]
+sector 110 aperture 2.3 px trend 2 dips 8 depth  478 +- 103 ppm (quiet times scatter 139) | best shift -0.10 h length 0.6 h depth  635 S/N 5.0 | single dips
+sector 110 aperture 3.2 px trend 3 dips 8 depth  295 +- 137 ppm (quiet times scatter 168) | best shift -0.15 h length 0.9 h depth  371 S/N 2.7 | single dips
+sector 111 aperture 1.6 px trend 3 dips 6 depth  810 +- 106 ppm (quiet times scatter 161) | best shift -0.05 h length 0.9 h depth  825 S/N 7.7 | single dips
+sector 111 aperture 2.3 px trend 3 dips 6 depth  625 +- 117 ppm (quiet times scatter 151) | best shift -0.10 h length 0.6 h depth  807 S/N 5.6 | single dips [28, 555, 909, 704, 1060, 382]
+sector 111 aperture 2.3 px trend 2 dips 6 depth  620 +- 115 ppm (quiet times scatter 152) | best shift -0.10 h length 0.6 h depth  810 S/N 5.7 | single dips
+sector 111 aperture 3.2 px trend 3 dips 6 depth  626 +- 151 ppm (quiet times scatter 171) | best shift -0.10 h length 0.6 h depth  848 S/N 4.5 | single dips

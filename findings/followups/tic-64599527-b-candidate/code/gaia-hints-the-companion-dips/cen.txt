@@ -1,0 +1,9 @@
+sector   7 dips 8 depth  924 +- 171 ppm | towards B +1.53 +- 3.79 arcsec (formal), sideways +1.71 | planted on A: +1.34 +- 7.26, on B (1.64): +1.74 +- 4.14
+sector  33 dips 7 depth  950 +- 126 ppm | towards B -10.08 +- 3.70 arcsec (formal), sideways +8.77 | planted on A: -1.39 +- 4.86, on B (1.64): +1.06 +- 4.24
+sector  34 dips 8 depth  755 +- 147 ppm | towards B -4.96 +- 4.40 arcsec (formal), sideways +4.40 | planted on A: -0.36 +- 7.00, on B (1.64): -0.35 +- 8.08
+sector  87 dips 8 depth  962 +- 135 ppm | towards B +0.32 +- 3.56 arcsec (formal), sideways -7.03 | planted on A: -0.78 +- 4.58, on B (1.64): +1.16 +- 4.58
+sector  88 dips 8 depth  832 +- 136 ppm | towards B +4.39 +- 3.70 arcsec (formal), sideways +7.59 | planted on A: +1.03 +- 3.70, on B (1.64): -0.59 +- 4.05
+sector 109 dips 8 depth  738 +- 143 ppm | towards B +1.82 +- 3.56 arcsec (formal), sideways -3.58 | planted on A: +0.89 +- 3.62, on B (1.64): +1.66 +- 3.91
+sector 110 dips 8 depth  440 +- 129 ppm | towards B +2.28 +- 7.69 arcsec (formal), sideways +1.76 | planted on A: -0.59 +- 19.92, on B (1.64): +1.45 +- 11.46
+sector 111 dips 6 depth  449 +- 179 ppm | towards B -26.97 +- 8.60 arcsec (formal), sideways +10.32 | planted on A: +1.66 +- 31.50, on B (1.64): +1.19 +- 27.66
+all: dip is -0.40 +- 1.88 arcsec from A towards B (B is at 1.64)

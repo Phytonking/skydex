@@ -1,0 +1,31 @@
+passes 97 clean kind 58
+angle window  3 deg: other passes 40 scatter 0.0162 (68% 0.0161) lowest -0.0360 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '+nan', 'nan sigma', 'lower: 0 of 40'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0392', '-2.4 sigma', 'lower: 0 of 40')]
+angle window  5 deg: other passes 48 scatter 0.0158 (68% 0.0149) lowest -0.0345 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '-0.0192', '-1.2 sigma', 'lower: 6 of 48'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0379', '-2.4 sigma', 'lower: 0 of 48')]
+angle window  8 deg: other passes 50 scatter 0.0157 (68% 0.0163) lowest -0.0307 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '-0.0212', '-1.3 sigma', 'lower: 7 of 50'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0348', '-2.2 sigma', 'lower: 0 of 50')]
+angle window 12 deg: other passes 55 scatter 0.0157 (68% 0.0166) lowest -0.0282 | passes in the dip: [(np.float64(1861.63), '-0.37 h', '0.9626', '-0.0210', '-1.3 sigma', 'lower: 5 of 55'), (np.float64(394.29), '0.23 h', '0.9585', '-0.0308', '-2.0 sigma', 'lower: 0 of 55')]
+sector   7 turn  -679 shift +0.077 +- 0.107 h, depth  737 +- 173 ppm
+sector  33 turn  -459 shift -0.012 +- 0.061 h, depth  975 +- 152 ppm
+sector  34 turn  -452 shift -0.013 +- 0.053 h, depth  822 +- 151 ppm
+sector  87 turn    -8 shift +0.014 +- 0.034 h, depth 1023 +- 114 ppm
+sector  88 turn     1 shift -0.009 +- 0.045 h, depth  734 +- 132 ppm
+sector 109 turn   195 shift -0.030 +- 0.038 h, depth  817 +- 131 ppm
+sector 110 turn   203 shift -0.083 +- 0.087 h, depth  477 +- 138 ppm
+sector 111 turn   210 shift -0.050 +- 0.086 h, depth  625 +- 151 ppm
+new clock: T0 shift -0.0131 h, period -2.19e-06 d +- 2.9e-06; chi2 1.9 for 6
+mean depth 791 +- 49 ppm, chi2 for one depth 12.3 for 7; sectors 110 and 111 together 544 +- 102
+Gaia pass at BTJD 394.288: 0.193 +- 0.071 h from mid-dip
+Gaia pass at BTJD 1861.628: -0.384 +- 0.041 h from mid-dip
+mean dip by distance from the middle [h: ppm]: 0.05:-786+-93 0.15:-746+-91 0.25:-656+-89 0.35:-215+-91 0.45:51+-93 0.55:238+-93 0.65:51+-91 0.75:120+-89 0.85:-132+-91 0.95:39+-93 1.05:-187+-94 1.15:-46+-91
+if on B, Gaia should see B fainter by: 3.00% (2.38-3.10) and 0.18% (0.00-1.04)
+near angle 5               scatter 0.0155 n 50 | pass 1 -0.0379 pass 2 -0.0192 | odds for B: [17.6  1.5] together 27.2 | other passes as low as pass 1: 0
+near angle 8               scatter 0.0152 n 55 | pass 1 -0.0348 pass 2 -0.0212 | odds for B: [15.6  1.7] together 26.1 | other passes as low as pass 1: 0
+near angle 12              scatter 0.0156 n 56 | pass 1 -0.0308 pass 2 -0.0210 | odds for B: [9.9 1.6] together 16.1 | other passes as low as pass 1: 0
+same telescope 8           scatter 0.0152 n 47 | pass 1 -0.0403 pass 2 -0.0228 | odds for B: [21.4  1.7] together 37.3 | other passes as low as pass 1: 0
+same telescope 12          scatter 0.0155 n 56 | pass 1 -0.0327 pass 2 -0.0224 | odds for B: [12.3  1.7] together 20.8 | other passes as low as pass 1: 0
+both sides of the line 5   scatter 0.0155 n 56 | pass 1 -0.0331 pass 2 -0.0176 | odds for B: [12.7  1.5] together 18.7 | other passes as low as pass 1: 0
+not within 3 days 8        scatter 0.0183 n 51 | pass 1 -0.0360 pass 2 -0.0212 | odds for B: [9.  1.4] together 12.8 | other passes as low as pass 1: 1
+control: every other clean pass put in the place of pass 1
+near angle 8           odds of the real pass 15.6; 0 of 55 others reach it; with a dip of B planted the middle odds are 8.9, and 72% give more than 3
+same telescope 8       odds of the real pass 21.4; 0 of 47 others reach it; with a dip of B planted the middle odds are 7.9, and 71% give more than 3
+not within 3 days 8    odds of the real pass 9.0; 1 of 51 others reach it; with a dip of B planted the middle odds are 4.5, and 60% give more than 3
+chart: other passes within 12 h of a dip 14 ; lowest and highest [%]: -2.33 3.78
