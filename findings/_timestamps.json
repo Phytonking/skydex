@@ -34008,7 +34008,8 @@
     "6913": "/dso0616-detached-region-tno-2003-2020#followup-in-and-out-of-7-3-resonance",
     "6914": "/dso0877-kuiper-belt-tno-2014-2023#followup-locked-in-5-3-resonance",
     "6915": "/dso0229-tilted-scattered-tno-2009-2018#followup-stable-for-100-million-years",
-    "6916": "/dso0235-polar-orbit-tno-2013-2022#followup-hundred-million-year-orbit"
+    "6916": "/dso0235-polar-orbit-tno-2013-2022#followup-hundred-million-year-orbit",
+    "6917": "/gaia-dr4-velocity-flag-false-alarms-faint-stars"
   },
   "verifications": {
     "jws059": [
