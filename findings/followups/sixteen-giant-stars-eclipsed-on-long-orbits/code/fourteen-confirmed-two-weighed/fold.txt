@@ -1,0 +1,92 @@
+
+ s01 HD 60075 P 531.86 eclipsing
+  A A3: -0.005 mag (4 nights, 3 eclipses); same test elsewhere -0.000 +- 0.019, deeper: 82 of 127
+  A AV: +0.189 mag (4 nights, 1 eclipses); same test elsewhere +0.010 +- 0.033, deeper: 0 of 127
+  A Ag: +0.041 mag (10 nights, 3 eclipses); same test elsewhere +0.008 +- 0.044, deeper: 22 of 127
+  B A3: +0.014 mag (8 nights, 3 eclipses); same test elsewhere +0.000 +- 0.022, deeper: 9 of 127
+  B AV: +0.131 mag (1 nights, 1 eclipses); same test elsewhere +0.010 +- 0.029, deeper: 1 of 127
+  B Ag: +0.197 mag (7 nights, 3 eclipses); same test elsewhere +0.007 +- 0.044, deeper: 1 of 127
+
+ s02 HD 104466 P 330.15 eclipsing
+  B A3: +0.064 mag (6 nights, 4 eclipses); same test elsewhere +0.003 +- 0.015, deeper: 1 of 77
+  B AV: +0.052 mag (1 nights, 1 eclipses); same test elsewhere -0.003 +- 0.022, deeper: 0 of 77
+  B Ag: +0.060 mag (16 nights, 6 eclipses); same test elsewhere +0.022 +- 0.045, deeper: 10 of 77
+
+ s03 TYC 3666-1106-1 P 221.11 eclipsing
+  A AV: +0.247 mag (6 nights, 4 eclipses); same test elsewhere +0.002 +- 0.013, deeper: 0 of 50
+  A Ag: +0.217 mag (21 nights, 9 eclipses); same test elsewhere +0.002 +- 0.010, deeper: 0 of 50
+  B AV: +0.075 mag (2 nights, 2 eclipses); same test elsewhere +0.004 +- 0.036, deeper: 1 of 50
+  B Ag: +0.048 mag (10 nights, 6 eclipses); same test elsewhere +0.005 +- 0.032, deeper: 1 of 50
+
+ s04 TYC 8342-312-1 P 80.77 eclipsing
+  A A3: +0.005 mag (31 nights, 21 eclipses); same test elsewhere +0.011 +- 0.034, deeper: 5 of 15
+  A AV: +0.014 mag (14 nights, 8 eclipses); same test elsewhere +0.009 +- 0.041, deeper: 1 of 15
+  A Ag: +0.013 mag (58 nights, 29 eclipses); same test elsewhere +0.015 +- 0.044, deeper: 1 of 15
+  B A3: +0.165 mag (25 nights, 19 eclipses); same test elsewhere -0.000 +- 0.012, deeper: 0 of 15
+  B AV: +0.162 mag (7 nights, 5 eclipses); same test elsewhere +0.001 +- 0.005, deeper: 0 of 15
+  B Ag: +0.181 mag (46 nights, 20 eclipses); same test elsewhere +0.003 +- 0.004, deeper: 0 of 15
+
+ s05 Gaia DR4 5250058247584782208 P 110.15 candidate
+  B A3: +0.187 mag (19 nights, 17 eclipses); same test elsewhere +0.003 +- 0.005, deeper: 0 of 22
+  B AV: +0.081 mag (7 nights, 5 eclipses); same test elsewhere +0.000 +- 0.004, deeper: 0 of 22
+  B Ag: +0.158 mag (38 nights, 17 eclipses); same test elsewhere -0.000 +- 0.002, deeper: 0 of 22
+
+ s06 Gaia DR4 209705935757083264 P 150.19 candidate
+  A AV: +0.033 mag (6 nights, 4 eclipses); same test elsewhere +0.004 +- 0.020, deeper: 1 of 32
+  A Ag: +0.007 mag (19 nights, 14 eclipses); same test elsewhere +0.006 +- 0.021, deeper: 3 of 32
+  A Zg: +0.001 mag (11 nights, 8 eclipses); same test elsewhere +0.002 +- 0.022, deeper: 10 of 32
+
+ s07 Gaia DR4 5546801622555843328 P 977.80 candidate
+  B A3: -0.969 mag (1 nights, 1 eclipses); same test elsewhere +0.014 +- 0.060, deeper: 213 of 239
+  B AV: +0.167 mag (1 nights, 1 eclipses); same test elsewhere -0.001 +- 0.008, deeper: 0 of 239
+  B Ag: +0.139 mag (7 nights, 3 eclipses); same test elsewhere +0.001 +- 0.007, deeper: 0 of 239
+
+ s08 Gaia DR4 2929292872705134080 P 638.41 candidate
+  A A3: +0.033 mag (5 nights, 4 eclipses); same test elsewhere +0.009 +- 0.089, deeper: 51 of 154
+  A Ag: +0.050 mag (6 nights, 3 eclipses); same test elsewhere +0.002 +- 0.015, deeper: 2 of 154
+  B A3: +0.032 mag (6 nights, 3 eclipses); same test elsewhere +0.010 +- 0.087, deeper: 51 of 154
+  B AV: +0.052 mag (2 nights, 2 eclipses); same test elsewhere +0.001 +- 0.015, deeper: 2 of 154
+  B Ag: +0.117 mag (5 nights, 2 eclipses); same test elsewhere +0.001 +- 0.010, deeper: 0 of 154
+
+ s09 Gaia DR4 4265388062393352064 P 262.03 eclipsing
+  A AV: +0.032 mag (4 nights, 3 eclipses); same test elsewhere -0.001 +- 0.012, deeper: 1 of 60
+  A Ag: -0.002 mag (11 nights, 9 eclipses); same test elsewhere +0.000 +- 0.013, deeper: 33 of 60
+  A Zg: +0.042 mag (9 nights, 5 eclipses); same test elsewhere +0.001 +- 0.013, deeper: 1 of 60
+
+ s10 Gaia DR4 3403097756231447552 P 245.04 eclipsing
+  B AV: +0.217 mag (1 nights, 1 eclipses); same test elsewhere +0.001 +- 0.011, deeper: 0 of 56
+  B Ag: +0.026 mag (14 nights, 7 eclipses); same test elsewhere +0.001 +- 0.008, deeper: 0 of 56
+  B Zg: +0.063 mag (5 nights, 4 eclipses); same test elsewhere -0.001 +- 0.010, deeper: 0 of 56
+  B Zr: +0.049 mag (4 nights, 3 eclipses); same test elsewhere +0.007 +- 0.031, deeper: 1 of 56
+
+ s11 Gaia DR4 4318628034668576000 P 705.79 candidate
+  A AV: +0.017 mag (2 nights, 2 eclipses); same test elsewhere +0.001 +- 0.022, deeper: 14 of 171
+  A Ag: +0.052 mag (9 nights, 4 eclipses); same test elsewhere +0.002 +- 0.020, deeper: 2 of 171
+  B Ag: -0.009 mag (5 nights, 2 eclipses); same test elsewhere +0.003 +- 0.021, deeper: 130 of 171
+
+ s12 Gaia DR4 4043032932559303936 P 81.04 eclipsing
+  A AV: +0.020 mag (8 nights, 6 eclipses); same test elsewhere +0.005 +- 0.015, deeper: 1 of 15
+  A Ag: +0.027 mag (71 nights, 29 eclipses); same test elsewhere +0.006 +- 0.029, deeper: 1 of 15
+  B AV: +0.079 mag (14 nights, 5 eclipses); same test elsewhere +0.000 +- 0.005, deeper: 0 of 15
+  B Ag: +0.091 mag (68 nights, 27 eclipses); same test elsewhere -0.000 +- 0.006, deeper: 0 of 15
+
+ s13 Gaia DR4 5313663174180864384 P 330.99 eclipsing
+  A AV: +0.055 mag (1 nights, 1 eclipses); same test elsewhere +0.012 +- 0.070, deeper: 2 of 77
+  A Ag: +0.013 mag (21 nights, 8 eclipses); same test elsewhere +0.008 +- 0.060, deeper: 7 of 77
+  B AV: +0.433 mag (7 nights, 3 eclipses); same test elsewhere +0.001 +- 0.017, deeper: 0 of 77
+  B Ag: +0.021 mag (23 nights, 8 eclipses); same test elsewhere -0.002 +- 0.010, deeper: 1 of 77
+
+ s14 Gaia DR4 2047765163225730176 P 383.10 candidate
+  B AV: +0.047 mag (3 nights, 3 eclipses); same test elsewhere +0.001 +- 0.014, deeper: 1 of 90
+  B Ag: +0.021 mag (4 nights, 4 eclipses); same test elsewhere +0.004 +- 0.010, deeper: 5 of 90
+
+ s15 Gaia DR4 278099755190757504 P 499.96 eclipsing
+  B Ag: +0.019 mag (6 nights, 3 eclipses); same test elsewhere -0.017 +- 0.063, deeper: 34 of 119
+  B Zg: +0.180 mag (7 nights, 2 eclipses); same test elsewhere +0.001 +- 0.016, deeper: 0 of 119
+  B Zr: +0.142 mag (6 nights, 2 eclipses); same test elsewhere +0.000 +- 0.012, deeper: 0 of 119
+
+ s16 Gaia DR4 5234580834711148928 P 244.84 candidate
+  A AV: +0.024 mag (3 nights, 2 eclipses); same test elsewhere +0.001 +- 0.019, deeper: 3 of 56
+  A Ag: -0.002 mag (13 nights, 5 eclipses); same test elsewhere +0.002 +- 0.013, deeper: 35 of 56
+  B AV: +0.100 mag (3 nights, 1 eclipses); same test elsewhere -0.000 +- 0.014, deeper: 0 of 56
+  B Ag: +0.030 mag (17 nights, 7 eclipses); same test elsewhere +0.001 +- 0.007, deeper: 1 of 56

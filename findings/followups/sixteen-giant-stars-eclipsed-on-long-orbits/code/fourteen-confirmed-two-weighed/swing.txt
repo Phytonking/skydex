@@ -1,0 +1,29 @@
+s01 K1 22.35 K2 21.71 e 0.5504 w -24.5 misfit per point 1.68
+   other smoothing 0.001: 22.29 21.78 -0.228
+   other smoothing 0.02: 22.75 18.82 -0.228
+   start with both moving the same way: 22.35 21.71, misfit worse by -0
+   K2 0: worse by 1346
+   K2 10: worse by 700
+   K2 15: worse by 288
+   K2 20: worse by 23
+   K2 25: worse by 83
+   K2 30: worse by 468
+s03 K1 27.09 K2 27.18 e 0.2792 w -98.0 misfit per point 1.48
+   other smoothing 0.001: 27.10 27.17 -0.276
+   other smoothing 0.02: 27.03 27.22 -0.277
+   start with both moving the same way: 27.09 27.18, misfit worse by -0
+   K2 0: worse by 10169
+   K2 10: worse by 6539
+   K2 15: worse by 4230
+   K2 20: worse by 1796
+   K2 25: worse by 185
+   K2 30: worse by 306
+s01 visits drawn again: K1 22.37 +- 0.12 K2 21.64 +- 0.69 e sin w -0.228 +- 0.002
+   invented, K1 22.35 K2 5.00: found 22.56 +- 0.04, 4.08 +- 0.33
+   invented, K1 22.35 K2 15.00: found 22.46 +- 0.06, 14.73 +- 0.19
+   invented, K1 22.35 K2 25.00: found 22.39 +- 0.04, 24.99 +- 0.16
+   invented, K1 22.35 K2 35.00: found 22.39 +- 0.06, 34.89 +- 0.21
+s01 line strength of star 2 over both 0.185
+s03 visits drawn again: K1 27.10 +- 0.17 K2 27.21 +- 0.16 e sin w -0.276 +- 0.003
+   invented, K1 27.09 K2 27.18: found 27.11 +- 0.12, 27.16 +- 0.10
+s03 line strength of star 2 over both 0.549
