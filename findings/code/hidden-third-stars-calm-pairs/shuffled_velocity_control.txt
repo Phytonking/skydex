@@ -1,0 +1,4 @@
+control tried 33 accepted 0
+reduced chi2 of velocities, real-orbit fit on shuffled data:  [ 2.6  2.8  3.2  5.6  5.7  6.7  6.9  7.   7.   7.2  7.3  7.5  7.7  8.2
+  8.6  8.6  9.1 10.5 10.6 10.8 11.  11.2 12.4 12.5 13.2 13.5 14.8 14.8
+ 15.4 16.5 17.  19.  19.7]
