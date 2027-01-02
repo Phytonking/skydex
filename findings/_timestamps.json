@@ -10752,6 +10752,10 @@
       "at": "2026-12-27T07:26:03Z",
       "sha": "2811c1f"
     },
+    "nustar-40-month-deblended-count-errors": {
+      "at": "2027-01-02T18:45:06Z",
+      "sha": "f3b4466"
+    },
     "ny-cam-interacting": {
       "at": "2026-12-12T15:49:12Z",
       "sha": "4eb734a"
@@ -34112,7 +34116,8 @@
     "6937": "/swift-lsxps-summer-time",
     "6938": "/sixteen-giant-stars-eclipsed-on-long-orbits#followup-fourteen-confirmed-two-weighed",
     "6939": "/cra-recurrent-nova-1905-1948#followup-partner-every-2-days",
-    "6940": "/n95-9-northern-tno-candidate"
+    "6940": "/n95-9-northern-tno-candidate",
+    "6941": "/nustar-40-month-deblended-count-errors"
   },
   "verifications": {
     "jws059": [
