@@ -1,0 +1,9 @@
+orbit from positions only, nothing from the times: chi2 of the times (13 free) with sign +: 372.6, sign -: 22.7, no orbit 112.3
+tilt free, orbit from positions only: [(5, 79.9), (10, 53.9), (15, 34.9), (20, 23.7), (25, 22.7), (30, 36.2), (35, 74.5), (40, 154.6), (45, 293.0)]
+orbit moved by a share of its period: [(0.0, 22.7), (0.1, 158.9), (0.2, 292.7), (0.3, 420.0), (0.4, 526.8), (0.5, 448.0), (0.6, 261.1), (0.7, 143.8), (0.8, 102.7), (0.9, 30.9)]
+size of the delay free: 1.03 of the expected size, error 0.11, chi2 22.6
+free round orbit: best period 1200 chi2 7.2 within 4 of best: [1110. 1120. 1130. 1140. 1150. 1160. 1170. 1180. 1190. 1200. 1210. 1220.
+ 1230. 1240. 1250. 1260. 1270. 1280. 1290. 1300. 1310. 1320. 1330.]
+['TESS'] points 6 steady clock 80.3, orbit 15.4
+['ZTF', 'Gaia'] points 9 steady clock 10.8, orbit 3.2
+made-up times for a true tilt: chi2(tilt 25) - chi2(steady), median, lowest, highest [(10, 19, -33, 61), (25, -83, -152, -40), (45, -206, -250, -156), (60, -267, -315, -218), (80, -309, -351, -261)] real -90

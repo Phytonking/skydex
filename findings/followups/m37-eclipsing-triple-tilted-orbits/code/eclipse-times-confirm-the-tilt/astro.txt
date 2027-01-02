@@ -1,0 +1,14 @@
+tilt 5 chi2 189.5 P 1133 e 0.36 Tp 2400 a 0.469 mas w 150 O 70 parallax 0.632 | a = 0.74 au sin part: delay semi-size 0.54 min
+tilt 10 chi2 188.4 P 1134 e 0.35 Tp 2399 a 0.472 mas w 149 O 70 parallax 0.631 | a = 0.75 au sin part: delay semi-size 1.08 min
+tilt 15 chi2 187.0 P 1136 e 0.35 Tp 2396 a 0.478 mas w 147 O 71 parallax 0.629 | a = 0.76 au sin part: delay semi-size 1.63 min
+tilt 20 chi2 185.9 P 1138 e 0.34 Tp 2392 a 0.486 mas w 145 O 73 parallax 0.627 | a = 0.77 au sin part: delay semi-size 2.20 min
+tilt 25 chi2 185.9 P 1141 e 0.33 Tp 2386 a 0.496 mas w 142 O 75 parallax 0.623 | a = 0.80 au sin part: delay semi-size 2.80 min
+tilt 30 chi2 188.5 P 1144 e 0.32 Tp 2380 a 0.511 mas w 137 O 78 parallax 0.619 | a = 0.82 au sin part: delay semi-size 3.43 min
+tilt 35 chi2 195.9 P 1148 e 0.32 Tp 2373 a 0.529 mas w 131 O 83 parallax 0.615 | a = 0.86 au sin part: delay semi-size 4.10 min
+tilt 40 chi2 210.7 P 1153 e 0.33 Tp 2366 a 0.552 mas w 124 O 88 parallax 0.612 | a = 0.90 au sin part: delay semi-size 4.82 min
+tilt 45 chi2 235.9 P 1160 e 0.35 Tp 2360 a 0.578 mas w 117 O 93 parallax 0.611 | a = 0.95 au sin part: delay semi-size 5.56 min
+tilt 50 chi2 275.0 P 1168 e 0.39 Tp 2354 a 0.610 mas w 291 O 278 parallax 0.612 | a = 1.00 au sin part: delay semi-size 6.36 min
+tilt 60 chi2 368.1 P 1076 e 0.74 Tp 2454 a 0.740 mas w 66 O 158 parallax 0.690 | a = 1.07 au sin part: delay semi-size 7.73 min
+tilt 70 chi2 445.8 P 1059 e 0.90 Tp 1400 a 1.193 mas w 74 O 149 parallax 0.704 | a = 1.70 au sin part: delay semi-size 13.25 min
+tilt 80 chi2 703.4 P 1049 e 0.90 Tp 2465 a 1.192 mas w 247 O 339 parallax 0.713 | a = 1.67 au sin part: delay semi-size 13.70 min
+tilt 90 chi2 1108.6 P 1061 e 0.69 Tp 2461 a 0.698 mas w 50 O 175 parallax 0.691 | a = 1.01 au sin part: delay semi-size 8.40 min

@@ -1,0 +1,6 @@
+COMPLETED 5 33 s
+COMPLETED 5 34 s
+COMPLETED 5 39 s
+A9 {'source_id': '6682492375502951168', 'phot_g_mean_mag': '6.406131', 'teff': '7544.293', 'logg': '4.1407', 'mh': '-0.0499', 'vbroad': '12.711866', 'rv_nb_transits': '52', 'radial_velocity': '23.858362', 'radial_velocity_error': '0.124475054'} 52 0.473
+A6 {'source_id': '101580688130237824', 'phot_g_mean_mag': '6.1910143', 'teff': '8106.9697', 'logg': '4.072048', 'mh': '0.3895084', 'vbroad': '16.726976', 'rv_nb_transits': '35', 'radial_velocity': '22.018303', 'radial_velocity_error': '0.11955306'} 35 0.478
+A4 {'source_id': '2186085478327859840', 'phot_g_mean_mag': '6.0203724', 'teff': '8645.739', 'logg': '4.0884953', 'mh': '-0.03992375', 'vbroad': '23.333912', 'rv_nb_transits': '28', 'radial_velocity': '-1.5908185', 'radial_velocity_error': '0.06562847'} 38 0.638

@@ -1,0 +1,24 @@
+A9 width   5: misfit above best 37.8 | K 64 +- 3 | better than no swing by 197.6
+A9 width  20: misfit above best 32.5 | K 64 +- 3 | better than no swing by 185.0
+A9 width  40: misfit above best 30.3 | K 60 +- 4 | better than no swing by 144.2
+A9 width  60: misfit above best 38.0 | K 51 +- 5 | better than no swing by 95.7
+A9 width  90: misfit above best 53.7 | K 43 +- 6 | better than no swing by 48.1
+A9 width 130: misfit above best 72.2 | K 43 +- 9 | better than no swing by 23.5
+A9 width 180: misfit above best 86.8 | K 41 +- 10 | better than no swing by 16.0
+A6 width   5: misfit above best 0.9 | K 64 +- 3 | better than no swing by 175.2
+A6 width  20: misfit above best 0.0 | K 64 +- 3 | better than no swing by 162.5
+A6 width  40: misfit above best 6.7 | K 60 +- 4 | better than no swing by 125.9
+A6 width  60: misfit above best 20.6 | K 52 +- 5 | better than no swing by 84.7
+A6 width  90: misfit above best 42.6 | K 44 +- 7 | better than no swing by 43.7
+A6 width 130: misfit above best 68.0 | K 44 +- 9 | better than no swing by 21.7
+A6 width 180: misfit above best 90.7 | K 41 +- 11 | better than no swing by 14.6
+A4 width   5: misfit above best 12.5 | K 65 +- 3 | better than no swing by 138.8
+A4 width  20: misfit above best 14.9 | K 64 +- 3 | better than no swing by 127.6
+A4 width  40: misfit above best 28.5 | K 60 +- 4 | better than no swing by 97.5
+A4 width  60: misfit above best 47.2 | K 52 +- 6 | better than no swing by 65.0
+A4 width  90: misfit above best 75.5 | K 45 +- 7 | better than no swing by 36.3
+A4 width 130: misfit above best 105.5 | K 50 +- 10 | better than no swing by 21.2
+A4 width 180: misfit above best 131.4 | K 43 +- 12 | better than no swing by 13.8
+best template A6 20 gain 156.9; 300 shuffles of the dates: highest 72.0
+best phase offset 0.00, gain over in-step 0.0
+redrawn dates: K 64 (60 to 68)

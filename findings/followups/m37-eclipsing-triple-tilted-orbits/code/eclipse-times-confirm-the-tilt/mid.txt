@@ -1,0 +1,14 @@
+light from own fit flat half 0.60 h, total half 2.38 h
+  sector 19 middle 1828.2 depth 0.1073 late +0.37 min | single eclipses 9: mean +0.58 +- 0.42 [ 0.9  1.4 -0.9  0.4  1.6  0.7 -1.9  2.2  0.9]
+  sector 44 middle 2511.6 depth 0.0785 late -0.55 min | single eclipses 9: mean -0.54 +- 0.25 [-0.4 -0.6 -0.8 -0.8 -1.2 -1.7  0.9 -0.3  0.1]
+  sector 45 middle 2538.4 depth 0.7582 late -0.31 min | single eclipses 7: mean -0.73 +- 0.21 [-0.8 -1.2  0.2 -1.  -0.  -1.  -1.2]
+  sector 59 middle 2922.8 depth 0.0702 late +1.86 min | single eclipses 9: mean +1.89 +- 0.19 [2.6 2.1 1.1 2.5 2.2 2.2 1.7 0.9 1.8]
+  sector 71 middle 3247.8 depth 0.3274 late +5.34 min | single eclipses 9: mean +5.32 +- 0.27 [6.3 5.3 4.7 6.7 4.1 5.5 5.5 4.9 4.8]
+  sector 72 middle 3273.8 depth 0.3341 late +4.57 min | single eclipses 8: mean +4.95 +- 0.17 [5.1 4.4 5.  4.5 4.4 5.6 5.1 5.5]
+light from aperture 1.8 flat half 0.60 h, total half 2.37 h
+  sector 19 middle 1828.2 depth 0.0241 late +1.02 min | single eclipses 9: mean +1.15 +- 0.47 [ 1.9  2.6 -0.4 -0.1  1.3  3.  -0.3  2.6 -0.2]
+  sector 44 middle 2511.6 depth 0.0293 late -0.62 min | single eclipses 9: mean -0.65 +- 0.48 [ 0.  -0.8 -1.3 -0.7 -2.1 -3.1  1.8  0.3  0.2]
+  sector 45 middle 2538.0 depth 0.0309 late -0.69 min | single eclipses 9: mean -0.69 +- 0.46 [-0.  -2.9 -1.1 -1.6  1.7 -0.3  0.7 -1.3 -1.4]
+  sector 59 middle 2922.8 depth 0.0246 late +0.92 min | single eclipses 9: mean +0.87 +- 0.80 [-5.4  1.2  2.   2.5  1.7  2.3  1.3  1.   1.2]
+  sector 71 middle 3247.8 depth 0.0315 late +5.22 min | single eclipses 9: mean +5.24 +- 0.26 [4.8 6.1 5.7 5.9 3.7 5.6 5.6 4.3 5.5]
+  sector 72 middle 3273.5 depth 0.0300 late +4.62 min | single eclipses 8: mean +4.62 +- 0.39 [3.4 5.9 4.4 4.1 4.1 3.7 6.6 4.8]

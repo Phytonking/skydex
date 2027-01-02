@@ -1,0 +1,19 @@
+points 860 best chi2 588
+companion smaller: tilt 90 scaled misfit above best 1.2, star radius 0.175, size ratio 0.45
+companion smaller: tilt 88 scaled misfit above best 0.0, star radius 0.178, size ratio 0.43
+companion smaller: tilt 86 scaled misfit above best 5.8, star radius 0.187, size ratio 0.38
+companion smaller: tilt 85 scaled misfit above best 13.1, star radius 0.194, size ratio 0.36
+companion smaller: tilt 84 scaled misfit above best 23.0, star radius 0.202, size ratio 0.33
+companion smaller: tilt 82 scaled misfit above best 58.0, star radius 0.221, size ratio 0.27
+companion smaller: tilt 80 scaled misfit above best 87.8, star radius 0.243, size ratio 0.22
+companion smaller: tilt 78 scaled misfit above best 141.3, star radius 0.267, size ratio 0.18
+companion smaller: tilt 76 scaled misfit above best 1964.7, star radius 0.234, size ratio 0.51
+companion larger: tilt 90 scaled misfit above best 174.6, star radius 0.085, size ratio 2.00
+companion larger: tilt 88 scaled misfit above best 206.2, star radius 0.086, size ratio 2.00
+companion larger: tilt 86 scaled misfit above best 630.0, star radius 0.091, size ratio 2.00
+companion larger: tilt 85 scaled misfit above best 1175.4, star radius 0.094, size ratio 2.00
+companion larger: tilt 84 scaled misfit above best 1727.9, star radius 0.096, size ratio 2.00
+companion larger: tilt 82 scaled misfit above best 2085.0, star radius 0.101, size ratio 2.00
+companion larger: tilt 80 scaled misfit above best 2108.0, star radius 0.106, size ratio 2.00
+companion larger: tilt 78 scaled misfit above best 2058.6, star radius 0.111, size ratio 2.00
+companion larger: tilt 76 scaled misfit above best 2096.1, star radius 0.148, size ratio 1.40
