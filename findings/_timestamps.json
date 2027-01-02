@@ -20198,6 +20198,10 @@
       "at": "2026-12-24T03:25:27Z",
       "sha": "a734c0d"
     },
+    "five-asteroids-comet-activity-hendrik/tail-and-water-vapor-at-2010-ca54-in-may-2025": {
+      "at": "2027-01-02T19:22:09Z",
+      "sha": "621a0df"
+    },
     "five-binaries-eclipses-changed-century/an-puppis-has-a-third-star-in-373-days": {
       "at": "2027-01-02T10:07:15Z",
       "sha": "c990599"
@@ -26041,6 +26045,9 @@
     ],
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": [
       "findings/followups/first-j0911-5158-vanished-dwarf-galaxy-radio/assets/rosat-1990-soft-xray-host/figure.webp"
+    ],
+    "five-asteroids-comet-activity-hendrik/tail-and-water-vapor-at-2010-ca54-in-may-2025": [
+      "findings/followups/five-asteroids-comet-activity-hendrik/assets/tail-and-water-vapor-at-2010-ca54-in-may-2025/tail.webp"
     ],
     "five-eclipse-period-checks/one-box-or-two-j0209": [
       "findings/followups/five-eclipse-period-checks/assets/one-box-or-two-j0209/fold.webp"
@@ -34171,7 +34178,8 @@
     "6955": "/hd-34260-eclipsing-binary#followup-tidal-signal-eccentric-orbit",
     "6956": "/2000-co114",
     "6957": "/j1508-3733-radio-fading",
-    "6958": "/j1253-1118-radio-fading"
+    "6958": "/j1253-1118-radio-fading",
+    "6959": "/five-asteroids-comet-activity-hendrik#followup-tail-and-water-vapor-at-2010-ca54-in-may-2025"
   },
   "verifications": {
     "jws059": [
