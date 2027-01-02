@@ -1,0 +1,4 @@
+all: star at -1.68 km/s on this scale (between depths: 0.22); tilt +2 degrees (noise alone: about 0.5); orbits against the spin fit worse by 136 in chi-squared; no crossing at all is worse by 181
+   moving the zero of the speed by 1 km/s changes the tilt to +4 degrees
+green: star at -1.70 km/s on this scale (between depths: 0.26); tilt +2 degrees (noise alone: about 0.5); orbits against the spin fit worse by 133 in chi-squared; no crossing at all is worse by 182
+red: star at -1.44 km/s on this scale (between depths: 0.56); tilt -1 degrees (noise alone: about 4.0); orbits against the spin fit worse by 8 in chi-squared; no crossing at all is worse by 12
