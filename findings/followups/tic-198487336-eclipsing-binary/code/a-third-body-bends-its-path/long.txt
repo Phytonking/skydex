@@ -1,0 +1,30 @@
+times: steady clock chi2 527.5 for 13, with a bend 50.4
+positions: no orbit chi2 662.5 for 85 passes
+P  1200 third dark total 699.6 = positions 523.9 + times 175.6 | parallax 1.812 e 0.90 w 277 i 92 node 62 a 0.189 au light factor 1.00
+P  1200 light free total 549.9 = positions 514.5 + times 35.4 | parallax 1.819 e 0.35 w 320 i 91 node 59 a 0.304 au light factor 0.18
+P  1400 third dark total 341.3 = positions 287.2 + times 54.2 | parallax 1.813 e 0.90 w 260 i 91 node 62 a 0.216 au light factor 1.00
+P  1400 light free total 316.4 = positions 277.5 + times 38.9 | parallax 1.814 e 0.52 w 254 i 90 node 63 a 0.212 au light factor 0.47
+P  1600 third dark total 228.2 = positions 148.1 + times 80.1 | parallax 1.815 e 0.90 w 248 i 90 node 65 a 0.217 au light factor 1.00
+P  1600 light free total 181.0 = positions 123.4 + times 57.5 | parallax 1.817 e 0.90 w 240 i 90 node 65 a 0.303 au light factor 0.57
+P  1800 third dark total 346.2 = positions 150.7 + times 195.5 | parallax 1.818 e 0.40 w 339 i 90 node 243 a 0.116 au light factor 1.00
+P  1800 light free total 174.6 = positions 114.6 + times 60.0 | parallax 1.820 e 0.50 w 14 i 88 node 243 a 0.310 au light factor 0.33
+P  2000 third dark total 223.2 = positions 115.4 + times 107.8 | parallax 1.816 e 0.41 w 51 i 90 node 243 a 0.135 au light factor 1.00
+P  2000 light free total 96.0 = positions 83.3 + times 12.7 | parallax 1.821 e 0.90 w 354 i 85 node 243 a 0.531 au light factor 0.29
+P  2200 third dark total 174.1 = positions 99.4 + times 74.7 | parallax 1.817 e 0.50 w 48 i 91 node 244 a 0.153 au light factor 1.00
+P  2200 light free total 91.8 = positions 77.8 + times 14.0 | parallax 1.820 e 0.68 w 5 i 96 node 243 a 0.312 au light factor 0.49
+P  2400 third dark total 119.9 = positions 88.8 + times 31.2 | parallax 1.818 e 0.75 w 46 i 98 node 252 a 0.273 au light factor 1.00
+P  2400 light free total 91.4 = positions 78.6 + times 12.8 | parallax 1.819 e 0.90 w 4 i 125 node 245 a 0.682 au light factor 0.34
+P  2700 third dark total 92.3 = positions 76.8 + times 15.5 | parallax 1.819 e 0.78 w 33 i 104 node 252 a 0.318 au light factor 1.00
+P  2700 light free total 91.4 = positions 77.6 + times 13.8 | parallax 1.819 e 0.90 w 18 i 120 node 252 a 0.531 au light factor 0.60
+P  3000 third dark total 93.6 = positions 78.8 + times 14.8 | parallax 1.819 e 0.87 w 26 i 110 node 254 a 0.425 au light factor 1.00
+P  3000 light free total 93.6 = positions 78.8 + times 14.8 | parallax 1.819 e 0.87 w 26 i 110 node 254 a 0.425 au light factor 1.00
+P  3500 third dark total 99.0 = positions 84.3 + times 14.7 | parallax 1.820 e 0.90 w 20 i 120 node 257 a 0.560 au light factor 1.00
+P  3500 light free total 100.1 = positions 75.1 + times 25.0 | parallax 1.818 e 0.47 w 9 i 94 node 247 a 0.375 au light factor 1.00
+P  4200 third dark total 102.5 = positions 74.3 + times 28.2 | parallax 1.818 e 0.47 w 358 i 93 node 247 a 0.488 au light factor 1.00
+P  4200 light free total 102.5 = positions 74.3 + times 28.2 | parallax 1.818 e 0.47 w 358 i 93 node 247 a 0.488 au light factor 1.00
+P  5000 third dark total 103.6 = positions 74.2 + times 29.3 | parallax 1.818 e 0.49 w 352 i 92 node 247 a 0.626 au light factor 1.00
+P  5000 light free total 103.6 = positions 74.3 + times 29.3 | parallax 1.818 e 0.49 w 352 i 92 node 247 a 0.626 au light factor 1.00
+P  6500 third dark total 104.2 = positions 74.4 + times 29.8 | parallax 1.817 e 0.55 w 346 i 92 node 246 a 0.889 au light factor 1.00
+P  6500 light free total 104.2 = positions 74.4 + times 29.8 | parallax 1.817 e 0.55 w 346 i 92 node 246 a 0.889 au light factor 1.00
+P  9000 third dark total 122.8 = positions 73.6 + times 49.2 | parallax 1.818 e 0.25 w 173 i 96 node 72 a 2.088 au light factor 1.00
+P  9000 light free total 122.8 = positions 73.6 + times 49.2 | parallax 1.818 e 0.25 w 173 i 96 node 72 a 2.088 au light factor 1.00

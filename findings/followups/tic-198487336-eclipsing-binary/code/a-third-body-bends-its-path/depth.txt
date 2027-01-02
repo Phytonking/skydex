@@ -1,0 +1,2 @@
+main light lost in even and odd eclipses: 11.25 +- 0.05% (37) | 11.27 +- 0.04% (42)
+second light lost in even and odd eclipses: 1.69 +- 0.03% (41) | 1.71 +- 0.03% (38)

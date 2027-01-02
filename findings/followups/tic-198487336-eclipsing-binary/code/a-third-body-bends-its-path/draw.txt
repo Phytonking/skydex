@@ -1,0 +1,20 @@
+redraws (5, 50, 95%): P [2700. 2700. 3000.] e [0.684 0.857 0.9  ] a [0.304 0.357 0.435] i [ 81.445 100.307 117.52 ]
+  pair 1.5 suns: third [0.107 0.13  0.149] suns
+  pair 1.8 suns: third [0.121 0.147 0.168] suns
+  pair 2.1 suns: third [0.134 0.162 0.185] suns
+eclipse times turned upside down: best total 92.3 at 2700 d (true 92)
+random bends of the clock: as good as the true one in 45 of 45; best 77 median 82
+  P 1200 total 699.6: a 0.189 third star 0.133 suns (pair 1.8)
+  P 1400 total 341.3: a 0.216 third star 0.137 suns (pair 1.8)
+  P 1600 total 228.2: a 0.217 third star 0.125 suns (pair 1.8)
+  P 1800 total 346.2: a 0.116 third star 0.060 suns (pair 1.8)
+  P 2000 total 223.2: a 0.135 third star 0.066 suns (pair 1.8)
+  P 2200 total 174.1: a 0.153 third star 0.070 suns (pair 1.8)
+  P 2400 total 119.9: a 0.273 third star 0.120 suns (pair 1.8)
+  P 2700 total 92.3: a 0.318 third star 0.130 suns (pair 1.8)
+  P 3000 total 93.6: a 0.425 third star 0.164 suns (pair 1.8)
+  P 3500 total 99.0: a 0.560 third star 0.197 suns (pair 1.8)
+  P 4200 total 102.5: a 0.488 third star 0.149 suns (pair 1.8)
+  P 5000 total 103.6: a 0.626 third star 0.172 suns (pair 1.8)
+  P 6500 total 104.2: a 0.889 third star 0.207 suns (pair 1.8)
+  P 9000 total 122.8: a 2.088 third star 0.420 suns (pair 1.8)

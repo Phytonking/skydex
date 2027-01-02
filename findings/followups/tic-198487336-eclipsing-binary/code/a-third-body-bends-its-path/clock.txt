@@ -1,0 +1,6 @@
+steady chi2 527.5 for 13 [-0.03  0.01  0.67] [0.09 0.12 0.3 ]
+bend chi2 50.4 for 12 [ 0.55 -4.15  0.64 -4.87] [0.09 0.23 0.3  0.22]
+third order chi2 49.2 for 11 [ 0.82 -4.19  0.64 -6.7  -1.33] [0.26 0.23 0.3  1.7  1.22]
+mean clock: P 2.4969146 T0 BTJD 2404.3435
+second eclipses: steady line chi2 17.9 for 6
+second eclipses against the curve of the main ones: offset 0.65 min, chi2 5.4 for 7

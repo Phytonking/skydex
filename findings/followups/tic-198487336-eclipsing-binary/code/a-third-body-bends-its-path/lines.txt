@@ -1,0 +1,16 @@
+sector 15 main 2019.66 late -1.48 +- 0.19
+sector 20 main 2020.02 late -2.00 +- 0.20
+sector 40 main 2021.52 late +1.67 +- 0.19
+sector 41 main 2021.60 late +1.78 +- 0.19
+sector 47 main 2022.04 late +1.40 +- 0.19
+sector 48 main 2022.12 late +1.00 +- 0.19
+sector 74 main 2024.04 late -1.30 +- 0.19
+sector 75 main 2024.12 late -1.59 +- 0.20
+sector 15 second 2019.66 late -2.51 +- 0.87
+sector 20 second 2020.02 late -0.27 +- 0.87
+sector 40 second 2021.53 late +1.21 +- 0.79
+sector 41 second 2021.60 late +0.16 +- 0.83
+sector 47 second 2022.04 late +1.60 +- 0.83
+sector 48 second 2022.12 late +1.02 +- 0.83
+sector 74 second 2024.05 late -1.02 +- 0.83
+sector 75 second 2024.13 late -0.63 +- 0.83

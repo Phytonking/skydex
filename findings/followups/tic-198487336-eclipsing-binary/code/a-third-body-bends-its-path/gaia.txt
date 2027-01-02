@@ -1,0 +1,16 @@
+straight path: chi2 662.5 for 85 passes
+P   800 chi2 555.2 e 0.90 light path 0.073 au tilt 88 parallax 1.818 | lightest third star 0.06 to 0.07 suns
+P  1200 chi2 488.3 e 0.90 light path 0.131 au tilt 93 parallax 1.815 | lightest third star 0.08 to 0.10 suns
+P  1400 chi2 274.3 e 0.73 light path 0.122 au tilt 91 parallax 1.817 | lightest third star 0.07 to 0.08 suns
+P  1600 chi2 109.4 e 0.90 light path 0.159 au tilt 88 parallax 1.815 | lightest third star 0.08 to 0.10 suns
+P  1700 chi2 85.5 e 0.60 light path 0.104 au tilt 89 parallax 1.817 | lightest third star 0.05 to 0.06 suns
+P  1800 chi2 75.2 e 0.57 light path 0.106 au tilt 91 parallax 1.817 | lightest third star 0.05 to 0.06 suns
+P  1900 chi2 73.3 e 0.48 light path 0.111 au tilt 92 parallax 1.817 | lightest third star 0.05 to 0.06 suns
+P  2000 chi2 72.8 e 0.42 light path 0.117 au tilt 93 parallax 1.817 | lightest third star 0.05 to 0.06 suns
+P  2200 chi2 72.6 e 0.33 light path 0.131 au tilt 93 parallax 1.818 | lightest third star 0.05 to 0.07 suns
+P  2500 chi2 72.6 e 0.24 light path 0.151 au tilt 94 parallax 1.818 | lightest third star 0.06 to 0.07 suns
+P  3000 chi2 72.6 e 0.14 light path 0.183 au tilt 95 parallax 1.818 | lightest third star 0.06 to 0.08 suns
+P  4000 chi2 72.6 e 0.14 light path 0.247 au tilt 96 parallax 1.818 | lightest third star 0.07 to 0.08 suns
+P  6000 chi2 72.6 e 0.28 light path 0.372 au tilt 97 parallax 1.818 | lightest third star 0.08 to 0.10 suns
+P 10000 chi2 72.5 e 0.45 light path 0.597 au tilt 98 parallax 1.818 | lightest third star 0.09 to 0.11 suns
+P 20000 chi2 72.5 e 0.64 light path 1.069 au tilt 98 parallax 1.818 | lightest third star 0.10 to 0.13 suns

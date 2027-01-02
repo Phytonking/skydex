@@ -1,0 +1,16 @@
+k  0.10 best total 92.1 at 2400 d
+k  0.20 best total 91.8 at 2400 d
+k  0.35 best total 96.2 at 2000 d
+k  0.50 best total 91.5 at 2400 d
+k  0.70 best total 91.5 at 2700 d
+k  1.00 best total 92.3 at 2700 d
+k  1.40 best total 92.7 at 3000 d
+k  2.00 best total 93.4 at 3000 d
+k  3.00 best total 93.4 at 3500 d
+k  5.00 best total 93.6 at 4200 d
+k -1.00 best total 92.3 at 2700 d
+clock of c3 instead: best total 79.2 at 4200 d
+clock of c6 instead: best total 131.8 at 5500 d
+clock of c8 instead: best total 73.9 at 2400 d
+clock of c0 instead: best total 112.3 at 5500 d
+clock of c4 instead: best total 84.3 at 4200 d
