@@ -1,0 +1,738 @@
+row,jname,status,reason_if_not_compared
+1,J0007+7303,not compared,paper named first not opened or not parsed
+2,J0007+7303,not compared,paper named first not opened or not parsed
+3,J0040-7335,not compared,table marks the value as its own
+4,J0040-7337,agree,
+5,J0048-7317,agree,
+6,J0058-7218,agree,
+7,J0058-7218,agree,
+8,J0058-7218,agree,
+9,J0146+6145,not compared,paper named first not opened or not parsed
+10,J0146+6145,not compared,paper named first not opened or not parsed
+11,J0147+5922,agree,
+12,J0157+6212,agree,
+13,J0157+6212,not compared,table marks the value as its own
+14,J0157+6212,agree,
+15,J0205+6449,not compared,paper named first not opened or not parsed
+16,J0205+6449,not compared,paper named first not opened or not parsed
+17,J0205+6449,agree,
+18,J0205+6449,agree,
+19,J0205+6449,agree,
+20,J0205+6449,agree,
+21,J0205+6449,agree,
+22,J0205+6449,agree,
+23,J0205+6449,agree,
+24,J0215+6218,agree,
+25,J0358+5413,agree,
+26,J0358+5413,agree,
+27,J0406+6138,agree,
+28,J0415+6954,agree,
+29,J0417+35,agree,
+30,J0502+4654,agree,
+31,J0525+1115,agree,
+32,J0528+2200,agree,
+33,J0528+2200,ambiguous,
+34,J0528+2200,agree,
+35,J0528+2200,agree,
+36,J0534+2200,agree,
+37,J0534+2200,agree,
+38,J0534+2200,agree,
+39,J0534+2200,agree,
+40,J0534+2200,agree,
+41,J0534+2200,agree,
+42,J0534+2200,agree,
+43,J0534+2200,agree,
+44,J0534+2200,agree,
+45,J0534+2200,agree,
+46,J0534+2200,agree,
+47,J0534+2200,agree,
+48,J0534+2200,agree,
+49,J0534+2200,agree,
+50,J0534+2200,agree,
+51,J0534+2200,agree,
+52,J0534+2200,agree,
+53,J0534+2200,agree,
+54,J0534+2200,agree,
+55,J0534+2200,agree,
+56,J0534+2200,agree,
+57,J0534+2200,agree,
+58,J0534+2200,agree,
+59,J0534+2200,agree,
+60,J0534+2200,agree,
+61,J0534+2200,agree,
+62,J0534+2200,not compared,paper named first not opened or not parsed
+63,J0534+2200,not compared,paper named first not opened or not parsed
+64,J0534+2200,agree,
+65,J0534+2200,agree,
+66,J0534+2200,not compared,paper named first not opened or not parsed
+67,J0534+2200,not compared,paper named first not opened or not parsed
+68,J0537-6910,agree,
+69,J0537-6910,agree,
+70,J0537-6910,agree,
+71,J0537-6910,agree,
+72,J0537-6910,agree,
+73,J0537-6910,agree,
+74,J0537-6910,agree,
+75,J0537-6910,agree,
+76,J0537-6910,agree,
+77,J0537-6910,agree,
+78,J0537-6910,agree,
+79,J0537-6910,agree,
+80,J0537-6910,agree,
+81,J0537-6910,agree,
+82,J0537-6910,agree,
+83,J0537-6910,agree,
+84,J0537-6910,agree,
+85,J0537-6910,agree,
+86,J0537-6910,agree,
+87,J0537-6910,agree,
+88,J0537-6910,agree,
+89,J0537-6910,agree,
+90,J0537-6910,agree,
+91,J0537-6910,agree,
+92,J0537-6910,agree,
+93,J0537-6910,agree,
+94,J0537-6910,agree,
+95,J0537-6910,agree,
+96,J0537-6910,agree,
+97,J0537-6910,agree,
+98,J0537-6910,agree,
+99,J0537-6910,agree,
+100,J0537-6910,agree,
+101,J0537-6910,agree,
+102,J0537-6910,agree,
+103,J0537-6910,agree,
+104,J0537-6910,agree,
+105,J0537-6910,agree,
+106,J0537-6910,agree,
+107,J0537-6910,agree,
+108,J0537-6910,agree,
+109,J0537-6910,agree,
+110,J0537-6910,agree,
+111,J0537-6910,agree,
+112,J0537-6910,agree,
+113,J0537-6910,agree,
+114,J0537-6910,agree,
+115,J0537-6910,agree,
+116,J0537-6910,agree,
+117,J0537-6910,agree,
+118,J0537-6910,agree,
+119,J0537-6910,agree,
+120,J0537-6910,agree,
+121,J0537-6910,agree,
+122,J0537-6910,agree,
+123,J0537-6910,agree,
+124,J0537-6910,agree,
+125,J0537-6910,agree,
+126,J0537-6910,agree,
+127,J0537-6910,agree,
+128,J0537-6910,agree,
+129,J0537-6910,agree,
+130,J0537-6910,agree,
+131,J0537-6910,agree,
+132,J0537-6910,agree,
+133,J0537-6910,agree,
+134,J0537-6910,agree,
+135,J0537-6910,agree,
+136,J0540-6919,not compared,paper named first not opened or not parsed
+137,J0601-0527,agree,
+138,J0601-0527,agree,
+139,J0611+1436,agree,
+140,J0625+10,agree,
+141,J0625+10,agree,
+142,J0625+10,not compared,table marks the value as its own
+143,J0613-0200,not compared,paper named first not opened or not parsed
+144,J0631+1036,agree,
+145,J0631+1036,agree,
+146,J0631+1036,agree,
+147,J0631+1036,agree,
+148,J0631+1036,agree,
+149,J0631+1036,agree,
+150,J0631+1036,agree,
+151,J0631+1036,agree,
+152,J0631+1036,ambiguous,
+153,J0631+1036,agree,
+154,J0631+1036,agree,
+155,J0631+1036,agree,
+156,J0631+1036,agree,
+157,J0631+1036,agree,
+158,J0631+1036,agree,
+159,J0631+1036,agree,
+160,J0631+1036,agree,
+161,J0633+1746,not compared,paper named first not opened or not parsed
+162,J0659+1414,agree,
+163,J0659+1414,agree,
+164,J0726-2612,not compared,table marks the value as its own
+165,J0726-2612,not compared,table marks the value as its own
+166,J0729-1836,agree,
+167,J0729-1836,agree,
+168,J0729-1448,agree,
+169,J0729-1448,agree,
+170,J0729-1448,agree,
+171,J0729-1448,agree,
+172,J0729-1448,agree,
+173,J0729-1448,agree,
+174,J0738-4042,not compared,paper named first not opened or not parsed
+175,J0742-2822,agree,
+176,J0742-2822,agree,
+177,J0742-2822,agree,
+178,J0742-2822,agree,
+179,J0742-2822,agree,
+180,J0742-2822,agree,
+181,J0742-2822,agree,
+182,J0742-2822,agree,
+183,J0742-2822,not compared,paper named first not opened or not parsed
+184,J0758-1528,agree,
+185,J0820-1350,agree,
+186,J0820-1350,agree,
+187,J0835-4510,not compared,paper named first not opened or not parsed
+188,J0835-4510,not compared,paper named first not opened or not parsed
+189,J0835-4510,not compared,paper named first not opened or not parsed
+190,J0835-4510,not compared,paper named first not opened or not parsed
+191,J0835-4510,not compared,paper named first not opened or not parsed
+192,J0835-4510,not compared,paper named first not opened or not parsed
+193,J0835-4510,not compared,paper named first not opened or not parsed
+194,J0835-4510,not compared,paper named first not opened or not parsed
+195,J0835-4510,not compared,paper named first not opened or not parsed
+196,J0835-4510,not compared,paper named first not opened or not parsed
+197,J0835-4510,wrong,
+198,J0835-4510,not compared,paper named first not opened or not parsed
+199,J0835-4510,not compared,paper named first not opened or not parsed
+200,J0835-4510,agree,
+201,J0835-4510,agree,
+202,J0835-4510,not compared,paper named first not opened or not parsed
+203,J0835-4510,not compared,paper named first not opened or not parsed
+204,J0835-4510,not compared,paper named first not opened or not parsed
+205,J0835-4510,not compared,paper named first not opened or not parsed
+206,J0835-4510,not compared,paper named first not opened or not parsed
+207,J0835-4510,not compared,paper named first not opened or not parsed
+208,J0835-4510,not compared,paper named first not opened or not parsed
+209,J0835-4510,not compared,paper named first not opened or not parsed
+210,J0835-4510,not compared,paper named first not opened or not parsed
+211,J0835-4510,agree,
+212,J0835-4510,agree,
+213,J0834-4159,wrong,
+214,J0846-3533,agree,
+215,J0855-3331,not compared,table marks the value as its own
+216,J0900-3144,wrong,
+217,J0901-4624,agree,
+218,J0905-5127,agree,
+219,J0905-5127,agree,
+220,J0922+0638,agree,
+221,J0940-5428,agree,
+222,J0940-5428,agree,
+223,J1016-5857,wrong,
+224,J1016-5857,agree,
+225,J1016-5857,agree,
+226,J1016-5857,agree,
+227,J1019-5749,agree,
+228,J1019-5749,agree,
+229,J1019-5749,agree,
+230,J1019-5749,agree,
+231,J1023-5746,agree,
+232,J1023-5746,agree,
+233,J1023-5746,agree,
+234,J1023-5746,agree,
+235,J1023-5746,agree,
+236,J1023-5746,agree,
+237,J1023-5746,agree,
+238,J1028-5819,agree,
+239,J1048-5832,ambiguous,
+240,J1048-5832,ambiguous,
+241,J1048-5832,not compared,paper named first not opened or not parsed
+242,J1048-5832,agree,
+243,J1048-5832,agree,
+244,J1048-5832,agree,
+245,J1048-5832,agree,
+246,J1048-5832,agree,
+247,J1048-5832,agree,
+248,J1048-5832,agree,
+249,J1048-5832,agree,
+250,J1048-5832,agree,
+251,J1048-5937,not compared,"several models per glitch, totals and parts; not worked through"
+252,J1048-5937,not compared,"several models per glitch, totals and parts; not worked through"
+253,J1052-5954,agree,
+254,J1055-6028,agree,
+255,J1105-6107,agree,
+256,J1105-6107,wrong,
+257,J1105-6107,agree,
+258,J1105-6107,agree,
+259,J1105-6107,agree,
+260,J1112-6103,agree,
+261,J1112-6103,agree,
+262,J1112-6103,agree,
+263,J1112-6103,agree,
+264,J1119-6127,not compared,paper named first not opened or not parsed
+265,J1119-6127,not compared,paper named first not opened or not parsed
+266,J1119-6127,not compared,paper named first not opened or not parsed
+267,J1119-6127,not compared,paper named first not opened or not parsed
+268,J1123-6259,agree,
+269,J1124-5916,not compared,paper named first not opened or not parsed
+270,J1141-3322,agree,
+271,J1248-6344,agree,
+272,J1257-1027,not compared,table marks the value as its own
+273,J1302-6350,not compared,paper named first not opened or not parsed
+274,J1301-6305,wrong,
+275,J1301-6305,agree,
+276,J1301-6305,agree,
+277,J1301-6305,agree,
+278,J1320-5359,wrong,
+279,J1320-5359,agree,
+280,J1328-4357,not compared,table marks the value as its own
+281,J1341-6220,ambiguous,
+282,J1341-6220,wrong,
+283,J1341-6220,ambiguous,
+284,J1341-6220,wrong,
+285,J1341-6220,ambiguous,
+286,J1341-6220,ambiguous,
+287,J1341-6220,ambiguous,
+288,J1341-6220,ambiguous,
+289,J1341-6220,ambiguous,
+290,J1341-6220,ambiguous,
+291,J1341-6220,ambiguous,
+292,J1341-6220,ambiguous,
+293,J1341-6220,agree,
+294,J1341-6220,agree,
+295,J1341-6220,agree,
+296,J1341-6220,agree,
+297,J1341-6220,wrong,
+298,J1341-6220,agree,
+299,J1341-6220,agree,
+300,J1341-6220,wrong,
+301,J1341-6220,agree,
+302,J1341-6220,agree,
+303,J1341-6220,agree,
+304,J1341-6220,agree,
+305,J1341-6220,agree,
+306,J1341-6220,agree,
+307,J1341-6220,agree,
+308,J1341-6220,agree,
+309,J1341-6220,agree,
+310,J1341-6220,agree,
+311,J1341-6220,agree,
+312,J1341-6220,agree,
+313,J1341-6220,agree,
+314,J1341-6220,agree,
+315,J1341-6220,agree,
+316,J1341-6023,agree,
+317,J1357-6429,agree,
+318,J1357-6429,agree,
+319,J1357-6429,agree,
+320,J1357-6429,agree,
+321,J1357-6429,agree,
+322,J1406-6121,agree,
+323,J1410-6132,ambiguous,
+324,J1412-6145,agree,
+325,J1413-6205,not compared,paper named first not opened or not parsed
+326,J1413-6141,agree,
+327,J1413-6141,agree,
+328,J1413-6141,agree,
+329,J1413-6141,agree,
+330,J1413-6141,agree,
+331,J1413-6141,agree,
+332,J1413-6141,agree,
+333,J1413-6141,agree,
+334,J1413-6141,agree,
+335,J1413-6141,agree,
+336,J1413-6141,agree,
+337,J1413-6141,agree,
+338,J1413-6141,agree,
+339,J1413-6141,agree,
+340,J1420-6048,agree,
+341,J1420-6048,agree,
+342,J1420-6048,agree,
+343,J1420-6048,ambiguous,
+344,J1420-6048,agree,
+345,J1420-6048,agree,
+346,J1420-6048,agree,
+347,J1420-6048,seen before,
+348,J1453-6413,agree,
+349,J1453-6413,agree,
+350,J1452-6036,wrong,
+351,J1452-6036,agree,
+352,J1524-5625,agree,
+353,J1524-5625,agree,
+354,J1509+5531,not compared,paper named first not opened or not parsed
+355,J1532+2745,agree,
+356,J1531-5610,agree,
+357,J1539-5626,not compared,paper named first not opened or not parsed
+358,J1614-5048,agree,
+359,J1614-5048,agree,
+360,J1614-5048,agree,
+361,J1614-5048,agree,
+362,J1617-5055,not compared,paper named first not opened or not parsed
+363,J1617-5055,agree,
+364,J1617-5055,agree,
+365,J1617-5055,agree,
+366,J1617-5055,agree,
+367,J1617-5055,agree,
+368,J1636-2614,ambiguous,
+369,J1644-4559,not compared,paper named first not opened or not parsed
+370,J1644-4559,not compared,paper named first not opened or not parsed
+371,J1644-4559,not compared,paper named first not opened or not parsed
+372,J1644-4559,agree,
+373,J1646-4346,agree,
+374,J1646-4346,agree,
+375,J1647-4552,not compared,paper named first not opened or not parsed
+376,J1650-4502,agree,
+377,J1702-4128,agree,
+378,J1702-4310,agree,
+379,J1702-4310,agree,
+380,J1705-1906,agree,
+381,J1705-1906,agree,
+382,J1705-1906,agree,
+383,J1705-1906,agree,
+384,J1705-3423,agree,
+385,J1705-3423,agree,
+386,J1705-3423,not compared,table marks the value as its own
+387,J1705-3950,agree,
+388,J1709-4429,not compared,paper named first not opened or not parsed
+389,J1709-4429,agree,
+390,J1709-4429,wrong,
+391,J1709-4429,agree,
+392,J1709-4429,seen before,
+393,J1709-4429,not compared,paper named first not opened or not parsed
+394,J1708-4008,not compared,"several models per glitch, totals and parts; not worked through"
+395,J1708-4008,not compared,"several models per glitch, totals and parts; not worked through"
+396,J1708-4008,not compared,"several models per glitch, totals and parts; not worked through"
+397,J1708-4008,not compared,"several models per glitch, totals and parts; not worked through"
+398,J1708-4008,not compared,"several models per glitch, totals and parts; not worked through"
+399,J1708-4008,not compared,"several models per glitch, totals and parts; not worked through"
+400,J1720-1633,agree,
+401,J1718-3825,agree,
+402,J1718-3825,agree,
+403,J1718-3825,agree,
+404,J1721-3532,agree,
+405,J1718-3718,not compared,paper named first not opened or not parsed
+406,J1730-3350,not compared,paper named first not opened or not parsed
+407,J1730-3350,agree,
+408,J1730-3350,agree,
+409,J1730-3350,not compared,table marks the value as its own
+410,J1731-4744,agree,
+411,J1731-4744,agree,
+412,J1731-4744,agree,
+413,J1731-4744,agree,
+414,J1731-4744,agree,
+415,J1731-4744,not compared,paper named first not opened or not parsed
+416,J1730-3353,not compared,table marks the value as its own
+417,J1734-3333,ambiguous,
+418,J1734-3333,not compared,table marks the value as its own
+419,J1739-2903,agree,
+420,J1740-3015,agree,
+421,J1740-3015,agree,
+422,J1740-3015,agree,
+423,J1740-3015,agree,
+424,J1740-3015,agree,
+425,J1740-3015,agree,
+426,J1740-3015,agree,
+427,J1740-3015,not compared,paper named first not opened or not parsed
+428,J1740-3015,agree,
+429,J1740-3015,agree,
+430,J1740-3015,agree,
+431,J1740-3015,agree,
+432,J1740-3015,agree,
+433,J1740-3015,agree,
+434,J1740-3015,agree,
+435,J1740-3015,agree,
+436,J1740-3015,agree,
+437,J1740-3015,agree,
+438,J1740-3015,agree,
+439,J1740-3015,agree,
+440,J1740-3015,agree,
+441,J1740-3015,agree,
+442,J1740-3015,agree,
+443,J1740-3015,agree,
+444,J1740-3015,agree,
+445,J1740-3015,agree,
+446,J1740-3015,agree,
+447,J1740-3015,agree,
+448,J1740-3015,ambiguous,
+449,J1740-3015,ambiguous,
+450,J1740-3015,ambiguous,
+451,J1740-3015,agree,
+452,J1740-3015,agree,
+453,J1740-3015,not compared,paper named first not opened or not parsed
+454,J1740-3015,agree,
+455,J1740-3015,agree,
+456,J1740-3015,not compared,table marks the value as its own
+457,J1740-3015,not compared,paper named first not opened or not parsed
+458,J1737-3102,agree,
+459,J1737-3137,agree,
+460,J1737-3137,agree,
+461,J1737-3137,agree,
+462,J1737-3137,ambiguous,
+463,J1737-3137,agree,
+464,J1737-3137,not compared,table marks the value as its own
+465,J1737-3137,not compared,table marks the value as its own
+466,J1743-3150,agree,
+467,J1740+1000,agree,
+468,J1740+1000,agree,
+469,J1746-2856,agree,
+470,J1751-3323,agree,
+471,J1751-3323,agree,
+472,J1751-3323,agree,
+473,J1751-3323,agree,
+474,J1757-2421,agree,
+475,J1801-2451,agree,
+476,J1801-2451,agree,
+477,J1801-2451,agree,
+478,J1801-2451,agree,
+479,J1801-2451,agree,
+480,J1801-2451,wrong,
+481,J1801-2451,not compared,table marks the value as its own
+482,J1801-0357,agree,
+483,J1801-2304,agree,
+484,J1801-2304,agree,
+485,J1801-2304,agree,
+486,J1801-2304,agree,
+487,J1801-2304,agree,
+488,J1801-2304,agree,
+489,J1801-2304,agree,
+490,J1801-2304,agree,
+491,J1801-2304,agree,
+492,J1801-2304,agree,
+493,J1801-2304,agree,
+494,J1801-2304,agree,
+495,J1801-2304,seen before,
+496,J1801-2304,not compared,table marks the value as its own
+497,J1801-2304,not compared,table marks the value as its own
+498,J1803-2137,agree,
+499,J1803-2137,agree,
+500,J1803-2137,agree,
+501,J1803-2137,agree,
+502,J1803-2137,not compared,table marks the value as its own
+503,J1803-2137,not compared,table marks the value as its own
+504,J1806-2125,agree,
+505,J1809-0119,not compared,table marks the value as its own
+506,J1809-0119,not compared,table marks the value as its own
+507,J1812-1718,agree,
+508,J1812-1718,agree,
+509,J1812-1718,agree,
+510,J1809-1917,agree,
+511,J1809-2004,agree,
+512,J1809-2004,agree,
+513,J1809-2004,not compared,table marks the value as its own
+514,J1814-1744,agree,
+515,J1814-1744,agree,
+516,J1814-1744,agree,
+517,J1814-1744,agree,
+518,J1814-1744,agree,
+519,J1814-1744,not compared,table marks the value as its own
+520,J1814-1744,agree,
+521,J1818-1422,agree,
+522,J1818-1607,not compared,paper named first not opened or not parsed
+523,J1819-1458,agree,
+524,J1819-1458,agree,
+525,J1824-1118,agree,
+526,J1821-1419,not compared,table marks the value as its own
+527,J1821-1419,not compared,table marks the value as its own
+528,J1821-1419,not compared,table marks the value as its own
+529,J1821-1419,not compared,table marks the value as its own
+530,J1824-2452A,agree,
+531,J1825-0935,agree,
+532,J1825-0935,agree,
+533,J1825-0935,agree,
+534,J1825-0935,agree,
+535,J1825-0935,agree,
+536,J1825-0935,agree,
+537,J1825-0935,not compared,table marks the value as its own
+538,J1826-1334,agree,
+539,J1826-1334,agree,
+540,J1826-1334,agree,
+541,J1826-1334,agree,
+542,J1826-1334,agree,
+543,J1826-1334,agree,
+544,J1826-1334,not compared,table marks the value as its own
+545,J1827-0958,agree,
+546,J1830-1059,agree,
+547,J1828-1101,not compared,table marks the value as its own
+548,J1833-0827,agree,
+549,J1833-0827,agree,
+550,J1833-0827,agree,
+551,J1833-0827,not compared,table marks the value as its own
+552,J1833-0827,not compared,table marks the value as its own
+553,J1830-1135,agree,
+554,J1833-1034,wrong,
+555,J1833-1034,wrong,
+556,J1833-1034,wrong,
+557,J1833-1034,wrong,
+558,J1832+0029,not compared,table marks the value as its own
+559,J1836-1008,agree,
+560,J1836-1008,wrong,
+561,J1836-1008,not compared,table marks the value as its own
+562,J1836-1008,not compared,paper named first not opened or not parsed
+563,J1834-0731,agree,
+564,J1835-0024,not compared,table marks the value as its own
+565,J1835-1020,agree,
+566,J1835-1106,agree,
+567,J1835-1106,not compared,table marks the value as its own
+568,J1837-0604,agree,
+569,J1837-0604,agree,
+570,J1837-0604,agree,
+571,J1837-0604,wrong,
+572,J1837-0559,agree,
+573,J1837-0559,agree,
+574,J1837-0559,agree,
+575,JX,not compared,paper named first not opened or not parsed
+576,J1838-0537,not compared,paper named first not opened or not parsed
+577,J1838-0453,agree,
+578,J1838-0453,agree,
+579,J1838-0453,not compared,table marks the value as its own
+580,J1841-0425,ambiguous,
+581,J1839-0223,agree,
+582,J1841-0345,not compared,table marks the value as its own
+583,J1844-0538,agree,
+584,J1841-0524,agree,
+585,J1841-0524,agree,
+586,J1841-0524,agree,
+587,J1841-0524,agree,
+588,J1841-0524,agree,
+589,J1841-0524,not compared,table marks the value as its own
+590,J1841-0524,not compared,table marks the value as its own
+591,J1841-0524,not compared,table marks the value as its own
+592,J1841-0456,not compared,table says the value is based on the paper
+593,J1841-0456,not compared,table says the value is based on the paper
+594,J1841-0456,not compared,table says the value is based on the paper
+595,J1844-0433,agree,
+596,J1841-0157,agree,
+597,J1842+0257,agree,
+598,J1843-0509,not compared,table marks the value as its own
+599,J1844-0310,not compared,table marks the value as its own
+600,J1844+00,agree,
+601,J1844+00,agree,
+602,J1844+00,agree,
+603,J1845-0316,agree,
+604,J1845-0316,agree,
+605,J1845-0316,not compared,table marks the value as its own
+606,J1845-0743,agree,
+607,J1846-0258,not compared,paper named first not opened or not parsed
+608,J1846-0258,not compared,paper named first not opened or not parsed
+609,J1849-0636,not compared,table marks the value as its own
+610,J1847-0402,agree,
+611,J1847-0402,not compared,table marks the value as its own
+612,J1847-0402,agree,
+613,J1847-0130,agree,
+614,J1847-0130,agree,
+615,J1847-0130,not compared,table marks the value as its own
+616,J1849-0001,not compared,paper named first not opened or not parsed
+617,J1849-0317,agree,
+618,J1850-0026,agree,
+619,J1850-0026,agree,
+620,J1850-0026,agree,
+621,J1850-0026,agree,
+622,J1851-0029,agree,
+623,J1853+0056,agree,
+624,J1856+0113,agree,
+625,J1856+0113,agree,
+626,J1853+0545,agree,
+627,J1854-1557,not compared,table marks the value as its own
+628,J1856+0245,agree,
+629,J1901+0156,agree,
+630,J1901+0156,agree,
+631,J1901+0716,agree,
+632,J1902+0615,agree,
+633,J1902+0615,agree,
+634,J1902+0615,agree,
+635,J1902+0615,agree,
+636,J1902+0615,agree,
+637,J1902+0615,agree,
+638,J1902+0615,not compared,table marks the value as its own
+639,J1906+0641,not compared,table marks the value as its own
+640,J1904-1629,not compared,table marks the value as its own
+641,J1910-0309,agree,
+642,J1910-0309,agree,
+643,J1910-0309,agree,
+644,J1909+0007,agree,
+645,J1909+0007,agree,
+646,J1909+0007,agree,
+647,J1910+0358,agree,
+648,J1907+0602,not compared,paper named first not opened or not parsed
+649,J1907+0602,not compared,paper named first not opened or not parsed
+650,J1907+0631,agree,
+651,J1907+0631,agree,
+652,J1909+0749,agree,
+653,J1909+1102,agree,
+654,J1909+0912,agree,
+655,J1909+0912,agree,
+656,J1914+1122,not compared,table marks the value as its own
+657,J1913+0446,agree,
+658,J1913+0446,agree,
+659,J1913+0446,agree,
+660,J1913+0832,agree,
+661,J1913+0904,agree,
+662,J1913+1000,agree,
+663,J1915+1009,agree,
+664,J1913+1011,agree,
+665,J1915+1606,not compared,paper named first not opened or not parsed
+666,J1919+0021,agree,
+667,J1921+0812,agree,
+668,J1926+0431,agree,
+669,J1932+2220,agree,
+670,J1932+2220,agree,
+671,J1932+2220,agree,
+672,J1931+1817,not compared,table marks the value as its own
+673,J1931+1817,not compared,table marks the value as its own
+674,J1935+1616,not compared,table marks the value as its own
+675,J1937+2544,agree,
+676,J1935+2025,agree,
+677,J1935+2025,agree,
+678,J1949-2524,not compared,table marks the value as its own
+679,J1948+2819,not compared,table marks the value as its own
+680,J1952+3252,agree,
+681,J1952+3252,agree,
+682,J1952+3252,agree,
+683,J1952+3252,agree,
+684,J1952+3252,agree,
+685,J1952+3252,agree,
+686,J1955+5059,agree,
+687,J1955+5059,agree,
+688,J1955+2529,not compared,table marks the value as its own
+689,J1957+2831,agree,
+690,J1957+2831,agree,
+691,J1957+2831,agree,
+692,J1957+2831,agree,
+693,J2004+3427,not compared,table marks the value as its own
+694,J2005-0020,agree,
+695,J2021+3651,not compared,paper named first not opened or not parsed
+696,J2021+3651,agree,
+697,J2021+3651,agree,
+698,J2021+3651,agree,
+699,J2021+3651,not compared,table marks the value as its own
+700,J2021+3651,not compared,table marks the value as its own
+701,J2022+2854,not compared,table marks the value as its own
+702,J2022+5154,not compared,table marks the value as its own
+703,J2022+3842,not compared,paper named first not opened or not parsed
+704,J2029+3744,agree,
+705,J2032+4127,agree,
+706,J2032+4127,not compared,table marks the value as its own
+707,J2111+4606,agree,
+708,J2111+4606,agree,
+709,J2116+1414,agree,
+710,J2116+1414,not compared,table marks the value as its own
+711,J2219+4754,agree,
+712,J2225+6535,not compared,paper named first not opened or not parsed
+713,J2225+6535,agree,
+714,J2225+6535,agree,
+715,J2225+6535,agree,
+716,J2225+6535,agree,
+717,J2225+6535,not compared,table marks the value as its own
+718,J2229+6114,agree,
+719,J2229+6114,agree,
+720,J2229+6114,agree,
+721,J2229+6114,agree,
+722,J2229+6114,agree,
+723,J2229+6114,wrong,
+724,J2229+6114,agree,
+725,J2229+6114,agree,
+726,J2229+6114,not compared,table marks the value as its own
+727,J2229+6114,not compared,table marks the value as its own
+728,J2257+5909,agree,
+729,J2301+5852,not compared,paper named first not opened or not parsed
+730,J2301+5852,not compared,paper named first not opened or not parsed
+731,J2301+5852,not compared,paper named first not opened or not parsed
+732,J2301+5852,not compared,paper named first not opened or not parsed
+733,J2301+5852,not compared,paper named first not opened or not parsed
+734,J2325+6316,agree,
+735,J2337+6151,agree,
+736,J2346-0609,agree,
+737,J0955+6940,not compared,paper named first not opened or not parsed
