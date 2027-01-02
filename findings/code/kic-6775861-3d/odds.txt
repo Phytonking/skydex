@@ -1,0 +1,6 @@
+star 0.375 Suns, unseen stars inside 0.6 arcsec: {'planet': 0.00322, 'own pair': 2.79e-06, 'brown dwarf': 1.5e-06, 'bound pair': 1.06e-05, 'background': 2.47e-08, 'stars_inside': 0.0018, 'false': 0.005}
+star 0.375 Suns, unseen stars inside 1.5 arcsec: {'planet': 0.00322, 'own pair': 2.79e-06, 'brown dwarf': 1.5e-06, 'bound pair': 1.06e-05, 'background': 1.54e-07, 'stars_inside': 0.0112, 'false': 0.005}
+star 0.469 Suns, unseen stars inside 0.6 arcsec: {'planet': 0.00181, 'own pair': 3.9e-06, 'brown dwarf': 2.54e-06, 'bound pair': 1.43e-05, 'background': 2.47e-08, 'stars_inside': 0.0018, 'false': 0.011}
+star 0.469 Suns, unseen stars inside 1.5 arcsec: {'planet': 0.00181, 'own pair': 3.9e-06, 'brown dwarf': 2.54e-06, 'bound pair': 1.43e-05, 'background': 1.54e-07, 'stars_inside': 0.0112, 'false': 0.011}
+star 0.586 Suns, unseen stars inside 0.6 arcsec: {'planet': 0.000614, 'own pair': 5.64e-06, 'brown dwarf': 4.16e-06, 'bound pair': 1.9e-05, 'background': 2.47e-08, 'stars_inside': 0.0018, 'false': 0.045}
+star 0.586 Suns, unseen stars inside 1.5 arcsec: {'planet': 0.000614, 'own pair': 5.64e-06, 'brown dwarf': 4.16e-06, 'bound pair': 1.9e-05, 'background': 1.54e-07, 'stars_inside': 0.0112, 'false': 0.045}

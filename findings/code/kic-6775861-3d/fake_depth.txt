@@ -1,0 +1,6 @@
+FAKE dips of the same period (radius ratio 0.0605, impact parameter 0.3) put into the images at four other orbital phases; mean depth within 0.4 hours of the middle
+phase 0.21: put in 0.00427, came back 0.00421
+phase 0.39: put in 0.00426, came back 0.00421
+phase 0.57: put in 0.00426, came back 0.00421
+phase 0.76: put in 0.00426, came back 0.00420
+mean: 98.7% of the depth

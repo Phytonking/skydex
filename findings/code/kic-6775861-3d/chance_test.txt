@@ -1,0 +1,4 @@
+Strongest signal (0.35 to 100 days) in 1500 shuffled versions of the light of KIC 6775861
+middle 5.81, five strongest 6.86, 6.79, 6.78, 6.76, 6.63
+as strong as the real signal (9.55): 0
+expected from the tail of these searches: 4.5e-11 for this star, 7.4e-08 in all 1,640 light curves searched

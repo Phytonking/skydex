@@ -1,0 +1,17 @@
+Lost light in the pixels, 16 quarters fitted together, strength 10.1.
+Best place: -0.55 +- 0.46 arcsec east, -0.10 +- 0.44 arcsec north of KIC 6775861; putting it on the star itself costs 1.6 in chi2 (limit 9.2).
+
+Other stars: chi2 worse than for KIC 6775861 (more than 4 = excluded by our rule)
+Pan-STARRS object 3, 8.3 arcsec away: 33
+Gaia DR3 2101762247968686464, G 15.8, 11.5 arcsec away: 100
+Pan-STARRS object 4, 11.5 arcsec away: 100
+Pan-STARRS object 2, 11.8 arcsec away: 61
+Pan-STARRS object 5, 12.2 arcsec away: 100
+Pan-STARRS object 1, 13.3 arcsec away: 100
+Gaia DR3 2101762144886867584, G 21.2, 16.2 arcsec away: 100
+Pan-STARRS object 6, 16.2 arcsec away: 100
+Gaia DR3 2101762247968684544, G 16.7, 19.7 arcsec away: 100
+any unseen star 1 arcsec away: between -1 and 18 by direction
+any unseen star 2 arcsec away: between 5 and 59 by direction
+any unseen star 3 arcsec away: between 10 and 83 by direction
+any unseen star 4 arcsec away: between 8 and 97 by direction
