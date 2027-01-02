@@ -1,0 +1,7 @@
+neighbours 53 gain of an orbit of 440-590 d in -2lnL: median 8.5; QX Cas 216.4; highest:
+  429386885825012608 passes 93 extra scatter without orbit 0.171 mas, gain 230.6, half axis 0.339 mas, P 564
+  2011901911414140544 passes 105 extra scatter without orbit 0.210 mas, gain 38.9, half axis 0.476 mas, P 495
+  429389668963774208 passes 100 extra scatter without orbit 0.443 mas, gain 30.4, half axis 1.179 mas, P 479
+  2011889610628331008 passes 99 extra scatter without orbit 0.060 mas, gain 27.8, half axis 0.084 mas, P 508
+  429479760197858304 passes 109 extra scatter without orbit 0.043 mas, gain 27.6, half axis 0.112 mas, P 584
+extra scatter without orbit, neighbours: median 0.021

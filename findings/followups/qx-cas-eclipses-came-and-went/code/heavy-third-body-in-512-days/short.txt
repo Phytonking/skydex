@@ -1,0 +1,16 @@
+stretches [(18, 1796.9, 524), (18, 1809.3, 532), (24, 1962.2, 581), (24, 1975.9, 603), (57, 2858.4, 447), (57, 2874.5, 716), (58, 2896.3, 1282), (77, 3401.4, 527), (77, 3420.4, 289), (78, 3442.0, 698), (84, 3597.6, 1173), (85, 3618.4, 713), (85, 3633.1, 273)]
+steady clock: best frequency 0.95894/d = 1.042818 d; scatter 0.00179 -> 0.00091
+sector 18 day 1796.9 pattern late by +13.8 +- 2.9 min
+sector 18 day 1809.3 pattern late by +14.4 +- 2.8 min
+sector 24 day 1962.2 pattern late by +7.6 +- 4.2 min
+sector 24 day 1975.9 pattern late by +8.9 +- 3.9 min
+sector 57 day 2858.4 pattern late by +1.7 +- 2.1 min
+sector 57 day 2874.5 pattern late by +0.4 +- 1.7 min
+sector 58 day 2896.3 pattern late by -0.6 +- 2.4 min
+sector 77 day 3401.4 pattern late by -9.1 +- 2.4 min
+sector 77 day 3420.4 pattern late by -4.6 +- 2.6 min
+sector 78 day 3442.0 pattern late by -5.9 +- 2.4 min
+sector 84 day 3597.6 pattern late by -9.5 +- 1.9 min
+sector 85 day 3618.4 pattern late by -9.7 +- 2.6 min
+sector 85 day 3633.1 pattern late by -7.5 +- 2.1 min
+shape (%): -0.02 -0.00 -0.04 -0.17 -0.36 -0.50 -0.53 -0.41 -0.23 -0.07 -0.00 -0.00 -0.03 -0.02 0.01 0.05 0.06 0.06 0.06 0.09 0.11 0.12 0.12 0.11 0.13 0.15 0.15 0.11 0.02 -0.05 -0.06 -0.01 0.08 0.14 0.15 0.12 0.10 0.11 0.11 0.11 0.08 0.05 0.05 0.05 0.05 0.02 -0.02 -0.04 -0.02

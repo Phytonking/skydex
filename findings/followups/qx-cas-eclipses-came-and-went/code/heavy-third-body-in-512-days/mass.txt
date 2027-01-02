@@ -1,0 +1,18 @@
+pair (suns) | distance pc | wobble au | third star dark | third star an ordinary star (its light included) | wide orbit au | turn in years x cos(tilt) | largest tilt rate deg/yr
+9+6 | 3356 | 0.82 | 4.8 | not possible | 3.4 | 644 to - | 0.28 (tilt 45 deg: 0.28)
+11+7 | 3356 | 0.82 | 5.4 | not possible | 3.6 | 680 to - | 0.26 (tilt 45 deg: 0.26)
+13+13 | 3356 | 0.82 | 6.7 | not possible | 4.0 | 761 to - | 0.24 (tilt 45 deg: 0.24)
+   swing of the pair as a whole: at least +-17.4 km/s
+9+6 | 2700 | 0.70 | 4.0 | not possible | 3.3 | 744 to - | 0.24 (tilt 45 deg: 0.24)
+11+7 | 2700 | 0.70 | 4.5 | not possible | 3.5 | 787 to - | 0.23 (tilt 45 deg: 0.23)
+13+13 | 2700 | 0.70 | 5.6 | not possible | 4.0 | 881 to - | 0.20 (tilt 45 deg: 0.20)
+   swing of the pair as a whole: at least +-14.8 km/s
+9+6 | 2700 | 0.66 | 3.7 | not possible | 3.3 | 786 to - | 0.23 (tilt 45 deg: 0.23)
+11+7 | 2700 | 0.66 | 4.2 | not possible | 3.5 | 831 to - | 0.22 (tilt 45 deg: 0.22)
+13+13 | 2700 | 0.66 | 5.2 | not possible | 3.9 | 932 to - | 0.19 (tilt 45 deg: 0.19)
+   swing of the pair as a whole: at least +-14.0 km/s
+What can the third body be? Largest wobble (au) an ordinary single star can give, lighter than the brighter star of the pair; and two equal ordinary stars
+9+6: single star at most 0.38 au (3.5 suns); needed 0.66 to 0.82. 0.66 au: not possible (two equal stars reach 0.63); 0.82 au: not possible (two equal stars reach 0.63)
+11+7: single star at most 0.40 au (4.2 suns); needed 0.66 to 0.82. 0.66 au from 2 x 3.1 suns (turn 605 yr x cos tilt, at most 0.30 deg/yr); 0.82 au: not possible (two equal stars reach 0.68)
+13+13: single star at most 0.44 au (5.9 suns); needed 0.66 to 0.82. 0.66 au from 2 x 3.5 suns (turn 742 yr x cos tilt, at most 0.24 deg/yr); 0.82 au: not possible (two equal stars reach 0.74)
+light lost in both old eclipses together: 0.64, so the third body has at most 0.36 of the light

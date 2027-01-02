@@ -1,0 +1,15 @@
+spectra 17 points 1768 [ 224.8  307.1  430.7  528.1  683.1  743.   810.2 1059.4 1154.8 1214.1
+ 1264.3 1436.4 1531.3 1571.1 1571.1 1717.5 1827.3]
+nothing moves 1849.0
+same KA 66.3 KB 164.5 e 0.705 axis 79 shift 4.198 light B/A 0.05 | masses x sin^3 i 1.94 0.78 misfit 1762.3 (86.6 below no motion)
+same KA 54.2 KB 108.9 e 0.191 axis 104 shift 0.226 light B/A 2.60 | masses x sin^3 i 1.70 0.85 misfit 1766.3 (82.7 below no motion)
+same KA 74.1 KB 118.6 e 0.145 axis 55 shift 0.462 light B/A 1.61 | masses x sin^3 i 2.65 1.66 misfit 1769.3 (79.6 below no motion)
+same KA 110.3 KB 26.3 e 0.173 axis 190 shift 3.414 light B/A 0.58 | masses x sin^3 i 0.29 1.22 misfit 1769.7 (79.2 below no motion)
+same KA 181.3 KB 75.8 e 0.268 axis 86 shift 3.843 light B/A 1.02 | masses x sin^3 i 2.79 6.66 misfit 1776.7 (72.2 below no motion)
+same KA 64.6 KB 156.3 e 0.075 axis 168 shift 0.581 light B/A 0.98 | masses x sin^3 i 4.70 1.94 misfit 1776.8 (72.2 below no motion)
+free KA 49.6 KB 313.0 e 0.339 axis 70 shift 3.255 light B/A 0.80 | masses x sin^3 i 21.33 3.38 misfit 1574.3 (274.7 below no motion)
+free KA 249.7 KB 52.5 e 0.375 axis 56 shift 0.176 light B/A 0.80 | masses x sin^3 i 2.37 11.31 misfit 1580.7 (268.3 below no motion)
+free KA 50.9 KB 188.2 e 0.171 axis 358 shift 3.173 light B/A 0.80 | masses x sin^3 i 6.41 1.73 misfit 1594.7 (254.2 below no motion)
+free KA 127.0 KB 113.8 e 0.269 axis 126 shift 0.117 light B/A 0.80 | masses x sin^3 i 3.67 4.09 misfit 1595.8 (253.2 below no motion)
+free KA 33.9 KB 193.6 e 0.087 axis 76 shift 2.456 light B/A 0.80 | masses x sin^3 i 6.17 1.08 misfit 1600.1 (248.8 below no motion)
+free KA 88.7 KB 170.5 e 0.173 axis 31 shift 0.213 light B/A 0.80 | masses x sin^3 i 6.81 3.54 misfit 1601.1 (247.8 below no motion)

@@ -1,0 +1,7 @@
+steady clock: chi2 4.1 for 13 times, leftover 1.7 min rms period 1.042809 d
+expected: 1.04-day pair as the third body +-21.6 min, in the 6-day pair +-9.0 min
+size found -0.59 +- 1.14 min (spread over redraws of the orbit 0.10); chi2 3.8. Sign of the sky orbit is open, so + and - both count
+forced to +-21.6 min: chi2 347.6
+forced to +-9.0 min: chi2 58.9
+at the sectors: shape [-0.98 -0.97  0.3   0.44 -0.89 -0.79 -0.62 -0.68 -0.51 -0.3   0.98  0.97
+  0.93] leftover [ 0.6  1.4 -3.6 -2.1  1.3  0.2 -0.5 -3.   1.8  0.8 -0.9 -0.9  1.5]

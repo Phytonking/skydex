@@ -1,0 +1,4 @@
+odd passes (49): gain 127.0, P 511.4 e 0.06 half axis 0.238 mas i 78 node 110
+even passes (49): gain 93.4, P 511.7 e 0.21 half axis 0.261 mas i 83 node 118
+passes along the long axis 50
+scatter around the orbit 0.049 mas; highest and lowest of the orbit 0.271 -0.218

@@ -1,0 +1,6 @@
+sector 18 star at 5.96 5.52 | light centre 6.13 5.68 | 1.0428 d (0.959,1.918,2.877,3.836) centre 6.22 5.31 | 0.583/d centre 5.97 5.51 | orbit 0.1665,0.333 centre 5.15 5.56 |
+sector 57 star at 5.54 5.22 | light centre 5.41 5.31 | 1.0428 d (0.959,1.918,2.877,3.836) centre 5.35 5.67 | 0.583/d centre 5.24 5.09 | orbit 0.1665,0.333 centre 4.81 5.13 |
+sector 58 star at 5.07 5.02 | light centre 4.70 5.25 | 1.0428 d (0.959,1.918,2.877,3.836) centre 4.56 5.25 | 0.583/d centre 4.87 5.25 | orbit 0.1665,0.333 centre 5.69 5.11 |
+sector 77 star at 5.75 5.99 | light centre 5.66 6.23 | 1.0428 d (0.959,1.918,2.877,3.836) centre 5.57 6.36 | 0.583/d centre 5.69 6.09 | orbit 0.1665,0.333 centre 5.49 6.21 |
+sector 84 star at 5.40 5.85 | light centre 5.27 5.93 | 1.0428 d (0.959,1.918,2.877,3.836) centre 5.32 5.65 | 0.583/d centre 5.24 5.90 | orbit 0.1665,0.333 centre 6.04 6.48 |
+sector 85 star at 5.14 5.62 | light centre 4.85 5.80 | 1.0428 d (0.959,1.918,2.877,3.836) centre 4.80 5.77 | 0.583/d centre 4.88 5.86 | orbit 0.1665,0.333 centre 4.77 6.95 |
