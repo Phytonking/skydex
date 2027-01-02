@@ -1,0 +1,20 @@
+redrawn dates (120): KA 50.1 +- 6.4  KP 18.8 +- 6.5  phase -0.025 +- 0.020  systemic -19.3 +- 4.1  light 0.061 +- 0.009
+   KP 2.5,16,50,84,97.5%: [ 7.2 11.7 18.5 25.  30.3] ; KP<=0 in 0
+   ('F2', 10) gain 314 KA 51.7 KP 19.1 phase -0.023 systemic -19.6 light 0.059
+   ('F2', 25) gain 320 KA 50.3 KP 19.5 phase -0.025 systemic -19.2 light 0.064
+   ('F2', 45) gain 321 KA 47.2 KP 19.1 phase -0.029 systemic -18.2 light 0.076
+   ('F4', 10) gain 326 KA 51.2 KP 18.2 phase -0.023 systemic -19.2 light 0.058
+   ('F4', 25) gain 329 KA 48.9 KP 18.3 phase -0.026 systemic -18.9 light 0.063
+   ('F4', 45) gain 324 KA 46.4 KP 17.8 phase -0.030 systemic -17.6 light 0.073
+   ('F5', 10) gain 324 KA 51.4 KP 18.2 phase -0.021 systemic -18.6 light 0.056
+   ('F5', 25) gain 328 KA 49.5 KP 18.8 phase -0.025 systemic -18.5 light 0.061
+   ('F5', 45) gain 324 KA 46.2 KP 18.4 phase -0.031 systemic -17.3 light 0.071
+   ('F7', 10) gain 322 KA 51.4 KP 17.9 phase -0.021 systemic -18.3 light 0.058
+   ('F7', 25) gain 325 KA 48.7 KP 18.3 phase -0.025 systemic -18.7 light 0.064
+   ('F7', 45) gain 321 KA 45.3 KP 18.5 phase -0.031 systemic -16.8 light 0.074
+   ('G2', 10) gain 317 KA 52.4 KP 17.1 phase -0.023 systemic -17.5 light 0.059
+   ('G2', 25) gain 318 KA 49.7 KP 18.2 phase -0.023 systemic -18.7 light 0.065
+   ('G2', 45) gain 312 KA 44.9 KP 17.4 phase -0.033 systemic -16.7 light 0.076
+   clean speed flag gain 270 KA 43.3 KP 24.9 phase 0.006 systemic -18.2 light 0.063
+   first half gain 160 KA 49.0 KP 10.8 phase -0.024 systemic -11.5 light 0.074
+   second half gain 184 KA 52.7 KP 32.1 phase -0.009 systemic -26.4 light 0.053
