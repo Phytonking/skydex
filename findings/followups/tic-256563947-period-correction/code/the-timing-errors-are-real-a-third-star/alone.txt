@@ -1,0 +1,22 @@
+main eclipses 52: steady clock chi2 2867 | polynomial of degree 2: 387 | polynomial of degree 3: 133 | polynomial of degree 4: 53
+Gaia, straight path chi2 310 for 92
+P   500 | times chi2 2419.8 e 0.92 Tp 2191 a sin i 0.255 au | Gaia chi2  262.1 e 0.92 Tp 2360 light path 0.146 au tilt 90 | one clock for both 2709.7
+P   600 | times chi2 1966.6 e 0.92 Tp 2421 a sin i 0.499 au | Gaia chi2  293.2 e 0.92 Tp 2284 light path 0.055 au tilt 82 | one clock for both 2268.2
+P   700 | times chi2 1965.8 e 0.92 Tp 2390 a sin i 0.437 au | Gaia chi2  205.7 e 0.92 Tp 1974 light path 0.221 au tilt 86 | one clock for both 2224.9
+P   800 | times chi2 2168.4 e 0.92 Tp 2477 a sin i 0.560 au | Gaia chi2  202.1 e 0.92 Tp 2278 light path 0.104 au tilt 66 | one clock for both 2409.9
+P   900 | times chi2 1923.8 e 0.92 Tp 1801 a sin i 0.423 au | Gaia chi2  246.8 e 0.92 Tp 2401 light path 0.126 au tilt 72 | one clock for both 2200.4
+P  1000 | times chi2 2303.0 e 0.92 Tp 2803 a sin i 0.417 au | Gaia chi2  292.0 e 0.92 Tp 2858 light path 0.096 au tilt 95 | one clock for both 2602.9
+P  1100 | times chi2 2290.3 e 0.92 Tp 2552 a sin i 0.566 au | Gaia chi2  247.7 e 0.92 Tp 2958 light path 0.112 au tilt 88 | one clock for both 2589.1
+P  1200 | times chi2 1939.6 e 0.92 Tp 2423 a sin i 0.689 au | Gaia chi2  189.4 e 0.92 Tp 3054 light path 0.187 au tilt 82 | one clock for both 2182.7
+P  1300 | times chi2 1075.4 e 0.92 Tp 2982 a sin i 0.924 au | Gaia chi2  130.9 e 0.29 Tp 2987 light path 0.135 au tilt 82 | one clock for both 1242.8
+P  1400 | times chi2  803.0 e 0.92 Tp 3080 a sin i 0.776 au | Gaia chi2   83.0 e 0.54 Tp 3068 light path 0.156 au tilt 83 | one clock for both 900.5
+P  1500 | times chi2  801.3 e 0.92 Tp 3180 a sin i 0.592 au | Gaia chi2   66.2 e 0.48 Tp 1663 light path 0.147 au tilt 82 | one clock for both 879.7
+P  1600 | times chi2  882.1 e 0.92 Tp 3110 a sin i 0.804 au | Gaia chi2   60.2 e 0.54 Tp 3223 light path 0.145 au tilt 82 | one clock for both 951.1
+P  1800 | times chi2  219.7 e 0.92 Tp 1851 a sin i 0.831 au | Gaia chi2   56.1 e 0.55 Tp 3406 light path 0.178 au tilt 82 | one clock for both 332.0
+P  2000 | times chi2   42.3 e 0.81 Tp 3727 a sin i 0.646 au | Gaia chi2   49.9 e 0.55 Tp 3655 light path 0.245 au tilt 83 | one clock for both 107.3
+P  2300 | times chi2   38.5 e 0.75 Tp 4014 a sin i 0.736 au | Gaia chi2   46.6 e 0.49 Tp 4000 light path 0.347 au tilt 84 | one clock for both 98.3
+P  2700 | times chi2   38.0 e 0.75 Tp 4408 a sin i 0.863 au | Gaia chi2   45.1 e 0.47 Tp 4446 light path 0.508 au tilt 85 | one clock for both 98.0
+P  3200 | times chi2   37.9 e 0.76 Tp 4904 a sin i 1.012 au | Gaia chi2   44.4 e 0.47 Tp 4992 light path 0.752 au tilt 86 | one clock for both 98.1
+P  4000 | times chi2   37.8 e 0.79 Tp 5702 a sin i 1.238 au | Gaia chi2   43.9 e 0.49 Tp 5847 light path 1.226 au tilt 87 | one clock for both 97.7
+P  5500 | times chi2   37.8 e 0.82 Tp 7199 a sin i 1.628 au | Gaia chi2   43.6 e 0.53 Tp 1916 light path 2.313 au tilt 87 | one clock for both 96.8
+P  8000 | times chi2   37.9 e 0.86 Tp 9697 a sin i 2.217 au | Gaia chi2   43.4 e 0.60 Tp 9980 light path 4.415 au tilt 88 | one clock for both 95.9

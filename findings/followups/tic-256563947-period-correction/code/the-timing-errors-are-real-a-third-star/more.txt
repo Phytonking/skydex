@@ -1,0 +1,16 @@
+second eclipses used 42
+  straight line [-2.99  7.74] +- [0.89 1.31] scatter 5.5 min
+  line + size x curve of the main ones [-2.92  7.68  1.05] +- [0.81 1.19 0.35] scatter 5.0 min
+  second minus main: drift 7.7 +- 1.2 min per 1,000 days
+mean clock of the main eclipses: BTJD 1691.02183 + 15.681332 n
+forecast, minutes late against 1691.02179 + 15.681331 n on ['2025-07-01', '2026-07-01', '2027-03-01', '2027-09-01', '2028-03-01']
+  P 1900 chi2 57.3 e 0.92 a sin i 0.77 au, third star at least 0.47 (pair 2 suns) or 0.61 (pair 3) [4.  5.9 5.9 5.6 4.9]
+  P 2000 chi2 42.3 e 0.81 a sin i 0.65 au, third star at least 0.37 (pair 2 suns) or 0.48 (pair 3) [3.2 6.4 6.7 6.4 5.9]
+  P 2150 chi2 39.2 e 0.77 a sin i 0.69 au, third star at least 0.38 (pair 2 suns) or 0.49 (pair 3) [-1.7  5.8  6.7  6.8  6.4]
+  P 2300 chi2 38.5 e 0.75 a sin i 0.74 au, third star at least 0.39 (pair 2 suns) or 0.50 (pair 3) [-3.7  4.   6.   6.4  6.4]
+  P 2500 chi2 38.1 e 0.75 a sin i 0.80 au, third star at least 0.40 (pair 2 suns) or 0.51 (pair 3) [-4.1 -2.3  3.6  5.1  5.6]
+  P 2700 chi2 38.0 e 0.75 a sin i 0.86 au, third star at least 0.41 (pair 2 suns) or 0.53 (pair 3) [-4.2 -6.4 -1.8  2.3  3.8]
+  P 3200 chi2 37.9 e 0.76 a sin i 1.01 au, third star at least 0.43 (pair 2 suns) or 0.55 (pair 3) [ -4.3  -7.4  -9.3 -10.5 -10.1]
+  P 4000 chi2 37.8 e 0.79 a sin i 1.24 au, third star at least 0.46 (pair 2 suns) or 0.59 (pair 3) [ -4.3  -7.5  -9.8 -11.6 -13.3]
+  P 6000 chi2 37.8 e 0.83 a sin i 1.75 au, third star at least 0.50 (pair 2 suns) or 0.64 (pair 3) [ -4.3  -7.5  -9.8 -11.6 -13.5]
+  P 9000 chi2 37.9 e 0.87 a sin i 2.44 au, third star at least 0.53 (pair 2 suns) or 0.69 (pair 3) [ -4.3  -7.5  -9.7 -11.6 -13.4]

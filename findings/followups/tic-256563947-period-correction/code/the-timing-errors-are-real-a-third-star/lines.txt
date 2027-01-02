@@ -1,0 +1,2 @@
+outer period 2300 d: chi2 38.5 for 52 eclipses
+outer period 4000 d: chi2 37.8 for 52 eclipses

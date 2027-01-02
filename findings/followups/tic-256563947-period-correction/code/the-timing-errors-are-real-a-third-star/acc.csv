@@ -1,0 +1,2 @@
+source_id,solution_type,significance,parallax,parallax_error,acceleration_ra,acceleration_ra_error,acceleration_dec,acceleration_dec_error,derivative_acceleration_ra,derivative_acceleration_ra_error,derivative_acceleration_dec,derivative_acceleration_dec_error
+2247356107380923776,JerkColour,12.473794,1.0622151338985042,0.0053099976,-0.007933138804042738,0.005714997,0.029051969739901363,0.004900703,0.13155892048946488,0.013200311,-0.08507073609848172,0.011842395

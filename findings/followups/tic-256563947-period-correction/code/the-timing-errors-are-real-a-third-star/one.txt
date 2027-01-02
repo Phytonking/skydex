@@ -1,0 +1,16 @@
+P 1900 third dark total 470.6 = Gaia 92.5 + times 378.1 | parallax 1.072 e 0.93 Tp 1692 w 254 tilt 84 node 112 a 0.40 au k 1.00
+P 2000 third dark total 419.8 = Gaia 90.9 + times 329.0 | parallax 1.073 e 0.93 Tp 1690 w 250 tilt 85 node 114 a 0.48 au k 1.00
+P 2150 third dark total 370.3 = Gaia 106.5 + times 263.8 | parallax 1.076 e 0.93 Tp 1688 w 248 tilt 86 node 114 a 0.60 au k 1.00
+P 2300 third dark total 365.5 = Gaia 131.8 + times 233.6 | parallax 1.077 e 0.93 Tp 1688 w 247 tilt 86 node 114 a 0.69 au k 1.00
+P 2700 third dark total 421.4 = Gaia 169.5 + times 251.9 | parallax 1.045 e 0.24 Tp 2019 w 48 tilt 86 node 329 a 0.66 au k 1.00
+P 3200 third dark total 163.3 = Gaia 58.1 + times 105.2 | parallax 1.060 e 0.37 Tp 1834 w 27 tilt 86 node 305 a 0.88 au k 1.00
+P 4000 third dark total 110.6 = Gaia 46.3 + times 64.2 | parallax 1.067 e 0.52 Tp 1777 w 19 tilt 87 node 302 a 1.12 au k 1.00
+P 6000 third dark total 106.0 = Gaia 55.9 + times 50.2 | parallax 1.070 e 0.66 Tp 1751 w 13 tilt 87 node 301 a 1.60 au k 1.00
+P 1900 light free total 470.6 = Gaia 92.5 + times 378.1 | parallax 1.072 e 0.93 Tp 1692 w 254 tilt 84 node 112 a 0.40 au k 1.00
+P 2000 light free total 230.1 = Gaia 171.4 + times 58.7 | parallax 1.062 e 0.93 Tp 1666 w 342 tilt 12 node 341 a 7.23 au k 0.02
+P 2150 light free total 194.5 = Gaia 117.0 + times 77.5 | parallax 1.069 e 0.93 Tp 1574 w 347 tilt 65 node 317 a 3.07 au k 0.06
+P 2300 light free total 161.9 = Gaia 98.6 + times 63.3 | parallax 1.073 e 0.93 Tp 1550 w 351 tilt 73 node 308 a 4.01 au k 0.06
+P 2700 light free total 128.3 = Gaia 64.7 + times 63.5 | parallax 1.070 e 0.60 Tp 1493 w 346 tilt 83 node 303 a 1.60 au k 0.19
+P 3200 light free total 103.2 = Gaia 51.2 + times 52.0 | parallax 1.070 e 0.53 Tp 1572 w 358 tilt 85 node 301 a 1.40 au k 0.33
+P 4000 light free total 97.8 = Gaia 51.2 + times 46.6 | parallax 1.071 e 0.58 Tp 1649 w 5 tilt 85 node 300 a 1.42 au k 0.51
+P 6000 light free total 104.1 = Gaia 59.5 + times 44.6 | parallax 1.071 e 0.68 Tp 1699 w 7 tilt 86 node 300 a 1.77 au k 0.72

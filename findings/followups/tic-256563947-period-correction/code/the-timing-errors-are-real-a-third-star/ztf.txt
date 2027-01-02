@@ -1,0 +1,9 @@
+ZTF points near main eclipses 255
+depth in ZTF / TESS 1.16, all years: late -6.5 min, misfit 716 for 255
+2018: 22 points, 5 eclipses, late +0.0 (-10.5 to 5.5), sides 10 12
+2019: 29 points, 9 eclipses, late -9.5 (-13.5 to -5.5), sides 12 17
+2020: 146 points, 7 eclipses, late -6.0 (-7.0 to -5.5), sides 142 4
+2021: 19 points, 10 eclipses, late -3.0 (-9.0 to 1.0), sides 15 4
+2022: 17 points, 9 eclipses, late +4.5 (-1.5 to 11.5), sides 10 7
+2023: 6 points, 3 eclipses, late +28.0 (-58.5 to 49.5), sides 4 2
+2024: 11 points, 7 eclipses, late -17.0 (-36.5 to -7.0), sides 4 7

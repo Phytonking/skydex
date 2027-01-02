@@ -1,0 +1,2 @@
+TIC 256563947: gain bend 40.5, third order 112.2, scatter 0.069 -> 0.017 mas
+32 neighbours, gain of third order: median 3.8 highest 26.3 (scatter 0.019 -> 0.000) 13.0 (scatter 0.023 -> 0.015) 9.1 (scatter 0.000 -> 0.000) 8.2 (scatter 0.000 -> 0.000) 8.0 (scatter 0.011 -> 0.000)
