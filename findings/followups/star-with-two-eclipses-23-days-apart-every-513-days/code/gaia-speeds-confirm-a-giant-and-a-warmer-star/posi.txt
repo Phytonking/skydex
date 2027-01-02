@@ -1,0 +1,14 @@
+passes 85; extra scatter 0.001 mas with the orbit, 0.085 without; misfit 60.2 against 469.3
+parallax 0.3399 +- 0.0075 mas; size of the light path 0.225 +- 0.010 mas, direction 62 deg
+same orbit at 76 wrong dates: misfit 168.0 to 465.2
+usable draws 417 of 600
+giant path, AU 0.846 (0.810 to 0.880)
+light path, AU 0.612 (0.576 to 0.644)
+ratio 0.724 (0.677 to 0.772)
+partner/giant mass 2.309 (1.604 to 3.445)
+giant mass 0.278 (0.138 to 0.551)
+partner mass 0.653 (0.491 to 0.890)
+giant radius 6.561 (5.687 to 7.634)
+partner radius 2.647 (2.310 to 3.086)
+distance kpc 2.673 (2.596 to 2.763)
+partner path AU 0.370 (0.236 to 0.543)

@@ -1,0 +1,9 @@
+speeds alone: extra scatter 2.25, misfit 33.7 of 40
+  P 513.346 +- 1.358
+  peri 926.764 +- 1.730
+  e 0.891 +- 0.043
+  w -6.530 +- 3.222
+  K 47.106 +- 33.731
+  mean 37.109 +- 0.692
+eclipses from the speeds: first 922.10 +- 3.90, second 933.19 +- 3.01, gap 11.09 +- 6.59 (seen: see mc.txt)
+no orbit: misfit 913

@@ -1,0 +1,28 @@
+parallax 0.3399 +- 0.0075 mas; size of the light path 0.225 +- 0.010 mas, direction 62 deg
+same orbit at 76 wrong dates: misfit 168.0 to 465.2
+usable draws 417 of 600
+giant path, AU 0.846 (0.810 to 0.880)
+light path, AU 0.612 (0.576 to 0.644)
+ratio 0.724 (0.677 to 0.772)
+partner/giant mass 2.309 (1.604 to 3.445)
+giant mass 0.278 (0.138 to 0.551)
+partner mass 0.653 (0.491 to 0.890)
+giant radius 6.561 (5.687 to 7.634)
+partner radius 2.647 (2.310 to 3.086)
+distance kpc 2.673 (2.596 to 2.763)
+partner path AU 0.370 (0.236 to 0.543)
+first eclipse, orbit 1 (BTJD 1429.0): AV n 6 seen 0.893 +- 0.006 model 0.888, Ag n 4 seen 0.796 +- 0.013 model 0.791, Zg n 1 seen 0.811 +- 0.010 model 0.808
+first eclipse, orbit 2 (BTJD 1942.3): Ag n 3 seen 0.953 +- 0.009 model 0.959
+first eclipse, orbit 3 (BTJD 2455.5): Ag n 6 seen 0.807 +- 0.010 model 0.816, Zg n 1 seen 0.843 +- 0.010 model 0.840
+second eclipse, orbit 0 (BTJD 938.6): AV n 3 seen 0.874 +- 0.008 model 0.887, G n 2 seen 0.873 +- 0.001 model 0.873
+second eclipse, orbit 1 (BTJD 1451.8): Ag n 5 seen 0.849 +- 0.012 model 0.854
+second eclipse, orbit 2 (BTJD 1965.1): Ag n 3 seen 0.842 +- 0.015 model 0.836, Zg n 1 seen 0.849 +- 0.010 model 0.842, Zi n 1 seen 0.890 +- 0.010 model 0.877
+second eclipse, orbit 3 (BTJD 2478.4): Zg n 2 seen 0.911 +- 0.007 model 0.916, Zi n 1 seen 0.854 +- 0.010 model 0.858
+second eclipse, orbit 5 (BTJD 3504.9): Ag n 9 seen 0.902 +- 0.009 model 0.885, Zg n 1 seen 0.858 +- 0.010 model 0.840, Zi n 1 seen 0.870 +- 0.010 model 0.880
+second eclipse, orbit 6 (BTJD 4018.2): Ag n 3 seen 0.836 +- 0.015 model 0.844
+light path, passes drawn again: 0.226 +- 0.008 mas
+partner/giant 0.8: expected light path 0.153 mas at parallax .340, 0.178 at .395
+partner/giant 0.9: expected light path 0.161 mas at parallax .340, 0.187 at .395
+partner/giant 1.0: expected light path 0.168 mas at parallax .340, 0.195 at .395
+partner/giant 1.1: expected light path 0.173 mas at parallax .340, 0.201 at .395
+speeds: misfit 37.0 of 40 top visits [93.34577  94.7229   91.704506] eclipse middles from closest approach -8.8 14.1

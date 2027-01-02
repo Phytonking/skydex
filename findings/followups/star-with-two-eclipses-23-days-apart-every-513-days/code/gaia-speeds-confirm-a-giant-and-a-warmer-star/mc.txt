@@ -1,0 +1,26 @@
+steps [1465, 1688, 1685, 1737, 1574, 1667] accepted [0.22, 0.22, 0.21, 0.22, 0.22, 0.21]
+spread of chain medians / width: [0.07 0.08 0.08 0.08 0.05 0.05 0.05 0.06 0.07 0.08]
+P 513.276 (513.263 to 513.290)
+peri 924.41 (923.96 to 924.91)
+e 0.825 (0.823 to 0.826)
+w -10.3 (-12.1 to -8.5)
+K 31.7 (30.5 to 32.8)
+mean speed 37.0 (36.5 to 37.6)
+r1/a 0.0247 (0.0237 to 0.0258)
+r2/a 0.0100 (0.0096 to 0.0105)
+tilt 89.25 (88.75 to 89.74)
+share of light of star 2 0.207 (0.201 to 0.214)
+surface brightness 2/1 1.59 (1.51 to 1.66)
+mass function 0.305 (0.272 to 0.341)
+if partner/giant = 0.9: giant 1.51 (1.35 to 1.69) suns, radii 9.4 (9.0 to 10.1) and 3.8 (3.6 to 4.1) suns, closest approach 67 (64 to 70) suns
+if partner/giant = 1.0: giant 1.22 (1.09 to 1.37) suns, radii 9.0 (8.5 to 9.5) and 3.6 (3.4 to 3.9) suns, closest approach 64 (61 to 66) suns
+if partner/giant = 1.1: giant 1.01 (0.90 to 1.13) suns, radii 8.5 (8.1 to 9.1) and 3.5 (3.3 to 3.7) suns, closest approach 61 (58 to 63) suns
+eclipse middles BTJD: first 915.72 (915.67 to 915.78) second 938.56 (938.53 to 938.60) gap 22.84 (22.79 to 22.89)
+next first 2027-04-13 03:55 +- 0.08 d
+next second 2027-05-06 00:00 +- 0.08 d
+first deepest 0.207 (0.201 to 0.213)
+first length d 2.740 (2.620 to 2.870)
+first flat part d 1.230 (1.170 to 1.310)
+second deepest 0.161 (0.155 to 0.166)
+second length d 3.630 (3.490 to 3.780)
+second flat part d 0.415 (0.160 to 0.590)

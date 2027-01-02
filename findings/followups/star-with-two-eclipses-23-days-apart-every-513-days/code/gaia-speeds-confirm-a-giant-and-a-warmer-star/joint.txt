@@ -1,0 +1,13 @@
+speeds 40 light readings near eclipses 308
+303.4 speeds 36.7 light(robust) 266.6 | P 513.277 tp 924.33 e 0.825 w 349.4 K 31.5 g 37.0 r1 0.0244 r2 0.0100 cosi 0.0160 l2 0.208
+303.4 speeds 36.7 light(robust) 266.7 | P 513.277 tp 924.40 e 0.825 w 349.6 K 31.6 g 37.0 r1 0.0245 r2 0.0100 cosi 0.0164 l2 0.208
+304.7 speeds 36.8 light(robust) 267.8 | P 513.264 tp 924.25 e 0.825 w 349.0 K 31.4 g 37.0 r1 0.0245 r2 0.0099 cosi 0.0127 l2 0.206
+305.9 speeds 36.9 light(robust) 269.0 | P 513.280 tp 924.06 e 0.826 w 348.4 K 31.3 g 37.0 r1 0.0255 r2 0.0106 cosi 0.0260 l2 0.209
+305.9 speeds 36.9 light(robust) 269.0 | P 513.282 tp 924.03 e 0.826 w 348.2 K 31.3 g 37.1 r1 0.0258 r2 0.0108 cosi 0.0266 l2 0.209
+306.0 speeds 36.9 light(robust) 269.1 | P 513.282 tp 924.10 e 0.826 w 348.5 K 31.3 g 37.0 r1 0.0256 r2 0.0107 cosi 0.0262 l2 0.209
+309.8 speeds 36.9 light(robust) 272.9 | P 513.283 tp 924.09 e 0.826 w 348.4 K 31.3 g 37.0 r1 0.0264 r2 0.0113 cosi 0.0317 l2 0.209
+310.9 speeds 36.7 light(robust) 274.2 | P 513.280 tp 924.39 e 0.825 w 349.6 K 31.6 g 37.0 r1 0.0266 r2 0.0114 cosi 0.0324 l2 0.207
+310.9 speeds 36.7 light(robust) 274.2 | P 513.280 tp 924.38 e 0.825 w 349.5 K 31.6 g 37.0 r1 0.0267 r2 0.0114 cosi 0.0324 l2 0.207
+328.0 speeds 36.7 light(robust) 291.4 | P 513.301 tp 924.51 e 0.825 w 349.9 K 31.7 g 37.0 r1 0.0297 r2 0.0139 cosi 0.0500 l2 0.210
+333.4 speeds 36.8 light(robust) 296.6 | P 513.296 tp 924.69 e 0.824 w 350.5 K 31.8 g 37.0 r1 0.0262 r2 0.0209 cosi 0.0694 l2 0.372
+333.8 speeds 36.8 light(robust) 297.0 | P 513.299 tp 924.61 e 0.824 w 350.2 K 31.8 g 37.0 r1 0.0262 r2 0.0214 cosi 0.0706 l2 0.380
