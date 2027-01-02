@@ -1,0 +1,5 @@
+eclipses 345 | Gaia orbit: q -2.09 gain 145.6
+same orbit, closest approach moved by (share of the period): gain 0.00:146 0.04:146 0.08:142 0.12:137 0.16:125 0.20:102 0.24:64 0.28:28 0.32:5 0.36:1 0.40:8 0.44:17 0.48:32 0.52:60 0.56:95 0.60:116 0.64:104 0.68:84 0.72:75 0.76:67 0.80:58 0.84:46 0.88:21 0.92:2 0.96:106
+random orbits with free size: as good as Gaia in 0 of 1800; highest 143.9, median 42.4
+   the best: 1068 d 144; 1048 d 143; 1037 d 142; 574 d 135; 564 d 134; 580 d 133; 1146 d 133; 1133 d 132;
+circles, free direction and size: 1071 d 137; 564 d 131; 1364 d 105; 274 d 101; 507 d 95; 636 d 84; 290 d 83; 852 d 75;

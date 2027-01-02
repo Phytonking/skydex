@@ -1,0 +1,2 @@
+source_id,solution_type,significance,parallax,parallax_error,period,period_error,t_periastron,t_periastron_error,eccentricity,eccentricity_error,inclination,inclination_error,arg_periastron,arg_periastron_error,pos_ascending_node,pos_ascending_node_error,semi_major_axis,semi_major_axis_error
+1891963094236655104,Orbital,8.372866,1.111074476845927,0.036531612,1053.3502051706048,31.354065,-150.30833807598376,36.738285,0.6795227328534857,0.21925662,99.83204082588544,5.742845,168.7879963062622,14.862396,121.71668899598153,5.4172926,0.522440621797146,0.062396873

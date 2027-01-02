@@ -1,0 +1,8 @@
+zg 71 1305-3175 error 0.015 scatter out 0.024 main - - - - - - 0.894 - - second nan points in main 1
+zr 104 1301-3762 error 0.010 scatter out 0.018 main - - 0.897 - - - - 1.003 - second nan points in main 2
+zi 47 1388-3208 error 0.011 scatter out 0.013 main - - - - 0.777 0.793 - - 1.000 second nan points in main 3
+zg 1186 1235-3970 error 0.014 scatter out 0.027 main 0.994 0.933 0.856 0.774 0.730 0.762 0.860 0.959 0.962 second 0.981 points in main 57
+zr 1323 1219-3970 error 0.011 scatter out 0.021 main 0.977 0.951 0.863 0.749 0.753 0.788 0.876 0.969 0.990 second 0.961 points in main 69
+zi 213 1303-3578 error 0.012 scatter out 0.021 main - 0.943 0.840 - - - 0.891 0.935 1.001 second 0.920 points in main 7
+T56 11766 2825-2853 error 0.006 scatter out 0.006 main 0.999 0.991 0.978 0.966 0.966 0.974 0.988 0.996 1.000 second 0.988 points in main 587
+T83 10462 3559-3584 error 0.006 scatter out 0.006 main 1.001 0.997 0.987 0.973 0.970 0.974 0.985 0.996 1.003 second 0.989 points in main 447

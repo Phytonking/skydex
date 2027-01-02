@@ -1,0 +1,16 @@
+(1200, 1400)   late -14.5 +- 17.3 min (5 points) | Gaia x -2.15 + clock: -2.9
+(1700, 1800)   late -14.5 +- 11.8 min (4 points) | Gaia x -2.15 + clock: -9.8
+(2060, 2200)   late +3.0 +- 1.3 min (30 points) | Gaia x -2.15 + clock: +3.0
+(2300, 2440)   late -27.9 +- 8.8 min (4 points) | Gaia x -2.15 + clock: -0.5
+(2440, 2560)   late +0.7 +- 2.8 min (10 points) | Gaia x -2.15 + clock: -3.0
+(2640, 2800)   late -7.3 +- 1.8 min (15 points) | Gaia x -2.15 + clock: -6.8
+(2800, 2930)   late -5.3 +- 1.3 min (20 points) | Gaia x -2.15 + clock: -5.0
+(3000, 3180)   late +7.2 +- 2.3 min (12 points) | Gaia x -2.15 + clock: +6.0
+(3180, 3300)   late +4.6 +- 1.3 min (26 points) | Gaia x -2.15 + clock: +5.1
+(3350, 3540)   late +4.1 +- 2.3 min (8 points) | Gaia x -2.15 + clock: +1.8
+(3540, 3700)   late -2.8 +- 2.3 min (5 points) | Gaia x -2.15 + clock: -1.6
+(3700, 4000)   late -6.9 +- 7.8 min (4 points) | Gaia x -2.15 + clock: -4.4
+TESS 56        late -6.8 +- 0.3 min (694 points) | Gaia x -2.15 + clock: -6.3
+TESS 83        late -0.3 +- 0.8 min (528 points) | Gaia x -2.15 + clock: -0.7
+ZTF only q-3.00:-26.9 q-2.15:-47.6 q-1.00:-38.9 q+1.00:+62.9 q+2.15:+158.9 q+3.00:+243.0
+main only q-3.00:-102.1 q-2.15:-125.1 q-1.00:-88.4 q+1.00:+132.3 q+2.15:+328.7 q+3.00:+498.4
