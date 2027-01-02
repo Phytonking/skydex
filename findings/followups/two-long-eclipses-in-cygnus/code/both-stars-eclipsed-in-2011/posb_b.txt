@@ -1,0 +1,11 @@
+passes 89 span 1867 d misfit without orbit 113.9
+P 439.1: misfit 99.4 e 0.85 shape numbers (mas) [-0.078  0.024  0.019  0.13 ]
+P 585.5: misfit 108.9 e 0.85 shape numbers (mas) [ 0.05  -0.023  0.012 -0.055]
+P 702.5: misfit 92.3 e 0.85 shape numbers (mas) [-0.154  0.045 -0.051  0.02 ]
+P 800.0: misfit 60.8 e 0.40 shape numbers (mas) [-0.17   0.09  -0.01   0.013]
+P 878.1: misfit 48.3 e 0.75 shape numbers (mas) [-0.199  0.119  0.029  0.001]
+P 950.0: misfit 49.3 e 0.60 shape numbers (mas) [-0.179  0.113  0.011  0.006]
+P 1054.0: misfit 61.2 e 0.20 shape numbers (mas) [-0.141  0.108 -0.013  0.034]
+P 1200.0: misfit 83.1 e 0.60 shape numbers (mas) [-0.029 -0.004 -0.122  0.119]
+P 1756.2: misfit 89.9 e 0.85 shape numbers (mas) [-0.105  0.119  0.144 -0.14 ]
+gain at the eclipse period when the left-overs are shuffled [4.3 4.6 8.9 5.  3.8 7.8 1.9 6.1]

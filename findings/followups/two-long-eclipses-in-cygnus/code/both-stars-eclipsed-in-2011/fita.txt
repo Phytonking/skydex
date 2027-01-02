@@ -1,0 +1,10 @@
+without 2011 P 2426.30 (2425.53 to 2427.02) middle 2024 60544.71 (60544.42 to 60544.99) length 60.81 (59.63 to 62.14) side 17.63 (16.55 to 18.79) misfit 66 for 129 nights {'GB': 0.38, 'GG': 0.38, 'GR': 0.36, 'Zg': 0.46, 'Zr': 0.4}
+   share of solutions with the star in eclipse on 15 May 2011: 1.00, at least 80% deep: 1.00
+with 2011 P 2426.30 (2425.53 to 2427.02) middle 2024 60544.71 (60544.42 to 60544.99) length 60.81 (59.63 to 62.14) side 17.63 (16.55 to 18.79) misfit 66 for 129 nights {'GB': 0.38, 'GG': 0.38, 'GR': 0.36, 'Zg': 0.46, 'Zr': 0.4}
+   share of solutions with the star in eclipse on 15 May 2011: 1.00, at least 80% deep: 1.00
+   main eclipse 2011-05-11 +- 1.5 d
+   main eclipse 2017-12-31 +- 0.7 d
+   main eclipse 2024-08-22 +- 0.3 d
+   main eclipse 2031-04-14 +- 0.9 d
+   other eclipse, seen on one Gaia visit 16 April 2015, again near 2021-12-06
+   other eclipse, seen on one Gaia visit 16 April 2015, again near 2028-07-29
