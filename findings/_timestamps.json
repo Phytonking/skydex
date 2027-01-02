@@ -3492,6 +3492,10 @@
       "at": "2026-12-30T00:17:10Z",
       "sha": "de30755"
     },
+    "e09c-tno-01": {
+      "at": "2027-01-02T19:28:35Z",
+      "sha": "bb1a918"
+    },
     "early-moon-photographs-wrong-dates": {
       "at": "2026-12-28T07:15:44Z",
       "sha": "1254fa6"
@@ -34179,7 +34183,8 @@
     "6956": "/2000-co114",
     "6957": "/j1508-3733-radio-fading",
     "6958": "/j1253-1118-radio-fading",
-    "6959": "/five-asteroids-comet-activity-hendrik#followup-tail-and-water-vapor-at-2010-ca54-in-may-2025"
+    "6959": "/five-asteroids-comet-activity-hendrik#followup-tail-and-water-vapor-at-2010-ca54-in-may-2025",
+    "6960": "/e09c-tno-01"
   },
   "verifications": {
     "jws059": [
