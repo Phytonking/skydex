@@ -19542,6 +19542,10 @@
       "at": "2027-01-01T14:55:05Z",
       "sha": "054afce"
     },
+    "cfht-d4tnod/seen-again-2021-2022": {
+      "at": "2027-01-02T19:00:23Z",
+      "sha": "d1898fb"
+    },
     "chandra-j004215-410649/hubble-companion-test": {
       "at": "2026-12-13T17:55:44Z",
       "sha": "f080ecc"
@@ -25764,6 +25768,9 @@
     ],
     "cep-ob3b-yso-j22572702/ztf-2026-january": [
       "findings/followups/cep-ob3b-yso-j22572702/assets/ztf-2026-january/lightcurve.png"
+    ],
+    "cfht-d4tnod/seen-again-2021-2022": [
+      "findings/followups/cfht-d4tnod/assets/seen-again-2021-2022/d4tnod.png"
     ],
     "chiminigagua-moon/chiminigagua-nine-dates": [
       "findings/followups/chiminigagua-moon/assets/chiminigagua-nine-dates/forecast.webp",
@@ -34129,7 +34136,9 @@
     "6942": "/tess-independent-search-planet-candidates-2026",
     "6943": "/forty-quadruple-star-candidates-tess-gaia-dr4",
     "6944": "/2014-wv625",
-    "6945": "/meteor-outburst-2024-july-6#followup-japan-two-meteors"
+    "6945": "/meteor-outburst-2024-july-6#followup-japan-two-meteors",
+    "6947": "/seven-distant-objects-coias-tracklets",
+    "6948": "/cfht-d4tnod#followup-seen-again-2021-2022"
   },
   "verifications": {
     "jws059": [
