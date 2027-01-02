@@ -1,0 +1,184 @@
+{
+ "supernova_place_in_single_exposures_mas": {
+  "in": [
+   1.1,
+   -0.1
+  ],
+  "ir": [
+   -0.8,
+   -0.1
+  ]
+ },
+ "psf_stars": {
+  "2019": 61,
+  "2004": 85,
+  "2020": 102
+ },
+ "2019": {
+  "stars_used": 43,
+  "star_scatter_mas": [
+   3.0,
+   3.1
+  ],
+  "tie_error_mas": [
+   0.7,
+   0.7
+  ],
+  "tie_spread_mas": [
+   0.6,
+   1.0
+  ],
+  "source_minus_supernova_mas": [
+   -0.9,
+   -3.3
+  ],
+  "range_mas": [
+   [
+    -1.3,
+    -4.6
+   ],
+   [
+    -0.4,
+    -1.2
+   ]
+  ],
+  "ab_mag": [
+   24.14,
+   24.12,
+   24.17
+  ],
+  "nearest_neighbour_arcsec": 0.16
+ },
+ "2004": {
+  "stars_used": 32,
+  "star_scatter_mas": [
+   3.7,
+   3.8
+  ],
+  "tie_error_mas": [
+   1.2,
+   1.2
+  ],
+  "tie_spread_mas": [
+   0.2,
+   0.3
+  ],
+  "source_minus_supernova_mas": [
+   7.0,
+   -7.4
+  ],
+  "range_mas": [
+   [
+    2.3,
+    -10.7
+   ],
+   [
+    15.0,
+    -1.6
+   ]
+  ],
+  "ab_mag": [
+   23.78,
+   23.65,
+   23.88
+  ],
+  "nearest_neighbour_arcsec": 0.16
+ },
+ "2019_single_exposures": {
+  "source_minus_supernova_mas": [
+   [
+    -5.5,
+    -9.2
+   ],
+   [
+    -0.4,
+    -3.1
+   ],
+   [
+    -3.4,
+    -3.4
+   ],
+   [
+    -4.3,
+    11.8
+   ]
+  ],
+  "mean_mas": [
+   -3.4,
+   -1.0
+  ],
+  "error_of_mean_mas": [
+   1.1,
+   4.5
+  ],
+  "ab_mag": [
+   24.2,
+   24.22,
+   24.35,
+   24.52
+  ]
+ },
+ "brightness_2004_minus_2019": {
+  "source": -0.36,
+  "stars": 351,
+  "stars_median": 0.11,
+  "stars_scatter": 0.28,
+  "share_of_stars_that_change_as_much": 0.25
+ },
+ "F555W_2020": {
+  "ab_mag": [
+   26.98,
+   26.78,
+   26.8
+  ],
+  "formal_sigma": [
+   8.4,
+   10.7,
+   9.3
+  ]
+ },
+ "neighbours_arcsec_mag": [
+  [
+   0.16,
+   25.7
+  ],
+  [
+   0.16,
+   24.51
+  ],
+  [
+   0.25,
+   25.8
+  ],
+  [
+   0.31,
+   25.29
+  ],
+  [
+   0.33,
+   25.22
+  ]
+ ],
+ "chance": {
+  "2 arcsec": {
+   "sources": 2,
+   "chance_within_10_mas_percent": 0.005,
+   "chance_within_34_mas_percent": 0.058
+  },
+  "5 arcsec": {
+   "sources": 4,
+   "chance_within_10_mas_percent": 0.002,
+   "chance_within_34_mas_percent": 0.018
+  },
+  "20 arcsec": {
+   "sources": 86,
+   "chance_within_10_mas_percent": 0.002,
+   "chance_within_34_mas_percent": 0.025
+  },
+  "0.35 arcsec, the clump itself, to 24.6 mag": {
+   "sources": 1,
+   "chance_within_10_mas_percent": 0.08,
+   "chance_within_34_mas_percent": 0.94
+  }
+ }
+}
