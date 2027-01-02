@@ -1,0 +1,16 @@
+passes 92 92
+usual scatter of the faint star 0.80%
+BTJD 602.434 phase +0.4971 expected share of main 0.00, second 0.97 | light 0.925 +- 0.005 (1 detectors) | neighbour 1.314 +- 0.002
+BTJD 602.508 phase +0.5145 expected share of main 0.00, second 0.24 | light 0.992 +- 0.005 (1 detectors) | neighbour 1.327 +- 0.001
+BTJD 1100.437 phase -0.0026 expected share of main 0.98, second 0.00 | light 0.756 +- 0.001 (9 detectors) | neighbour 0.998 +- 0.001
+BTJD 1100.511 phase +0.0149 expected share of main 0.20, second 0.00 | light 0.949 +- 0.002 (9 detectors) | neighbour 1.000 +- 0.001
+BTJD 1439.596 phase +0.0195 expected share of main 0.04, second 0.00 | light 0.970 +- 0.021 (9 detectors) | neighbour -
+BTJD 1670.486 phase +0.4964 expected share of main 0.00, second 0.95 | light 0.960 +- 0.001 (9 detectors) | neighbour 1.227 +- 0.009
+the faintest eight: 0.756@-0.003(9) 0.925@0.497(1) 0.949@0.015(9) 0.951@0.437(9) 0.960@0.496(9) 0.965@0.203(9) 0.970@0.020(9) 0.981@0.273(9)
+gain at the TESS clock 126.7, depth main 0.249 second 0.057; wrong clocks: best 126.8, as good 1 of 404
+TIC 845715917 1670.486 nine detectors: [0.951 0.96  0.958 0.957 0.966 0.964 0.962 0.958 0.958] finder 0.963
+TIC 845715917 1100.437 nine detectors: [0.756 0.756 0.75  0.753 0.764 0.756 0.757 0.754 0.76 ] finder 0.756
+TIC 845715917 1100.511 nine detectors: [0.949 0.942 0.944 0.947 0.946 0.952 0.953 0.955 0.951] finder 0.949
+neighbour 1670.486 nine detectors: [1.193 1.278 1.243 1.228 1.209 1.198 1.22  1.232 1.238] finder 1.29
+neighbour 1100.437 nine detectors: [0.998 0.996 1.    0.998 1.004 0.997 0.997 0.996 1.001] finder 0.988
+neighbour 1100.511 nine detectors: [0.995 0.999 1.002 1.002 1.002 0.997 1.002 0.999 1.   ] finder 0.995

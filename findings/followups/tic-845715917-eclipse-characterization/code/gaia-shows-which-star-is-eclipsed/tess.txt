@@ -1,0 +1,8 @@
+10 830 1572.9-1595.6 light 2429 error 3.4 | main -1 -11 -30 -34 -30 -10 -4 | half way 0 -3 -8 -10 -10 -3 -2 | main, even -34.0 odd -34.0
+11 714 1601.6-1623.6 light 2361 error 2.7 | main 1 -9 -24 -34 -25 -11 -1 | half way 0 -1 -8 -7 -6 -4 1 | main, even -33.3 odd -30.8
+36 2902 2282.7-2306.0 light 2065 error 4.5 | main 2 -11 -30 -37 -28 -10 -2 | half way 2 -1 -7 -10 -6 -2 1 | main, even -34.3 odd -36.4
+37 2626 2309.7-2332.5 light 2003 error 5.1 | main -0 -11 -30 -38 -26 -11 -3 | half way -1 -2 -7 -9 -8 -2 -1 | main, even -34.6 odd -33.0
+38 3663 2334.0-2360.5 light 2477 error 4.6 | main 1 -10 -23 -31 -24 -7 -3 | half way -0 -1 -7 -8 -7 -3 -1 | main, even -28.6 odd -30.9
+63 9208 3015.9-3039.9 light 3483 error 9.4 | main -3 -10 -30 -37 -28 -11 1 | half way 0 -1 -7 -8 -7 -3 0 | main, even -34.1 odd -38.1
+64 10403 3041.1-3066.2 light 2634 error 9.8 | main 4 -8 -26 -37 -27 -10 2 | half way -1 -2 -5 -11 -6 -2 -0 | main, even -32.5 odd -37.6
+90 8626 3748.1-3772.2 light 3622 error 8.9 | main -1 -10 -29 -38 -29 -11 0 | half way 1 -2 -4 -7 -4 -3 -1 | main, even -37.3 odd -36.3

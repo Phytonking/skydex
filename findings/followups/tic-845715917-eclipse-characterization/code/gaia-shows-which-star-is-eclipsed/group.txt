@@ -1,0 +1,4 @@
+5245835160846589440 5245835160855110016 apart 2.11 arcsec, motion differs by 0.174 mas/yr, parallax 0.591 and 0.687  at 1600 pc: 3377 au, 1.32 km/s; escape speed for 4 suns 1.45 km/s
+5245835160846589440 5245835160855109888 apart 1.77 arcsec, motion differs by 0.061 mas/yr, parallax 0.591 and 0.474  at 1600 pc: 2840 au, 0.46 km/s; escape speed for 4 suns 1.58 km/s
+5245835160855110016 5245835160855109888 apart 0.37 arcsec, motion differs by 0.231 mas/yr, parallax 0.687 and 0.474  at 1600 pc: 587 au, 1.75 km/s; escape speed for 4 suns 3.47 km/s
+stars brighter than 16 within half a degree 4059 | with motion within 0.25 mas/yr and parallax 0.4-0.8: 2 | motion within 1: 66 | expected within 2.2 arcsec by chance: 6.2e-06 (from the 1 mas/yr count)

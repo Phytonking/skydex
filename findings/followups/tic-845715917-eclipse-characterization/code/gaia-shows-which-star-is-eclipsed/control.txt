@@ -1,0 +1,13 @@
+pass 1100.437, scan direction -109.1, flags (0, 128, 128, 128, 128, 128, 128, 128, 128, 128, 7680, 3584)
+   same direction within 12 degrees, outside eclipse: 0.999 0.988 0.999
+pass 1670.486, scan direction 93.5, flags (0, 128, 0, 0, 0, 0, 0, 0, 0, 0, 3584, 7680)
+   same direction within 12 degrees, outside eclipse: 0.993 1.005 0.985 1.005 1.003
+pass 602.434, scan direction 117.9, flags (0, 128, 66, 66, 66, 66, 66, 66, 66, 66, 7680, 7680)
+   same direction within 12 degrees, outside eclipse: 1.004 0.991 1.012 1.007
+flags as in the deep pass are seen in 1 of 92 passes
+outside eclipse 86 passes, lowest [0.951 0.965 0.981 0.984] highest [1.028 1.05  1.052]
+TIC 845715917 92 passes: gain 126.7, main 0.249, second 0.057 | wrong clocks that do as well: [(2.12, 126.8, [0.056, 0.249])] | best away from half a turn 34.6
+neighbour, passes without blending 67 passes: gain 0.0, main 0.000, second 0.000 | wrong clocks that do as well: [(0.1, 0.0, [0.0, 0.0]), (0.105, 0.0, [0.0, 0.0]), (0.11, 0.0, [0.0, 0.0]), (0.115, 0.0, [0.0, 0.0])] | best away from half a turn 5.1
+TIC 845715917 TESS magnitude 14.84, 173 e/s; 36 e/s in an aperture holding 70/80/90% of the light = loss of [0.3, 0.26, 0.23]
+neighbour TESS magnitude 14.13, 335 e/s; 36 e/s in an aperture holding 70/80/90% of the light = loss of [0.15, 0.13, 0.12]
+close companion of the neighbour TESS magnitude 14.44, 252 e/s; 36 e/s in an aperture holding 70/80/90% of the light = loss of [0.2, 0.18, 0.16]

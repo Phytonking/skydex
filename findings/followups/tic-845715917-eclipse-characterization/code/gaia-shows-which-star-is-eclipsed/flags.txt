@@ -1,0 +1,16 @@
+TIC 845715917 readings 778 flagged 49
+   off by 0.0 to 2.0%: 671 readings, 0 flagged
+   off by 2.0 to 3.0%: 25 readings, 0 flagged
+   off by 3.0 to 4.0%: 21 readings, 0 flagged
+   off by 4.0 to 4.5%: 10 readings, 0 flagged
+   off by 4.5 to 5.0%: 13 readings, 11 flagged
+   off by 5.0 to 6.0%: 18 readings, 18 flagged
+   off by 6.0 to 900.0%: 20 readings, 20 flagged
+neighbour readings 798 flagged 239
+   off by 0.0 to 2.0%: 538 readings, 0 flagged
+   off by 2.0 to 3.0%: 8 readings, 0 flagged
+   off by 3.0 to 4.0%: 11 readings, 0 flagged
+   off by 4.0 to 4.5%: 4 readings, 3 flagged
+   off by 4.5 to 5.0%: 2 readings, 2 flagged
+   off by 5.0 to 6.0%: 5 readings, 5 flagged
+   off by 6.0 to 900.0%: 230 readings, 229 flagged
