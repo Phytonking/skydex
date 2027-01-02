@@ -1,0 +1,110 @@
+E09C-TNO-01  |  How to check the short arc
+
+Public sources
+Based on data collected with the INAF VST telescope at the ESO Paranal Observatory.
+Based on observations collected at the European Southern Observatory under ESO programme 114.27TZ.001.
+Archive PI/CoI field "INAF / BUTTITTA", project "Revealing the Invisible Side of Dark Galaxies".
+OmegaCAM raw science exposures, field J132328-172821, all public by 2026-05-04.
+ESO retains copyright in its data. Derived image stacks have been registered, background subtracted, combined and stretched.
+https://archive.eso.org/
+https://www.eso.org/cms/eso-data-access-policy.html
+https://creativecommons.org/licenses/by/4.0/
+
+At https://archive.eso.org/tap_obs/sync use ADQL
+SELECT dp_id, date_obs, mjd_obs, exposure, filter_path, prog_id, release_date
+FROM dbo.raw WHERE prog_id='114.27TZ.001' AND object='J132328-172821'
+AND dp_cat='SCIENCE' AND mjd_obs BETWEEN 60790 AND 60801
+ORDER BY mjd_obs
+
+Match on dp_id, not on the minute or CCD number. Every exposure is 300 s.
+The output contains 60 g_SDSS and 60 r_SDSS frames. Times are UTC shutter
+open plus 150 seconds. A second CCD cutout of OMEGA.2025-04-27T00:01:03.577
+counts only once. An unused archival exposure on May 1 was outside the
+original and test sets. It is listed as extra and receives no weight.
+
+1. View the direct images
+Download the raw files for sample=test, use=1 in exposures.csv. The public
+script stacks.py reads the untrimmed ESO_CCD_#nn extensions. ESO archive
+download filenames may have to be set to the dp_id followed by .fits or
+.fits.fz. Run python stacks.py eso_raw --out rebuilt. Each panel has
+121 samples on a 0.1 arcsec grid, north up, east left, before display
+rescaling. These are direct science pixels at predictions fixed from 31
+earlier measurements. No template subtraction, PSF filter, recentering,
+denoising or image synthesis is used for the viewer. Pixel interpolation
+and clipping, the count of images and the display stretch are in the code.
+The 10 April 28 images also contribute to the g and combined images.
+The displayed panels overlap and should not be counted as separate tests.
+
+2. Check the difference measurements and controls
+Run python verify.py. This uses NumPy and the supplied derived tables.
+It checks statistics from the derived data, not a rerun of the blind search.
+In exposures.csv pred_ra_deg and pred_dec_deg are topocentric predictions,
+not measured detections. x0,y0 refer to that prediction on the full raw
+array. Derivatives are pixels per arcsecond east and north. Gaia DR3 stars
+with proper motions set quadratic detector corrections. Local PS1 DR2
+standards set the approximate flux scale. Background and registration
+are evaluated without optimizing the faint target.
+
+For the main test, subtract the median of available same-filter images
+from other UTC dates in registered, filtered flux maps (at least two
+reference contributions). The filter is the difference of Gaussians at
+the stellar profile width and 3.7 times that width. A stellar response
+correction sets an approximate zero point of 25 mag. Maps have 0.2 arcsec
+spacing. Reject masked or off-chip centres. Remove the local median and
+divide by 1.482602 times the median absolute deviation. The test_score
+column gives the resulting signed central value before clipping.
+A positive value does not establish an individual detection.
+
+Clip each test score to [-6,6]. Average per UTC date and then over the seven
+dates. For background.csv row 0 is the tested centre. Other rows apply the
+same tangent offset in each image. To regenerate offsets use
+scipy.stats.qmc.Sobol(2, scramble=True, seed=202701022327).random_base2(14).
+For each pair (u,v), radius is sqrt(16 + 468*u) arcsec and angle is 2*pi*v
+from east toward north. Require at least 80% of that date's used images to
+support each offset, and all dates for the combined test. Empty cells lack
+coverage. The apr28 column is a separate reduction on one UTC date.
+Local ranks use (1 + number >= centre)/(1 + number of finite controls).
+The shared reference, spatially overlapping controls and the original
+search selection preclude a global false-alarm probability from this calculation.
+
+3. Check the geometry
+Use positions.csv as seven diagnostic normal points. For each date the
+position is the weighted mean tangent-plane prediction plus the fitted
+offset of the difference stack. The MJD is the weighted mean of exposure
+midpoints. The heuristic per-coordinate fitting scale has a floor of 0.08
+arcsec. Extra printed digits support reproducibility. The points are not
+single-epoch measurements or calibrated MPC astrometry. The seven fits
+use the 105 exposures with nonzero weight in exposures.csv. The weights
+sum to one within each date. flux25 and sky_scale are difference flux and
+background scale at the original prediction, in units where mag 25 has
+unit flux. The date jackknife excludes calibration, variability and colour terms.
+
+examples.csv contains two constrained heliocentric, solar two-body solutions.
+Angles are mean ecliptic J2000 degrees. n is degrees per day. Epoch is the
+emission JD TDB corresponding to reception MJD UTC 60797.86622 at Paranal.
+The fixed heliocentric radial velocities differ. The first, zero, enforces
+an apsis, explaining its 180 degree mean anomaly. Do not extrapolate it
+alone. For the numerical check, obs_x, obs_y, obs_z are the VST position
+at reception minus the Sun at the first example's emission time, in au
+along ICRS axes (DE440 plus site displacement). verify.py propagates
+the two element sets, iterates light time per exposure, applies the same
+weights in the tangent plane and checks the radial RMS over all dates.
+The two solutions bracket no particular confidence interval.
+
+4. Check the catalogue context
+SkyBoT 10 arcmin cones used the seven normal points at their corresponding
+Julian dates, observatory X11. positions.csv gives the nearest returned
+nominal position per cone. A JPL SBDB asteroid query used a>20 au and
+e<1. Of 10,004 rows, one lacked mean anomaly. A broad two-body comparison
+at MJD 60797.86622 left 2015 HE197 as the only nominal position within
+one degree. A Sun and eight major-planet barycentre propagation across the
+original 31 exposures put it at least 2,585 arcsec away from that track.
+This does not address large orbit uncertainties, tracklets without published
+orbits, comets, later discoveries or missing catalogue entries.
+
+https://ssp.imcce.fr/webservices/skybot/api/conesearch.php
+https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html
+https://www.cosmos.esa.int/web/gaia/dr3
+https://catalogs.mast.stsci.edu/docs/panstarrs.html
+Astrometry uses ESA Gaia data processed by DPAC. Field photometry uses
+the Pan-STARRS1 Surveys and their public archive at STScI/MAST.
