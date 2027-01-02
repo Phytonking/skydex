@@ -1,0 +1,525 @@
+{
+ "object": "dso0235",
+ "fit_published": {
+  "positions": 16,
+  "nights": 13,
+  "arc_years": 9.3,
+  "chi2": 12.0,
+  "dof": 26,
+  "rms_arcsec": 0.04,
+  "elements_barycentric": {
+   "a": [
+    105.602817,
+    0.008888
+   ],
+   "e": [
+    0.69594,
+    2.4e-05
+   ],
+   "i": [
+    95.743547,
+    3.3e-05
+   ],
+   "node": [
+    183.439939,
+    2.9e-05
+   ],
+   "peri": [
+    3.390327,
+    0.000861
+   ],
+   "M": [
+    3.826667,
+    0.000545
+   ],
+   "q": [
+    32.10959,
+    0.000222
+   ],
+   "Q": [
+    179.096045,
+    0.017625
+   ]
+  },
+  "epoch_jd": 2456395.797823889
+ },
+ "leave_one_night_out": [
+  {
+   "mjd": 56395.298,
+   "n": 2,
+   "miss_E": 0.02,
+   "miss_N": -0.032,
+   "pred_err": 0.305,
+   "chi2": 0.1
+  },
+  {
+   "mjd": 57421.4531,
+   "n": 1,
+   "miss_E": -0.093,
+   "miss_N": 0.111,
+   "pred_err": 0.038,
+   "chi2": 2.35
+  },
+  {
+   "mjd": 57422.4885,
+   "n": 1,
+   "miss_E": -0.046,
+   "miss_N": -0.019,
+   "pred_err": 0.037,
+   "chi2": 0.23
+  },
+  {
+   "mjd": 57432.4803,
+   "n": 1,
+   "miss_E": 0.046,
+   "miss_N": -0.077,
+   "pred_err": 0.036,
+   "chi2": 1.44
+  },
+  {
+   "mjd": 57436.4752,
+   "n": 1,
+   "miss_E": 0.079,
+   "miss_N": -0.014,
+   "pred_err": 0.038,
+   "chi2": 2.02
+  },
+  {
+   "mjd": 57456.4034,
+   "n": 1,
+   "miss_E": -0.082,
+   "miss_N": 0.018,
+   "pred_err": 0.035,
+   "chi2": 2.4
+  },
+  {
+   "mjd": 57460.3903,
+   "n": 1,
+   "miss_E": 0.004,
+   "miss_N": 0.01,
+   "pred_err": 0.034,
+   "chi2": 0.03
+  },
+  {
+   "mjd": 57517.2586,
+   "n": 1,
+   "miss_E": 0.026,
+   "miss_N": 0.02,
+   "pred_err": 0.038,
+   "chi2": 0.07
+  },
+  {
+   "mjd": 57808.4277,
+   "n": 1,
+   "miss_E": 0.025,
+   "miss_N": -0.041,
+   "pred_err": 0.037,
+   "chi2": 0.16
+  },
+  {
+   "mjd": 59313.5036,
+   "n": 1,
+   "miss_E": 0.008,
+   "miss_N": 0.004,
+   "pred_err": 0.036,
+   "chi2": 0.03
+  },
+  {
+   "mjd": 59753.3334,
+   "n": 3,
+   "miss_E": 0.013,
+   "miss_N": -0.029,
+   "pred_err": 0.046,
+   "chi2": 0.51
+  },
+  {
+   "mjd": 59760.2849,
+   "n": 1,
+   "miss_E": -0.011,
+   "miss_N": 0.049,
+   "pred_err": 0.034,
+   "chi2": 0.8
+  },
+  {
+   "mjd": 59783.3013,
+   "n": 1,
+   "miss_E": -0.012,
+   "miss_N": -0.006,
+   "pred_err": 0.035,
+   "chi2": 0.06
+  }
+ ],
+ "other_observers_tracklets": {},
+ "fit_with_tracklets": null,
+ "planted_shift_arcsec_to_min_and_median_chi2": {
+  "1.0": [
+   29.0,
+   301.7
+  ],
+  "3.0": [
+   180.2,
+   2767.2
+  ]
+ },
+ "forward_10Myr": {
+  "main": {
+   "orbits": 41,
+   "resonance": "13:2",
+   "n_locked_whole_run": 0,
+   "n_locked_every_100kyr_piece": 0,
+   "n_locked_first_100kyr": 0,
+   "share_of_time_locked": 0.001,
+   "share_of_time_locked_best": 0.0,
+   "lock_ends_Myr_median": 0.0,
+   "a_change_median": 2.049,
+   "a_change_max": 5.633,
+   "n_a_change_below_1p5": 8,
+   "n_unbound": 0,
+   "q_min": 28.97,
+   "mean_a_first_100kyr": [
+    105.307,
+    105.524
+   ],
+   "n_scattered_1p5_within_Myr": {
+    "0.1": 0,
+    "1": 1,
+    "3": 26,
+    "10": 33
+   }
+  },
+  "half_step": {
+   "orbits": 1,
+   "resonance": "13:2",
+   "n_locked_whole_run": 0,
+   "n_locked_every_100kyr_piece": 0,
+   "n_locked_first_100kyr": 0,
+   "share_of_time_locked": 0.0,
+   "share_of_time_locked_best": 0.0,
+   "lock_ends_Myr_median": 0.0,
+   "a_change_median": 0.348,
+   "a_change_max": 0.348,
+   "n_a_change_below_1p5": 1,
+   "n_unbound": 0,
+   "q_min": 30.07,
+   "mean_a_first_100kyr": [
+    105.521,
+    105.521
+   ],
+   "n_scattered_1p5_within_Myr": {
+    "0.1": 0,
+    "1": 0,
+    "3": 0,
+    "10": 0
+   }
+  },
+  "known": {
+   "orbits": 1,
+   "resonance": "13:2",
+   "n_locked_whole_run": 0,
+   "n_locked_every_100kyr_piece": 0,
+   "n_locked_first_100kyr": 0,
+   "share_of_time_locked": 0.0,
+   "share_of_time_locked_best": 0.0,
+   "lock_ends_Myr_median": 0.0,
+   "a_change_median": 0.344,
+   "a_change_max": 0.344,
+   "n_a_change_below_1p5": 1,
+   "n_unbound": 0,
+   "q_min": 38.95,
+   "mean_a_first_100kyr": [
+    90.94,
+    90.94
+   ],
+   "n_scattered_1p5_within_Myr": {
+    "0.1": 0,
+    "1": 0,
+    "3": 0,
+    "10": 0
+   },
+   "name": "2013 RG124"
+  },
+  "moved": [
+   {
+    "da_au": -1.5,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 6.5,
+    "a_change_max": 6.5,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 31.4,
+    "mean_a_first_100kyr": [
+     104.262,
+     104.262
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 1,
+     "3": 1,
+     "10": 1
+    }
+   },
+   {
+    "da_au": -1.0,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 0.396,
+    "a_change_max": 0.396,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 27.3,
+    "mean_a_first_100kyr": [
+     104.745,
+     104.745
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 0,
+     "3": 0,
+     "10": 0
+    }
+   },
+   {
+    "da_au": -0.7,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 0.515,
+    "a_change_max": 0.515,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 27.43,
+    "mean_a_first_100kyr": [
+     104.734,
+     104.734
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 0,
+     "3": 0,
+     "10": 0
+    }
+   },
+   {
+    "da_au": -0.4,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 4.112,
+    "a_change_max": 4.112,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 31.85,
+    "mean_a_first_100kyr": [
+     105.319,
+     105.319
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 0,
+     "3": 1,
+     "10": 1
+    }
+   },
+   {
+    "da_au": -0.2,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 2.021,
+    "a_change_max": 2.021,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 31.79,
+    "mean_a_first_100kyr": [
+     105.502,
+     105.502
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 0,
+     "3": 1,
+     "10": 1
+    }
+   },
+   {
+    "da_au": 0.2,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 1.198,
+    "a_change_max": 1.198,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 30.38,
+    "mean_a_first_100kyr": [
+     105.787,
+     105.787
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 0,
+     "3": 0,
+     "10": 0
+    }
+   },
+   {
+    "da_au": 0.4,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 1.996,
+    "a_change_max": 1.996,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 31.91,
+    "mean_a_first_100kyr": [
+     105.658,
+     105.658
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 0,
+     "3": 0,
+     "10": 1
+    }
+   },
+   {
+    "da_au": 0.7,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 2.851,
+    "a_change_max": 2.851,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 32.31,
+    "mean_a_first_100kyr": [
+     105.893,
+     105.893
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 0,
+     "3": 1,
+     "10": 1
+    }
+   },
+   {
+    "da_au": 1.0,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 2.554,
+    "a_change_max": 2.554,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 32.37,
+    "mean_a_first_100kyr": [
+     106.904,
+     106.904
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 1,
+     "3": 1,
+     "10": 1
+    }
+   },
+   {
+    "da_au": 1.5,
+    "orbits": 1,
+    "resonance": "13:2",
+    "n_locked_whole_run": 0,
+    "n_locked_every_100kyr_piece": 0,
+    "n_locked_first_100kyr": 0,
+    "share_of_time_locked": 0.0,
+    "share_of_time_locked_best": 0.0,
+    "lock_ends_Myr_median": 0.0,
+    "a_change_median": 3.031,
+    "a_change_max": 3.031,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 32.03,
+    "mean_a_first_100kyr": [
+     106.995,
+     106.995
+    ],
+    "n_scattered_1p5_within_Myr": {
+     "0.1": 0,
+     "1": 1,
+     "3": 1,
+     "10": 1
+    }
+   }
+  ]
+ },
+ "mpc_distant_list": {
+  "objects": 10792,
+  "within_1_arcmin_on_both_dates": 0,
+  "nearest": [
+   {
+    "name": "(523635) 2010 DN93",
+    "arcmin_first": 597.4,
+    "arcmin_last": 781.7
+   },
+   {
+    "name": "1999 DA8",
+    "arcmin_first": 879.6,
+    "arcmin_last": 594.9
+   },
+   {
+    "name": "2026 HO5",
+    "arcmin_first": 1088.7,
+    "arcmin_last": 951.5
+   }
+  ]
+ }
+}
