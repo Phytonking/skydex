@@ -1,0 +1,56 @@
+# version=2017
+# observatory
+! mpcCode W84
+# submitter
+! name G. Cerati
+# observers
+! name D. Lang
+! name N. Ross
+! name A. Zenteno
+! name R. Bielby
+! name A. Eltvedt
+! name Q. Yang
+! name G. Narayan
+! name S. Sheppard
+! name M. Graham
+! name Narayan
+! name M. Grayling
+! name B. Boyd
+! name Nir
+# measurers
+! name G. Cerati
+# telescope
+! name Blanco 4.0 m
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (NOIRLab). Observers as written in the headers.
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2 (UTC).
+! line One exposure per row, tied to Gaia DR3 stars of the same CCD (proper motion applied); errors from planted stars.
+! line Magnitudes from Gaia DR3 stars of the same CCD, on the SDSS scale (VR on the r scale).
+! line 393254: 2014B-0404, PI Schlegel; observers Dustin Lang, Nic Ross
+! line 930247: 2020A-0399, PI Zenteno; observers Alfredo Zenteno
+! line 939233: 2020A-0142, PI Shanks; observers R. Bielby, A. Eltvedt
+! line 942958: 2020A-0335, PI Lifan; observers Qian Yang
+! line 942959: 2020A-0335, PI Lifan; observers Qian Yang
+! line 1069749: 2020A-0906, PI De Cicco+Shanks; observers Gautham Narayan
+! line 1071451: 2020A-0906, PI De Cicco+Shanks; observers Scott Sheppard
+! line 1088227: 2021A-0275, PI Brout; observers Melissa Graham
+! line 1159277: 2020A-0906, PI De Cicco+Shanks; observers Narayan
+! line 1168547: 2020A-0906, PI De Cicco+Shanks; observers Gautham Narayan
+! line 1184684: 2020A-0906, PI De Cicco+Shanks; observers Matt Grayling, Ben Boyd
+! line 1186419: 2020A-0906, PI De Cicco+Shanks; observers Nir
+provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|logSNR|remarks
+2014 WV625||CCD|W84|2014-12-30T07:34:28.462Z|131.268141|1.719644|0.198|0.198|Gaia3|23.73|0.26|r|0.63|expnum 393254 CCD 26
+2014 WV625||CCD|W84|2020-02-05T03:36:13.358Z|135.589480|-0.044521|0.097|0.097|Gaia3|23.08|0.19|i|0.77|expnum 930247 CCD 34
+2014 WV625||CCD|W84|2020-02-28T00:54:20.757Z|135.203976|0.090925|0.080|0.080|Gaia3|23.23|0.16|r|0.84|expnum 939233 CCD 62
+2014 WV625||CCD|W84|2020-03-15T02:59:57.184Z|134.977432|0.203766|0.084|0.084|Gaia3|23.37|0.19|i|0.76|expnum 942958 CCD 22
+2014 WV625||CCD|W84|2020-03-15T03:01:37.187Z|134.977424|0.203731|0.085|0.085|Gaia3|23.63|0.18|r|0.78|expnum 942959 CCD 22
+2014 WV625||CCD|W84|2022-01-06T06:41:24.204Z|138.086819|-0.896047|0.102|0.102|Gaia3|23.81|0.19|r|0.75|expnum 1069749 CCD 28
+2014 WV625||CCD|W84|2022-01-13T06:40:49.793Z|137.978729|-0.885127|0.111|0.111|Gaia3|23.72|0.23|r|0.68|expnum 1071451 CCD 28
+2014 WV625||CCD|W84|2022-04-24T00:50:24.105Z|136.683113|-0.277684|0.112|0.112|Gaia3|23.00|0.23|i|0.68|expnum 1088227 CCD 51
+2014 WV625||CCD|W84|2022-12-25T06:59:31.459Z|139.261724|-1.278267|0.194|0.194|Gaia3|23.93|0.27|r|0.61|expnum 1159277 CCD 39
+2014 WV625||CCD|W84|2023-01-30T05:04:34.925Z|138.710627|-1.215001|0.102|0.102|Gaia3|23.60|0.20|r|0.73|expnum 1168547 CCD 44
+2014 WV625||CCD|W84|2023-03-16T02:30:27.723Z|137.979974|-0.933189|0.094|0.094|Gaia3|23.65|0.20|r|0.73|expnum 1184684 CCD 28
+2014 WV625||CCD|W84|2023-03-22T02:53:39.895Z|137.905783|-0.887959|0.112|0.112|Gaia3|23.73|0.23|r|0.68|expnum 1186419 CCD 28

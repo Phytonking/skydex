@@ -1,0 +1,120 @@
+{
+ "frame": "barycentric, J2000 ecliptic, N-body fit (Sun and four giant planets)",
+ "errors": "1 sigma, from the covariance; published rows taken as 0.12 arcsec",
+ "epoch_JD_TDB": 2459585.7795528714,
+ "n_rows": 33,
+ "chi2": 52.93,
+ "dof": 60,
+ "elements": {
+  "a": {
+   "value": 46.816553,
+   "sigma": 0.00349
+  },
+  "e": {
+   "value": 0.163289,
+   "sigma": 6.39e-05
+  },
+  "i": {
+   "value": 16.245619,
+   "sigma": 2.46e-05
+  },
+  "node": {
+   "value": 240.59013,
+   "sigma": 0.000319
+  },
+  "peri": {
+   "value": 7.054335,
+   "sigma": 0.0215
+  },
+  "M": {
+   "value": 271.347352,
+   "sigma": 0.0292
+  },
+  "q": {
+   "value": 39.171914,
+   "sigma": 0.00192
+  },
+  "Q": {
+   "value": 54.461192,
+   "sigma": 0.00666
+  }
+ },
+ "period_yr": 320.1,
+ "listed_by_MPC": {
+  "frame": "heliocentric, J2000 ecliptic",
+  "epoch_JD": 2461200.5,
+  "arc_days": 5,
+  "a": 88.332136,
+  "e": 0.618785,
+  "i": 24.0713,
+  "node": 170.05689,
+  "peri": 322.2447,
+  "M": 4.45234
+ },
+ "without_the_Subaru_rows": {
+  "my_12_positions": {
+   "rows": 12,
+   "mean_offset_arcsec": [
+    0.022,
+    -0.044
+   ],
+   "distance_arcsec": 0.049,
+   "error_ellipse_arcsec": [
+    0.12,
+    0.187
+   ],
+   "sigma": 0.33
+  },
+  "my_11_positions_of_2020_to_2023": {
+   "rows": 11,
+   "mean_offset_arcsec": [
+    -0.147,
+    0.06
+   ],
+   "distance_arcsec": 0.159,
+   "error_ellipse_arcsec": [
+    0.15,
+    1.086
+   ],
+   "sigma": 0.15
+  }
+ },
+ "places_from_the_Sun": {
+  "now_2014": {
+   "r_au": 48.88354816062659,
+   "delta_au": 48.59043332452876,
+   "xyz_au": [
+    -31.793659066850125,
+    34.76519711711947,
+    -13.043986864491469
+   ]
+  },
+  "now_2027": {
+   "r_au": 47.137623968895234,
+   "delta_au": 46.472278784559464,
+   "xyz_au": [
+    -37.39418064719345,
+    25.512972791797722,
+    -13.142262608965718
+   ]
+  },
+  "listed_2014": {
+   "r_au": 33.70106553862202,
+   "delta_au": 33.40382817073326,
+   "xyz_au": [
+    -21.707037918067417,
+    24.169413391677878,
+    -8.9669269855543
+   ]
+  },
+  "listed_2027": {
+   "r_au": 34.90285880815186,
+   "delta_au": 34.382686317553585,
+   "xyz_au": [
+    -32.26778487634164,
+    12.915068000285794,
+    -3.1938426235359816
+   ]
+  }
+ }
+}
