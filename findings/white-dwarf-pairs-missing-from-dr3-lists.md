@@ -342,6 +342,7 @@ Names use the position of the brighter star in the year 2000. Both Gaia numbers 
 **Are published masses too low?** We expected blended pairs to look too light in catalogues that assume one star. The sign is as expected but weak. For pairs 0.8 to 1.5 arcsec apart the median mass is 0.54 Suns against 0.60 for single stars in Kilic et al. (2026), from 21 stars, and 0.58 against 0.61 in Swan et al. (2026), from 20. This includes known pairs.
 
 ## Limitations
+- Gaia marks the astrometry of one or both stars as unreliable in 9 of the 35 pairs (column in `pairs.csv`). Their distances need extra care. 7 of the 35 pairs are linked by number in Gaia's own table `nss_multiplicity`, without a type. Both notes were added on 2027-01-02.
 - Most of the stars have no spectrum, and we took none.
 - About two pairs may be chance neighbours. Crowded fields, such as those of J0105-7219 and J0511-7305 in front of the Magellanic Clouds, need the most care.
 - Six more pairs are marked doubtful in `pairs.csv` and not counted. ESA lists five of them as chance neighbours, and one has a poor fit.

@@ -271,6 +271,7 @@ J1306+4603 is beside an M9 dwarf (2MASS J13060446+4603185). Both stars of that p
 - 2027-01-02: The middle star of J1629-4304 is not new, and DR3 did give it a parallax. Its Gaia number changed in DR4, so our check by number missed it. We have now compared all 29 with DR3 by position; the other 28 stand.
 
 ## Limitations
+- Gaia marks the astrometry of one or both stars as unreliable in 11 of the 29 pairs (column in `pairs.csv`). Their distances need extra care. 19 of the 29 pairs are linked by number in Gaia's own table `nss_multiplicity`, without a type. Both notes were added on 2027-01-02.
 - None of the companions has a spectrum of its own.
 - The colour test assumes that single red dwarfs of the same brightness are a fair guide. BP is uncertain for the faintest stars, such as J1306+4603 and J0815-1706.
 - The test cannot be made for the faintest member of J1629-4304, because its near neighbour has no colour either.
