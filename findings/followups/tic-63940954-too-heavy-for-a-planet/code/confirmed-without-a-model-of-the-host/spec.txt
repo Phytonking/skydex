@@ -1,0 +1,15 @@
+1973 star lines, 64 air lines
+2457707.669 HARPS turn 0.587 speed 15.090 air -0.559 corrected 15.649 width 3.12 depth 0.390 line slant +0.019 | finding raw 14.982 corrected 14.982
+2457704.740 FEROS turn 0.398 speed 8.137 air +0.014 corrected 8.124 width 3.92 depth 0.343 line slant -0.008 | finding raw 8.039 corrected 8.012
+2457714.770 FEROS turn 0.046 speed 13.542 air +0.003 corrected 13.540 width 3.72 depth 0.350 line slant +0.033 | finding raw 13.376 corrected 13.447
+2457737.739 FEROS turn 0.530 speed 11.160 air +0.156 corrected 11.004 width 3.82 depth 0.345 line slant +0.033 | finding raw 11.074 corrected 10.995
+2457736.593 FEROS turn 0.456 speed 8.617 air -0.039 corrected 8.657 width 3.90 depth 0.349 line slant -0.013 | finding raw 8.504 corrected 8.518
+2457733.654 FEROS turn 0.266 speed 9.076 air -0.089 corrected 9.164 width 3.87 depth 0.346 line slant +0.009 | finding raw 8.989 corrected 9.094
+2457740.594 FEROS turn 0.714 speed 21.751 air +0.017 corrected 21.734 width 3.88 depth 0.361 line slant +0.017 | finding raw 21.675 corrected 21.658
+2459421.925 FEROS turn 0.337 speed 7.981 air -0.341 corrected 8.323 width 3.93 depth 0.336 line slant +0.081 | finding raw 7.854 corrected 8.060
+2459484.779 FEROS turn 0.398 speed 8.092 air -0.003 corrected 8.095 width 3.95 depth 0.362 line slant +0.032 | finding raw 7.970 corrected 7.926
+2459486.761 FEROS turn 0.526 speed 11.082 air +0.156 corrected 10.926 width 3.89 depth 0.358 line slant +0.042 | finding raw 11.018 corrected 10.871
+2459497.841 FEROS turn 0.242 speed 9.008 air -0.519 corrected 9.527 width 3.90 depth 0.338 line slant +0.044 | finding raw 8.887 corrected 9.502
+2459501.832 FEROS turn 0.499 speed 9.858 air +0.120 corrected 9.738 width 3.85 depth 0.353 line slant -0.025 | finding raw 9.811 corrected 10.045
+2459515.789 FEROS turn 0.401 speed 8.058 air -0.084 corrected 8.142 width 3.84 depth 0.349 line slant +0.023 | finding raw 7.969 corrected 8.066
+2459544.790 FEROS turn 0.275 speed 9.053 air +0.148 corrected 8.905 width 3.80 depth 0.335 line slant -0.022 | finding raw 8.938 corrected 8.936

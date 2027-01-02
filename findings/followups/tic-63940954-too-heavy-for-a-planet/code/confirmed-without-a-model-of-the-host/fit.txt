@@ -1,0 +1,11 @@
+dips used [(4, -45), (30, 0), (30, 1), (97, 119), (97, 120), (107, 139), (107, 140)] chains agree within (errors): [0.15 0.19 0.39 0.37 0.42 0.27 0.17 0.18 0.1 ]
+misfit per dip [(4, -45, 2.38), (30, 0, 0.8), (30, 1, 1.05), (97, 119, 1.01), (97, 120, 1.54), (107, 139, 0.81), (107, 140, 1.03)]
+period 15.478627 (+0.000011 -0.000010), dip at BTJD 3051.3334 (+0.0008 -0.0009)
+size ratio 0.0916 (+0.0015 -0.0013) offset 0.26 (+0.14 -0.15) density of the host (suns) 0.632 (+0.058 -0.089)
+log gravity of the companion, no weight of the host needed: 5.270 (+0.032 -0.054)
+V 12.77 K 11.09; size of the host 1.200 (+0.032 -0.031) weight of the host from size and density 1.08 (+0.15 -0.16)
+size of the companion 0.1100 (+0.0034 -0.0033)
+weight of the companion from its gravity and size: 0.0811 (+0.0071 -0.0083) suns = 85 (+7 -9) Jupiters
+weight of the companion with the finding's host 1.069 +- 0.055 0.0850 (+0.0030 -0.0030) share below 0.075: 0.00, below 0.080: 0.05
+weight of the companion with the host from size and density 0.0854 (+0.0070 -0.0088) share below 0.075: 0.13, below 0.080: 0.26
+share of the gravity-and-size weight below 0.075: 0.23, below 0.0125: 0.0000

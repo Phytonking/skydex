@@ -1,0 +1,13 @@
+real spectra: share of light of a standing star at 0 km/s -0.0013 | 2 km/s -0.0053 | 4 km/s -0.0103 | 6 km/s -0.0142 | 8 km/s -0.0147 | 10 km/s -0.0107 | 12 km/s -0.0038 | 14 km/s +0.0032 | 16 km/s +0.0084 | 18 km/s +0.0114 | 20 km/s +0.0123 | 22 km/s +0.0116 | 24 km/s +0.0098
+largest anywhere 0.0123, scatter 0.0072
+planted 0.005: at 4: 0.0050 at 8: 0.0051 at 12: 0.0051 at 16: 0.0051 at 20: 0.0051
+planted 0.010: at 4: 0.0101 at 8: 0.0101 at 12: 0.0101 at 16: 0.0102 at 20: 0.0102
+planted 0.020: at 4: 0.0204 at 8: 0.0203 at 12: 0.0203 at 16: 0.0205 at 20: 0.0207
+planted 0.050: at 4: 0.0521 at 8: 0.0511 at 12: 0.0512 at 16: 0.0526 at 20: 0.0536
+planted 0.100: at 4: 0.1079 at 8: 0.1033 at 12: 0.1040 at 16: 0.1095 at 20: 0.1142
+line slant against speed: correlation 0.03
+line slant scatter 0.029 km/s, width 3.867 +- 0.059 km/s, width against speed: correlation -0.28
+planted star of 2% standing at 12.1: slant scatter 0.033, width scatter 0.065, swing seen 0.99 of the true one
+planted star of 5% standing at 12.1: slant scatter 0.048, width scatter 0.075, swing seen 0.98 of the true one
+planted star of 10% standing at 12.1: slant scatter 0.085, width scatter 0.097, swing seen 0.96 of the true one
+planted star of 20% standing at 12.1: slant scatter 0.254, width scatter 0.142, swing seen 0.92 of the true one
