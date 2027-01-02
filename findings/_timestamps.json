@@ -18052,6 +18052,10 @@
       "at": "2026-12-28T05:56:22Z",
       "sha": "6af6621"
     },
+    "vizier-position-pair-blocks": {
+      "at": "2027-01-02T16:53:21Z",
+      "sha": "c2ae0db"
+    },
     "vlass-askap-extragalactic-radio-variables": {
       "at": "2026-12-19T07:55:25Z",
       "sha": "eebfaf9"
@@ -33916,7 +33920,8 @@
     "6903": "/dso0735-tno-near-7-3-resonance-2005-2018#followup-locked-in-7-3-resonance",
     "6904": "/dso0121-red-scattered-tno-2014-2019#followup-locked-in-5-2-resonance",
     "6906": "/star-with-two-eclipses-23-days-apart-every-513-days#followup-gaia-speeds-confirm-a-giant-and-a-warmer-star",
-    "6907": "/gj-3822-b-second-telescope"
+    "6907": "/gj-3822-b-second-telescope",
+    "6908": "/vizier-position-pair-blocks"
   },
   "verifications": {
     "jws059": [
