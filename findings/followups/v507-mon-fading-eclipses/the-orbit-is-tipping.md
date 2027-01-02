@@ -105,7 +105,7 @@ viewer_data:
 | Main eclipse in 2015, predicted from TESS alone | – | **13.4%; ASAS-SN saw 13.5 ± 0.4%, Gaia 15.1 ± 0.7%** |
 | Eclipses end | – | about 2037 to 2040 if the rate stays the same |
 
-The prediction is the strongest test. The tilt comes only from the four TESS sectors of 2018 to 2026. Carried back and forward, it gives the depth in every one of the 13 ASAS-SN seasons from 2014 to 2026: chi-squared is 12 for 13 seasons, with nothing adjusted. A steady depth gives 317. ZTF and Gaia follow the same line if their depths are 9 to 11% larger, which is within the uncertainty of our TESS depths.
+The prediction is the strongest test. The tilt comes only from the four TESS sectors of 2018 to 2026. Carried back and forward, it gives the depth in every one of the 13 ASAS-SN seasons from 2014 to 2026: chi-squared is 12 for 13 seasons, with nothing adjusted. A steady depth gives 317. ZTF and Gaia follow the same line if their depths are 9 to 11% larger, which is within the uncertainty of our TESS depths. Two other versions of the star model give 25 and 45 for ASAS-SN as predicted, and 13 and 15 after one scale of 6 to 10% for all seasons. So the trend is firm, and the exact match in size is partly luck.
 
 If the rate holds, the main eclipse takes 3.0% of the light in 2029, 1.9% in 2031 and 1.1% in 2033.
 
@@ -113,7 +113,7 @@ If the rate holds, the main eclipse takes 3.0% of the light in 2029, 1.9% in 203
 
 - **Made-up eclipses.** We made eclipses that fade by extra light or by tilt, with the real leftovers added, 54 sets each. The fit named the right cause every time, by 521 or more. The rate came back as −0.365 ± 0.007 degrees a year.
 - **Light between eclipses.** It rises and falls by 1.2 to 1.3% once per orbit in all four sectors. Extra light would have washed this out. For extra light to be the cause, the true size of this wave would have to grow from 1.3% to 3.2% in step.
-- **Star model.** With the part of the misfit taken out that is the same in all sectors, tilt is still better, by 95. Two other values for the darkening at the edge of the stars give 101 and 115.
+- **Star model.** With the part of the misfit taken out that is the same in all sectors, tilt is still better, by 95. Two other values for the darkening at the edge of the stars give 101 and 115. In this version the fit with both changes free did not settle (950, worse than tilt alone), so we do not use it.
 - **Neighbours.** Other stars give more than half of the light in a simple aperture. We fitted all 73 Gaia stars of the field in the images and held the neighbours at their mean light. In the simple aperture itself the two explanations are nearly level (325 and 336), so this step matters.
 
 ## Tests that did not settle anything
