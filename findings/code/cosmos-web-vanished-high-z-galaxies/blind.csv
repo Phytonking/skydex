@@ -1,0 +1,21 @@
+set,kind,name,early,late
+P01,steady,C25-729566,yes,yes
+P02,blank,C25-208232+9,no,no
+P03,blank,C25-21596+9,no,no
+P04,steady,C25-205338,yes,yes
+P05,steady,C25-612743,yes,yes
+P06,steady,C25-62706,yes,yes
+P07,steady,C25-78629,yes,yes
+P08,blank,C25-121888+6,no,no
+P09,steady,C25-5808,unsure,yes
+P10,target,C25-62770,yes,no
+P11,blank,C25-141577+9,no,no
+P12,blank,C25-386365+6,no,no
+P13,steady,C25-155037,yes,yes
+P14,near miss,C25-598297,yes,no
+P15,steady,C25-725027,yes,yes
+P16,blank,C25-142587+6,no,no
+P17,steady,C25-385599,yes,yes
+P18,steady,C25-293605,yes,yes
+P19,blank,C25-736730-6,no,no
+P20,blank,C25-393555-9,no,no

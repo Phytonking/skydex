@@ -1,0 +1,10 @@
+{"aperture_radius_arcsec": 0.15, "sky_ring_arcsec": [0.70, 1.25], "min_snr_first_epoch_each_band": 4.0,
+ "min_sum_snr_first_epoch": 7.0,
+ "fire_min_sigma": 5.0, "fire_max_ratio": 0.5, "fire_ratio_sigma": 2.0,
+ "shift_offsets_arcsec": [-12, -9, -6, -4, -3, 3, 4, 6, 9, 12], "testable_min_recall": 0.5,
+ "control_flux_nJy": [20, 400], "control_edge_rows": 21,
+ "G1_max_shift_scatter_arcsec": 0.05, "G1_min_sources": 8,
+ "G2_ratio_range": [0.85, 1.15], "G2_flux_nJy": [40, 300],
+ "G3_max_control_fire_rate": 0.01, "G3_min_controls": 500,
+ "G4_min_expected_testable": 60,
+ "G5_positive_control": "C25-296455", "G5_alias": "COS-z13-2", "seed": 20270102}

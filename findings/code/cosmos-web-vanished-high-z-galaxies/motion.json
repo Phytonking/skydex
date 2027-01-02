@@ -1,0 +1,11 @@
+{
+ "name": "C25-62770",
+ "offset_arcsec": 0.005693305223518365,
+ "hours": 0.5786111111111111,
+ "steady_n": 334,
+ "steady_median": 0.03635278886992728,
+ "steady_p95": 0.09588349806307242,
+ "rate_limit_arcsec_per_h": 0.17555280452795335,
+ "elongation_deg": 125.75178248483675,
+ "nearer_than_au_excluded": 491.9080185780521
+}
