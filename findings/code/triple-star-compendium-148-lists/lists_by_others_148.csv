@@ -1,0 +1,149 @@
+short_name,title,authors,year,reference,url,how_found,systems,license_open
+dindar2026,"Triples within 1 kpc in Gaia DR4 (141,266 pairs)",Dindar,2026,10.5281/zenodo.25067373,https://zenodo.org/records/25067373,Gaia,141254,yes
+gaia_gbms,"Gaia DR4 groups of three to five faint stars seen apart, within 500 pc (cleanest part)","Gaia Collaboration, Sarro et al.",2026,arXiv:2612.03434; Gaia archive table gaiadr4.gbms_multiples; star counts corrected as in 10.5281/zenodo.25501963,https://arxiv.org/abs/2612.03434,pairs seen apart,16986,"Gaia terms, with credit"
+gaia_two_orbits,"Gaia DR4 table of multiple orbits (stars with two orbits, or one orbit and a slow drift)",Gaia Collaboration,2026,gaiadr4.nss_multiple_orbits,https://gea.esac.esa.int/archive/,Gaia,16223,"Gaia terms, with credit"
+nagarajan2024,"Wide pairs in which one star is itself an unresolved Gaia binary (14,818 rows)",Nagarajan & El-Badry,2024,10.5281/zenodo.12791391,https://zenodo.org/records/12791391,Gaia,14791,yes
+shariat2025,"10,000 Resolved Triples from Gaia (9,767 rows)",Shariat et al.,2025,10.1088/1538-3873/adfb30,https://doi.org/10.1088/1538-3873/adfb30,Gaia,9767,not confirmed
+han2026,"LAMOST stars with three sets of lines, and hierarchical candidates",Han et al.,2026,J/ApJS/284/5,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/284/5,spectra,8754,not confirmed
+group_table,"Public table of 7,076 pairs with a Gaia outer orbit",Zer0codestuff (GitHub),2026,"GitHub, 22 Dec 2026",https://github.com/Zer0codestuff,Gaia,7076,not confirmed
+msc2026,"Multiple Star Catalog, version of June 2026 (components and subsystems only; orbits, notes and comments not opened)",Tokovinin,2026,"J/ApJS/235/6, update of 19 June 2026",http://www.ctio.noirlab.edu/~atokovin/stars/,survey,6567,not confirmed
+zavada2021,"Close groups of three (5,282) and four (30) stars in Gaia DR2",Zavada & Piska,2021,Zavada & Piska 2021 (www.fzu.cz/~piska/Catalogue),https://www.fzu.cz/~piska/Catalogue/,Gaia,5312,not confirmed
+bashi2024_acc,"Close pairs inside Gaia DR3 accelerating stars (about 3,115; cut rebuilt by us from the paper)",Bashi & Tokovinin,2024,10.5281/zenodo.14218818,https://zenodo.org/records/14218818,Gaia,3115,yes
+bustabad_vim,"Eclipsing pairs whose light center moves with their brightness, Gaia DR4 (2,581)",Bustabad Alonso,2026,10.5281/zenodo.25828562,https://doi.org/10.5281/zenodo.25828562,Gaia,2581,yes
+li2025,LAMOST stars with three sets of lines,Li et al.,2025,J/ApJS/276/11,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/276/11,spectra,1902,not confirmed
+flanagan_slide,Eclipsing pairs whose light center moves in eclipse; 565 with a third star,Flanagan,2026,10.5281/zenodo.25184090,https://zenodo.org/records/25184090,Gaia,1786,yes
+mathur2026,"Nearby systems of four or more bodies (1,686 working rows)",Mathur,2026,10.5281/zenodo.25165414,https://zenodo.org/records/25165414,Gaia,1686,yes
+hajdu2019,"Triples toward the Galactic bulge, OGLE (992)",Hajdu et al.,2019,J/MNRAS/485/2562,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/485/2562,eclipse timing,992,not confirmed
+bashi2024_orb,Compact triple candidates among Gaia DR3 orbits (956),Bashi & Tokovinin,2024,10.5281/zenodo.14218818,https://zenodo.org/records/14218818,Gaia,956,yes
+islam2026pairs,Wide pairs in Gaia DR4 in which both stars have an orbit of their own (925 pairs),Islam,2026,arXiv:2612.21015; 10.5281/zenodo.25563402 (version 2),https://zenodo.org/records/25563402,Gaia,924,yes
+kounkel2021,APOGEE stars with three or four sets of lines (832),Kounkel et al.,2021,J/AJ/162/184,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/162/184,spectra,832,not confirmed
+tokovinin2008,Statistics of triples and quadruples (725 + 81),Tokovinin,2008,J/MNRAS/389/925,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/389/925,survey,799,not confirmed
+bustabad_supp,Gaia DR4 supplementary table of multiple orbits: rows that one audit keeps as marginal,Bustabad Alonso; Gaia Collaboration,2026,10.5281/zenodo.25764898,https://doi.org/10.5281/zenodo.25764898,Gaia,580,yes
+wasserbaech2026,Gaia orbits with a dark companion and a distant third star,Wasserbaech,2026,"Skydex entry gaia-dr4-dark-companions-third-stars, 24 December 2026 (copy of 28 December)",https://github.com/macrogrants/skydex,Gaia,545,yes
+jimenez2019,Comoving groups of three to seven stars in Gaia DR2,Jimenez-Esteban et al.,2019,J/AJ/157/78,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/157/78,Gaia,530,not confirmed
+kadlec2026,Triples with two measured orbits (492),Kadlec,2026,10.5281/zenodo.25662272,https://zenodo.org/records/25662272,Gaia,492,yes
+boubee2026,TESS timing of Gaia orbits (477),Boubee,2026,10.5281/zenodo.25597508,https://zenodo.org/records/25597508,eclipse timing,476,yes
+hong2022,Contact pairs of the Galactic bulge with a periodic timing signal (412),Hong et al.,2022,J/AJ/163/157,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/163/157,eclipse timing,411,not confirmed
+eggleton2008,Bright stars: systems of three or more,Eggleton & Tokovinin,2008,J/MNRAS/389/869,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/389/869,survey,404,not confirmed
+czavalinga2023,Compact triple candidates among Gaia eclipsing pairs (403),Czavalinga et al.,2023,J/A+A/670/A75,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/670/A75,Gaia,403,not confirmed
+tokovinin2022wide,Resolved wide triples within 100 pc (392),Tokovinin,2022,J/ApJ/926/1,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJ/926/1,Gaia,392,not confirmed
+badgujar2026,Compact triples confirmed by Gaia positions and eclipse timing (371),Badgujar,2026,10.5281/zenodo.25821626,https://doi.org/10.5281/zenodo.25821626,eclipse timing,371,yes
+tokovinin2014,Sun-like stars within 67 pc: systems of three or more,Tokovinin,2014,J/AJ/147/86,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/147/86,survey,361,not confirmed
+doos2026,Compact triple candidates in Gaia DR4 (339),Doos,2026,10.5281/zenodo.25327250,https://zenodo.org/records/25327250,Gaia,339,yes
+hwang2020,Contact pairs with a wide companion,Hwang et al.,2020,J/MNRAS/497/2250,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/497/2250,Gaia,272,not confirmed
+zimmerman_14,"Third stars of wide pairs, part 1 (262)",Zimmerman,2026,10.5281/zenodo.25525206,https://zenodo.org/records/25525206,Gaia,262,yes
+borkovits2025kepler,"Kepler timing triples, second look with TESS",Borkovits et al.,2025,arXiv:2502.09480,https://arxiv.org/abs/2502.09480,eclipse timing,243,not confirmed
+marrone2026,Census of Gaia DR4 double-orbit triples (239),Marrone,2026,10.5281/zenodo.25602318,https://zenodo.org/records/25602318,Gaia,239,yes
+prashanth_claims,"Third stars claimed by others from eclipse timing, collected and tested with Gaia positions",BN Prashanth; the first claims by the authors named per row,2026,10.5281/zenodo.25748171,https://doi.org/10.5281/zenodo.25748171,eclipse timing,239,yes
+borkovits2016,Kepler eclipsing pairs with third stars (222),Borkovits et al.,2016,J/MNRAS/455/4136,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/455/4136,eclipse timing,230,not confirmed
+rowan2023,ASAS-SN eclipsing pairs with a second eclipse period,Rowan et al.,2023,J/MNRAS/520/2386,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/520/2386,multiply eclipsing,224,not confirmed
+conroy2014,"Kepler close pairs, timing sign of a third body (210)",Conroy et al.,2014,J/AJ/147/45,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/147/45,eclipse timing,210,not confirmed
+vaessen2024,Doubly eclipsing stars from ZTF (203),Vaessen & van Roestel,2024,J/A+A/682/A164,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/682/A164,multiply eclipsing,203,not confirmed
+arxiv_singles,"Single systems from papers on arXiv, found by a wide title and abstract search","many, named per row",2026,one or more arXiv numbers in each row,https://arxiv.org,single systems,191,not confirmed
+islam_tess,TESS eclipse timing triples (186),Islam,2026,10.5281/zenodo.25408167,https://zenodo.org/records/25408167,eclipse timing,186,yes
+borkovits2026,"Timing triples in the northern TESS field, second look",Borkovits et al.,2026,arXiv:2604.04004,https://arxiv.org/abs/2604.04004,eclipse timing,168,not confirmed
+recent_2026,Single systems reported from October to December 2026,"several, named per row",2026,one source per row,https://zenodo.org,single systems,164,yes
+zasche2019,Doubly eclipsing systems known in 2019 (146),Zasche et al.,2019,J/A+A/630/A128,https://arxiv.org/abs/1910.07108,multiply eclipsing,146,not confirmed
+zasche2022,Triply (25) and doubly (116) eclipsing candidates,Zasche et al.,2022,J/A+A/664/A96,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/664/A96,multiply eclipsing,141,not confirmed
+mitnyan2024,Timing triples in the northern TESS field (135),Mitnyan et al.,2024,arXiv:2402.01486,https://arxiv.org/abs/2402.01486,eclipse timing,135,not confirmed
+islam_gaia,"Gaia orbits of eclipsing pairs (1,668 stars, 134 of them tested by eclipse timing)",Islam,2026,10.5281/zenodo.25340388,https://zenodo.org/records/25340388,eclipse timing,1668,yes
+rayfield2026,Eclipsing pairs that accelerate on the sky and whose eclipse times bend,Rayfield,2026,10.5281/zenodo.25615192,https://doi.org/10.5281/zenodo.25615192,eclipse timing,131,yes
+sbx2026,"Catalogue of spectroscopic orbits: systems marked triple, quadruple or higher",Merle et al.,2026,B/sbx,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/sbx,spectra,128,not confirmed
+russell_120,Eclipsing pairs with a Gaia outer orbit (120),Russell,2026,10.5281/zenodo.25089021,https://zenodo.org/records/25089021,Gaia,120,yes
+kostov2024,"Quadruple candidates from TESS, second list (101)",Kostov et al.,2024,J/MNRAS/527/3995,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/527/3995,multiply eclipsing,101,not confirmed
+kostov2022,"Quadruple candidates from TESS, first list",Kostov et al.,2022,J/ApJS/259/66,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/259/66,multiply eclipsing,96,not confirmed
+russell_contact,Very short eclipsing pairs with a Gaia outer orbit (37) or a star moving with them (60),Russell,2026,10.5281/zenodo.25017596,https://doi.org/10.5281/zenodo.25017596,Gaia,96,yes
+skydex_singles,"Triples and larger systems in single Skydex entries, read one by one","many, named by entry",2026,"Skydex, copy of 28 December 2026; the entry number is in each row",https://github.com/macrogrants/skydex,single systems,95,yes
+stasiulis2026,"Pairs whose eclipses change (74 firm, 21 probable)",Stasiulis,2026,10.5281/zenodo.25590811,https://zenodo.org/records/25590811,eclipse timing,95,yes
+zimmerman_16,"Third stars of unresolved wide pairs, part 2 (98)",Zimmerman,2026,10.5281/zenodo.25525251,https://zenodo.org/records/25525251,Gaia,95,yes
+flanagan_2plus2,Wide pairs of two eclipsing pairs (88),Flanagan,2026,10.5281/zenodo.25112234,https://zenodo.org/records/25112234,Gaia,88,yes
+late_2026,Single systems reported from January to September 2026,"several, named per row",2026,one source per row,https://arxiv.org,single systems,83,not confirmed
+pribulla2006,Contact pairs with a third star (83),Pribulla & Rucinski,2006,J/AJ/131/2986,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/131/2986,survey,82,not confirmed
+tokovinin2006,Close pairs searched for third stars: systems of three or more (81),Tokovinin et al.,2006,J/A+A/450/681,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/450/681,survey,81,not confirmed
+russell_80,Hierarchical triples among massive-companion candidates (80),Russell,2026,10.5281/zenodo.25017510,https://zenodo.org/records/25017510,Gaia,80,yes
+raghavan2010,Sun-like stars within 25 pc: systems of three or more,Raghavan et al.,2010,J/ApJS/190/1,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/190/1,survey,56,not confirmed
+flanagan_sb2,Double-lined pairs whose center of mass moves (73),Flanagan,2026,10.5281/zenodo.25795552,https://doi.org/10.5281/zenodo.25795552,speeds,73,yes
+flanagan_wdmd,Close pairs of a white dwarf and a cool star with a distant third star (55),Flanagan,2026,10.5281/zenodo.25826119,https://doi.org/10.5281/zenodo.25826119,pairs seen apart,55,yes
+borkovits2022review,Close pairs with third-star eclipses or changing eclipses (review tables),Borkovits,2022,arXiv:2201.01243,https://arxiv.org/abs/2201.01243,multiply eclipsing,51,not confirmed
+kostov2026,"Quadruple candidates from TESS, third list (52)",Kostov et al.,2026,J/AJ/171/29,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/171/29,multiply eclipsing,52,not confirmed
+hirsch2021,Stars within 25 pc with two or more stellar companions,Hirsch et al.,2021,J/AJ/161/134,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/161/134,survey,49,not confirmed
+shariat2025cv,Cataclysmic variables with a wide third star,Shariat et al.,2025,arXiv:2501.14025,https://arxiv.org/abs/2501.14025,Gaia,47,not confirmed
+winters2019,Red dwarfs within 25 pc: systems of three or more,Winters et al.,2019,J/AJ/157/216,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/157/216,survey,41,not confirmed
+rappaport2013,Triple candidates among the Kepler pairs (39),Rappaport et al.,2013,arXiv:1302.0563,https://arxiv.org/abs/1302.0563,eclipse timing,39,not confirmed
+russell_37,Triples with two spatial orbits (37),Russell,2026,10.5281/zenodo.25089072,https://zenodo.org/records/25089072,Gaia,37,yes
+tokovinin2026soar,New close triples found with the SOAR telescope within 100 pc (39 pairs in 37 systems),Tokovinin,2026,arXiv:2605.01487,https://arxiv.org/abs/2605.01487,imaging,37,not confirmed
+cuntz2022,Planet-hosting systems of three or more stars,Cuntz et al.,2022,arXiv:2209.11346,https://arxiv.org/abs/2209.11346,survey,35,not confirmed
+single_2026,Papers on one or a few systems (December 2026),"several, named per row",2026,one DOI per row,https://zenodo.org,single systems,35,yes
+laos2020,Third stars of close pairs seen with Robo-AO and Gaia (32),Laos et al.,2020,J/ApJ/902/107,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJ/902/107,survey,32,not confirmed
+abt2000,Trapezium groups judged physical in three or more stars,Abt & Corbally,2000,J/ApJ/541/841,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJ/541/841,survey,28,not confirmed
+stasiulis2026b,Eclipsing pairs with signs of a third star (28),Stasiulis,2026,10.5281/zenodo.25652004,https://doi.org/10.5281/zenodo.25652004,eclipse timing,28,yes
+rappaport2014,Kepler red dwarfs with three or more rotation periods,Rappaport et al.,2014,J/ApJ/788/114,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJ/788/114,survey,27,not confirmed
+small_2026,Small December 2026 records read in the second search,Pinho; Taubenheim; Piper; Crick,2026,"10.5281/zenodo.24955318, 24962371, 25265021, 25219820, 25548630",https://zenodo.org,single systems,27,yes
+borkovits2015,Kepler triples with strong mutual pull (26),Borkovits et al.,2015,J/MNRAS/448/946,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/448/946,eclipse timing,26,not confirmed
+derosa2014,A-type stars with two or more companions,De Rosa et al.,2014,J/MNRAS/437/1216,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/437/1216,survey,25,not confirmed
+evans2024,"Triple stars with Kepler planets, measured with Keck (25 systems)",Evans et al.,2024,arXiv:2409.02223,https://arxiv.org/abs/2409.02223,resolved,25,not confirmed
+pinho2026,Candidate systems of five or more stars (25),Pinho,2026,10.5281/zenodo.25127549,https://zenodo.org/records/25127549,Gaia,25,yes
+bordier2026,Massive triples (26 systems),Bordier et al.,2026,arXiv:2606.28159,https://arxiv.org/abs/2606.28159,survey,26,not confirmed
+gonzalez2026,Known systems of three or more stars within 10 pc,Gonzalez-Payo et al.,2026,J/MNRAS/549/G838,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/549/G838,survey,24,not confirmed
+esmer2025,TESS timing search of 152 pairs: only those with a signal that the paper does not reject,Esmer & Daylan,2025,J/AJ/170/322,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/170/322,eclipse timing,23,not confirmed
+gonzalez2024,Planet-hosting systems of three or more stars within 100 pc,Gonzalez-Payo et al.,2024,J/A+A/689/A302,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/689/A302,survey,23,not confirmed
+he2024,Triples from Gaia orbits and LAMOST lines (23),He et al.,2024,arXiv:2412.02625,https://arxiv.org/abs/2412.02625,spectra,23,not confirmed
+v11_reported,"Systems reported by others, met while testing for Version 11","several, named per row",2026,"tested_but_not_listed.csv of Version 11, 10.5281/zenodo.25721864",,single systems,23,not confirmed
+minniti2026b,Unresolved triples and quadruples in the open cluster Trumpler 19 (22 of 25 stars),Minniti et al.,2026,10.1051/0004-6361/202661278; arXiv:2609.05722,https://arxiv.org/abs/2609.05722,brightness,22,not confirmed
+badul_2,Eclipse timing of Gaia orbits (20),Badul,2026,10.5281/zenodo.25244484,https://zenodo.org/records/25244484,eclipse timing,20,yes
+geier2026,"Hot subdwarf stars in triple systems: 10 confirmed, 9 candidates",Geier et al.,2026,arXiv:2612.37385,https://arxiv.org/abs/2612.37385,brightness and speeds,19,not confirmed
+taubenheim2026,Eclipse timing of Gaia orbits (19),Taubenheim,2026,10.5281/zenodo.24817706,https://zenodo.org/records/24817706,eclipse timing,19,yes
+badul_1,Eclipse timing of Gaia orbits (16),Badul,2026,10.5281/zenodo.25307447,https://zenodo.org/records/25307447,eclipse timing,16,yes
+small_2026b,Small December 2026 records read in the third search,Pandya; Jimenez Alba; Elghamry; Salvo; Baig; Myung,2026,"10.5281/zenodo.25302383, 25413809, 25426982, 25571178, 25695354, 24843956",https://zenodo.org,single systems,16,yes
+tokovinin_163_161,Orbits in multiple systems,Tokovinin,2022,J/AJ/163/161,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/163/161,survey,15,not confirmed
+allen2012,Wide third stars of close spectroscopic pairs,Allen et al.,2012,J/AJ/144/62,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/144/62,survey,14,not confirmed
+cotar2019,GALAH stars that look like three stars (14),Cotar et al.,2019,J/MNRAS/487/2474,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/487/2474,spectra,14,not confirmed
+mitra2026,Hidden pairs in Gaia resolved orbits: systems named in Table 1 (14 of 37),Mitra & Cao,2026,10.5281/zenodo.25663993,https://zenodo.org/records/25663993,Gaia,14,yes
+tokovinin_165_160,Orbits in multiple systems,Tokovinin,2023,J/AJ/165/160,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/165/160,survey,14,not confirmed
+hyades2026,Triples and quadruples in the Hyades survey (13 systems),Torres et al.,2026,arXiv:2603.00229,https://arxiv.org/abs/2603.00229,spectra,13,not confirmed
+negru2026,Hierarchical triples within 125 pc (13),Negru,2026,10.5281/zenodo.24419907,https://zenodo.org/records/24419907,Gaia,13,yes
+tokovinin_161_144,Orbits in multiple systems,Tokovinin,2021,J/AJ/161/144,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/161/144,survey,13,not confirmed
+merle2017,Gaia-ESO stars with three or four sets of lines,Merle et al.,2017,J/A+A/608/A95,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/608/A95,spectra,12,not confirmed
+tokovinin_158_222,Orbits in multiple systems,Tokovinin,2019,J/AJ/158/222,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/158/222,survey,11,not confirmed
+tokovinin2026twelve,Orbits of twelve multiple stars,Tokovinin,2025,arXiv:2512.14509,https://arxiv.org/abs/2512.14509,imaging,12,not confirmed
+bloem2026,Triples and quadruples among early B stars of the Small Magellanic Cloud (11),BLOeM collaboration,2026,arXiv:2612.28918,https://arxiv.org/abs/2612.28918,spectra,11,not confirmed
+borkovits2025,Ten triply eclipsing triple systems,Borkovits et al.,2025,J/A+A/703/A153,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/703/A153,multiply eclipsing,10,not confirmed
+tokovinin_156_194,Double-lined pairs in multiple stars,Tokovinin,2018,J/AJ/156/194,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/156/194,survey,9,not confirmed
+borkovits2026b,"Eight new triply eclipsing triple systems, and TIC 366240660","Borkovits, Rappaport and others",2026,"arXiv:2610.31200, 2609.25332",https://arxiv.org/abs/2610.31200,multiply eclipsing,9,not confirmed
+lamman2020,Red dwarf systems of three or more seen with Robo-AO,Lamman et al.,2020,J/AJ/159/139,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/159/139,survey,9,not confirmed
+parsons2004,Cool stars with a hot close pair,Parsons,2004,J/AJ/127/2915,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/127/2915,survey,9,not confirmed
+salama2022,Nearby northern stars with two or more companions,Salama et al.,2022,J/AJ/163/200,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/163/200,survey,9,not confirmed
+blex2024,O stars with three sets of lines (8),Blex et al.,2024,J/A+A/692/A192,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/692/A192,spectra,8,not confirmed
+fezenko2022,Wide pairs of two eclipsing pairs,Fezenko et al.,2022,arXiv:2202.00021,https://arxiv.org/abs/2202.00021,multiply eclipsing,8,not confirmed
+minniti2026,Unresolved triples in the open cluster NGC 2437 (8),Minniti et al.,2026,10.1051/0004-6361/202662719; arXiv:2610.00659,https://arxiv.org/abs/2610.00659,brightness,8,not confirmed
+tsybin2026,TESS timing triples (8),Tsybin,2026,10.5281/zenodo.23468057,https://zenodo.org/records/23468057,eclipse timing,8,yes
+zasche2024q,Eight new doubly eclipsing quadruples,Zasche et al.,2024,10.1051/0004-6361/202450400; arXiv:2407.01160,https://arxiv.org/abs/2407.01160,multiply eclipsing,8,not confirmed
+zasche2026,Eight new eclipsing systems,Zasche et al.,2026,J/A+A/714/A182,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/714/A182,multiply eclipsing,8,not confirmed
+rappaport2024,Seven triply eclipsing triples,Rappaport et al.,2024,arXiv:2403.12041,https://arxiv.org/abs/2403.12041,multiply eclipsing,7,not confirmed
+tokovinin_156_48,Orbits of subsystems III,Tokovinin,2018,J/AJ/156/48,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/156/48,survey,6,not confirmed
+zasche2023q,Seven doubly eclipsing quadruples,Zasche et al.,2023,10.1051/0004-6361/202346848; arXiv:2306.10849,https://arxiv.org/abs/2306.10849,multiply eclipsing,7,not confirmed
+zimmerman_1,Seven wide triples,Zimmerman,2026,10.5281/zenodo.25311993,https://zenodo.org/records/25311993,Gaia,7,yes
+kapsoulis_25417358,TESS eclipses with Gaia outer orbits,Kapsoulis,2026,10.5281/zenodo.25417358,https://zenodo.org/records/25417358,eclipse timing,6,yes
+nasa_hosts,"Planet hosts that NASA lists in systems of three or more stars, for those in no other list",NASA Exoplanet Archive,2026,"table pscomppars, 28 December 2026",https://exoplanetarchive.ipac.caltech.edu,planet hosts,6,not confirmed
+tokovinin_169_124,Six triple systems,Tokovinin,2025,J/AJ/169/124,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/169/124,survey,6,not confirmed
+zasche2024e,Six new triple systems from times of minima,Zasche et al.,2024,J/A+A/683/A158,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/683/A158,multiply eclipsing,6,not confirmed
+zasche2025,Six doubly eclipsing systems,Zasche et al.,2025,J/A+A/702/A234,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/702/A234,multiply eclipsing,6,not confirmed
+contact_2026,Single contact pairs with a third star (2024 to 2026),Zhu; Wang; and others,2026,"arXiv:2607.17650, 2512.20087, 2610.38649, 2409.08499",https://arxiv.org/abs/2607.17650,single systems,5,not confirmed
+jerabkova2019,Apparent triples in the Orion Nebula Cluster,Jerabkova et al.,2019,J/A+A/627/A57,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/627/A57,Gaia,5,not confirmed
+skinner2018,Red dwarfs in APOGEE with three sets of lines,Skinner et al.,2018,J/AJ/156/45,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/156/45,spectra,5,not confirmed
+tokovinin_160_251,Five triple stars,Tokovinin,2020,J/AJ/160/251,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/160/251,survey,5,not confirmed
+badul_2add,Eclipse timing of Gaia orbits (4),Badul,2026,10.5281/zenodo.24972171,https://zenodo.org/records/24972171,eclipse timing,4,yes
+salama2021,Young stars with two companions,Salama et al.,2021,J/AJ/162/102,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/162/102,survey,4,not confirmed
+tokovinin_152_10,Subsystems in four multiple stars,Tokovinin,2016,J/AJ/152/10,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/152/10,survey,4,not confirmed
+tokovinin_152_11,Orbits of four triple stars,Tokovinin,2016,J/AJ/152/11,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/152/11,survey,4,not confirmed
+tokovinin_155_160,Orbits in multiple systems,Tokovinin,2018,J/AJ/155/160,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/155/160,survey,4,not confirmed
+tokovinin_165_165,Four triple systems,Tokovinin,2023,J/AJ/165/165,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/165/165,survey,4,not confirmed
+zasche2022b,Four doubly eclipsing systems,Zasche et al.,2022,J/A+A/659/A8,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/659/A8,multiply eclipsing,4,not confirmed
+kapsoulis_25407107,TESS eclipses with Gaia outer orbits,Kapsoulis,2026,10.5281/zenodo.25407107,https://zenodo.org/records/25407107,eclipse timing,3,yes
+kapsoulis_25415148,TESS eclipses with Gaia outer orbits,Kapsoulis,2026,10.5281/zenodo.25415148,https://zenodo.org/records/25415148,eclipse timing,3,yes
+zasche2025q,Three quadruples with eclipses that change,Zasche et al.,2025,10.1093/mnras/staf495; arXiv:2504.17298,https://arxiv.org/abs/2504.17298,multiply eclipsing,3,not confirmed
+borkovits2020,Two compact triples with TESS,Borkovits et al.,2020,J/MNRAS/493/5005,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/493/5005,eclipse timing,2,not confirmed
+elliott2014,Young stars with three sets of lines,Elliott et al.,2014,J/A+A/568/A26,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/568/A26,spectra,2,not confirmed
+gnsd2026,Nearest stars: triples solved by the Gaia team (2),Gaia Collaboration,2026,10.5281/zenodo.25077138,https://zenodo.org/records/25077138,Gaia,2,yes
+helminiak2017,Kepler eclipsing pairs with a third set of lines (2),Helminiak et al.,2017,J/MNRAS/468/1726,https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/468/1726,spectra,2,not confirmed
+kapsoulis_25419566,TESS eclipses with Gaia outer orbits,Kapsoulis,2026,10.5281/zenodo.25419566,https://zenodo.org/records/25419566,eclipse timing,2,yes

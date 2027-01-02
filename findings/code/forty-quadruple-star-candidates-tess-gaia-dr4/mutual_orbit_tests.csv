@@ -1,0 +1,6 @@
+tic,timed_pair_d,n_times,long_orbit_d,error_added_in_quadrature_min,chi2_constant_period,chi2_steady_drift,chi2_orbit,score_left_out_epochs_constant_period,score_left_out_epochs_steady_drift,score_left_out_epochs_orbit,mass_ratio_speed_pair_to_timed_pair,error_mass_ratio,least_mass_timed_pair_suns,least_mass_speed_pair_suns,mutual_orbit
+430958353,1.106052,27,186.5,0.5,109.4,108.1,20.1,33.5,38.9,22.1,1.04,0.1,3.1,3.2,well supported
+134419848,1.694655 and 0.580170,32,739.45,0,788.2,527.3,3.4,,,,,,,,well supported
+375714391,0.234599,18,304.87,0.5,126.1,125.9,54.5,214,353,138,1.4 to 1.8,0.3,0.4,0.5 to 0.8,supported
+62382371,0.477948,6,1154.4,0.5,558.5,43.4,7.0,,,,2.88,0.18,1.2,3.4,supported
+467116405,1.237911,8,977.2,0.5,299.7,3.2,2.0,,,,1.96,0.12,1.6,3.1,supported
