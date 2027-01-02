@@ -136,5 +136,7 @@ None of these is confirmed. The other 123,319 stars gave [2 more candidates](htt
 - **2027-01-01:** The control now counts only stars like the ones searched here. It was 7 of 2,992 light curves, which mixed in stars of the second search. At the new rate, about 370 of the signals found before judging may be noise, not about 200 as version 1 of the paper said.
 - **2027-01-01:** Gaia DR4 gives TIC 235935861, one of the paper's weaker candidates, a possible orbit of 2.38 days. It does not match the transits.
 - **2027-01-01:** I tested TIC 149600256 on TESS sectors 87 to 98, kept aside until then. The star dimmed at the predicted times, but random times matched too often (43%), so the test neither supports nor rules it out.
+- **2027-01-02:** Naelis [published](https://github.com/NaelisSegal/planet-search) two of the listed rediscoveries first: HIP 98645 (TIC 233297754) on 2026-12-27 and TIC 315906324 on 2026-12-30. The attached list now credits them.
+- **2027-01-02:** TIC 229616260 is weaker than I reported. In five sectors I had not searched, [Naelis found](https://skydex.org/tess-independent-search-planet-candidates-2026#followup-eight-candidates-checked) shallower dips, 0.027 ± 0.019% deep against 0.087 ± 0.012% in the searched ones, and I get the same numbers with their code. The light in sector 73 drifts too much to use. Without it, my own measurement gives 0.037 ± 0.024% against 0.091 ± 0.021%. This does not rule the candidate out.
 
-Version 2 of the paper has these corrections. No candidate changed.
+Version 2 of the paper has the corrections of 2027-01-01, and its next version will have the rest. All 8 candidates stay. Thank you to Naelis for checking them.
