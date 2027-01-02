@@ -1,0 +1,8 @@
+F2 20 None None K1 70.0 K2 196.3 mean -25.3 e 0.174 axis 174.7 phase +0.0043 d masses 4.51 1.61 share 0.0320 chi2 33137.4
+F5 20 None None K1 69.4 K2 197.0 mean -24.2 e 0.177 axis 174.7 phase +0.0036 d masses 4.53 1.59 share 0.0271 chi2 33267.9
+A9 20 None None K1 71.8 K2 195.2 mean -26.7 e 0.168 axis 174.5 phase +0.0045 d masses 4.52 1.66 share 0.0375 chi2 33068.5
+F2 20 169.5 None K1 70.0 K2 195.6 mean -25.3 e 0.174 axis 169.5 phase +0.0057 d masses 4.48 1.60 share 0.0318 chi2 33157.9
+F2 20 216.0 None K1 68.7 K2 199.8 mean -23.4 e 0.130 axis 216.0 phase -0.0101 d masses 4.77 1.64 share 0.0296 chi2 34189.4
+F2 20 92.5 None K1 66.7 K2 190.5 mean -21.3 e 0.020 axis 92.5 phase -0.0071 d masses 4.28 1.50 share 0.0248 chi2 35447.8
+F2 20 163.0 None K1 69.8 K2 194.5 mean -25.2 e 0.172 axis 163.0 phase +0.0073 d masses 4.41 1.58 share 0.0314 chi2 33240.0
+F2 20 177.1 None K1 70.0 K2 196.8 mean -25.3 e 0.174 axis 177.1 phase +0.0037 d masses 4.54 1.62 share 0.0320 chi2 33141.6

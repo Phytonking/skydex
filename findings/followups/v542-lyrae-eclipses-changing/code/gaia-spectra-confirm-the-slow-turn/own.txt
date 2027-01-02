@@ -1,0 +1,4 @@
+((8484, 8686), 'gaia') scatter about orbit 2.6, against Gaia 1.9 | e 0.171 +- 0.009 axis 171.4 +- 2.4 K 62.1
+((8484, 8686), 'flat') scatter about orbit 2.6, against Gaia 1.9 | e 0.171 +- 0.009 axis 171.4 +- 2.4 K 62.1
+((8484, 8580), 'gaia') scatter about orbit 4.5, against Gaia 5.1 | e 0.141 +- 0.013 axis 168.6 +- 5.7 K 58.2
+((8580, 8686), 'gaia') scatter about orbit 3.0, against Gaia 2.5 | e 0.176 +- 0.011 axis 171.6 +- 2.6 K 63.3

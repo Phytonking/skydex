@@ -1,0 +1,8 @@
+spectra during eclipses 8 of 54
+without them: e 0.155 axis 170.8 K 62.5
+first half, mean year 2016.0: e 0.158 axis 171.7
+second half, mean year 2018.7: e 0.152 axis 168.7
+entry's model in 2017.5: axis 169.9, e 0.162, light of the companion 8.6%
+rate from 92.5 (+-5 assumed) in 1970.5 to single-star speeds 171.4: 1.68 +- 0.12 deg/yr; from 15 in 1941.0: 2.04
+rate from 92.5 (+-5 assumed) in 1970.5 to both stars together 174.7: 1.75 +- 0.14 deg/yr; from 15 in 1941.0: 2.09
+distance 15.7 solar radii; sizes 3.64 and 1.62 from the relative sizes of the entry

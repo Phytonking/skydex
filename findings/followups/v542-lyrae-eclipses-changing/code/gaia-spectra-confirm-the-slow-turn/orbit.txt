@@ -1,0 +1,22 @@
+speeds 54 from 2014.9 to 2019.9 median error 0.77
+extra scatter 2.80 km/s
+P 2.911564 e 0.159 w(2017.5) 171.5 K 62.4 mean -20.7 chi2 48.0
+redrawn dates (46 visits): e 0.160 +- 0.010, w 171.3 +- 3.9, 95% 163.6 to 178.1
+  turn inside Gaia -4.0 deg/yr: chi2 49.8
+  turn inside Gaia -3.0 deg/yr: chi2 48.6
+  turn inside Gaia -2.0 deg/yr: chi2 47.8
+  turn inside Gaia -1.0 deg/yr: chi2 47.4
+  turn inside Gaia 0.0 deg/yr: chi2 47.3
+  turn inside Gaia 1.0 deg/yr: chi2 47.6
+  turn inside Gaia 2.0 deg/yr: chi2 48.3
+  turn inside Gaia 3.0 deg/yr: chi2 49.4
+  turn inside Gaia 4.0 deg/yr: chi2 50.9
+  turn inside Gaia 5.0 deg/yr: chi2 52.8
+  turn inside Gaia 6.0 deg/yr: chi2 55.1
+  turn inside Gaia 7.0 deg/yr: chi2 57.8
+  turn inside Gaia 8.0 deg/yr: chi2 61.0
+entry, TESS turn (177 in 2022, 1.67/yr): axis 169.5, chi2 48.4 (+0.4); with e 0.162 48.5
+older rate (92.5 in 1970.5, 2.628/yr): axis 216.0, chi2 191.2 (+143.2); with e 0.162 226.4
+no turn since 1970: axis 92.5, chi2 314.5 (+266.5); with e 0.162 489.9
+1.5/yr: axis 163.0, chi2 54.7 (+6.7); with e 0.162 54.9
+1.8/yr: axis 177.1, chi2 51.0 (+3.0); with e 0.162 51.1

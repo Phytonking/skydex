@@ -1,0 +1,7 @@
+32 redraws, both stars together: K1 69.925 +- 0.557, from 68.800 to 71.000
+32 redraws, both stars together: K2 195.919 +- 2.092, from 192.100 to 199.700
+32 redraws, both stars together: e 0.174 +- 0.005, from 0.161 to 0.186
+32 redraws, both stars together: axis 174.672 +- 1.604, from 172.200 to 178.000
+32 redraws, both stars together: bright star 4.491 +- 0.121, from 4.270 to 4.710
+32 redraws, both stars together: companion 1.603 +- 0.034, from 1.530 to 1.670
+32 redraws, both stars together: light share 0.032 +- 0.001, from 0.030 to 0.035
