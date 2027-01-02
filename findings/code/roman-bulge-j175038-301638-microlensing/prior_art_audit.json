@@ -1,0 +1,184 @@
+{
+ "position": {
+  "ra_deg": 267.65978,
+  "dec_deg": -30.27732
+ },
+ "date_checked_utc": "2027-01-02",
+ "rule": "A failed query, or a service whose known-object control failed, is listed under not_checked and is not counted as a non-match.",
+ "checked": [
+  {
+   "source": "Skydex repository, full text and attached tables",
+   "entries": 4699,
+   "query": "J-name stem J17503[78] with -3016, VIRAC2 number, sky cell 267m31x37y58 and coordinates; coordinate pairs read from 5,241 text files of Roman, bulge, microlensing, VVV, VIRAC and OGLE entries",
+   "result": "no match; nearest listed coordinate 61.8 arcsec away"
+  },
+  {
+   "source": "Skydex live index (skydex.org/llms.txt)",
+   "query": "J175038",
+   "result": "no match"
+  },
+  {
+   "source": "Earlier Roman bulge brightening search",
+   "entry": "roman-j175114-290014-bulge-brightening-candidates",
+   "query": "published candidate tables, flagged tables, and known_recovery.csv",
+   "result": "not listed; nearest published candidate 1,614 arcsec away, nearest flagged candidate 4,046 arcsec away, and nearest object in known_recovery.csv 271 arcsec away"
+  },
+  {
+   "source": "OGLE-IV Early Warning System",
+   "radius_arcsec": 15,
+   "result": "no match",
+   "years": [
+    {
+     "year": 2024,
+     "events_listed": 1407,
+     "nearest_arcsec": 190.4,
+     "nearest_event": "2024-BLG-1072",
+     "url": "https://ogle.astrouw.edu.pl/ogle4/ews/2024/ews.html"
+    },
+    {
+     "year": 2025,
+     "events_listed": 1512,
+     "nearest_arcsec": 376.4,
+     "nearest_event": "2025-BLG-0849",
+     "url": "https://ogle.astrouw.edu.pl/ogle4/ews/2025/ews.html"
+    },
+    {
+     "year": 2026,
+     "events_listed": 933,
+     "nearest_arcsec": 379.5,
+     "nearest_event": "2026-BLG-0160",
+     "url": "https://ogle.astrouw.edu.pl/ogle4/ews/2026/ews.html"
+    }
+   ]
+  },
+  {
+   "source": "KMTNet event lists",
+   "radius_arcsec": 15,
+   "result": "no match",
+   "years": [
+    {
+     "year": 2023,
+     "events_listed": 3162,
+     "nearest_arcsec": 85.6,
+     "nearest_event": "KMT-2023-BLG-3137",
+     "url": "https://kmtnet.kasi.re.kr/~ulens/event/2023/"
+    },
+    {
+     "year": 2024,
+     "events_listed": 3441,
+     "nearest_arcsec": 190.5,
+     "nearest_event": "KMT-2024-BLG-2179",
+     "url": "https://kmtnet.kasi.re.kr/~ulens/event/2024/"
+    },
+    {
+     "year": 2025,
+     "events_listed": 3348,
+     "nearest_arcsec": 312.5,
+     "nearest_event": "KMT-2025-BLG-2311",
+     "url": "https://kmtnet.kasi.re.kr/~ulens/event/2025/"
+    },
+    {
+     "year": 2026,
+     "events_listed": 2248,
+     "nearest_arcsec": 270.5,
+     "nearest_event": "KMT-2026-BLG-2124",
+     "url": "https://kmtnet.kasi.re.kr/~ulens/event/2026/"
+    }
+   ]
+  },
+  {
+   "source": "SIMBAD, Harvard mirror, TAP table basic",
+   "radius_arcsec": 30,
+   "result": "12 other stars, none at the position; nearest OGLE BLG-ECL-131076 (eclipsing binary) at 9.1 arcsec",
+   "url": "https://simbad.harvard.edu/simbad/sim-tap/sync"
+  },
+  {
+   "source": "Gaia DR4, gaiadr4.gaia_source",
+   "radius_arcsec": 5,
+   "result": "8 other stars, none at the position; nearest 4056361251294976000 (G = 20.1) at 2.98 arcsec",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+  },
+  {
+   "source": "AAVSO VSX, api.list",
+   "radius_arcsec": 36,
+   "result": "16 other variables, none at the position; nearest OGLE-BLG-ECL-131076 at 9.0 arcsec",
+   "note": "the first request returned HTTP 504, the second succeeded"
+  },
+  {
+   "source": "ESO safcat.VVV_CAT_V2",
+   "radius_arcsec": 10,
+   "result": "nearest source 2.9 arcsec away; none within 1.8 arcsec",
+   "url": "https://archive.eso.org/tap_cat/sync"
+  },
+  {
+   "source": "ESO safcat.VVV_VAR_V2",
+   "query": "the table has no coordinate columns, so positions were read from IAUNAME for 'VVV J17503%-3016%' and '-3017%' (70 rows)",
+   "result": "nearest variable 7.0 arcsec away (VVV J175038.56-301631.96)"
+  },
+  {
+   "source": "ESO safcat.VVVX_VIRAC_V2_SOURCES",
+   "radius_arcsec": 1,
+   "result": "counterpart 13657061001926 at 0.05 arcsec: the quiescent star, not flagged as a duplicate"
+  },
+  {
+   "source": "OpenAlex",
+   "query": "\"J175038.35-301638\", \"13657061001926\", \"J175038\"; and \"Roman Space Telescope\" bulge microlensing candidate commissioning, from 2026-10-01",
+   "result": "no work names this star"
+  },
+  {
+   "source": "arXiv API",
+   "query": "Roman AND microlensing AND bulge, submitted 2026-10-01 to 2027-01-03",
+   "result": "5 papers, none reports this star"
+  },
+  {
+   "source": "Zenodo",
+   "query": "Roman bulge microlensing, 15 most recent",
+   "result": "no record of this star"
+  },
+  {
+   "source": "Gaia Science Alerts",
+   "result": "nearest alert 210 arcsec away, but the file served ended on 2025-01-15, so it cannot exclude a 2026 alert"
+  }
+ ],
+ "not_checked": [
+  {
+   "source": "Transient Name Server",
+   "reason": "the search page answered 'No results found' for this position, but gave the same answer for the known supernova SN 2023ixf by position and by name; further requests returned HTTP 429"
+  },
+  {
+   "source": "MOA alerts",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "VizieR copy of VSX and CDS SIMBAD",
+   "reason": "connection failed or HTTP 404; the AAVSO server and the Harvard mirror were used instead"
+  }
+ ],
+ "related_work": [
+  {
+   "what": "Roman GBTDS commissioning catalogue, arXiv:2612.19240",
+   "note": "57.5 million sources measured in the same images. This star is probably in it as an ordinary catalogue source; the abstract mentions no variability list. Its tables were not searched."
+  },
+  {
+   "what": "Galactic bulge microlensing and eruptive variable candidates, doi:10.5281/zenodo.25146629",
+   "note": "same program and method for thirteen other stars and Roman J174700.75-285411.4"
+  },
+  {
+   "what": "Rechecking microlensing claims in Roman bulge images, doi:10.5281/zenodo.25162864",
+   "note": "shows that most such events leave the Einstein time open"
+  }
+ ],
+ "roman_coverage": {
+  "l2_frames": 62,
+  "l3_tiles_of_sky_cell": 34,
+  "l3_tiles_containing_the_star": 21,
+  "filters": 8,
+  "mjd_61298_61299": "The same program imaged this sky cell on 2026-09-15/16 (MJD 61298.93-61299.02, F146, F087 and F213). The star is outside every detector: in all 56 Level-2 footprints returned within 10 arcmin it lies at least 159 arcsec beyond the nearest edge (WFI04), and the nearest source in the seven Level-4 catalogues of that visit is 165 arcsec away. There is no measurement on those dates."
+ },
+ "pixel_checks": {
+  "l2_frames_measured": 27,
+  "l3_coadds_measured": 12,
+  "l2_frames_not_opened": "the 35 F146 frames of 2026-09-29/30; F146 was measured in one Level-3 coadd and, for the 5-hour check, in ten Level-4 catalogues",
+  "flags": "Level-2 dq bits: 1 do not use, 4 jump, 4096 warm, 32768 telegraph noise. The first frame in F106, F129 and F158 has the same do-not-use pixel inside the aperture; the coadds leave that pixel out."
+ }
+}
