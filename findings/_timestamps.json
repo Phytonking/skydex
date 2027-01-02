@@ -13884,6 +13884,10 @@
       "at": "2026-12-24T16:36:55Z",
       "sha": "5c9eaaa"
     },
+    "rosat-2rxs-observation-dates": {
+      "at": "2027-01-02T17:46:47Z",
+      "sha": "2fc0107"
+    },
     "rr-lyrae-companions-068-mode": {
       "at": "2026-12-15T17:45:10Z",
       "sha": "fe0f490"
@@ -16139,6 +16143,10 @@
     "tic-288263486-planet-candidate": {
       "at": "2026-12-29T17:49:27Z",
       "sha": "d76685d"
+    },
+    "tic-289383228-4d": {
+      "at": "2027-01-02T17:47:01Z",
+      "sha": "b407d22"
     },
     "tic-290163406-tic-341625957-delta-scuti": {
       "at": "2026-12-24T07:27:06Z",
@@ -34025,7 +34033,9 @@
     "6918": "/hidden-third-stars-calm-pairs",
     "6919": "/2000-co114",
     "6920": "/roman-bulge-j175038-301638-microlensing",
-    "6921": "/beehive-js196-js142-giant-planets"
+    "6921": "/beehive-js196-js142-giant-planets",
+    "6922": "/rosat-2rxs-observation-dates",
+    "6923": "/tic-289383228-4d"
   },
   "verifications": {
     "jws059": [
