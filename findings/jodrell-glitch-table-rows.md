@@ -23,8 +23,8 @@ summary_rows:
     value: "21"
     dim: "9 in a value, 12 in an error only"
   - label: "ATNF glitch table on the same 21"
-    value: "11 with the paper"
-    dim: "4 as Jodrell, 1 later paper, 5 no entry"
+    value: "10 with the paper"
+    dim: "4 as Jodrell, 2 later paper, 5 no entry"
 reproduce:
   command: "python3 findings/code/jodrell-glitch-table-rows/check.py"
   files:
@@ -55,7 +55,7 @@ known_check:
     - "Crossref records of the papers and title searches for errata"
     - "arXiv and Zenodo searches for comparisons or corrections of the table"
     - "Skydex findings index"
-  result: "We found no earlier report of these 21 differences. For 11 of them the ATNF glitch table already has values from the named paper or a later one."
+  result: "We found no earlier report of these 21 differences. For 12 of them the ATNF glitch table already has values from the named paper or a later one."
 reported_to: "not yet"
 viewer: data-plot
 viewer_data:
@@ -127,7 +127,7 @@ J1420-6048 at MJD 58555 (the paper has dF/F 1480, the table 2777), J1709-4429 at
 
 ## ATNF glitch table
 
-It has the paper's values for 11 of the 21: for the Yu rows with the first, statistical error, for 282 and 284 the paper's other fit, and for 350 a second value from a later paper. It has the Jodrell numbers for rows 554 to 557, only a later paper's values for row 480, and no entry for 197, 216, 256, 560 and 571.
+It has the paper's values for 10 of the 21: for the Yu rows with the first, statistical error, and for 282 and 284 the paper's other fit. It has only a later paper's values for rows 350 and 480. It has the Jodrell numbers for rows 554 to 557, and no entry for 197, 216, 256, 560 and 571.
 
 ## Limits
 
