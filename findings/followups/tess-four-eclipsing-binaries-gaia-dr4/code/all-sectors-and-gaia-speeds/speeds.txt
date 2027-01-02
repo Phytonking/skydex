@@ -1,0 +1,9 @@
+a: 41 speeds, left out 1, extra scatter 6.5 km/s, misfit 35.2; round orbit 77.1; mean 116.4, K 23.5 +- 2.8 km/s, e cos w +0.177 +- 0.077, e sin w +0.453 +- 0.121
+   ovalness 0.492 (0.385 to 0.599) | second eclipse at turn 0.629 (0.575 to 0.680) | companion if the main star weighs 0.89 suns: 0.470 (0.414 to 0.523) | for 10% less or more: 0.453, 0.508 | round orbit: K 18.0, 0.405 suns
+   eclipse moved through the turn: 0.05:40 0.15:74 0.25:106 0.35:137 0.45:143 0.55:143 0.65:142 0.75:137 0.85:74 0.95:40
+c: 37 speeds, left out 1, extra scatter 5.8 km/s, misfit 31.9; round orbit 32.1; mean 45.6, K 50.0 +- 2.0 km/s, e cos w -0.000 +- 0.017, e sin w -0.021 +- 0.044
+   ovalness 0.038 (0.018 to 0.069) | second eclipse at turn 0.499 (0.489 to 0.510) | companion if the main star weighs 1.00 suns: 0.452 (0.428 to 0.474) | for 10% less or more: 0.425, 0.477 | round orbit: K 50.0, 0.452 suns
+   eclipse moved through the turn: 0.05:45 0.15:109 0.25:213 0.35:306 0.45:351 0.55:459 0.65:395 0.75:189 0.85:107 0.95:39
+d: 71 speeds, left out 1, extra scatter 3.0 km/s, misfit 63.7; round orbit 64.2; mean 51.4, K 17.0 +- 0.8 km/s, e cos w -0.016 +- 0.026, e sin w +0.021 +- 0.054
+   ovalness 0.051 (0.025 to 0.091) | second eclipse at turn 0.489 (0.473 to 0.506) | companion if the main star weighs 1.05 suns: 0.271 (0.257 to 0.288) | for 10% less or more: 0.255, 0.289 | round orbit: K 17.0, 0.273 suns
+   eclipse moved through the turn: 0.05:73 0.15:118 0.25:174 0.35:216 0.45:227 0.55:305 0.65:281 0.75:209 0.85:132 0.95:70

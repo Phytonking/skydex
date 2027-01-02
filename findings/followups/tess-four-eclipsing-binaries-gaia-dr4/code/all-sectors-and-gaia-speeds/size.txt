@@ -1,0 +1,6 @@
+eclipse 0.158 d, flat part 0.065 d, edge darkening x1.05: main star 1.20 suns wide, companion 0.43, offset 0.35
+eclipse 0.158 d, flat part 0.065 d, edge darkening x1.20: main star 1.24 suns wide, companion 0.41, offset 0.41
+eclipse 0.150 d, flat part 0.055 d, edge darkening x1.05: main star 1.16 suns wide, companion 0.41, offset 0.44
+eclipse 0.150 d, flat part 0.055 d, edge darkening x1.20: main star 1.20 suns wide, companion 0.40, offset 0.49
+eclipse 0.165 d, flat part 0.075 d, edge darkening x1.05: main star 1.22 suns wide, companion 0.44, offset 0.20
+eclipse 0.165 d, flat part 0.075 d, edge darkening x1.20: main star 1.26 suns wide, companion 0.42, offset 0.31

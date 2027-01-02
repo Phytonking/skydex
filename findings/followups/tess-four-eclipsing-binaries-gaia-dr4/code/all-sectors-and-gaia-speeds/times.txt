@@ -1,0 +1,24 @@
+a shape: half width 0.0781 d, steepness 2.54, depth 0.2195 +- 0.0005, misfit 1.07
+   sector 11 turn -34 middle 1609.1515 +- 0.0006
+   sector 13 turn -33 middle 1674.9742 +- 0.0005
+   sector 30 turn -26 middle 2135.7312 +- 0.0005
+   sector 62 turn -13 middle 2991.4230 +- 0.0004
+   sector 64 turn -12 middle 3057.2450 +- 0.0004
+   sector 88 turn -2 middle 3715.4693 +- 0.0004
+   sector 93 turn 0 middle 3847.1142 +- 0.0004
+   sector 97 turn 2 middle 3978.7611 +- 0.0008
+   sector 98 turn 3 middle 4044.5815 +- 0.0004
+   clock: 3847.11438 +- 0.00019 + N x 65.822433 +- 0.000011; misfit 6.6 for 7; left over (min): -34:-0.2+-0.8 -33:+0.1+-0.7 -26:+0.1+-0.7 -13:+0.4+-0.6 -12:-0.3+-0.6 -2:-0.3+-0.6 0:-0.2+-0.6 2:+2.6+-1.2 3:-0.2+-0.5
+d shape: half width 0.0621 d, steepness 2.94, depth 0.0296 +- 0.0004, misfit 0.98
+   sector 13 turn -97 middle 1659.5015 +- 0.0034
+   sector 13 turn -96 middle 1682.1959 +- 0.0032
+   sector 27 turn -80 middle 2045.2781 +- 0.0015
+   sector 66 turn -33 middle 3111.8393 +- 0.0019
+   sector 67 turn -32 middle 3134.5306 +- 0.0017
+   sector 93 turn -1 middle 3838.0113 +- 0.0017
+   sector 94 turn 0 middle 3860.7021 +- 0.0012
+   sector 101 turn 11 middle 4110.3205 +- 0.0015
+   sector 102 turn 12 middle 4133.0062 +- 0.0017
+   sector 103 turn 13 middle 4155.7089 +- 0.0018
+   sector 104 turn 15 middle 4201.0926 +- 0.0010
+   clock: 3860.70058 +- 0.00050 + N x 22.692773 +- 0.000014; misfit 29.2 for 9; left over (min): -97:-0.2+-4.8 -96:+2.2+-4.6 -80:-0.9+-2.2 -33:+0.4+-2.8 -32:-1.8+-2.4 -1:+5.0+-2.5 0:+2.2+-1.7 11:-0.8+-2.1 12:-11.1+-2.5 13:+3.3+-2.5 15:+0.6+-1.5
