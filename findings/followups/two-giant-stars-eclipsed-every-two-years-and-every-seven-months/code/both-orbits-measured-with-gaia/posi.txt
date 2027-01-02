@@ -1,0 +1,4 @@
+cep passes 104, extra scatter 0.023 (0.055 without), misfit 97.0 against 201.4; parallax 0.176 +- 0.008; light path 0.097 +- 0.010 mas; 60 wrong dates: 96.9 to 199.9, as good as the real one plus 4: 5 at shifts [101, 104, 107, 110, 113] d
+   giant path 0.549 AU (times 1/sin i), light path 0.450 AU at parallax+.04
+aql passes 71, extra scatter 0.002 (0.067 without), misfit 59.5 against 142.0; parallax 0.130 +- 0.015; light path 0.176 +- 0.020 mas; 60 wrong dates: 60.1 to 141.6, as good as the real one plus 4: 5 at shifts [391, 401, 412, 422, 433] d
+   giant path 0.873 AU (times 1/sin i), light path 1.035 AU at parallax+.04
