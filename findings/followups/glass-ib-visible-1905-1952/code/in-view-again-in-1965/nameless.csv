@@ -1,0 +1,79 @@
+cut,plate_id,start_ut,group,camera,place_asked,star,seen,blue_mag,error,faintest_yardstick_seen,archive_blue_mag,note
+01,54619,1966-02-21 23:40:00,hidden,Metcalf 25 cm,A,check star 13.96,yes,13.53,0.15,14.46,,
+01,54619,1966-02-21 23:40:00,hidden,Metcalf 25 cm,B,check star 12.72,yes,12.51,0.14,14.46,,
+01,54619,1966-02-21 23:40:00,hidden,Metcalf 25 cm,C,Glass I,yes,13.41,0.15,14.46,13.48,
+02,34651,1965-02-24 21:40:00,fade,Tessar 10 cm,A,check star 12.72,yes,12.44,0.17,13.33,,dot 5 arcsec from the listed place
+02,34651,1965-02-24 21:40:00,fade,Tessar 10 cm,B,Glass I,yes,12.37,0.17,13.33,12.37,
+02,34651,1965-02-24 21:40:00,fade,Tessar 10 cm,C,check star 13.96,yes,13.66,0.23,13.33,,dot 6 arcsec from the listed place
+03,42406,1970-03-15 11:30:00,hidden,Tessar 10 cm,A,check star 12.72,yes,12.74,0.17,14.16,,dot 6 arcsec from the listed place
+03,42406,1970-03-15 11:30:00,hidden,Tessar 10 cm,B,Glass I,yes,14.14,0.22,14.16,13.99,dot 5 arcsec from the listed place
+03,42406,1970-03-15 11:30:00,hidden,Tessar 10 cm,C,check star 13.96,yes,13.93,0.20,14.16,,dot 6 arcsec from the listed place
+04,54054,1965-05-06 18:15:00,view,Metcalf 25 cm,A,Glass I,yes,12.42,0.13,14.46,12.33,
+04,54054,1965-05-06 18:15:00,view,Metcalf 25 cm,B,check star 13.96,yes,13.49,0.14,14.46,,
+04,54054,1965-05-06 18:15:00,view,Metcalf 25 cm,C,check star 12.72,yes,12.70,0.13,14.46,,dot 5 arcsec from the listed place
+05,34298,1964-12-31 00:50:00,single,Tessar 10 cm,A,check star 13.96,yes,13.90,0.54,13.04,,fainter than all seen yardsticks; weak dot; dot 6 arcsec from the listed place
+05,34298,1964-12-31 00:50:00,single,Tessar 10 cm,B,Glass I,yes,12.31,0.18,13.04,11.97,
+05,34298,1964-12-31 00:50:00,single,Tessar 10 cm,C,check star 12.72,yes,12.89,0.20,13.04,,
+06,42480,1970-05-04 09:52:00,hidden,Tessar 10 cm,A,check star 12.72,yes,12.68,0.17,14.16,,
+06,42480,1970-05-04 09:52:00,hidden,Tessar 10 cm,B,check star 13.96,yes,13.81,0.22,14.16,,
+06,42480,1970-05-04 09:52:00,hidden,Tessar 10 cm,C,Glass I,yes,14.25,0.26,14.16,,fainter than all seen yardsticks; weak dot
+07,54121,1965-05-30 16:29:00,view,Metcalf 25 cm,A,Glass I,yes,12.88,0.13,14.46,12.79,
+07,54121,1965-05-30 16:29:00,view,Metcalf 25 cm,B,check star 13.96,yes,13.51,0.14,14.46,,
+07,54121,1965-05-30 16:29:00,view,Metcalf 25 cm,C,check star 12.72,yes,12.62,0.13,14.46,,
+08,42612,1970-05-29 07:58:00,hidden,Tessar 10 cm,A,check star 13.96,yes,13.90,0.22,13.92,,
+08,42612,1970-05-29 07:58:00,hidden,Tessar 10 cm,B,check star 12.72,yes,12.51,0.17,13.92,,
+08,42612,1970-05-29 07:58:00,hidden,Tessar 10 cm,C,Glass I,yes,14.04,0.23,13.92,13.94,
+09,56011,1972-04-08 17:31:00,hidden,Metcalf 25 cm,A,Glass I,yes,14.00,0.23,14.16,14.31,
+09,56011,1972-04-08 17:31:00,hidden,Metcalf 25 cm,B,check star 13.96,yes,13.58,0.15,14.16,,
+09,56011,1972-04-08 17:31:00,hidden,Metcalf 25 cm,C,check star 12.72,yes,12.53,0.14,14.16,,
+10,55922,1972-01-22 22:09:00,hidden,Metcalf 25 cm,A,check star 13.96,yes,13.64,0.24,14.16,,
+10,55922,1972-01-22 22:09:00,hidden,Metcalf 25 cm,B,check star 12.72,yes,12.45,0.14,14.16,,
+10,55922,1972-01-22 22:09:00,hidden,Metcalf 25 cm,C,Glass I,yes,13.99,0.24,14.16,14.34,
+11,34951,1965-03-08 20:09:00,fade,Tessar 10 cm,A,check star 12.72,yes,12.61,0.18,13.33,,
+11,34951,1965-03-08 20:09:00,fade,Tessar 10 cm,B,check star 13.96,yes,13.58,0.26,13.33,,fainter than all seen yardsticks
+11,34951,1965-03-08 20:09:00,fade,Tessar 10 cm,C,Glass I,yes,13.74,0.32,13.33,13.81,fainter than all seen yardsticks; weak dot
+12,54035,1965-05-04 18:20:00,view,Metcalf 25 cm,A,check star 12.72,yes,12.59,0.13,14.46,,
+12,54035,1965-05-04 18:20:00,view,Metcalf 25 cm,B,Glass I,yes,12.90,0.13,14.46,12.83,
+12,54035,1965-05-04 18:20:00,view,Metcalf 25 cm,C,check star 13.96,yes,13.54,0.14,14.46,,
+13,54091,1965-05-23 17:08:00,view,Metcalf 25 cm,A,Glass I,yes,12.53,0.13,14.46,12.60,
+13,54091,1965-05-23 17:08:00,view,Metcalf 25 cm,B,check star 12.72,yes,12.56,0.13,14.46,,
+13,54091,1965-05-23 17:08:00,view,Metcalf 25 cm,C,check star 13.96,yes,13.65,0.22,14.46,,
+14,55910,1971-12-21 00:09:00,hidden,Metcalf 25 cm,A,check star 13.96,yes,13.54,0.15,14.46,,
+14,55910,1971-12-21 00:09:00,hidden,Metcalf 25 cm,B,Glass I,yes,13.92,0.23,14.46,14.10,
+14,55910,1971-12-21 00:09:00,hidden,Metcalf 25 cm,C,check star 12.72,yes,12.39,0.14,14.46,,
+15,54083,1965-05-21 18:04:00,view,Metcalf 25 cm,A,check star 12.72,yes,12.52,0.14,14.16,,
+15,54083,1965-05-21 18:04:00,view,Metcalf 25 cm,B,check star 13.96,yes,13.52,0.14,14.16,,
+15,54083,1965-05-21 18:04:00,view,Metcalf 25 cm,C,Glass I,yes,12.60,0.14,14.16,12.63,
+16,34783,1965-02-28 23:17:00,view,Tessar 10 cm,A,Glass I,yes,12.73,0.17,13.92,12.85,
+16,34783,1965-02-28 23:17:00,view,Tessar 10 cm,B,check star 13.96,yes,13.75,0.21,13.92,,
+16,34783,1965-02-28 23:17:00,view,Tessar 10 cm,C,check star 12.72,yes,12.62,0.17,13.92,,
+17,56024,1972-04-15 20:08:00,hidden,Metcalf 25 cm,A,check star 12.72,yes,12.52,0.14,14.16,,
+17,56024,1972-04-15 20:08:00,hidden,Metcalf 25 cm,B,Glass I,yes,14.03,0.24,14.16,14.07,
+17,56024,1972-04-15 20:08:00,hidden,Metcalf 25 cm,C,check star 13.96,yes,13.55,0.15,14.16,,
+18,55782,1970-02-08 00:05:00,hidden,Metcalf 25 cm,A,check star 12.72,yes,12.43,0.14,14.46,,
+18,55782,1970-02-08 00:05:00,hidden,Metcalf 25 cm,B,Glass I,yes,14.01,0.23,14.46,13.87,
+18,55782,1970-02-08 00:05:00,hidden,Metcalf 25 cm,C,check star 13.96,yes,13.51,0.15,14.46,,
+19,55792,1970-02-09 23:51:00,hidden,Metcalf 25 cm,A,check star 12.72,yes,12.49,0.14,14.16,,
+19,55792,1970-02-09 23:51:00,hidden,Metcalf 25 cm,B,Glass I,yes,13.97,0.22,14.16,13.96,dot 6 arcsec from the listed place
+19,55792,1970-02-09 23:51:00,hidden,Metcalf 25 cm,C,check star 13.96,yes,13.69,0.22,14.16,,dot 6 arcsec from the listed place
+20,34825,1965-03-02 23:14:00,fade,Tessar 10 cm,A,Glass I,yes,13.04,0.23,13.04,13.10,
+20,34825,1965-03-02 23:14:00,fade,Tessar 10 cm,B,check star 12.72,yes,12.73,0.21,13.04,,
+20,34825,1965-03-02 23:14:00,fade,Tessar 10 cm,C,check star 13.96,no,,,13.04,,not darker than the darkest 1% of empty places (those read 13.2); the smudge here would read 13.7
+21,39445,1967-04-03 21:45:00,single,Tessar 10 cm,A,check star 12.72,yes,12.60,0.18,14.16,,dot 5 arcsec from the listed place
+21,39445,1967-04-03 21:45:00,single,Tessar 10 cm,B,Glass I,yes,12.73,1.56,14.16,12.20,scratch runs through the dot; without its share about 14.3; another dot 26 arcsec away
+21,39445,1967-04-03 21:45:00,single,Tessar 10 cm,C,check star 13.96,yes,13.56,0.23,14.16,,dot 7 arcsec from the listed place
+22,34723,1965-02-26 22:13:00,view,Tessar 10 cm,A,check star 13.96,yes,13.90,0.24,14.16,,
+22,34723,1965-02-26 22:13:00,view,Tessar 10 cm,B,check star 12.72,yes,12.70,0.17,14.16,,
+22,34723,1965-02-26 22:13:00,view,Tessar 10 cm,C,Glass I,yes,12.36,0.17,14.16,12.49,
+23,54168,1965-06-04 16:27:00,view,Metcalf 25 cm,A,check star 13.96,yes,13.52,0.14,14.46,,
+23,54168,1965-06-04 16:27:00,view,Metcalf 25 cm,B,check star 12.72,yes,12.53,0.13,14.46,,
+23,54168,1965-06-04 16:27:00,view,Metcalf 25 cm,C,Glass I,yes,12.45,0.13,14.46,12.43,
+24,51827,1970-03-03 23:58:00,single,Zeiss,A,Glass I,yes,14.18,0.35,13.92,12.14,fainter than all seen yardsticks; dot 8 arcsec from the listed place
+24,51827,1970-03-03 23:58:00,single,Zeiss,B,check star 12.72,yes,12.34,0.27,13.92,,dot 8 arcsec from the listed place
+24,51827,1970-03-03 23:58:00,single,Zeiss,C,check star 13.96,no,,,13.92,,not darker than the darkest 1% of empty places (those read 14.4); the smudge here would read 14.6
+25,34873,1965-03-04 21:06:00,fade,Tessar 10 cm,A,check star 13.96,yes,13.70,0.28,13.33,,fainter than all seen yardsticks
+25,34873,1965-03-04 21:06:00,fade,Tessar 10 cm,B,check star 12.72,yes,12.56,0.17,13.33,,
+25,34873,1965-03-04 21:06:00,fade,Tessar 10 cm,C,Glass I,yes,13.55,0.23,13.33,13.53,fainter than all seen yardsticks; dot 5 arcsec from the listed place
+26,53725,1965-02-24 22:02:00,view,Metcalf 25 cm,A,Glass I,yes,12.49,0.13,14.46,12.45,
+26,53725,1965-02-24 22:02:00,view,Metcalf 25 cm,B,check star 12.72,yes,12.44,0.13,14.46,,
+26,53725,1965-02-24 22:02:00,view,Metcalf 25 cm,C,check star 13.96,yes,13.42,0.15,14.46,,

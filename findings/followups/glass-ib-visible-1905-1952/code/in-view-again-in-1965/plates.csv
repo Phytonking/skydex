@@ -1,0 +1,615 @@
+plate_id,plate_number,start_ut,night,camera,observatory,blue_mag,word,middle_stars_found_of_6,faint_stars_found_of_12,stars_12.84_12.96_13.04_found_of_3
+27598,9,1963-06-09 17:45:00,2438190,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+27852,263,1963-06-24 16:59:00,2438205,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+52163,10142,1963-12-14 00:42:00,2438377,Metcalf 25 cm,Boyden Observatory,,hidden,6,11,3
+52279,10258,1964-01-11 22:47:00,2438406,Metcalf 25 cm,Boyden Observatory,14.03,hidden,6,10,3
+52339,10318,1964-02-14 21:05:00,2438440,Metcalf 25 cm,Boyden Observatory,14.02,hidden,6,10,3
+30395,2806,1964-02-14 21:14:00,2438440,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+52340,10319,1964-02-14 21:37:00,2438440,Metcalf 25 cm,Boyden Observatory,14.00,hidden,6,11,3
+52341,10320,1964-02-14 22:09:00,2438440,Metcalf 25 cm,Boyden Observatory,14.09,hidden,5,9,2
+30401,2812,1964-02-14 22:18:00,2438440,Tessar 10 cm,Boyden Observatory,,hidden,6,6,3
+30431,2842,1964-02-15 22:07:00,2438441,Tessar 10 cm,Boyden Observatory,,hidden,6,4,3
+30461,2872,1964-02-16 22:06:00,2438442,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+30467,2878,1964-02-16 23:09:00,2438442,Tessar 10 cm,Boyden Observatory,13.84,hidden,6,8,3
+30497,2908,1964-02-17 22:08:00,2438443,Tessar 10 cm,Boyden Observatory,,hidden,6,2,3
+30503,2914,1964-02-17 23:11:00,2438443,Tessar 10 cm,Boyden Observatory,,hidden,6,3,3
+30509,2920,1964-02-18 00:15:00,2438443,Tessar 10 cm,Boyden Observatory,13.68,hidden,6,0,3
+30534,2945,1964-03-06 20:44:00,2438461,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+30624,3035,1964-03-13 20:40:00,2438468,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+30642,3053,1964-03-16 20:08:00,2438471,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+30648,3059,1964-03-16 21:12:00,2438471,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+30654,3065,1964-03-16 22:16:00,2438471,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+30660,3071,1964-03-16 23:20:00,2438471,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+30690,3101,1964-03-17 19:29:00,2438472,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+52418,10397,1964-03-17 19:53:00,2438472,Metcalf 25 cm,Boyden Observatory,14.03,hidden,5,9,3
+52419,10398,1964-03-17 20:24:00,2438472,Metcalf 25 cm,Boyden Observatory,13.87,hidden,5,10,3
+52420,10399,1964-03-17 20:55:00,2438472,Metcalf 25 cm,Boyden Observatory,13.91,hidden,5,9,3
+30702,3113,1964-03-17 21:36:00,2438472,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+30708,3119,1964-03-18 19:32:00,2438473,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+52421,10400,1964-03-18 19:49:00,2438473,Metcalf 25 cm,Boyden Observatory,13.82,hidden,5,8,3
+52422,10401,1964-03-18 20:23:00,2438473,Metcalf 25 cm,Boyden Observatory,14.16,hidden,6,9,3
+30714,3125,1964-03-18 20:35:00,2438473,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+52423,10402,1964-03-18 20:55:00,2438473,Metcalf 25 cm,Boyden Observatory,14.18,hidden,5,10,3
+52424,10403,1964-03-18 21:27:00,2438473,Metcalf 25 cm,Boyden Observatory,14.15,hidden,5,7,3
+30720,3131,1964-03-18 21:39:00,2438473,Tessar 10 cm,Boyden Observatory,,hidden,4,0,2
+30726,3137,1964-03-18 22:43:00,2438473,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+30750,3161,1964-03-19 19:27:00,2438474,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+30762,3173,1964-03-19 21:34:00,2438474,Tessar 10 cm,Boyden Observatory,,hidden,3,0,2
+30768,3179,1964-03-19 22:37:00,2438474,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+30804,3215,1964-03-20 20:30:00,2438475,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+30810,3221,1964-03-20 21:35:00,2438475,Tessar 10 cm,Boyden Observatory,,hidden,2,0,2
+30816,3227,1964-03-20 22:39:00,2438475,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+30852,3263,1964-04-03 19:10:00,2438489,Tessar 10 cm,Boyden Observatory,,hidden,2,0,2
+30876,3287,1964-04-04 19:05:00,2438490,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+30882,3293,1964-04-04 19:09:00,2438490,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+52470,10449,1964-04-05 17:25:00,2438491,Ross 7.6 cm,Boyden Observatory,,hidden,5,0,3
+52471,10450,1964-04-06 17:15:00,2438492,Ross 7.6 cm,Boyden Observatory,,hidden,5,1,3
+52473,10452,1964-04-07 17:18:00,2438493,Ross 7.6 cm,Boyden Observatory,,hidden,6,1,3
+52474,10453,1964-04-07 17:52:00,2438493,Ross 7.6 cm,Boyden Observatory,,hidden,6,2,3
+30912,3323,1964-04-07 18:06:00,2438493,Tessar 10 cm,Boyden Observatory,,hidden,2,0,2
+52475,10454,1964-04-07 18:23:00,2438493,Ross 7.6 cm,Boyden Observatory,,hidden,6,1,3
+52476,10455,1964-04-07 18:58:00,2438493,Ross 7.6 cm,Boyden Observatory,,hidden,5,0,3
+30918,3329,1964-04-07 19:10:00,2438493,Tessar 10 cm,Boyden Observatory,,hidden,5,1,3
+52477,10456,1964-04-07 19:29:00,2438493,Ross 7.6 cm,Boyden Observatory,,hidden,3,2,1
+52478,10457,1964-04-07 20:03:00,2438493,Ross 7.6 cm,Boyden Observatory,,hidden,4,2,2
+52479,10458,1964-04-07 20:35:00,2438493,Ross 7.6 cm,Boyden Observatory,,hidden,6,2,3
+30930,3341,1964-04-07 21:26:00,2438493,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+30954,3365,1964-04-08 19:02:00,2438494,Tessar 10 cm,Boyden Observatory,,hidden,2,0,1
+30960,3371,1964-04-08 20:06:00,2438494,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+30966,3377,1964-04-08 21:10:00,2438494,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+30996,3407,1964-04-12 20:12:00,2438498,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+31002,3413,1964-04-12 21:15:00,2438498,Tessar 10 cm,Boyden Observatory,,hidden,4,0,2
+31032,3443,1964-04-13 17:52:00,2438499,Tessar 10 cm,Boyden Observatory,,hidden,2,0,2
+31038,3449,1964-04-13 18:56:00,2438499,Tessar 10 cm,Boyden Observatory,,hidden,3,0,2
+31044,3455,1964-04-13 20:00:00,2438499,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+31050,3461,1964-04-13 21:04:00,2438499,Tessar 10 cm,Boyden Observatory,,hidden,5,1,3
+31086,3497,1964-04-14 17:49:00,2438500,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+31092,3503,1964-04-14 18:53:00,2438500,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+52534,10513,1964-04-14 19:15:00,2438500,Ross 7.6 cm,Boyden Observatory,,hidden,0,0,0
+52535,10514,1964-04-14 19:48:00,2438500,Ross 7.6 cm,Boyden Observatory,,hidden,0,0,0
+31098,3509,1964-04-14 19:57:00,2438500,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+52536,10515,1964-04-14 20:19:00,2438500,Ross 7.6 cm,Boyden Observatory,,hidden,1,0,1
+52537,10516,1964-04-14 20:52:00,2438500,Ross 7.6 cm,Boyden Observatory,,hidden,0,0,0
+31104,3515,1964-04-14 21:00:00,2438500,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+31134,3545,1964-04-15 18:50:00,2438501,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+31140,3551,1964-04-15 19:53:00,2438501,Tessar 10 cm,Boyden Observatory,,hidden,3,0,2
+31146,3557,1964-04-15 20:57:00,2438501,Tessar 10 cm,Boyden Observatory,13.24,unclear,5,0,3
+31194,3605,1964-04-16 19:53:00,2438502,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+31278,3689,1964-04-18 19:51:00,2438504,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+52611,10590,1964-04-19 17:00:00,2438505,Metcalf 25 cm,Boyden Observatory,13.76,hidden,6,11,3
+52612,10591,1964-04-19 17:34:00,2438505,Metcalf 25 cm,Boyden Observatory,14.12,hidden,6,11,3
+52613,10592,1964-04-19 18:04:00,2438505,Metcalf 25 cm,Boyden Observatory,14.11,hidden,6,11,3
+52614,10593,1964-04-19 18:38:00,2438505,Metcalf 25 cm,Boyden Observatory,14.07,hidden,6,10,3
+52615,10594,1964-04-19 19:11:00,2438505,Metcalf 25 cm,Boyden Observatory,14.19,hidden,6,11,3
+52616,10595,1964-04-19 19:44:00,2438505,Metcalf 25 cm,Boyden Observatory,14.12,hidden,6,10,3
+31332,3743,1964-04-19 19:54:00,2438505,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+52617,10596,1964-04-19 20:17:00,2438505,Metcalf 25 cm,Boyden Observatory,13.99,hidden,6,9,3
+52618,10597,1964-04-19 20:49:00,2438505,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,11,3
+31404,3815,1964-05-01 18:42:00,2438517,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+31422,3833,1964-05-02 18:46:00,2438518,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+31428,3839,1964-05-03 16:31:00,2438519,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+31440,3851,1964-05-03 18:39:00,2438519,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+31446,3857,1964-05-03 19:44:00,2438519,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+31788,4199,1964-05-31 18:23:00,2438547,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+31806,4217,1964-06-01 17:19:00,2438548,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+31830,4241,1964-06-02 16:15:00,2438549,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+31836,4247,1964-06-02 17:19:00,2438549,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+31872,4283,1964-06-04 17:20:00,2438551,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+31902,4313,1964-06-06 16:15:00,2438553,Tessar 10 cm,Boyden Observatory,,hidden,2,0,1
+52714,10693,1964-06-06 17:05:00,2438553,Ross 7.6 cm,Boyden Observatory,,hidden,3,0,2
+31908,4319,1964-06-06 17:18:00,2438553,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+52716,10695,1964-06-06 18:08:00,2438553,Ross 7.6 cm,Boyden Observatory,,hidden,3,0,2
+52720,10699,1964-06-06 20:17:00,2438553,Ross 7.6 cm,Boyden Observatory,,hidden,5,0,3
+31950,4361,1964-06-07 16:15:00,2438554,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+31956,4367,1964-06-07 17:18:00,2438554,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+34298,6709,1964-12-31 00:50:00,2438760,Tessar 10 cm,Boyden Observatory,11.97,in view,3,0,3
+53590,11571,1965-01-11 21:43:00,2438772,Ross 7.6 cm,Boyden Observatory,12.69,in view,4,0,3
+53594,11575,1965-01-11 23:55:00,2438772,Ross 7.6 cm,Boyden Observatory,13.14,unclear,3,0,1
+34430,6841,1965-01-27 22:49:00,2438788,Tessar 10 cm,Boyden Observatory,13.08,unclear,6,0,3
+34436,6847,1965-01-27 23:55:00,2438788,Tessar 10 cm,Boyden Observatory,12.95,in view,6,0,3
+34472,6883,1965-02-04 22:42:00,2438796,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+34478,6889,1965-02-04 23:51:00,2438796,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+34484,6895,1965-02-05 00:59:00,2438796,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+53666,11647,1965-02-05 23:34:00,2438797,Metcalf 25 cm,Boyden Observatory,13.70,hidden,6,11,3
+34520,6931,1965-02-05 23:44:00,2438797,Tessar 10 cm,Boyden Observatory,13.40,hidden,5,0,3
+53668,11649,1965-02-06 00:38:00,2438797,Metcalf 25 cm,Boyden Observatory,14.02,hidden,5,10,3
+34526,6937,1965-02-06 00:52:00,2438797,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+34627,7038,1965-02-23 21:12:00,2438815,Tessar 10 cm,Boyden Observatory,12.56,in view,5,0,3
+34651,7062,1965-02-24 21:40:00,2438816,Tessar 10 cm,Boyden Observatory,12.37,in view,6,3,3
+53725,11706,1965-02-24 22:02:00,2438816,Metcalf 25 cm,Boyden Observatory,12.45,in view,6,11,3
+34657,7068,1965-02-24 22:43:00,2438816,Tessar 10 cm,Boyden Observatory,12.43,in view,6,1,3
+53727,11708,1965-02-24 23:06:00,2438816,Metcalf 25 cm,Boyden Observatory,12.40,in view,5,9,3
+34681,7092,1965-02-25 21:11:00,2438817,Tessar 10 cm,Boyden Observatory,12.29,in view,6,2,3
+34687,7098,1965-02-25 22:16:00,2438817,Tessar 10 cm,Boyden Observatory,12.44,in view,6,2,3
+34693,7104,1965-02-25 23:21:00,2438817,Tessar 10 cm,Boyden Observatory,12.42,in view,6,2,3
+34723,7134,1965-02-26 22:13:00,2438818,Tessar 10 cm,Boyden Observatory,12.49,in view,6,3,3
+34729,7140,1965-02-26 23:18:00,2438818,Tessar 10 cm,Boyden Observatory,12.45,in view,6,2,3
+34735,7146,1965-02-27 00:23:00,2438818,Tessar 10 cm,Boyden Observatory,12.33,in view,6,0,3
+34771,7182,1965-02-28 21:08:00,2438820,Tessar 10 cm,Boyden Observatory,12.67,in view,6,4,3
+34783,7194,1965-02-28 23:17:00,2438820,Tessar 10 cm,Boyden Observatory,12.85,in view,6,5,3
+34789,7200,1965-03-01 00:22:00,2438820,Tessar 10 cm,Boyden Observatory,12.83,in view,6,7,3
+34819,7230,1965-03-02 22:10:00,2438822,Tessar 10 cm,Boyden Observatory,13.05,unclear,6,0,3
+34825,7236,1965-03-02 23:14:00,2438822,Tessar 10 cm,Boyden Observatory,13.10,unclear,6,0,3
+34831,7242,1965-03-03 00:18:00,2438822,Tessar 10 cm,Boyden Observatory,13.16,unclear,5,0,3
+34849,7260,1965-03-03 20:54:00,2438823,Tessar 10 cm,Boyden Observatory,,hidden,6,2,3
+34873,7284,1965-03-04 21:06:00,2438824,Tessar 10 cm,Boyden Observatory,13.53,hidden,6,3,3
+34879,7290,1965-03-04 22:10:00,2438824,Tessar 10 cm,Boyden Observatory,13.48,hidden,6,1,3
+34885,7296,1965-03-04 23:14:00,2438824,Tessar 10 cm,Boyden Observatory,13.50,hidden,6,2,3
+34915,7326,1965-03-05 22:18:00,2438825,Tessar 10 cm,Boyden Observatory,13.17,unclear,6,4,3
+34921,7332,1965-03-05 23:25:00,2438825,Tessar 10 cm,Boyden Observatory,13.45,hidden,6,5,3
+34933,7344,1965-03-07 20:26:00,2438827,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+34951,7362,1965-03-08 20:09:00,2438828,Tessar 10 cm,Boyden Observatory,13.81,hidden,6,3,3
+34993,7404,1965-03-24 19:36:00,2438844,Tessar 10 cm,Boyden Observatory,13.22,unclear,6,0,3
+34999,7410,1965-03-24 20:40:00,2438844,Tessar 10 cm,Boyden Observatory,13.39,hidden,6,2,3
+35023,7434,1965-04-04 20:18:00,2438855,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+35029,7440,1965-04-04 21:26:00,2438855,Tessar 10 cm,Boyden Observatory,13.52,hidden,6,3,3
+53913,11894,1965-04-21 18:27:00,2438872,Metcalf 25 cm,Boyden Observatory,13.05,unclear,6,9,3
+35083,7494,1965-04-21 19:17:00,2438872,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+53915,11896,1965-04-21 19:29:00,2438872,Metcalf 25 cm,Boyden Observatory,13.42,hidden,5,10,3
+35089,7500,1965-04-26 16:51:00,2438877,Tessar 10 cm,Boyden Observatory,13.31,hidden,6,0,3
+35095,7506,1965-04-26 17:58:00,2438877,Tessar 10 cm,Boyden Observatory,13.22,unclear,3,0,3
+53922,11903,1965-04-26 18:20:00,2438877,Metcalf 25 cm,Boyden Observatory,13.02,unclear,6,10,3
+35101,7512,1965-04-26 19:02:00,2438877,Tessar 10 cm,Boyden Observatory,12.81,in view,5,1,3
+35107,7518,1965-04-26 20:06:00,2438877,Tessar 10 cm,Boyden Observatory,13.10,unclear,6,1,3
+53926,11907,1965-04-26 20:25:00,2438877,Metcalf 25 cm,Boyden Observatory,13.20,unclear,6,11,3
+35137,7548,1965-04-27 16:49:00,2438878,Tessar 10 cm,Boyden Observatory,,hidden,1,0,1
+35143,7554,1965-04-27 17:54:00,2438878,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+53946,11927,1965-04-27 18:18:00,2438878,Metcalf 25 cm,Boyden Observatory,13.28,unclear,6,10,3
+35149,7560,1965-04-27 18:58:00,2438878,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+35155,7566,1965-04-27 20:02:00,2438878,Tessar 10 cm,Boyden Observatory,12.83,in view,5,1,3
+35165,7576,1965-04-28 16:45:00,2438879,Tessar 10 cm,Boyden Observatory,12.94,in view,5,0,3
+35171,7582,1965-04-28 17:52:00,2438879,Tessar 10 cm,Boyden Observatory,12.72,in view,5,0,3
+35177,7588,1965-04-28 18:56:00,2438879,Tessar 10 cm,Boyden Observatory,12.51,in view,4,0,3
+35183,7594,1965-04-28 20:02:00,2438879,Tessar 10 cm,Boyden Observatory,12.90,in view,4,0,3
+35201,7612,1965-04-29 16:45:00,2438880,Tessar 10 cm,Boyden Observatory,,hidden,3,0,2
+35207,7618,1965-04-29 17:55:00,2438880,Tessar 10 cm,Boyden Observatory,12.69,in view,5,0,3
+53979,11960,1965-04-29 18:25:00,2438880,Metcalf 25 cm,Boyden Observatory,12.92,in view,5,9,3
+35213,7624,1965-04-29 19:13:00,2438880,Tessar 10 cm,Boyden Observatory,12.85,in view,5,0,3
+35219,7630,1965-04-29 20:25:00,2438880,Tessar 10 cm,Boyden Observatory,13.15,unclear,6,1,3
+53992,11973,1965-04-30 17:52:00,2438881,Metcalf 25 cm,Boyden Observatory,12.90,in view,6,11,3
+35237,7648,1965-04-30 17:57:00,2438881,Tessar 10 cm,Boyden Observatory,12.79,in view,6,1,3
+35243,7654,1965-04-30 19:19:00,2438881,Tessar 10 cm,Boyden Observatory,13.10,unclear,6,0,3
+35255,7666,1965-05-02 16:42:00,2438883,Tessar 10 cm,Boyden Observatory,12.34,in view,3,0,2
+35261,7672,1965-05-02 17:53:00,2438883,Tessar 10 cm,Boyden Observatory,12.35,in view,5,0,3
+54001,11982,1965-05-02 18:23:00,2438883,Metcalf 25 cm,Boyden Observatory,12.44,in view,6,11,3
+35267,7678,1965-05-02 19:05:00,2438883,Tessar 10 cm,Boyden Observatory,12.41,in view,6,0,3
+35273,7684,1965-05-02 20:14:00,2438883,Tessar 10 cm,Boyden Observatory,12.38,in view,6,1,3
+35291,7702,1965-05-03 16:45:00,2438884,Tessar 10 cm,Boyden Observatory,12.51,in view,3,0,2
+54017,11998,1965-05-03 18:15:00,2438884,Metcalf 25 cm,Boyden Observatory,12.65,in view,6,11,3
+35303,7714,1965-05-03 19:01:00,2438884,Tessar 10 cm,Boyden Observatory,12.90,in view,6,0,3
+35309,7720,1965-05-03 20:08:00,2438884,Tessar 10 cm,Boyden Observatory,12.76,in view,6,0,3
+35339,7750,1965-05-04 16:42:00,2438885,Tessar 10 cm,Boyden Observatory,12.92,in view,5,0,3
+35345,7756,1965-05-04 17:53:00,2438885,Tessar 10 cm,Boyden Observatory,12.59,in view,5,0,3
+54035,12016,1965-05-04 18:20:00,2438885,Metcalf 25 cm,Boyden Observatory,12.83,in view,6,11,3
+35351,7762,1965-05-04 19:00:00,2438885,Tessar 10 cm,Boyden Observatory,13.24,unclear,6,1,3
+54036,12017,1965-05-04 19:22:00,2438885,Metcalf 25 cm,Boyden Observatory,12.98,in view,6,11,3
+35357,7768,1965-05-04 20:07:00,2438885,Tessar 10 cm,Boyden Observatory,13.15,unclear,6,0,3
+35375,7786,1965-05-05 16:44:00,2438886,Tessar 10 cm,Boyden Observatory,12.70,in view,4,0,3
+54048,12029,1965-05-05 16:46:00,2438886,Metcalf 25 cm,Boyden Observatory,12.41,in view,5,11,3
+35381,7792,1965-05-06 16:44:00,2438887,Tessar 10 cm,Boyden Observatory,12.31,in view,6,1,3
+35387,7798,1965-05-06 17:51:00,2438887,Tessar 10 cm,Boyden Observatory,12.18,in view,6,0,3
+54054,12035,1965-05-06 18:15:00,2438887,Metcalf 25 cm,Boyden Observatory,12.33,in view,6,11,3
+35393,7804,1965-05-06 18:55:00,2438887,Tessar 10 cm,Boyden Observatory,12.53,in view,5,0,3
+35417,7828,1965-05-17 16:32:00,2438898,Tessar 10 cm,Boyden Observatory,12.42,in view,3,0,3
+35423,7834,1965-05-18 16:37:00,2438899,Tessar 10 cm,Boyden Observatory,12.39,in view,5,0,3
+54073,12054,1965-05-20 16:31:00,2438901,Metcalf 25 cm,Boyden Observatory,12.88,in view,6,11,3
+35429,7840,1965-05-20 16:37:00,2438901,Tessar 10 cm,Boyden Observatory,13.00,in view,4,0,3
+35435,7846,1965-05-20 17:41:00,2438901,Tessar 10 cm,Boyden Observatory,12.89,in view,5,0,3
+54076,12057,1965-05-20 18:04:00,2438901,Metcalf 25 cm,Boyden Observatory,12.89,in view,6,10,3
+35441,7852,1965-05-20 18:45:00,2438901,Tessar 10 cm,Boyden Observatory,12.80,in view,6,0,3
+54081,12062,1965-05-21 16:31:00,2438902,Metcalf 25 cm,Boyden Observatory,12.48,in view,6,11,3
+35447,7858,1965-05-21 16:35:00,2438902,Tessar 10 cm,Boyden Observatory,12.72,in view,6,0,3
+35453,7864,1965-05-21 17:42:00,2438902,Tessar 10 cm,Boyden Observatory,12.79,in view,5,0,3
+54083,12064,1965-05-21 18:04:00,2438902,Metcalf 25 cm,Boyden Observatory,12.63,in view,6,11,3
+35459,7870,1965-05-21 18:46:00,2438902,Tessar 10 cm,Boyden Observatory,12.58,in view,5,0,3
+54091,12072,1965-05-23 17:08:00,2438904,Metcalf 25 cm,Boyden Observatory,12.60,in view,6,11,3
+35471,7882,1965-05-23 17:14:00,2438904,Tessar 10 cm,Boyden Observatory,12.62,in view,6,1,3
+35477,7888,1965-05-23 18:23:00,2438904,Tessar 10 cm,Boyden Observatory,12.53,in view,6,0,3
+54099,12080,1965-05-24 16:33:00,2438905,Metcalf 25 cm,Boyden Observatory,12.60,in view,6,11,3
+35495,7906,1965-05-24 16:39:00,2438905,Tessar 10 cm,Boyden Observatory,12.40,in view,5,0,3
+35501,7912,1965-05-24 17:47:00,2438905,Tessar 10 cm,Boyden Observatory,12.63,in view,6,0,3
+35525,7936,1965-05-25 16:38:00,2438906,Tessar 10 cm,Boyden Observatory,12.37,in view,4,0,3
+54112,12093,1965-05-25 17:06:00,2438906,Metcalf 25 cm,Boyden Observatory,12.58,in view,6,11,3
+35531,7942,1965-05-25 17:46:00,2438906,Tessar 10 cm,Boyden Observatory,12.62,in view,5,0,3
+54113,12094,1965-05-25 18:08:00,2438906,Metcalf 25 cm,Boyden Observatory,12.80,in view,6,11,3
+54121,12102,1965-05-30 16:29:00,2438911,Metcalf 25 cm,Boyden Observatory,12.79,in view,6,9,3
+35553,7964,1965-05-30 16:30:00,2438911,Tessar 10 cm,Boyden Observatory,12.66,in view,5,0,3
+54130,12111,1965-06-01 16:27:00,2438913,Metcalf 25 cm,Boyden Observatory,13.11,unclear,5,10,2
+35583,7994,1965-06-01 17:55:00,2438913,Tessar 10 cm,Boyden Observatory,12.68,in view,5,0,3
+35589,8000,1965-06-02 16:30:00,2438914,Tessar 10 cm,Boyden Observatory,12.61,in view,5,0,3
+35595,8006,1965-06-02 17:36:00,2438914,Tessar 10 cm,Boyden Observatory,12.52,in view,6,0,3
+54148,12129,1965-06-03 16:28:00,2438915,Ross 7.6 cm,Boyden Observatory,13.00,in view,6,0,3
+35625,8036,1965-06-03 16:30:00,2438915,Tessar 10 cm,Boyden Observatory,12.43,in view,5,0,3
+54150,12131,1965-06-03 17:30:00,2438915,Ross 7.6 cm,Boyden Observatory,12.81,in view,5,1,3
+35631,8042,1965-06-03 17:38:00,2438915,Tessar 10 cm,Boyden Observatory,12.43,in view,6,0,3
+54168,12149,1965-06-04 16:27:00,2438916,Metcalf 25 cm,Boyden Observatory,12.43,in view,6,11,3
+35667,8078,1965-06-04 16:30:00,2438916,Tessar 10 cm,Boyden Observatory,12.33,in view,3,0,2
+54170,12151,1965-06-04 17:30:00,2438916,Metcalf 25 cm,Boyden Observatory,12.22,in view,6,11,3
+35673,8084,1965-06-04 17:35:00,2438916,Tessar 10 cm,Boyden Observatory,12.17,in view,5,1,2
+35727,8138,1965-06-18 16:25:00,2438930,Tessar 10 cm,Boyden Observatory,12.18,in view,6,0,3
+35763,8174,1965-06-21 16:38:00,2438933,Tessar 10 cm,Boyden Observatory,12.35,in view,6,1,3
+35793,8204,1965-06-22 16:29:00,2438934,Tessar 10 cm,Boyden Observatory,12.40,in view,5,0,3
+35823,8234,1965-06-23 16:49:00,2438935,Tessar 10 cm,Boyden Observatory,12.49,in view,6,0,3
+35859,8270,1965-06-27 16:31:00,2438939,Tessar 10 cm,Boyden Observatory,12.31,in view,3,0,2
+36777,9190,1966-01-24 22:45:00,2439150,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+36867,9280,1966-02-16 21:36:00,2439173,Tessar 10 cm,Boyden Observatory,,hidden,2,0,2
+54585,50385,1966-02-16 22:29:00,2439173,Metcalf 25 cm,Boyden Observatory,13.95,hidden,6,10,3
+36873,9286,1966-02-16 22:44:00,2439173,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+54586,50386,1966-02-16 22:59:00,2439173,Metcalf 25 cm,Boyden Observatory,13.77,hidden,6,10,3
+54589,50389,1966-02-17 00:31:00,2439173,Metcalf 25 cm,Boyden Observatory,13.77,hidden,6,11,3
+36885,9298,1966-02-17 01:00:00,2439173,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+54597,50400,1966-02-17 22:24:00,2439174,Metcalf 25 cm,Boyden Observatory,13.65,hidden,6,9,3
+54604,50408,1966-02-18 22:06:00,2439175,Metcalf 25 cm,Boyden Observatory,13.74,hidden,5,10,3
+54605,50409,1966-02-18 22:36:00,2439175,Metcalf 25 cm,Boyden Observatory,13.70,hidden,6,11,3
+36951,9364,1966-02-21 21:46:00,2439178,Tessar 10 cm,Boyden Observatory,,hidden,1,0,1
+54619,50428,1966-02-21 23:40:00,2439178,Metcalf 25 cm,Boyden Observatory,13.48,hidden,6,10,3
+36981,9394,1966-02-22 21:24:00,2439179,Tessar 10 cm,Boyden Observatory,,hidden,2,0,2
+54627,50438,1966-02-22 21:51:00,2439179,Metcalf 25 cm,Boyden Observatory,13.71,hidden,6,10,3
+36987,9400,1966-02-22 22:30:00,2439179,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+36993,9406,1966-02-22 23:35:00,2439179,Tessar 10 cm,Boyden Observatory,,hidden,4,0,2
+54631,50442,1966-02-22 23:50:00,2439179,Metcalf 25 cm,Boyden Observatory,13.85,hidden,6,10,3
+36999,9412,1966-02-23 00:40:00,2439179,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37041,9454,1966-02-24 21:36:00,2439181,Tessar 10 cm,Boyden Observatory,,hidden,1,0,1
+54648,50465,1966-02-24 22:28:00,2439181,Metcalf 25 cm,Boyden Observatory,13.90,hidden,6,11,3
+37053,9466,1966-02-24 23:50:00,2439181,Tessar 10 cm,Boyden Observatory,,hidden,3,0,2
+54674,50503,1966-03-03 00:29:00,2439187,Metcalf 25 cm,Boyden Observatory,14.32,hidden,4,8,2
+37095,9508,1966-03-12 20:00:00,2439197,Tessar 10 cm,Boyden Observatory,,hidden,1,0,1
+37113,9526,1966-03-13 20:06:00,2439198,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+54694,50523,1966-03-13 20:36:00,2439198,Metcalf 25 cm,Boyden Observatory,13.65,hidden,6,10,3
+37154,9567,1966-03-15 19:58:00,2439200,Tessar 10 cm,Boyden Observatory,,hidden,3,0,2
+37160,9573,1966-03-15 21:00:00,2439200,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37178,9591,1966-03-16 20:04:00,2439201,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+54716,50550,1966-03-16 20:32:00,2439201,Metcalf 25 cm,Boyden Observatory,13.77,hidden,6,9,3
+37184,9597,1966-03-16 21:08:00,2439201,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+37202,9615,1966-03-17 19:52:00,2439202,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+54725,50559,1966-03-17 20:52:00,2439202,Metcalf 25 cm,Boyden Observatory,13.68,hidden,5,9,3
+37208,9621,1966-03-17 20:57:00,2439202,Tessar 10 cm,Boyden Observatory,,hidden,1,0,1
+54726,50560,1966-03-17 21:21:00,2439202,Metcalf 25 cm,Boyden Observatory,13.68,hidden,6,10,3
+37214,9627,1966-03-17 22:02:00,2439202,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37220,9633,1966-03-17 23:05:00,2439202,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+54735,50569,1966-03-19 21:28:00,2439204,Metcalf 25 cm,Boyden Observatory,13.87,hidden,6,11,3
+37238,9651,1966-03-22 19:09:00,2439207,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+37244,9657,1966-03-22 20:31:00,2439207,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+37250,9663,1966-03-24 19:10:00,2439209,Tessar 10 cm,Boyden Observatory,,hidden,4,0,3
+37256,9669,1966-03-24 20:34:00,2439209,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+54755,50591,1966-03-24 21:37:00,2439209,Metcalf 25 cm,Boyden Observatory,14.35,hidden,6,9,3
+54766,50602,1966-03-25 19:44:00,2439210,Metcalf 25 cm,Boyden Observatory,13.95,hidden,6,9,3
+37286,9699,1966-03-25 19:52:00,2439210,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37292,9705,1966-03-25 20:56:00,2439210,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+54769,50605,1966-03-25 21:18:00,2439210,Metcalf 25 cm,Boyden Observatory,14.23,hidden,6,11,3
+54770,50606,1966-03-25 21:47:00,2439210,Metcalf 25 cm,Boyden Observatory,14.31,hidden,5,9,3
+37298,9711,1966-03-25 22:02:00,2439210,Tessar 10 cm,Boyden Observatory,13.34,hidden,6,0,3
+37310,9723,1966-04-09 17:55:00,2439225,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37316,9729,1966-04-13 17:30:00,2439229,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+37328,9741,1966-04-14 19:09:00,2439230,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37334,9747,1966-04-14 20:14:00,2439230,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+37340,9753,1966-04-14 21:20:00,2439230,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37358,9771,1966-04-16 18:14:00,2439232,Tessar 10 cm,Boyden Observatory,,hidden,6,2,3
+37364,9777,1966-04-16 19:20:00,2439232,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37370,9783,1966-04-16 20:25:00,2439232,Tessar 10 cm,Boyden Observatory,,hidden,6,2,3
+37394,9807,1966-04-17 18:11:00,2439233,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37400,9813,1966-04-17 19:16:00,2439233,Tessar 10 cm,Boyden Observatory,,hidden,2,0,2
+37412,9825,1966-04-19 18:06:00,2439235,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37418,9831,1966-04-19 19:10:00,2439235,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37424,9837,1966-04-19 20:16:00,2439235,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37442,9855,1966-04-20 17:05:00,2439236,Tessar 10 cm,Boyden Observatory,,hidden,5,1,2
+54796,12778,1966-04-20 18:22:00,2439236,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,10,3
+37454,9867,1966-04-20 19:16:00,2439236,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37460,9873,1966-04-20 20:21:00,2439236,Tessar 10 cm,Boyden Observatory,,hidden,6,2,3
+37472,9885,1966-04-21 18:04:00,2439237,Tessar 10 cm,Boyden Observatory,,hidden,6,2,3
+37478,9891,1966-04-21 19:10:00,2439237,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37496,9909,1966-04-24 20:19:00,2439240,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37508,9921,1966-05-07 16:38:00,2439253,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37514,9927,1966-05-07 17:40:00,2439253,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37520,9933,1966-05-13 16:50:00,2439259,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37526,9939,1966-05-13 17:55:00,2439259,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37532,9945,1966-05-13 19:00:00,2439259,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37550,9963,1966-05-15 17:02:00,2439261,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+37556,9969,1966-05-15 18:06:00,2439261,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+37562,9975,1966-05-15 19:10:00,2439261,Tessar 10 cm,Boyden Observatory,,hidden,0,0,0
+37574,9987,1966-05-19 16:52:00,2439265,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37586,9999,1966-05-19 19:00:00,2439265,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37610,10023,1966-05-22 17:43:00,2439268,Tessar 10 cm,Boyden Observatory,,hidden,4,0,2
+37616,10029,1966-05-22 18:46:00,2439268,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37634,10047,1966-05-23 17:13:00,2439269,Tessar 10 cm,Boyden Observatory,,hidden,3,0,3
+37640,10053,1966-05-23 18:20:00,2439269,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37736,10149,1966-06-12 16:46:00,2439289,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37772,10185,1966-06-13 16:45:00,2439290,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37778,10191,1966-06-14 16:33:00,2439291,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37808,10221,1966-06-15 16:33:00,2439292,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+37820,10233,1966-06-16 16:30:00,2439293,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+39253,11667,1967-02-03 22:55:00,2439525,Tessar 10 cm,Boyden Observatory,13.44,hidden,6,2,3
+39307,11721,1967-02-13 22:18:00,2439535,Tessar 10 cm,Boyden Observatory,13.15,unclear,6,0,3
+39325,11739,1967-03-03 20:17:00,2439553,Tessar 10 cm,Boyden Observatory,13.68,hidden,6,5,3
+39337,11751,1967-03-11 21:13:00,2439561,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+39356,11769,1967-03-12 19:52:00,2439562,Tessar 10 cm,Boyden Observatory,13.91,hidden,6,4,3
+39361,11775,1967-03-12 21:01:00,2439562,Tessar 10 cm,Boyden Observatory,13.98,hidden,6,1,3
+39367,11781,1967-03-12 22:05:00,2439562,Tessar 10 cm,Boyden Observatory,,hidden,5,0,3
+39391,11805,1967-03-16 19:35:00,2439566,Tessar 10 cm,Boyden Observatory,,hidden,6,5,3
+39397,11811,1967-03-16 20:43:00,2439566,Tessar 10 cm,Boyden Observatory,,hidden,6,3,3
+39403,11817,1967-03-16 21:54:00,2439566,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+39409,11823,1967-03-16 23:03:00,2439566,Tessar 10 cm,Boyden Observatory,13.95,hidden,5,5,3
+39427,11841,1967-04-03 18:25:00,2439584,Tessar 10 cm,Boyden Observatory,,hidden,6,5,3
+39439,11853,1967-04-03 20:39:00,2439584,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+39445,11859,1967-04-03 21:45:00,2439584,Tessar 10 cm,Boyden Observatory,12.20,in view,6,4,3
+39463,11877,1967-05-01 16:50:00,2439612,Tessar 10 cm,Boyden Observatory,13.64,hidden,6,6,3
+39493,11907,1967-05-03 17:58:00,2439614,Tessar 10 cm,Boyden Observatory,,hidden,6,0,3
+39535,11949,1967-05-06 18:01:00,2439617,Tessar 10 cm,Boyden Observatory,,hidden,6,1,3
+40155,1,1967-06-08 06:50:00,2439650,Tessar 10 cm,Mount John Observatory,13.37,hidden,6,11,3
+40159,5,1967-06-08 08:02:00,2439650,Tessar 10 cm,Mount John Observatory,13.28,unclear,3,8,1
+40256,103,1967-06-26 07:15:00,2439668,Tessar 10 cm,Mount John Observatory,13.65,hidden,6,1,3
+40287,135,1967-06-30 06:45:00,2439672,Tessar 10 cm,Mount John Observatory,13.66,hidden,6,11,3
+40706,571,1968-02-25 12:30:00,2439912,Tessar 10 cm,Mount John Observatory,13.93,hidden,6,10,3
+40722,587,1968-02-26 13:15:00,2439913,Tessar 10 cm,Mount John Observatory,13.77,hidden,6,11,3
+40730,595,1968-02-29 12:15:00,2439916,Tessar 10 cm,Mount John Observatory,13.96,hidden,6,11,3
+40738,603,1968-02-29 14:45:00,2439916,Tessar 10 cm,Mount John Observatory,13.97,hidden,6,8,3
+40746,611,1968-03-01 12:00:00,2439917,Tessar 10 cm,Mount John Observatory,13.77,hidden,6,8,3
+40754,619,1968-03-01 14:50:00,2439917,Tessar 10 cm,Mount John Observatory,13.66,hidden,6,7,3
+40774,639,1968-03-24 11:05:00,2439940,Tessar 10 cm,Mount John Observatory,13.28,unclear,6,9,3
+40778,643,1968-03-24 12:30:00,2439940,Tessar 10 cm,Mount John Observatory,13.71,hidden,6,8,3
+40786,651,1968-03-29 10:55:00,2439945,Tessar 10 cm,Mount John Observatory,13.92,hidden,6,11,3
+40790,655,1968-03-29 12:05:00,2439945,Tessar 10 cm,Mount John Observatory,13.77,hidden,6,11,3
+40802,667,1968-03-30 10:15:00,2439946,Tessar 10 cm,Mount John Observatory,13.63,hidden,6,5,3
+40810,675,1968-04-17 07:58:00,2439964,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+40814,679,1968-04-22 08:00:00,2439969,Tessar 10 cm,Mount John Observatory,13.85,hidden,6,7,3
+40818,683,1968-04-22 09:10:00,2439969,Tessar 10 cm,Mount John Observatory,13.93,hidden,6,10,3
+40822,687,1968-04-22 10:40:00,2439969,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+40830,695,1968-04-25 11:00:00,2439972,Tessar 10 cm,Mount John Observatory,13.93,hidden,6,6,3
+40850,715,1968-04-26 08:50:00,2439973,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+40882,747,1968-04-27 09:15:00,2439974,Tessar 10 cm,Mount John Observatory,13.80,hidden,6,11,3
+40886,751,1968-04-27 10:25:00,2439974,Tessar 10 cm,Mount John Observatory,13.90,hidden,6,9,3
+40910,775,1968-04-28 09:05:00,2439975,Tessar 10 cm,Mount John Observatory,13.89,hidden,6,10,3
+40914,779,1968-04-28 10:15:00,2439975,Tessar 10 cm,Mount John Observatory,13.89,hidden,6,9,3
+40948,815,1968-05-22 07:20:00,2439999,Tessar 10 cm,Mount John Observatory,13.80,hidden,6,11,3
+40952,819,1968-05-22 08:25:00,2439999,Tessar 10 cm,Mount John Observatory,13.95,hidden,6,6,3
+40956,823,1968-05-22 09:30:00,2439999,Tessar 10 cm,Mount John Observatory,13.77,hidden,6,9,3
+40964,831,1968-05-23 08:35:00,2440000,Tessar 10 cm,Mount John Observatory,13.69,hidden,6,8,3
+40968,835,1968-05-23 09:40:00,2440000,Tessar 10 cm,Mount John Observatory,13.78,hidden,6,6,3
+41032,899,1968-06-19 06:45:00,2440027,Tessar 10 cm,Mount John Observatory,13.82,hidden,5,11,3
+41060,927,1968-06-20 07:16:00,2440028,Tessar 10 cm,Mount John Observatory,13.53,hidden,6,8,3
+41092,959,1968-06-21 06:45:00,2440029,Tessar 10 cm,Mount John Observatory,13.53,hidden,6,9,3
+41484,1355,1969-02-12 12:25:00,2440265,Tessar 10 cm,Mount John Observatory,,hidden,6,6,3
+41496,1367,1969-02-13 12:25:00,2440266,Tessar 10 cm,Mount John Observatory,,hidden,6,4,3
+41500,1371,1969-02-18 13:30:00,2440271,Tessar 10 cm,Mount John Observatory,14.03,hidden,6,9,3
+41504,1375,1969-02-18 14:35:00,2440271,Tessar 10 cm,Mount John Observatory,13.70,hidden,6,4,3
+55546,53038,1969-02-20 21:45:00,2440273,Metcalf 25 cm,Boyden Observatory,13.98,hidden,5,10,2
+55557,53054,1969-03-13 20:59:00,2440294,Metcalf 25 cm,Boyden Observatory,14.14,hidden,6,8,3
+41512,1383,1969-03-17 12:10:00,2440298,Tessar 10 cm,Mount John Observatory,13.84,hidden,6,10,3
+41516,1387,1969-03-17 13:15:00,2440298,Tessar 10 cm,Mount John Observatory,13.58,hidden,6,1,3
+41540,1411,1969-03-18 11:55:00,2440299,Tessar 10 cm,Mount John Observatory,14.08,hidden,6,10,3
+41544,1415,1969-03-18 13:00:00,2440299,Tessar 10 cm,Mount John Observatory,,hidden,6,6,3
+55562,53072,1969-03-21 21:30:00,2440302,Metcalf 25 cm,Boyden Observatory,14.04,hidden,6,11,3
+41560,1431,1969-03-23 11:40:00,2440304,Tessar 10 cm,Mount John Observatory,13.83,hidden,6,10,3
+41564,1435,1969-03-23 12:45:00,2440304,Tessar 10 cm,Mount John Observatory,13.91,hidden,6,6,3
+55567,53078,1969-03-23 21:40:00,2440304,Metcalf 25 cm,Boyden Observatory,14.13,hidden,6,11,3
+41596,1467,1969-04-16 08:25:00,2440328,Tessar 10 cm,Mount John Observatory,14.03,hidden,6,6,3
+41600,1471,1969-04-16 09:30:00,2440328,Tessar 10 cm,Mount John Observatory,,hidden,6,7,3
+41604,1475,1969-04-16 10:35:00,2440328,Tessar 10 cm,Mount John Observatory,14.04,hidden,6,9,3
+41608,1479,1969-04-16 11:40:00,2440328,Tessar 10 cm,Mount John Observatory,,hidden,6,5,3
+41675,1547,1969-05-14 06:55:00,2440356,Tessar 10 cm,Mount John Observatory,,hidden,6,8,3
+41683,1555,1969-05-14 09:05:00,2440356,Tessar 10 cm,Mount John Observatory,14.00,hidden,6,8,3
+41687,1559,1969-05-14 10:10:00,2440356,Tessar 10 cm,Mount John Observatory,,hidden,6,4,3
+41703,1575,1969-05-15 07:40:00,2440357,Tessar 10 cm,Mount John Observatory,14.06,hidden,6,10,3
+41707,1579,1969-05-15 08:45:00,2440357,Tessar 10 cm,Mount John Observatory,,hidden,6,11,3
+41711,1583,1969-05-15 09:50:00,2440357,Tessar 10 cm,Mount John Observatory,13.77,hidden,6,3,3
+41743,1615,1969-05-16 07:20:00,2440358,Tessar 10 cm,Mount John Observatory,13.79,hidden,6,10,3
+41747,1619,1969-05-16 08:23:00,2440358,Tessar 10 cm,Mount John Observatory,13.89,hidden,6,9,3
+41751,1623,1969-05-16 09:27:00,2440358,Tessar 10 cm,Mount John Observatory,13.69,hidden,6,8,3
+41759,1631,1969-05-19 08:18:00,2440361,Tessar 10 cm,Mount John Observatory,13.81,hidden,6,9,3
+41763,1635,1969-05-19 09:30:00,2440361,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+41786,1659,1969-06-05 07:50:00,2440378,Tessar 10 cm,Mount John Observatory,13.91,hidden,6,2,3
+41793,1667,1969-06-06 07:41:00,2440379,Tessar 10 cm,Mount John Observatory,13.81,hidden,6,6,3
+41797,1671,1969-06-06 08:44:00,2440379,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+41817,1691,1969-06-09 07:49:00,2440382,Tessar 10 cm,Mount John Observatory,,hidden,6,3,3
+41845,1719,1969-06-13 07:05:00,2440386,Tessar 10 cm,Mount John Observatory,13.67,hidden,6,6,3
+42299,2179,1970-01-10 14:21:00,2440597,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+55779,13587,1970-02-07 22:23:00,2440625,Metcalf 25 cm,Boyden Observatory,14.06,hidden,5,6,3
+55780,13588,1970-02-07 22:55:00,2440625,Metcalf 25 cm,Boyden Observatory,14.15,hidden,6,11,3
+51804,12575,1970-02-07 23:30:00,2440625,Zeiss,Boyden Observatory,13.52,hidden,5,2,3
+55782,13590,1970-02-08 00:05:00,2440625,Metcalf 25 cm,Boyden Observatory,13.87,hidden,6,11,3
+55783,13591,1970-02-08 00:40:00,2440625,Metcalf 25 cm,Boyden Observatory,14.12,hidden,6,11,3
+42311,2191,1970-02-08 13:51:00,2440626,Tessar 10 cm,Mount John Observatory,13.76,hidden,6,4,3
+42315,2195,1970-02-09 13:04:00,2440627,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+42319,2199,1970-02-09 14:07:00,2440627,Tessar 10 cm,Mount John Observatory,,hidden,6,6,3
+42323,2203,1970-02-09 15:10:00,2440627,Tessar 10 cm,Mount John Observatory,13.99,hidden,6,4,3
+55791,13599,1970-02-09 23:20:00,2440627,Metcalf 25 cm,Boyden Observatory,14.02,hidden,6,11,3
+55792,13600,1970-02-09 23:51:00,2440627,Metcalf 25 cm,Boyden Observatory,13.96,hidden,4,10,2
+55796,13604,1970-02-11 23:49:00,2440629,Metcalf 25 cm,Boyden Observatory,14.30,hidden,6,10,3
+42335,2215,1970-02-12 13:46:00,2440630,Tessar 10 cm,Mount John Observatory,,hidden,6,5,3
+42339,2219,1970-02-12 14:55:00,2440630,Tessar 10 cm,Mount John Observatory,,hidden,6,4,3
+42342,2223,1970-02-14 11:54:00,2440632,Tessar 10 cm,Mount John Observatory,13.75,hidden,6,2,3
+42346,2227,1970-02-14 14:32:00,2440632,Tessar 10 cm,Mount John Observatory,,hidden,5,3,2
+42350,2231,1970-02-14 20:38:00,2440632,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+42354,2235,1970-02-15 12:45:00,2440633,Tessar 10 cm,Mount John Observatory,13.38,hidden,6,1,3
+42358,2239,1970-02-15 13:48:00,2440633,Tessar 10 cm,Mount John Observatory,,hidden,6,5,3
+42362,2243,1970-02-15 14:51:00,2440633,Tessar 10 cm,Mount John Observatory,,hidden,6,4,3
+42366,2247,1970-02-16 13:03:00,2440634,Tessar 10 cm,Mount John Observatory,,hidden,6,3,3
+42370,2251,1970-02-16 14:05:00,2440634,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+42374,2255,1970-02-16 15:09:00,2440634,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+42378,2259,1970-02-17 14:09:00,2440635,Tessar 10 cm,Mount John Observatory,13.67,hidden,6,1,3
+42382,2263,1970-02-17 15:12:00,2440635,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+51814,12585,1970-03-01 20:17:00,2440647,Zeiss,Boyden Observatory,,hidden,0,0,0
+51815,12586,1970-03-01 20:48:00,2440647,Zeiss,Boyden Observatory,,hidden,0,0,0
+55809,13617,1970-03-01 21:50:00,2440647,Metcalf 25 cm,Boyden Observatory,13.91,hidden,6,10,3
+42386,2267,1970-03-03 12:19:00,2440649,Tessar 10 cm,Mount John Observatory,14.16,hidden,6,8,3
+55813,13621,1970-03-03 20:50:00,2440649,Metcalf 25 cm,Boyden Observatory,13.95,hidden,5,6,3
+55814,13622,1970-03-03 21:21:00,2440649,Metcalf 25 cm,Boyden Observatory,14.07,hidden,6,10,3
+51823,12594,1970-03-03 21:51:00,2440649,Zeiss,Boyden Observatory,,hidden,0,0,0
+51824,12595,1970-03-03 22:24:00,2440649,Zeiss,Boyden Observatory,,hidden,0,0,0
+51827,12598,1970-03-03 23:58:00,2440649,Zeiss,Boyden Observatory,12.14,in view,3,0,2
+42394,2275,1970-03-04 11:15:00,2440650,Tessar 10 cm,Mount John Observatory,13.99,hidden,6,8,3
+42398,2279,1970-03-04 12:18:00,2440650,Tessar 10 cm,Mount John Observatory,13.81,hidden,6,10,3
+42402,2283,1970-03-04 13:23:00,2440650,Tessar 10 cm,Mount John Observatory,13.84,hidden,6,5,3
+42406,2287,1970-03-15 11:30:00,2440661,Tessar 10 cm,Mount John Observatory,13.99,hidden,6,6,3
+55835,13643,1970-03-29 19:09:00,2440675,Metcalf 25 cm,Boyden Observatory,14.32,hidden,5,10,2
+55837,13645,1970-03-29 20:11:00,2440675,Metcalf 25 cm,Boyden Observatory,14.22,hidden,6,11,3
+55838,13646,1970-03-29 20:42:00,2440675,Metcalf 25 cm,Boyden Observatory,13.89,hidden,6,11,3
+51847,12618,1970-03-30 19:33:00,2440676,Zeiss,Boyden Observatory,,hidden,4,1,3
+55844,13652,1970-03-30 20:04:00,2440676,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,11,3
+51849,12620,1970-03-30 20:35:00,2440676,Zeiss,Boyden Observatory,,hidden,3,1,2
+51851,12622,1970-03-30 21:37:00,2440676,Zeiss,Boyden Observatory,,hidden,4,1,3
+42420,2303,1970-04-01 10:06:00,2440678,Tessar 10 cm,Mount John Observatory,14.03,hidden,6,8,3
+42424,2307,1970-04-01 11:11:00,2440678,Tessar 10 cm,Mount John Observatory,13.89,hidden,6,7,3
+42428,2311,1970-04-01 12:14:00,2440678,Tessar 10 cm,Mount John Observatory,13.64,hidden,6,2,3
+55854,13662,1970-04-03 18:58:00,2440680,Metcalf 25 cm,Boyden Observatory,14.10,hidden,6,10,3
+55855,13663,1970-04-03 19:29:00,2440680,Metcalf 25 cm,Boyden Observatory,13.71,hidden,6,11,3
+51861,12632,1970-04-03 20:32:00,2440680,Zeiss,Boyden Observatory,,hidden,0,0,0
+51864,12635,1970-04-03 22:05:00,2440680,Zeiss,Boyden Observatory,,hidden,0,0,0
+55862,13670,1970-04-05 21:47:00,2440682,Metcalf 25 cm,Boyden Observatory,13.79,hidden,6,11,3
+55872,13680,1970-04-07 21:40:00,2440684,Metcalf 25 cm,Boyden Observatory,13.87,hidden,6,11,3
+55879,13687,1970-04-10 21:21:00,2440687,Metcalf 25 cm,Boyden Observatory,14.13,hidden,6,9,3
+42440,2323,1970-04-14 11:46:00,2440691,Tessar 10 cm,Mount John Observatory,,hidden,6,3,3
+42468,2351,1970-05-02 07:52:00,2440709,Tessar 10 cm,Mount John Observatory,,hidden,6,10,3
+42452,2335,1970-05-02 10:05:00,2440709,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+42472,2355,1970-05-04 07:45:00,2440711,Tessar 10 cm,Mount John Observatory,14.07,hidden,6,8,3
+42476,2359,1970-05-04 08:49:00,2440711,Tessar 10 cm,Mount John Observatory,14.17,hidden,6,7,3
+42480,2363,1970-05-04 09:52:00,2440711,Tessar 10 cm,Mount John Observatory,,hidden,6,6,3
+42484,2367,1970-05-04 10:55:00,2440711,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+42508,2391,1970-05-06 07:42:00,2440713,Tessar 10 cm,Mount John Observatory,14.07,hidden,6,11,3
+42512,2395,1970-05-06 08:47:00,2440713,Tessar 10 cm,Mount John Observatory,13.70,hidden,6,8,3
+42572,2455,1970-05-27 07:00:00,2440734,Tessar 10 cm,Mount John Observatory,13.99,hidden,6,10,3
+42576,2459,1970-05-27 08:04:00,2440734,Tessar 10 cm,Mount John Observatory,,hidden,6,7,3
+42580,2463,1970-05-27 09:07:00,2440734,Tessar 10 cm,Mount John Observatory,,hidden,4,0,3
+42592,2475,1970-05-28 08:57:00,2440735,Tessar 10 cm,Mount John Observatory,,hidden,6,5,3
+42612,2495,1970-05-29 07:58:00,2440736,Tessar 10 cm,Mount John Observatory,13.94,hidden,6,7,3
+42644,2527,1970-06-07 07:00:00,2440745,Tessar 10 cm,Mount John Observatory,13.93,hidden,6,6,3
+42648,2531,1970-06-07 08:03:00,2440745,Tessar 10 cm,Mount John Observatory,,hidden,5,0,3
+42796,2679,1970-06-25 07:11:00,2440763,Tessar 10 cm,Mount John Observatory,,hidden,5,1,3
+42816,2699,1970-06-26 06:59:00,2440764,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+45534,220,1971-03-23 02:05:00,2441033,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+45540,226,1971-03-23 03:16:00,2441033,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,5,0,2
+45546,232,1971-03-23 04:25:00,2441033,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,3,0,2
+45558,244,1971-03-24 02:33:00,2441034,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,1,0,1
+45563,249,1971-03-24 03:46:00,2441034,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,1,0,0
+45569,255,1971-03-24 04:55:00,2441034,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,2,0,2
+45581,267,1971-03-27 03:17:00,2441037,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+45587,273,1971-03-29 02:24:00,2441039,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+45592,279,1971-03-29 03:32:00,2441039,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,4,0,3
+42948,2831,1971-04-01 09:46:00,2441043,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+42949,2832,1971-04-01 09:46:00,2441043,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+42952,2835,1971-04-01 11:03:00,2441043,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+42956,2839,1971-04-01 12:11:00,2441043,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+42996,2879,1971-04-17 09:01:00,2441059,Tessar 10 cm,Mount John Observatory,,hidden,5,3,2
+43004,2887,1971-04-18 09:16:00,2441060,Tessar 10 cm,Mount John Observatory,,hidden,6,3,3
+45615,303,1971-04-19 01:49:00,2441060,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,4,0,3
+43008,2891,1971-04-19 08:05:00,2441061,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+43012,2895,1971-04-19 09:20:00,2441061,Tessar 10 cm,Mount John Observatory,,hidden,6,3,3
+43016,2899,1971-04-19 10:25:00,2441061,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+43019,2903,1971-04-19 11:30:00,2441061,Tessar 10 cm,Mount John Observatory,,hidden,4,0,3
+43022,2907,1971-04-23 07:51:00,2441065,Tessar 10 cm,Mount John Observatory,13.92,hidden,6,3,3
+43026,2911,1971-04-23 08:56:00,2441065,Tessar 10 cm,Mount John Observatory,13.95,hidden,6,6,3
+43034,2919,1971-04-23 11:10:00,2441065,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+43050,2935,1971-04-24 10:01:00,2441066,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+43054,2939,1971-04-24 11:15:00,2441066,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+43074,2959,1971-04-26 10:20:00,2441068,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+43085,2971,1971-04-27 08:45:00,2441069,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+43093,2979,1971-05-16 09:05:00,2441088,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+43097,2983,1971-05-21 07:15:00,2441093,Tessar 10 cm,Mount John Observatory,14.00,hidden,6,8,3
+43101,2987,1971-05-21 08:31:00,2441093,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+43112,2999,1971-05-22 07:45:00,2441094,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+43116,3003,1971-05-22 08:08:00,2441094,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+43128,3015,1971-05-28 08:51:00,2441100,Tessar 10 cm,Mount John Observatory,,hidden,5,1,3
+43140,3027,1971-06-12 06:51:00,2441115,Tessar 10 cm,Mount John Observatory,13.77,hidden,6,5,3
+43144,3031,1971-06-14 06:50:00,2441117,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+43148,3035,1971-06-14 07:55:00,2441117,Tessar 10 cm,Mount John Observatory,,hidden,4,0,3
+43180,3067,1971-06-19 06:40:00,2441122,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+43220,3107,1971-06-20 06:55:00,2441123,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+45762,460,1971-11-23 05:54:00,2441278,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+55903,54454,1971-12-13 23:40:00,2441299,Metcalf 25 cm,Boyden Observatory,13.86,hidden,6,11,3
+55904,54455,1971-12-14 23:43:00,2441300,Metcalf 25 cm,Boyden Observatory,14.25,hidden,6,11,3
+55905,54456,1971-12-15 00:13:00,2441300,Metcalf 25 cm,Boyden Observatory,14.05,hidden,6,11,3
+55906,54457,1971-12-15 00:43:00,2441300,Metcalf 25 cm,Boyden Observatory,14.08,hidden,5,10,2
+55909,54460,1971-12-20 23:39:00,2441306,Metcalf 25 cm,Boyden Observatory,13.80,hidden,6,11,3
+55910,54461,1971-12-21 00:09:00,2441306,Metcalf 25 cm,Boyden Observatory,14.10,hidden,5,11,2
+55911,54462,1971-12-21 00:39:00,2441306,Metcalf 25 cm,Boyden Observatory,14.25,hidden,6,11,3
+55912,54463,1971-12-21 01:09:00,2441306,Metcalf 25 cm,Boyden Observatory,14.35,hidden,6,11,3
+55913,54464,1971-12-21 22:00:00,2441307,Metcalf 25 cm,Boyden Observatory,13.97,hidden,6,11,3
+55914,54465,1971-12-21 22:30:00,2441307,Metcalf 25 cm,Boyden Observatory,14.11,hidden,6,11,3
+55915,54466,1971-12-21 23:00:00,2441307,Metcalf 25 cm,Boyden Observatory,14.21,hidden,6,10,3
+55916,54467,1971-12-21 23:30:00,2441307,Metcalf 25 cm,Boyden Observatory,13.97,hidden,6,11,3
+55917,54468,1971-12-22 22:37:00,2441308,Metcalf 25 cm,Boyden Observatory,14.05,hidden,6,11,3
+55918,54469,1971-12-22 23:07:00,2441308,Metcalf 25 cm,Boyden Observatory,14.39,hidden,6,11,3
+55919,54470,1971-12-22 23:37:00,2441308,Metcalf 25 cm,Boyden Observatory,14.05,hidden,6,10,3
+55920,54471,1972-01-22 21:09:00,2441339,Metcalf 25 cm,Boyden Observatory,14.02,hidden,6,11,3
+55921,54472,1972-01-22 21:39:00,2441339,Metcalf 25 cm,Boyden Observatory,14.18,hidden,6,11,3
+55922,54473,1972-01-22 22:09:00,2441339,Metcalf 25 cm,Boyden Observatory,14.34,hidden,6,11,3
+55924,54475,1972-01-22 23:24:00,2441339,Metcalf 25 cm,Boyden Observatory,14.35,hidden,6,11,3
+55925,54476,1972-01-23 21:04:00,2441340,Metcalf 25 cm,Boyden Observatory,14.28,hidden,6,11,3
+55926,54477,1972-01-23 21:34:00,2441340,Metcalf 25 cm,Boyden Observatory,14.00,hidden,6,11,3
+55927,54478,1972-01-23 22:04:00,2441340,Metcalf 25 cm,Boyden Observatory,13.77,hidden,6,11,3
+55928,54479,1972-01-23 22:34:00,2441340,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,11,3
+55929,54480,1972-01-23 23:04:00,2441340,Metcalf 25 cm,Boyden Observatory,14.36,hidden,6,10,3
+55930,54481,1972-01-23 23:34:00,2441340,Metcalf 25 cm,Boyden Observatory,14.64,hidden,5,11,2
+55931,54482,1972-01-24 00:04:00,2441340,Metcalf 25 cm,Boyden Observatory,14.23,hidden,6,10,3
+43293,3180,1972-01-26 14:05:00,2441343,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+55934,54485,1972-02-03 19:20:00,2441351,Metcalf 25 cm,Boyden Observatory,13.93,hidden,6,10,3
+55935,54486,1972-02-04 20:56:00,2441352,Metcalf 25 cm,Boyden Observatory,14.01,hidden,6,11,3
+55936,54487,1972-02-05 20:21:00,2441353,Metcalf 25 cm,Boyden Observatory,14.34,hidden,5,11,3
+55938,54489,1972-02-06 20:37:00,2441354,Metcalf 25 cm,Boyden Observatory,14.12,hidden,6,10,3
+55939,54490,1972-02-06 21:07:00,2441354,Metcalf 25 cm,Boyden Observatory,13.81,hidden,6,11,3
+55940,54491,1972-02-06 21:37:00,2441354,Metcalf 25 cm,Boyden Observatory,13.93,hidden,5,11,3
+55941,54492,1972-02-07 20:40:00,2441355,Metcalf 25 cm,Boyden Observatory,13.96,hidden,6,11,3
+55944,54495,1972-02-08 21:13:00,2441356,Metcalf 25 cm,Boyden Observatory,14.02,hidden,5,11,3
+55945,54496,1972-02-08 21:43:00,2441356,Metcalf 25 cm,Boyden Observatory,14.47,hidden,6,11,3
+55946,54497,1972-02-08 22:13:00,2441356,Metcalf 25 cm,Boyden Observatory,13.96,hidden,6,11,3
+55947,54498,1972-02-08 22:43:00,2441356,Metcalf 25 cm,Boyden Observatory,14.05,hidden,6,11,3
+55949,54500,1972-02-09 20:58:00,2441357,Metcalf 25 cm,Boyden Observatory,14.25,hidden,6,11,3
+55950,54501,1972-02-09 21:28:00,2441357,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,11,3
+55952,54503,1972-02-09 22:28:00,2441357,Metcalf 25 cm,Boyden Observatory,14.40,hidden,2,6,1
+55956,54507,1972-02-10 21:49:00,2441358,Metcalf 25 cm,Boyden Observatory,14.21,hidden,6,10,3
+55960,54511,1972-02-11 20:03:00,2441359,Metcalf 25 cm,Boyden Observatory,14.52,hidden,6,10,3
+55961,54512,1972-02-11 20:33:00,2441359,Metcalf 25 cm,Boyden Observatory,13.90,hidden,5,9,3
+55962,54513,1972-02-11 23:49:00,2441359,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,11,3
+55964,54515,1972-02-12 22:24:00,2441360,Metcalf 25 cm,Boyden Observatory,13.88,hidden,6,11,3
+55965,54516,1972-02-12 22:54:00,2441360,Metcalf 25 cm,Boyden Observatory,14.18,hidden,6,11,3
+55966,54517,1972-02-13 20:11:00,2441361,Metcalf 25 cm,Boyden Observatory,13.94,hidden,6,11,3
+55967,54520,1972-03-05 18:16:00,2441382,Metcalf 25 cm,Boyden Observatory,14.00,hidden,6,11,3
+55968,54521,1972-03-05 18:46:00,2441382,Metcalf 25 cm,Boyden Observatory,13.98,hidden,6,11,3
+55969,54522,1972-03-05 19:16:00,2441382,Metcalf 25 cm,Boyden Observatory,14.12,hidden,6,11,3
+55970,54523,1972-03-06 18:02:00,2441383,Metcalf 25 cm,Boyden Observatory,14.30,hidden,6,11,3
+55971,54524,1972-03-06 18:32:00,2441383,Metcalf 25 cm,Boyden Observatory,13.97,hidden,6,11,3
+55974,54527,1972-03-14 20:24:00,2441391,Metcalf 25 cm,Boyden Observatory,,hidden,5,6,3
+55975,54529,1972-03-16 22:06:00,2441393,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,11,3
+55976,54530,1972-03-17 18:21:00,2441394,Metcalf 25 cm,Boyden Observatory,,hidden,1,0,1
+55977,54534,1972-03-19 18:40:00,2441396,Metcalf 25 cm,Boyden Observatory,14.23,hidden,3,7,1
+45768,466,1972-03-20 02:21:00,2441396,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+55978,54535,1972-03-20 17:40:00,2441397,Metcalf 25 cm,Boyden Observatory,13.95,hidden,6,11,3
+55979,54536,1972-03-20 18:10:00,2441397,Metcalf 25 cm,Boyden Observatory,14.09,hidden,6,11,3
+55980,54537,1972-03-20 18:40:00,2441397,Metcalf 25 cm,Boyden Observatory,14.24,hidden,6,9,3
+55983,54540,1972-03-20 20:21:00,2441397,Metcalf 25 cm,Boyden Observatory,14.13,hidden,6,11,3
+55984,54541,1972-03-20 20:51:00,2441397,Metcalf 25 cm,Boyden Observatory,14.12,hidden,6,11,3
+55990,54547,1972-03-20 23:50:00,2441397,Metcalf 25 cm,Boyden Observatory,,hidden,6,4,3
+55991,54548,1972-03-21 00:20:00,2441397,Metcalf 25 cm,Boyden Observatory,,hidden,6,0,3
+55996,54554,1972-03-21 20:17:00,2441398,Metcalf 25 cm,Boyden Observatory,14.40,hidden,6,11,3
+55997,54555,1972-03-21 20:47:00,2441398,Metcalf 25 cm,Boyden Observatory,14.06,hidden,5,11,2
+55998,54556,1972-03-21 21:17:00,2441398,Metcalf 25 cm,Boyden Observatory,14.12,hidden,6,11,3
+56003,54561,1972-03-22 20:32:00,2441399,Metcalf 25 cm,Boyden Observatory,14.31,hidden,6,11,3
+56004,54562,1972-03-22 21:02:00,2441399,Metcalf 25 cm,Boyden Observatory,13.96,hidden,6,11,3
+56005,54563,1972-03-22 21:32:00,2441399,Metcalf 25 cm,Boyden Observatory,13.93,hidden,5,11,2
+56009,54569,1972-04-04 18:56:00,2441412,Metcalf 25 cm,Boyden Observatory,14.00,hidden,6,11,3
+56010,54570,1972-04-04 19:26:00,2441412,Metcalf 25 cm,Boyden Observatory,14.06,hidden,6,11,3
+45792,490,1972-04-05 00:26:00,2441412,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+45798,496,1972-04-05 01:04:00,2441412,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+56011,54573,1972-04-08 17:31:00,2441416,Metcalf 25 cm,Boyden Observatory,14.31,hidden,6,11,3
+56013,54575,1972-04-08 18:31:00,2441416,Metcalf 25 cm,Boyden Observatory,14.35,hidden,6,11,3
+56015,54577,1972-04-08 19:31:00,2441416,Metcalf 25 cm,Boyden Observatory,14.08,hidden,6,11,3
+56016,54578,1972-04-08 20:01:00,2441416,Metcalf 25 cm,Boyden Observatory,14.20,hidden,6,10,3
+56020,54600,1972-04-15 18:08:00,2441423,Metcalf 25 cm,Boyden Observatory,14.23,hidden,6,11,3
+56021,54601,1972-04-15 18:38:00,2441423,Metcalf 25 cm,Boyden Observatory,14.13,hidden,6,11,3
+56022,54602,1972-04-15 19:08:00,2441423,Metcalf 25 cm,Boyden Observatory,14.41,hidden,6,11,3
+56023,54603,1972-04-15 19:38:00,2441423,Metcalf 25 cm,Boyden Observatory,14.26,hidden,6,11,3
+56024,54604,1972-04-15 20:08:00,2441423,Metcalf 25 cm,Boyden Observatory,14.07,hidden,6,11,3
+45840,538,1972-04-17 00:38:00,2441424,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+45852,550,1972-04-17 01:57:00,2441424,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+45834,532,1972-04-17 23:54:00,2441425,Tessar 10 cm,Observatorio de Fisica Cosmica,,hidden,0,0,0
+45211,5109,1976-02-27 11:23:00,2442836,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
+45215,5113,1976-02-27 12:25:00,2442836,Tessar 10 cm,Mount John Observatory,13.76,hidden,6,5,3
+45219,5117,1976-03-10 12:18:00,2442848,Tessar 10 cm,Mount John Observatory,,hidden,6,3,3
+45223,5121,1976-03-10 13:21:00,2442848,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+45235,5133,1976-03-25 12:10:00,2442863,Tessar 10 cm,Mount John Observatory,13.81,hidden,6,4,3
+45243,5141,1976-04-19 07:36:00,2442888,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+45247,5145,1976-05-20 07:54:00,2442919,Tessar 10 cm,Mount John Observatory,,hidden,6,2,3
+45251,5149,1976-05-20 08:56:00,2442919,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+45255,5153,1976-05-22 08:18:00,2442921,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+45267,5165,1976-05-27 08:16:00,2442926,Tessar 10 cm,Mount John Observatory,,hidden,6,0,3
+45283,5181,1976-05-31 08:47:00,2442930,Tessar 10 cm,Mount John Observatory,,hidden,6,1,3
