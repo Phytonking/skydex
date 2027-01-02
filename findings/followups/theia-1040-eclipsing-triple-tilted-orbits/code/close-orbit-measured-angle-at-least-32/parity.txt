@@ -1,0 +1,5 @@
+sector 19 even 0.1357 odd 0.1364 difference -0.0007 +- 0.0010
+sector 59 even 0.1400 odd 0.1386 difference +0.0014 +- 0.0008
+sector 73 even 0.1407 odd 0.1394 difference +0.0012 +- 0.0012
+sector 86 even 0.1474 odd 0.1461 difference +0.0012 +- 0.0014
+all sectors: difference +0.0008 +- 0.0005

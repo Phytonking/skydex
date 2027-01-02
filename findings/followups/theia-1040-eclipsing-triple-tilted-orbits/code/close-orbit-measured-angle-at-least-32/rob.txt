@@ -1,0 +1,12 @@
+all sectors            best 81, 3-sigma lowest tilt 78.9, misfit per point 1.44
+sector 19              best 79, 3-sigma lowest tilt 0.0, misfit per point 4.24
+sector 59              best 81, 3-sigma lowest tilt 78.0, misfit per point 0.82
+sector 73              best 83, 3-sigma lowest tilt 79.5, misfit per point 0.80
+sector 86              best 79, 3-sigma lowest tilt 77.0, misfit per point 0.70
+simple aperture        best 80, 3-sigma lowest tilt 78.0, misfit per point 1.29
+darkening 0.15, 0.30   best 79, 3-sigma lowest tilt 78.1, misfit per point 1.47
+darkening 0.50, 0.60   best 81, 3-sigma lowest tilt 78.5, misfit per point 1.45
+planted tilt 70 | best found [70, 72, 70, 70, 72, 72] | lowest tilt allowed [69.9, 70.6, 69.9, 69.9, 70.1, 70.0]
+planted tilt 74 | best found [75, 75, 75, 75, 75, 75] | lowest tilt allowed [74.8, 74.9, 74.9, 74.9, 74.9, 74.9]
+planted tilt 81 | best found [78, 80, 79, 79, 80, 80] | lowest tilt allowed [77.2, 78.8, 78.1, 77.9, 78.4, 78.3]
+planted tilt 83 | best found [79, 83, 83, 81, 81, 81] | lowest tilt allowed [78.4, 80.5, 79.7, 79.2, 79.8, 79.6]

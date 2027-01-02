@@ -1,0 +1,45 @@
+F2 width   5: misfit above best 80.1 | K 72 +- 3 | better than no swing by 279.3
+F2 width  20: misfit above best 69.9 | K 75 +- 4 | better than no swing by 277.7
+F2 width  30: misfit above best 62.2 | K 76 +- 4 | better than no swing by 272.3
+F2 width  40: misfit above best 56.8 | K 76 +- 4 | better than no swing by 260.9
+F2 width  50: misfit above best 55.7 | K 77 +- 4 | better than no swing by 245.9
+F2 width  65: misfit above best 60.6 | K 77 +- 4 | better than no swing by 218.5
+F2 width  90: misfit above best 79.8 | K 77 +- 5 | better than no swing by 171.3
+F4 width   5: misfit above best 59.5 | K 73 +- 4 | better than no swing by 272.2
+F4 width  20: misfit above best 52.8 | K 74 +- 4 | better than no swing by 268.8
+F4 width  30: misfit above best 48.2 | K 75 +- 4 | better than no swing by 262.5
+F4 width  40: misfit above best 45.8 | K 76 +- 4 | better than no swing by 250.4
+F4 width  50: misfit above best 46.9 | K 76 +- 4 | better than no swing by 235.6
+F4 width  65: misfit above best 54.3 | K 77 +- 4 | better than no swing by 209.4
+F4 width  90: misfit above best 75.4 | K 76 +- 5 | better than no swing by 164.5
+F5 width   5: misfit above best 41.9 | K 71 +- 3 | better than no swing by 282.9
+F5 width  20: misfit above best 34.8 | K 73 +- 4 | better than no swing by 277.9
+F5 width  30: misfit above best 29.1 | K 74 +- 4 | better than no swing by 270.8
+F5 width  40: misfit above best 26.0 | K 75 +- 4 | better than no swing by 258.1
+F5 width  50: misfit above best 26.7 | K 75 +- 4 | better than no swing by 242.4
+F5 width  65: misfit above best 33.2 | K 76 +- 5 | better than no swing by 214.7
+F5 width  90: misfit above best 51.5 | K 76 +- 5 | better than no swing by 169.5
+F7 width   5: misfit above best 33.6 | K 70 +- 3 | better than no swing by 286.4
+F7 width  20: misfit above best 26.2 | K 73 +- 4 | better than no swing by 280.9
+F7 width  30: misfit above best 20.2 | K 74 +- 4 | better than no swing by 273.7
+F7 width  40: misfit above best 17.2 | K 75 +- 4 | better than no swing by 260.4
+F7 width  50: misfit above best 18.0 | K 75 +- 4 | better than no swing by 244.4
+F7 width  65: misfit above best 23.8 | K 76 +- 5 | better than no swing by 216.8
+F7 width  90: misfit above best 40.2 | K 75 +- 5 | better than no swing by 171.3
+F9 width   5: misfit above best 9.3 | K 69 +- 3 | better than no swing by 274.8
+F9 width  20: misfit above best 3.5 | K 73 +- 4 | better than no swing by 269.6
+F9 width  30: misfit above best 0.0 | K 74 +- 4 | better than no swing by 261.5
+F9 width  40: misfit above best 0.3 | K 74 +- 4 | better than no swing by 247.6
+F9 width  50: misfit above best 4.1 | K 75 +- 5 | better than no swing by 231.3
+F9 width  65: misfit above best 12.7 | K 76 +- 4 | better than no swing by 204.5
+F9 width  90: misfit above best 33.6 | K 74 +- 5 | better than no swing by 159.9
+G2 width   5: misfit above best 15.7 | K 70 +- 3 | better than no swing by 278.9
+G2 width  20: misfit above best 9.1 | K 72 +- 3 | better than no swing by 273.9
+G2 width  30: misfit above best 5.0 | K 74 +- 4 | better than no swing by 265.9
+G2 width  40: misfit above best 4.3 | K 74 +- 4 | better than no swing by 251.9
+G2 width  50: misfit above best 7.4 | K 74 +- 4 | better than no swing by 235.3
+G2 width  65: misfit above best 14.9 | K 75 +- 4 | better than no swing by 208.1
+G2 width  90: misfit above best 33.9 | K 74 +- 5 | better than no swing by 163.2
+best template F9 30 gain 260.4; 300 shuffles of the dates: highest 76.2
+best phase offset 0.00, gain over in-step 0.0
+redrawn dates: K 75 (70 to 79)

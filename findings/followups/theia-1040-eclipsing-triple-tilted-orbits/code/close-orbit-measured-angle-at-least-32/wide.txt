@@ -1,0 +1,4 @@
+full swing of the pair if edge-on: 9.0 km/s; at 155 deg 3.8
+K 73.8 mean speed -18.8; sin(tilt) from the speeds 0.08, redrawn dates -0.33 to 0.91 (68%), -0.85 to 1.82 (95%); gain in chi-squared 0.1
+K redrawn 74.0 +- 4.8
+shuffled orbit speeds: gain median 0.8, 95% 5.4, highest 8.9
