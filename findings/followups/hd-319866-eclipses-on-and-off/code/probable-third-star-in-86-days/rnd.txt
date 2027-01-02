@@ -1,0 +1,2 @@
+periods 119 real (87.03344366901791, 85.71428571428562, 0.75)
+sectors at random dates: misfit median 108.2, lowest 5% 85.1, lowest 75.3; as good as real 15 of 200

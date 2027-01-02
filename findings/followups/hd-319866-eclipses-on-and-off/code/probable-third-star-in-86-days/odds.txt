@@ -1,0 +1,12 @@
+Gaia positions: gain at the TESS orbit 19.0
+(b) shuffled passes: median 4.0, 99% 14.5, as large as real 7 of 5000
+    highest gain at ANY period, round orbit: real 16.4, shuffled median 16.0 95% 22.5, as large 133 of 300
+(d) all points 147 | 76.5 d: 97.3  85.8 d: 72.0  97.5 d: 91.0  112.9 d: 147.5
+(c) without sector 12 points 137 | 76.5 d: 69.0  85.8 d: 67.8  97.5 d: 73.9  112.9 d: 128.3
+(c) without sector 39 points 118 | 76.5 d: 78.5  85.8 d: 55.6  97.5 d: 75.1  112.9 d: 131.4
+(c) without sector 66 points 121 | 76.5 d: 52.9  85.8 d: 53.4  97.5 d: 57.7  112.9 d: 57.4
+(c) without sector 91 points 121 | 76.5 d: 58.9  85.8 d: 58.9  97.5 d: 62.3  112.9 d: 70.4
+(c) without sector 92 points 121 | 76.5 d: 87.4  85.8 d: 62.1  97.5 d: 81.4  112.9 d: 137.0
+(c) without sector 93 points 117 | 76.5 d: 80.0  85.8 d: 57.7  97.5 d: 76.7  112.9 d: 133.3
+(d) second eclipses only points 77 | 76.5 d: 47.0  85.8 d: 26.6  97.5 d: 40.7  112.9 d: 95.3
+(d) main eclipses only points 70 | 76.5 d: 42.9  85.8 d: 40.5  97.5 d: 43.2  112.9 d: 44.3

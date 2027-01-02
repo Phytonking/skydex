@@ -1,0 +1,27 @@
+4054675493689626240 period 2.3333 d sector 91: drift over 25 days +0.00 min, scatter of blocks 0.13, formal error 0.058, noise 0.0011, blocks 8
+4054675493689626240 period 2.3333 d sector 66: drift over 25 days +0.43 min, scatter of blocks 0.22, formal error 0.061, noise 0.0012, blocks 8
+4054675493689626240 period 2.3333 d sector 12: drift over 25 days -0.15 min, scatter of blocks 0.40, formal error 0.176, noise 0.0011, blocks 6
+4054631788110501888 period 0.7619 d sector 91: drift over 25 days +0.70 min, scatter of blocks 0.23, formal error 0.015, noise 0.0006, blocks 8
+4054631788110501888 period 0.7619 d sector 66: drift over 25 days +0.52 min, scatter of blocks 0.16, formal error 0.020, noise 0.0007, blocks 7
+4054631788110501888 period 0.7619 d sector 12: drift over 25 days +0.14 min, scatter of blocks 0.07, formal error 0.055, noise 0.0007, blocks 7
+5976182220552678016 period 1.2973 d sector 91: drift over 25 days +0.91 min, scatter of blocks 0.36, formal error 0.038, noise 0.0009, blocks 8
+5976182220552678016 period 1.2973 d sector 66: drift over 25 days -0.85 min, scatter of blocks 0.29, formal error 0.045, noise 0.0011, blocks 7
+5976182220552678016 period 1.2973 d sector 12: drift over 25 days +0.27 min, scatter of blocks 0.28, formal error 0.136, noise 0.0012, blocks 6
+4053467572780407808 period 2.1479 d sector 91: drift over 25 days -0.23 min, scatter of blocks 0.07, formal error 0.054, noise 0.0013, blocks 8
+4053467572780407808 period 2.1479 d sector 66: drift over 25 days +0.25 min, scatter of blocks 0.11, formal error 0.056, noise 0.0013, blocks 9
+4053467572780407808 period 2.1479 d sector 12: drift over 25 days +12.78 min, scatter of blocks 24.78, formal error 6.329, noise 0.1462, blocks 6
+5979355548553130240 period 2.2456 d sector 91: drift over 25 days +0.70 min, scatter of blocks 2.58, formal error 0.496, noise 0.0006, blocks 8
+5979355548553130240 period 2.2456 d sector 66: drift over 25 days -0.79 min, scatter of blocks 2.38, formal error 0.589, noise 0.0007, blocks 9
+5979355548553130240 period 2.2456 d sector 12: drift over 25 days -1.90 min, scatter of blocks 2.36, formal error 1.257, noise 0.0005, blocks 7
+4053495168054936832 period 2.0940 d sector 91: drift over 25 days +0.26 min, scatter of blocks 0.33, formal error 0.133, noise 0.0010, blocks 9
+4053495168054936832 period 2.0940 d sector 66: drift over 25 days -0.24 min, scatter of blocks 0.29, formal error 0.136, noise 0.0010, blocks 9
+4053495168054936832 period 2.0940 d sector 12: drift over 25 days +nan min, scatter of blocks 0.00, formal error 0.000, noise 0.0000, blocks File is not a zip file
+5979224569218546048 period 1.4868 d sector 91: drift over 25 days +0.13 min, scatter of blocks 0.07, formal error 0.080, noise 0.0009, blocks 6
+5979224569218546048 period 1.4868 d sector 66: drift over 25 days -0.45 min, scatter of blocks 0.35, formal error 0.083, noise 0.0009, blocks 5
+5979224569218546048 period 1.4868 d sector 12: drift over 25 days +0.55 min, scatter of blocks 0.22, formal error 0.195, noise 0.0008, blocks 5
+5975836630290192896 period 1.4458 d sector 91: drift over 25 days +1.00 min, scatter of blocks 0.66, formal error 0.092, noise 0.0033, blocks 6
+5975836630290192896 period 1.4458 d sector 66: drift over 25 days -0.07 min, scatter of blocks 0.43, formal error 0.096, noise 0.0036, blocks 7
+5975836630290192896 period 1.4458 d sector 12: drift over 25 days +1.08 min, scatter of blocks 0.34, formal error 0.254, noise 0.0033, blocks 4
+5978778884750785280 period 2.5266 d sector 91: drift over 25 days +0.22 min, scatter of blocks 0.11, formal error 0.051, noise 0.0011, blocks 6
+5978778884750785280 period 2.5266 d sector 66: drift over 25 days +0.40 min, scatter of blocks 0.30, formal error 0.066, noise 0.0014, blocks 7
+5978778884750785280 period 2.5266 d sector 12: drift over 25 days +0.23 min, scatter of blocks 0.20, formal error 0.123, noise 0.0009, blocks 6

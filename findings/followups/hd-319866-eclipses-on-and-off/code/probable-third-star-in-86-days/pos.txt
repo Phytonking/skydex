@@ -1,0 +1,8 @@
+passes 53 parallax 0.872 +- 0.010 extra scatter 0.021 mas, median error 0.030
+no orbit 48.0; best periods: 86.1:17.0 86.5:16.6 85.7:16.0 167.6:15.6 86.8:15.4 169.0:15.2 166.2:15.0 85.3:14.2 170.5:14.1 140.5:14.1 139.5:13.9 87.2:13.8
+at 68.7 d gain 7.5, half axis about 0.034 mas rank of this gain 0.199
+at 76.5 d gain 3.7, half axis about 0.026 mas rank of this gain 0.583
+at 85.8 d gain 16.4, half axis about 0.049 mas rank of this gain 0.002
+at 97.5 d gain 5.0, half axis about 0.026 mas rank of this gain 0.420
+at 113.7 d gain 2.5, half axis about 0.020 mas rank of this gain 0.736
+at 120.0 d gain 1.0, half axis about 0.010 mas rank of this gain 0.949
