@@ -19366,6 +19366,10 @@
       "at": "2027-01-02T00:54:46Z",
       "sha": "0a3ba2e"
     },
+    "at-2023ljj-supernova-from-first-light/tess-first-light-measured-again": {
+      "at": "2027-01-02T17:54:05Z",
+      "sha": "6e4bce7"
+    },
     "at2020arh-off-nuclear-radio-turn-on/supernova-with-expanding-radio-shell": {
       "at": "2026-12-24T00:07:32Z",
       "sha": "261b71a"
@@ -23562,6 +23566,10 @@
       "at": "2026-12-12T19:44:16Z",
       "sha": "c59ce76"
     },
+    "roman-j034258-470415/brightening-rechecked-with-74-stars": {
+      "at": "2027-01-02T17:53:43Z",
+      "sha": "5096d9c"
+    },
     "roman-j035439-492257-transient/latent-image-check": {
       "at": "2026-12-12T06:04:52Z",
       "sha": "7b87d05"
@@ -25655,6 +25663,9 @@
     "asteroid-area-to-mass-census-2026/one-night-test": [
       "findings/followups/asteroid-area-to-mass-census-2026/assets/one-night-test/figure.webp"
     ],
+    "at-2023ljj-supernova-from-first-light/tess-first-light-measured-again": [
+      "findings/followups/at-2023ljj-supernova-from-first-light/assets/tess-first-light-measured-again/figure.webp"
+    ],
     "at2020arh-off-nuclear-radio-turn-on/supernova-with-expanding-radio-shell": [
       "findings/followups/at2020arh-off-nuclear-radio-turn-on/assets/supernova-with-expanding-radio-shell/figure.webp"
     ],
@@ -27074,6 +27085,9 @@
     ],
     "roman-j034248-473222-dwarf-candidate/resolved-stars-and-f213": [
       "findings/followups/roman-j034248-473222-dwarf-candidate/assets/resolved-stars-and-f213/points_f158.webp"
+    ],
+    "roman-j034258-470415/brightening-rechecked-with-74-stars": [
+      "findings/followups/roman-j034258-470415/assets/brightening-rechecked-with-74-stars/figure.webp"
     ],
     "roman-j035439-492257-transient/prism-null-and-classification": [
       "findings/followups/roman-j035439-492257-transient/assets/prism-null-and-classification/cls_chi2_vs_z.webp",
@@ -34053,7 +34067,9 @@
     "6924": "/gct-archive-407-tnos",
     "6925": "/beehive-js196-js142-giant-planets",
     "6926": "/sn-2023rve-pre-explosion-source#followup-position-and-brightness-rechecked",
-    "6927": "/sn-2008bk-webb-2026-source#followup-webb-source-confirmed-in-eight-exposures"
+    "6927": "/sn-2008bk-webb-2026-source#followup-webb-source-confirmed-in-eight-exposures",
+    "6928": "/roman-j034258-470415#followup-brightening-rechecked-with-74-stars",
+    "6929": "/at-2023ljj-supernova-from-first-light#followup-tess-first-light-measured-again"
   },
   "verifications": {
     "jws059": [
