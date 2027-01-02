@@ -1,9 +1,9 @@
 ---
 id: thirty-seven-infrared-faint-white-dwarfs-among-known-stars
-name: "37 infrared-faint white dwarf candidates among stars Gaia already knew"
-batch_count: 37
-short_description: "37 known nearby stars look like a rare kind of cold dead star; public spectra back up two of them"
-claim: "Thirty-seven known stars, 44 to 116 pc away by Gaia DR4, have the colours of infrared-faint white dwarfs: their i light is 0.21 to 0.85 magnitude too weak for their g - r colour. None is among the 105 such stars of Bergeron et al. (2022). Scholz (2022) listed 14 of them as unusually blue and faint without settling why. Public DESI DR1 spectra of J1515-0119 and J2258+0128, which the DESI pipeline labels as quasars or a K star, show no lines and a steep fall in red light. The other 35 are candidates from colours and distance only."
+name: "35 infrared-faint white dwarf candidates among stars Gaia already knew"
+batch_count: 35
+short_description: "35 known nearby stars look like a rare kind of cold dead star; a public spectrum backs up one"
+claim: "Thirty-five known stars, 44 to 116 pc away by Gaia DR4, have the colours of infrared-faint white dwarfs: their i light is 0.21 to 0.85 magnitude too weak for their g - r colour. None is among the 105 such stars of Bergeron et al. (2022). Scholz (2022) listed 12 of them as unusually blue and faint without settling why. The DESI DR1 spectrum of J1519+2136, which Kilic et al. (2026) list as an ordinary type DC, falls steeply in red light. The other 34 are candidates from colours and distance only. The same test also picked J1515-0119 and J2258+0128, which Kilic et al. had already found."
 claim_type: characterization
 status: candidate
 kind: white-dwarf-candidates
@@ -16,8 +16,8 @@ moving: false
 discoverer: Avi Agola (@Phytonking)
 discovered_date: '2027-01-02'
 coords:
-  ra_deg: 228.81367
-  dec_deg: -1.33388
+  ra_deg: 229.87425
+  dec_deg: 21.60313
 identifiers:
 - J1901+4300
 - Gaia DR4 2105736948138593280
@@ -35,16 +35,12 @@ identifiers:
 - Gaia DR4 6385055135655898496
 - J2004-8212
 - Gaia DR4 6347532750875099392
-- J1515-0119
-- Gaia DR4 4418212520726313472
 - J0348+2544
 - Gaia DR4 69975466908268416
 - J0154+7204
 - Gaia DR4 534407181320476288
 - J1651-0415
 - Gaia DR4 4377579209528621184
-- J2258+0128
-- Gaia DR4 2655449228235108224
 - J0454-2136
 - Gaia DR4 2974102060336094848
 - J0046-3318
@@ -96,24 +92,24 @@ identifiers:
 summary_rows:
 - label: Distances
   value: 44 to 116 pc (142 to 380 light-years)
-  dim: from Gaia DR4; 24 are within 100 pc
-- label: Spectra
-  value: two, both smooth
-  dim: J1515-0119 and J2258+0128, DESI DR1
+  dim: from Gaia DR4; 22 are within 100 pc
+- label: Spectrum
+  value: one, J1519+2136
+  dim: DESI DR1; smooth, and weak in red light
 - label: Light at 9000 angstrom
-  value: about 20 percent of a plain glow
-  dim: for both spectra, against a black body matched to the blue half
+  value: 41 percent of a plain glow
+  dim: J1519+2136, against a black body matched to the blue half
 - label: Companions
-  value: five of the 37
+  value: five of the 35
   dim: two with another white dwarf, three with a red dwarf
 reproduce:
   files:
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/colours.csv
     label: The numbers in the chart
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/stars.csv
-    label: The 37 stars with all measured values
+    label: The 35 stars and the two known ones, with all measured values
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/spectra.csv
-    label: The two DESI spectra, averaged in 20 angstrom steps
+    label: Three DESI spectra, averaged in 20 angstrom steps
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/PROTOCOL.md
     label: Rules, written before the search, with the later changes
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/magnitudes.py
@@ -131,7 +127,9 @@ reproduce:
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/companions.py
     label: Looks for companions in DR4
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/tables_and_figure.py
-    label: Makes the tables and the spectrum figure
+    label: Makes the tables
+  - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/spectrum_figure.py
+    label: Makes the spectrum figure
   - path: findings/code/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/known_check.py
     label: Checks lists of known objects
   repo: null
@@ -139,7 +137,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia / DPAC; Pan-STARRS1; DECam; DESI"
   measured_by: "Gaia DPAC (distances, motions); NSC and Pan-STARRS1 teams (magnitudes); DESI (spectra); Bergeron et al. 2022 (comparison stars)"
-  found_by: "Avi Agola (@Phytonking) with Claude Code (Anthropic), which ran the search and analysis. The stars themselves were known, most of them from the Gaia white dwarf catalogues of Gentile Fusillo et al. 2019 and 2021. Scholz 2022 first pointed out 14 of them as faint and blue"
+  found_by: "Avi Agola (@Phytonking) with Claude Code (Anthropic), which ran the search and analysis. The stars themselves were known, most of them from the Gaia white dwarf catalogues of Gentile Fusillo et al. 2019 and 2021. Scholz 2022 first pointed out 12 of them as faint and blue. Kilic et al. 2026 found J1515-0119 and J2258+0128 to be infrared-faint"
 data:
   survey: Gaia
   release: Gaia DR4
@@ -148,13 +146,14 @@ known_check:
   date: '2027-01-02'
   sources:
   - "Bergeron et al. 2022 (ApJ 934, 36), all tables"
+  - "Kilic et al. 2026 (arXiv 2606.25377), the full table of DESI DR1 white dwarfs, by Gaia number (added after first publication)"
   - "Scholz 2022 (arXiv 2203.02022), by Gaia number"
   - "Tables of Kilic et al. 2020, McCleery et al. 2020, O'Brien et al. 2024 and Jimenez-Esteban et al. 2023, by Gaia number"
   - "SIMBAD, within 45 arcsec of the place in the year 2000, with the papers for four of the stars"
   - "GitHub code search and all Skydex files, by Gaia number"
   - "arXiv and web searches for newer samples of infrared-faint white dwarfs"
   - "Not checked: ADS full text, and the table of Caron et al. 2023 (its four new infrared-faint stars have other names)"
-  result: "No source we checked calls any of the 37 infrared-faint. Most are white dwarf candidates in SIMBAD without a spectral type. Three are in Skydex files for other reasons. The five pairs were known: four are in the wide pair catalogue of El-Badry et al. 2021, and LP 230-20 and LP 230-21 come from Luyten."
+  result: "No source we checked calls any of the 35 infrared-faint. Kilic et al. 2026 call J1515-0119 and J2258+0128 infrared-faint and list J1519+2136 as DC. Most of the others are white dwarf candidates in SIMBAD without a spectral type. Three are in Skydex files for other reasons. The five pairs were known: four are in the wide pair catalogue of El-Badry et al. 2021, and LP 230-20 and LP 230-21 come from Luyten."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -192,7 +191,7 @@ viewer_data:
            [0.12, 0.03], [0.3, 0.24], [0.39, 0.21], [-0.34, -0.54], [0.37, 0.22], [0.45, 0.14], [0.65, 0.25], [0.22, 0.06],
            [-0.03, -0.07], [0.56, 0.17], [0.72, 0.19], [0.45, 0.21], [0.16, 0.08], [0.67, 0.27], [0.14, 0.15], [0.76, 0.3],
            [0.95, 0.34], [0.54, 0.14], [0.4, 0.21], [0.7, 0.24]]
-      - label: "This page"
+      - label: "Picked here"
         style: points
         points:
           [[0.51, -0.03], [0.44, -0.14], [0.51, -0.11], [0.54, -0.15], [-0.03, -0.58], [0.44, -0.25], [0.37, -0.18], [0.17, -0.58],
@@ -211,8 +210,10 @@ viewer_data:
            [0.93, 0.35], [0.43, -0.16], [0.41, -0.33]]
 ---
 
+**Correction, 2 January 2027.** The first version of this page counted J1515-0119 and J2258+0128 as new and called their DESI spectra unnoticed. That was wrong. Kilic et al. (2026) had already identified both as infrared-faint. We now count 35 stars. We also add the DESI spectrum of J1519+2136.
+
 ## Plain-language summary
-White dwarfs are the cores left when stars like the Sun die. In a few rare ones, gas pressed into molecules blocks the red and infrared light, so they look blue although they are cold. About a hundred are known. We found 37 more candidates among stars that were already in the catalogues. For two of them a public survey had already taken a spectrum, and its software took them for other objects.
+White dwarfs are the cores left when stars like the Sun die. In a few rare ones, gas pressed into molecules blocks the red and infrared light, so they look blue although they are cold. About a hundred are known. We found 35 more candidates among stars that were already in the catalogues. A public spectrum supports one of them.
 
 ## Introduction
 Colliding hydrogen and helium in a cold, dense atmosphere absorb infrared light. Models of old white dwarfs are used to date the oldest parts of the Milky Way, and these stars test those models.
@@ -229,13 +230,13 @@ We then compared two colours from Pan-STARRS or DECam. Ordinary white dwarfs fol
 | --- | --- | --- | --- |
 | Known infrared-faint | 43 | -0.37 | 34 |
 | Other cold white dwarfs | 196 | -0.01 | 12 |
-| This page | 37 | -0.42 | 37 |
+| Picked here | 37 | -0.42 | 37 |
 
-The 12 in the middle row failed another part of the test or were removed by hand.
+The 12 in the middle row failed another part of the test or were removed by hand. The 37 picked stars include J1515-0119 and J2258+0128. Kilic et al. (2026) found these two to be infrared-faint from their DESI spectra. We did not know that when we made the test, so they are a check on it. We do not count them.
 
-![Spectra of J1515-0119 and J2258+0128 with the plain glow that fits their blue half.](findings/assets/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/spectra.webp)
+![DESI spectra of J1519+2136 and the two known stars, with the plain glow that fits their blue half.](findings/assets/thirty-seven-infrared-faint-white-dwarfs-among-known-stars/spectra.webp)
 
-Both DESI spectra are smooth. We find no hydrogen, calcium, sodium or carbon feature; the limit on H-alpha is about 1 angstrom for J1515-0119 and 2 for J2258+0128. At 9000 angstrom each star gives about a fifth of the light that a plain glowing body matched to its blue half would give.
+Of the 35, only J1519+2136 has a DESI DR1 spectrum. It is smooth, without hydrogen, calcium, sodium or carbon features that we can detect. At 9000 angstrom the star gives 41 percent of the light of a plain glowing body matched to its blue half. Two stars that Kilic et al. call infrared-faint, WDJ140435.27-020634.66 and WDJ163949.38+010613.09, give 48 and 53 percent. Five other cold white dwarfs we measured the same way give 60 to 85 percent. Kilic et al. list J1519+2136 as DC, with a model of 5,950 K and a mix of hydrogen and helium.
 
 | Name | Gaia DR4 number | Distance (pc) | Absolute G | g - r | r - i | Deficit | Scholz 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -247,11 +248,11 @@ Both DESI spectra are smooth. We find no hydrogen, calcium, sodium or carbon fea
 | J1147-1246 | 3573539852584541568 | 58 | 16.26 | 0.11 | -0.41 | -0.37 ± 0.04 | yes |
 | J2229-7018 | 6385055135655898496 | 62 | 16.74 | -0.44 | -0.62 | -0.25 ± 0.05 | yes |
 | J2004-8212 | 6347532750875099392 | 63 | 15.86 | 0.23 | -0.43 | -0.45 ± 0.04 | yes |
-| J1515-0119 | 4418212520726313472 | 63 | 15.77 | 0.29 | -0.41 | -0.48 ± 0.03 | yes |
+| J1515-0119 (known) | 4418212520726313472 | 63 | 15.77 | 0.29 | -0.41 | -0.48 ± 0.03 | yes |
 | J0348+2544 | 69975466908268416 | 63 | 16.18 | 0.17 | -0.57 | -0.57 ± 0.04 | yes |
 | J0154+7204 | 534407181320476288 | 64 | 16.53 | -0.03 | -0.58 | -0.45 ± 0.07 | yes |
 | J1651-0415 | 4377579209528621184 | 69 | 16.23 | 0.22 | -0.48 | -0.51 ± 0.07 | yes |
-| J2258+0128 | 2655449228235108224 | 70 | 15.56 | -0.03 | -0.55 | -0.41 ± 0.03 | yes |
+| J2258+0128 (known) | 2655449228235108224 | 70 | 15.56 | -0.03 | -0.55 | -0.41 ± 0.03 | yes |
 | J0454-2136 | 2974102060336094848 | 74 | 16.55 | -0.39 | -0.57 | -0.23 ± 0.04 | no |
 | J0046-3318 | 5006238623525572992 | 75 | 15.21 | 0.44 | -0.14 | -0.29 ± 0.03 | no |
 | J2138-1200 | 6844676417977418880 | 81 | 15.46 | 0.40 | -0.36 | -0.50 ± 0.03 | no |
@@ -295,10 +296,10 @@ If J2005-6202 is infrared-faint, that fit used the wrong kind of atmosphere. The
 SIMBAD gives the white dwarf type DC to LP 230-21. In DR4 that star has the colour and brightness of a red dwarf (BP - RP of 3.6, absolute G of 12.8). The label probably belongs to J1901+4300, its neighbour. If so, J1901+4300 already has a spectrum without lines.
 
 ## Discussion
-A very heavy white dwarf is also faint for its colour, but its r - i stays near the ordinary line. The deficit is what sets these 37 apart.
+A very heavy white dwarf is also faint for its colour, but its r - i stays near the ordinary line. The deficit is what sets these stars apart.
 
 ## Limitations
-- Only two stars have a useful spectrum. SDSS also lists spectra at the places of J1135+1316 and J1205+5235, but they contain only noise.
+- Only J1519+2136 has a useful spectrum. Its red dwarf neighbour is 6.3 arcsec away. Stray light from it would add red light, not remove it. SDSS also lists spectra at the places of J1135+1316 and J1205+5235, but they contain only noise.
 - Six stars have all three colours from two surveys. The rest rely on one.
 - J1348-7154, J0017-4216, J0454-2136 and J1519+2136 are close to the -0.20 limit and are the weakest cases.
 - J2229-7018, J0454-2136 and J2124+0639 are bluer in g - r than most known examples, where the ordinary line is less well tested.

@@ -8,7 +8,7 @@ o=csv.writer(open('irg/colours.csv','w')); o.writerow(['group','gaia_dr4','g_min
 n={}
 for r in E+[]:
     if not r['t']: continue
-    g='This page' if r['source_id'] in ids else 'Known infrared-faint (Bergeron et al. 2022)' if r['known'] else 'Other cold white dwarfs'
+    g='Picked here' if r['source_id'] in ids else 'Known infrared-faint (Bergeron et al. 2022)' if r['known'] else 'Other cold white dwarfs'
     c=best(r); n.setdefault(g,[]).append(r['t']['d']); o.writerow([g,r['source_id'],round(c['g']-c['r'],2),round(c['r']-c['i'],2),round(r['t']['d'],2),round(r['t']['e'],2),r['t']['k']])
 for g,v in n.items(): print(g,len(v),'median D',round(np.median(v),2),'D<-.2:',sum(x<-.2 for x in v),'D>-.1',sum(x>-.1 for x in v))
 P.sort(key=lambda r:-F(r,'parallax')); w=csv.writer(open('irg/stars.csv','w')); w.writerow('name,gaia_dr4,ra_2017.5,dec_2017.5,parallax_mas,parallax_error,distance_pc,pmra,pmdec,tangential_km_s,G,abs_G,g,r,i,z,survey,deficit,deficit_error,surveys_used,in_scholz_2022'.split(','))
