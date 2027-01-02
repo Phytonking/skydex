@@ -1,0 +1,11 @@
+share 0.20 misfit 1281.1 r1 0.1019 r2 0.0481 sum 0.1499 tilt 85.32 dilA 0.94  ASAS-SN g share 0.237 BP 0.212 RP 0.210 depths 0.237 0.072
+share 0.25 misfit 1277.4 r1 0.0976 r2 0.0557 sum 0.1532 tilt 85.04 dilA 0.97  ASAS-SN g share 0.271 BP 0.256 RP 0.254 depths 0.263 0.072
+share 0.30 misfit 1277.2 r1 0.0940 r2 0.0617 sum 0.1556 tilt 84.86 dilA 0.98  ASAS-SN g share 0.310 BP 0.297 RP 0.295 depths 0.279 0.071
+share 0.35 misfit 1277.6 r1 0.0900 r2 0.0702 sum 0.1602 tilt 84.58 dilA 0.99  ASAS-SN g share 0.366 BP 0.354 RP 0.352 depths 0.270 0.070
+share 0.40 misfit 1277.5 r1 0.0853 r2 0.0751 sum 0.1604 tilt 84.53 dilA 1.00  ASAS-SN g share 0.412 BP 0.404 RP 0.402 depths 0.273 0.070
+share 0.43 misfit 1278.2 r1 0.0832 r2 0.0787 sum 0.1618 tilt 84.48 dilA 0.99  ASAS-SN g share 0.450 BP 0.433 RP 0.431 depths 0.271 0.074
+share 0.46 misfit 1278.2 r1 0.0808 r2 0.0805 sum 0.1613 tilt 84.46 dilA 1.02  ASAS-SN g share 0.465 BP 0.461 RP 0.458 depths 0.274 0.072
+share 0.49 misfit 1277.9 r1 0.0782 r2 0.0822 sum 0.1604 tilt 84.48 dilA 1.00  ASAS-SN g share 0.503 BP 0.496 RP 0.493 depths 0.275 0.071
+share 0.52 misfit 1278.3 r1 0.0761 r2 0.0847 sum 0.1608 tilt 84.43 dilA 1.03  ASAS-SN g share 0.523 BP 0.523 RP 0.520 depths 0.273 0.069
+share 0.56 misfit 1278.6 r1 0.0734 r2 0.0879 sum 0.1614 tilt 84.49 dilA 0.99  ASAS-SN g share 0.580 BP 0.558 RP 0.555 depths 0.278 0.072
+share 0.60 misfit 1278.4 r1 0.0705 r2 0.0908 sum 0.1613 tilt 84.49 dilA 0.99  ASAS-SN g share 0.625 BP 0.597 RP 0.594 depths 0.275 0.073

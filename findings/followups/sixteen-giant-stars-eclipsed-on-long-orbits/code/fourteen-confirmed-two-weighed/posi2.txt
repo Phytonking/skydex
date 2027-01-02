@@ -1,0 +1,6 @@
+s01 passes 113 misfit without orbit 1505 with 49; light path 1.373 +- 0.012 mas, parallax 2.318 +- 0.008, extra scatter 0.006
+   asked for by masses and light shares: 1.387 +- 0.062 mas (sizes in suns and parallax + 0.03)
+   17 wrong dates: misfit 815 to 1505
+s03 passes 116 misfit without orbit 47 with 41; light path 0.035 +- 0.008 mas, parallax 0.910 +- 0.008, extra scatter 0.015
+   asked for by masses and light shares: 0.218 +- 0.044 mas (sizes in suns and parallax + 0.03)
+   17 wrong dates: misfit 42 to 47
