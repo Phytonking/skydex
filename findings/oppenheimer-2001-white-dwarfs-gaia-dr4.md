@@ -88,7 +88,7 @@ viewer_data:
 In 2001 astronomers found 38 faint dead stars moving quickly across the southern sky and proposed that they belong to the halo, the old, loose cloud of stars around the Galaxy. That mattered because such stars might make up part of the dark matter. Their distances were guesses from colour. Gaia has now measured them. Most of the stars are still fast. Fourteen are faster than almost any disc star; for the rest, speed alone does not decide.
 
 ## Methods
-We used the 2001 recipe. The 2001 authors had no speeds toward us for these stars, so each was assumed to have no motion out of the plane of the Galaxy, and its speed in the plane was measured from 35 km/s behind circular rotation. The limit of 94 km/s is the authors' own: twice the spread of old disc stars, chosen to exclude 95 per cent of them. We used their solar motion (10.0, 5.25, 7.17 km/s). With their distances and motions our code puts 36 of the 38 above the limit.
+We used the 2001 recipe. The 2001 authors had no speeds toward us for these stars, so each was assumed to have no motion out of the plane of the Galaxy, and its speed in the plane was measured from 35 km/s behind circular rotation. The limit of 94 km/s is the authors' own: twice the spread of old disc stars, chosen to exclude 95 per cent of them. The 2001 paper does not state the solar motion it used; we used (10.0, 5.25, 7.17 km/s), from Dehnen & Binney (1998). With their distances and motions our code puts 36 of the 38 above the limit.
 
 The 38 were matched to Gaia DR4 by carrying each Gaia position back to the 2001 epoch. All have parallaxes, with a median error of 0.7 per cent, and none has a RUWE above 1.4. The rule, set before matching, was that the test counts if DR4 answers for at least 30 stars.
 
