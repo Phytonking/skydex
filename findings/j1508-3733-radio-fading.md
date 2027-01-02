@@ -2,7 +2,7 @@
 id: j1508-3733-radio-fading
 name: "SDSS J150855.09+373329.7"
 short_description: "The centre of a nearby galaxy has faded in radio since 1987. A black hole may have torn a star apart there."
-claim: "Candidate decades-old radio transient in the nucleus of the post-starburst galaxy SDSS J150855.09+373329.7 (z = 0.029). It gave 39 ± 5 mJy at 4.85 GHz in 1986-1987 (GB6) and 14.7 mJy at 1.4 GHz in July 1994 (FIRST), but only about 1.35 ± 0.2 mJy at 3 GHz in 2017-2018 (VLASS) and 2.4 ± 0.2 mJy/beam at 1.37 GHz in 2020-2022 (RACS-mid). At 1.4 GHz and the same resolution it fell to 0.14 of its NVSS brightness, while 218 other sources in the field kept a ratio of 1 with a scatter of 0.07. We found no earlier report of this fading."
+claim: "Candidate decades-old radio transient in the nucleus of the post-starburst galaxy SDSS J150855.09+373329.7 (z = 0.029). It gave 39 ± 5 mJy at 4.85 GHz in 1986-1987 (GB6) and 14.7 mJy at 1.4 GHz in July 1994 (FIRST), but only about 1.35 ± 0.2 mJy at 3 GHz in 2017-2018 (VLASS) and 2.4 ± 0.2 mJy/beam at 1.37 GHz in 2020-2022 (RACS-mid). At 1.4 GHz and the same resolution it fell to 0.14 of its NVSS brightness, while 55 other sources within 1.5° kept a steady ratio, with a scatter of 0.07. We found no earlier report of this fading."
 claim_type: new discovery
 status: candidate
 kind: radio-transient-candidate
@@ -113,7 +113,7 @@ When a black hole tears a star apart, the debris can glow in radio for years. [F
 
 We compared the NVSS maps (1990s) with the RACS-mid maps (2020-2022) between declinations -40° and +49°, with RACS-mid blurred to the NVSS resolution. This source is one of 74 that dropped below a quarter of their NVSS brightness. We then read its values in other surveys.
 
-In a field 1.3° wide around it, 218 other NVSS peaks above 10 mJy have a scatter of 0.07 in their RACS-mid to NVSS ratio, and the lowest is 0.84 of the median. This source has 0.14.
+Within 1.5° of it, 55 other sources above 15 mJy have a scatter of 0.07 in their RACS-mid to NVSS ratio, and the lowest is 0.90 of the median. This source has 0.14. An earlier version of this card, and the AstroNote, gave 218 comparison sources. That was a counting mistake, because map pixels of the same source were counted more than once.
 
 ## Results
 
@@ -130,7 +130,7 @@ The surveys use different frequencies, so only the 1.4 GHz values can be compare
 
 **Place.** The FIRST and VLASS positions agree within 0.5" and lie on the nucleus of the galaxy. NVSS shows no other source within 5.5 arcmin above about 2 mJy, so the Green Bank value belongs to this one.
 
-**Galaxy.** It is a known post-starburst galaxy, called EAH09 in [French et al. 2015](https://doi.org/10.1088/0004-637X/801/1/1). Its SDSS spectrum (June 2003) has deep H-delta absorption and weak emission lines of the LINER type. Its stars have a mass of about 1.6 × 10¹⁰ Suns. The spread of their velocities (76 km/s) suggests a black hole of a few million Suns (estimated from the usual relation between the two), small enough to tear a star like the Sun apart.
+**Galaxy.** It is a known post-starburst galaxy, called EAH09 in [French et al. 2015](https://doi.org/10.1088/0004-637X/801/1/1). Its SDSS spectrum (June 2003) has deep H-delta absorption and weak emission lines of the LINER type. In the SDSS catalogue the hydrogen lines are as narrow as the others, so there is no sign of a broad component. Its stars have a mass of about 1.6 × 10¹⁰ Suns. The spread of their velocities (76 km/s) suggests a black hole of a few million Suns (estimated from the usual relation between the two), small enough to tear a star like the Sun apart.
 
 **Power.** The 1987 value corresponds to 3.9 × 10³⁹ erg/s at 4.85 GHz, about half of the maximum seen in FIRST J153350.8+272729.
 
