@@ -1,0 +1,41 @@
+ASASSN_V 1492 noise 0.0248 deepest point of curve at -1.49 min
+  BTJD   148.9 n  160 shift  +2.72 +- 0.96  primary only  +4.14 secondary only  +1.80
+  BTJD   274.8 n  187 shift  -1.61 +- 0.86  primary only  -2.56 secondary only  -0.50
+  BTJD   501.4 n  198 shift  -0.85 +- 0.49  primary only  -1.98 secondary only  +0.79
+  BTJD   638.1 n  247 shift  -2.17 +- 0.47  primary only  -2.14 secondary only  -1.84
+  BTJD   875.7 n  222 shift  -1.01 +- 0.36  primary only  -2.03 secondary only  +0.77
+  BTJD   992.1 n  226 shift  -1.96 +- 0.57  primary only  -2.35 secondary only  -2.26
+  BTJD  1255.4 n  133 shift  -1.51 +- 0.33  primary only  -2.10 secondary only  -0.56
+  BTJD  1362.3 n  119 shift  -3.05 +- 1.14  primary only  -4.37 secondary only  -1.63
+ASASSN_g 8011 noise 0.0279 deepest point of curve at 0.37 min
+  BTJD  1296.7 n  333 shift  -0.35 +- 0.32  primary only  -0.75 secondary only  -0.24
+  BTJD  1393.4 n  226 shift  -2.22 +- 0.61  primary only  -1.13 secondary only  -3.18
+  BTJD  1614.7 n  549 shift  -0.00 +- 0.43  primary only  -0.06 secondary only  -0.39
+  BTJD  1732.7 n  677 shift  -1.68 +- 0.42  primary only  -2.08 secondary only  -1.03
+  BTJD  1984.7 n  276 shift  -1.58 +- 0.41  primary only  -1.70 secondary only  -1.33
+  BTJD  2100.1 n  351 shift  +0.20 +- 0.22  primary only  +0.48 secondary only  -0.01
+  BTJD  2339.2 n  340 shift  -3.30 +- 0.32  primary only  -4.24 secondary only  -2.50
+  BTJD  2458.8 n  546 shift  -0.88 +- 0.41  primary only  -2.52 secondary only  -0.10
+  BTJD  2534.6 n   70 shift  +1.61 +- 1.12  primary only  +2.41 secondary only  +0.57
+  BTJD  2693.1 n  374 shift  -3.26 +- 0.54  primary only  -3.87 secondary only  -2.27
+  BTJD  2811.2 n  699 shift  -0.58 +- 0.36  primary only  -1.09 secondary only  -0.26
+  BTJD  2895.7 n   59 shift  +1.97 +- 0.90  primary only  +3.27 secondary only  +0.51
+  BTJD  3074.2 n  264 shift  -0.66 +- 0.70  primary only  +0.04 secondary only  -2.51
+  BTJD  3187.3 n  357 shift  -1.72 +- 0.43  primary only  -0.93 secondary only  -3.02
+  BTJD  3269.7 n   42 shift  -0.42 +- 1.28  primary only  -0.42 secondary only  -2.06
+  BTJD  3440.5 n  302 shift  +1.27 +- 0.36  primary only  +1.24 secondary only  +1.16
+  BTJD  3537.5 n  584 shift  -1.22 +- 0.48  primary only  -1.58 secondary only  -1.05
+  BTJD  3635.2 n   79 shift  +0.06 +- 1.28  primary only  +0.23 secondary only  -5.33
+  BTJD  3796.6 n  323 shift  +3.27 +- 0.61  primary only  +3.47 secondary only  +2.97
+  BTJD  3898.1 n  520 shift  +4.62 +- 0.53  primary only  +5.66 secondary only  +3.59
+  BTJD  3992.0 n   80 shift  +3.32 +- 2.06  primary only  +4.74 secondary only  -0.37
+  BTJD  4156.7 n  475 shift  +6.25 +- 0.25  primary only  +6.09 secondary only  +6.40
+  BTJD  4271.0 n  443 shift  +6.26 +- 0.26  primary only  +5.99 secondary only  +6.45
+  BTJD  4359.2 n   42 shift  +5.76 +- 1.04  primary only  +2.88 secondary only  +6.99
+ZTF_g 91 noise 0.0171 deepest point of curve at -0.37 min
+  BTJD  1281.0 n   46 shift  -0.23 +- 0.42  primary only  +0.37 secondary only  -1.11
+  BTJD  2044.7 n   45 shift  -0.55 +- 0.41  primary only  -1.41 secondary only  +0.13
+Gaia_G 76 noise 0.0220 deepest point of curve at -1.49 min
+  BTJD  1003.3 n   19 shift  +1.62 +- 1.74  primary only  +2.72 secondary only  -0.18
+  BTJD  1538.4 n   37 shift  -3.26 +- 1.27  primary only  -3.26 secondary only  -5.08
+  BTJD  1718.3 n   20 shift  -1.35 +- 0.99  primary only  -1.76 secondary only  -1.16

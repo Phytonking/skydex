@@ -1,0 +1,14 @@
+curve: primary depth 0.77 mag secondary 0.69
+ASAS3 2003.9 n   83 shift   +15.5 +- 1.8 min (or -355.9) size 0.96, next best clock worse by 198.9
+ASAS3 2005.8 n   72 shift   +16.0 +- 1.8 min (or -355.4) size 1.02, next best clock worse by 236.0
+ASAS3 2008.4 n  160 shift    +5.0 +- 1.3 min (or -366.4) size 1.02, next best clock worse by 354.5
+DASCH 1899.3 n   52 shift   -42.0 +- 3.1 min (or +329.4) size 1.05, next best clock worse by 34.3
+DASCH 1911.2 n   71 shift   -46.5 +- 8.9 min (or +324.9) size 0.99, next best clock worse by 37.6
+DASCH 1927.1 n   96 shift   -37.0 +- 3.3 min (or +334.4) size 0.94, next best clock worse by 70.4
+DASCH 1932.1 n  189 shift  +335.0 +- 3.0 min (or -36.4) size 0.71, next best clock worse by 104.9
+DASCH 1937.8 n  135 shift   -29.0 +- 2.0 min (or +342.4) size 0.89, next best clock worse by 158.9
+DASCH 1942.3 n  121 shift  +340.0 +- 6.6 min (or -31.4) size 0.63, next best clock worse by 25.4
+DASCH 1947.6 n  123 shift   -32.5 +- 3.2 min (or +338.9) size 1.00, next best clock worse by 87.2
+DASCH 1951.4 n   46 shift  +332.0 +- 11.4 min (or -39.4) size 0.54, next best clock worse by 12.1
+DASCH 1973.5 n   75 shift    +7.5 +- 7.3 min (or -363.9) size 0.93, next best clock worse by 19.8
+DASCH 1984.0 n  241 shift   +28.0 +- 2.8 min (or -343.4) size 0.81, next best clock worse by 110.2

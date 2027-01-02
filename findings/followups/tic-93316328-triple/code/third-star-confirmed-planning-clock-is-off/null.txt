@@ -1,0 +1,9 @@
+real data on this grid: gain 66.8 at 419 d
+no wave, 160 sets: gain median 14.0 max 24.3 min 8.1; found within 5% of 422: 3, 200: 2, 132: 17
+planted 422 d, 40 sets: gain median 99.9 max 134.3 min 58.4; found within 5% of 422: 40, 200: 0, 132: 0
+planted 200.2 d, 40 sets: gain median 93.9 max 133.7 min 48.6; found within 5% of 422: 0, 200: 40, 132: 0
+planted 131.6 d, 40 sets: gain median 107.6 max 149.5 min 73.8; found within 5% of 422: 0, 200: 0, 132: 40
+
+real	0m52.606s
+user	6m48.271s
+sys	0m0.124s

@@ -1,0 +1,17 @@
+linear         ASAS-SN after Aug 2019: chi2 577 (own zero point 450) of 109 | mean miss since mid-Oct 2024 +5.77, in 2026 +7.67 +- 0.44 min
+quadratic      ASAS-SN after Aug 2019: chi2 229 (own zero point 208) of 109 | mean miss since mid-Oct 2024 +2.06, in 2026 +2.67 +- 0.44 min
+best draw      ASAS-SN after Aug 2019: chi2 156 (own zero point 153) of 109 | mean miss since mid-Oct 2024 -1.43, in 2026 -1.82 +- 0.44 min
+archive refit  ASAS-SN after Aug 2019: chi2 295 (own zero point 256) of 109 | mean miss since mid-Oct 2024 +3.55, in 2026 +4.68 +- 0.44 min
+look-back: predict the year after each cut, mean miss (min)
+  cut 2900:  all4 -0.9, all5 +1.4, last6y2 +0.5, last4y2 +0.3, last3y1 +0.9 | (+-0.5)
+  cut 3300:  all4 -3.0, all5 +2.0, last6y2 -1.2, last4y2 +1.1, last3y1 +0.3 | (+-0.5)
+  cut 3650:  all4 +0.5, all5 +3.7, last6y2 +0.3, last4y2 +0.5, last3y1 +1.1 | (+-0.5)
+  cut 4050:  all4 -1.1, all5 -0.2, last6y2 -0.0, last4y2 -1.1, last3y1 +1.0 | (+-0.4)
+primary eclipses, minutes after the finding's linear clock
+  2027-01-11 08:41 4416.8557 recipes +6.9 +6.4 +6.6 +8.1 +7.6 | finding: quadratic +6.4 best +9.0 archive +0.8
+  2027-03-04 11:00 4468.9505 recipes +8.8 +8.2 +8.5 +10.2 +9.5 | finding: quadratic +6.8 best +11.4 archive +2.4
+  2027-04-25 00:55 4520.5295 recipes +10.6 +9.9 +10.3 +12.3 +11.3 | finding: quadratic +7.3 best +13.3 archive +4.0
+  2027-06-15 14:50 4572.1085 recipes +11.7 +10.8 +11.4 +13.6 +12.3 | finding: quadratic +7.7 best +14.5 archive +4.8
+  2027-08-06 04:45 4623.6875 recipes +12.1 +11.0 +11.8 +14.2 +12.7 | finding: quadratic +8.2 best +15.0 archive +4.9
+  2027-09-26 18:38 4675.2665 recipes +11.9 +10.6 +11.6 +14.3 +12.4 | finding: quadratic +8.6 best +14.9 archive +4.4
+  2027-11-17 08:31 4726.8456 recipes +11.3 +9.7 +11.0 +14.0 +11.8 | finding: quadratic +9.1 best +14.4 archive +3.4

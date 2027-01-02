@@ -1,0 +1,10 @@
+ground stretches 199 TESS 39
+ground drift order 3 extra scatter 1.62: no wave 259.2 | best P 419.3 d 188.3 | next 989.8 d 235.9 | at 422: 188.3 200: 235.9 132: 252.4
+ground drift order 4 extra scatter 1.61: no wave 257.8 | best P 419.3 d 186.9 | next 196.2 d 234.1 | at 422: 186.9 200: 234.1 132: 251.2
+ground drift order 5 extra scatter 1.62: no wave 253.6 | best P 419.3 d 186.0 | next 196.2 d 229.2 | at 422: 186.0 200: 229.2 132: 246.0
+ground drift order 6 extra scatter 1.62: no wave 252.5 | best P 419.3 d 185.2 | next 196.2 d 228.2 | at 422: 185.2 200: 228.2 132: 245.1
+TESS drift order 2 extra scatter 0.00: no wave 308.4 | best P 199.2 d 6.3 | next 131.3 d 7.7 | at 422: 8.0 200: 6.3 132: 7.7
+both drift order 3 extra scatter 1.41: no wave 325.6 | best P 419.3 d 226.6 | next 196.2 d 288.0 | at 422: 226.6 200: 288.0 132: 320.2
+both drift order 4 extra scatter 1.40: no wave 323.7 | best P 419.3 d 225.6 | next 196.2 d 284.9 | at 422: 225.6 200: 284.9 132: 319.4
+both drift order 5 extra scatter 1.40: no wave 316.0 | best P 419.3 d 224.6 | next 196.2 d 278.9 | at 422: 224.6 200: 278.9 132: 309.7
+both drift order 6 extra scatter 1.41: no wave 314.7 | best P 419.3 d 223.8 | next 196.2 d 277.7 | at 422: 223.8 200: 277.7 132: 308.6

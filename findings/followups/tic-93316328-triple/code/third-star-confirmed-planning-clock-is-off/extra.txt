@@ -1,0 +1,28 @@
+2026 camera bA n 149 clock +7.2 +- 0.4 min off linear
+2026 camera bC n 119 clock +7.4 +- 0.4 min off linear
+2026 camera bE n 70 clock +8.8 +- 0.6 min off linear
+2026 camera bF n 45 clock +8.5 +- 0.7 min off linear
+2026 camera bG n 62 clock +7.5 +- 0.6 min off linear
+2026 camera bi n 54 clock +7.5 +- 0.6 min off linear
+2026 camera bk n 71 clock +7.2 +- 0.6 min off linear
+2026 camera bm n 43 clock +5.9 +- 0.6 min off linear
+2026 camera bn n 36 clock +7.8 +- 0.7 min off linear
+2026 camera bo n 47 clock +8.2 +- 0.7 min off linear
+2026 camera bq n 69 clock +8.8 +- 0.5 min off linear
+2026 camera br n 51 clock +7.6 +- 0.5 min off linear
+2026 camera bs n 75 clock +7.2 +- 0.4 min off linear
+2026 camera cB n 39 clock +8.0 +- 1.1 min off linear
+year survey seen error | parabola of 1995-2026 | finding's refit without the wave (min, zero at 2019.5)
+1899.3 DASCH -42.0 +- 3.7 | +1061.9 | +926.8
+1911.2 DASCH -46.5 +- 9.1 | +861.0 | +754.4
+1927.1 DASCH -37.0 +- 3.9 | +624.5 | +550.9
+1932.1 DASCH -36.4 +- 3.6 | +558.7 | +494.2
+1937.8 DASCH -29.0 +- 2.9 | +486.9 | +432.2
+1942.3 DASCH -31.4 +- 6.9 | +434.7 | +387.0
+1947.6 DASCH -32.5 +- 3.7 | +376.1 | +336.3
+1951.4 DASCH -39.4 +- 11.6 | +336.6 | +302.0
+1973.5 DASCH +7.5 +- 7.5 | +151.4 | +140.2
+1984.0 DASCH +28.0 +- 3.5 | +88.7 | +84.7
+2003.9 ASAS3 +15.5 +- 2.7 | +15.3 | +17.7
+2005.8 ASAS3 +16.0 +- 2.7 | +11.3 | +13.9
+2008.4 ASAS3 +5.0 +- 2.4 | +6.8 | +9.4

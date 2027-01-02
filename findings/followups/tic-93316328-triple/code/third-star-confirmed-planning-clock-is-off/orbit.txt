@@ -1,0 +1,12 @@
+finding, best draw: size 118.9 s, angle 299.1 deg, P 420.04; median P 422.20, e .342; periastron 1054
+ground drift 3: P 420.2 +- 4.1 d, size 105 +- 14 s, angle 304 +- 28 deg, periastron 1084 +- 35, chi2 193.7 of 199
+ground drift 5: P 419.9 +- 3.9 d, size 103 +- 12 s, angle 301 +- 28 deg, periastron 1083 +- 33, chi2 190.8 of 199
+both drift 3: P 418.6 +- 2.8 d, size 105 +- 9 s, angle 287 +- 26 deg, periastron 1068 +- 34, chi2 198.6 of 238
+   survey zero points against G: {'T': -1.82, 'V': -2.1, 'g': -2.19, 'z': -1.71} min
+both drift 5: P 418.6 +- 4.6 d, size 102 +- 8 s, angle 280 +- 37 deg, periastron 1066 +- 53, chi2 196.4 of 238
+   survey zero points against G: {'T': -1.96, 'V': -1.92, 'g': -2.35, 'z': -1.73} min
+ground, nothing of the wave fitted, finding orbit: chi2 203.4 of 199
+ground, nothing of the wave fitted, same, mirrored: chi2 501.1 of 199
+ground, nothing of the wave fitted, no wave: chi2 257.9 of 199
+same orbit at 48 wrong dates: chi2 193.8 to 498.2, median 384.6
+dates that do as well as 203.4: [-42, -34, -26] days off; best of those more than 60 d off: 236.8

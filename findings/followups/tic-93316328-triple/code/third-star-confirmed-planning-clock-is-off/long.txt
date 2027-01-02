@@ -1,0 +1,17 @@
+1890-2026 order 1 chi2 767 of 62 worst 38 min
+1890-2026 order 2 chi2 461 of 62 worst 33 min period change -2.41e-11 d per cycle
+1890-2026 order 3 chi2 388 of 62 worst 24 min
+1995-2026 order 1 chi2 208 of 52 worst 16 min
+1995-2026 order 2 chi2 37 of 52 worst 9 min period change 2.07e-10 d per cycle
+1995-2026 order 3 chi2 25 of 52 worst 7 min
+1995-2022 order 1 chi2 61 of 40 worst 9 min
+1995-2022 order 2 chi2 23 of 40 worst 8 min period change 1.59e-10 d per cycle
+1995-2022 order 3 chi2 18 of 40 worst 7 min
+average period between dates, seconds against today's .51579012 d
+  1888-1949: +0.0224 +- 0.0082 s (7 points)
+  1949-1990: +0.1736 +- 0.0296 s (3 points)
+  1983-2000: +0.0131 +- 0.0277 s (5 points)
+  1995-2009: -0.1689 +- 0.0221 s (15 points)
+  2003-2015: -0.2006 +- 0.0583 s (9 points)
+  2015-2024: -0.0003 +- 0.0160 s (26 points)
+  2024-2027: +0.2241 +- 0.0527 s (11 points)

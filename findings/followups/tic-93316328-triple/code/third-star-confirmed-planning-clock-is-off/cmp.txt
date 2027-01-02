@@ -1,0 +1,27 @@
+their linear clock minus ours -1.374 to -1.369 min
+TESS sector 14 BTJD 1695.7: off linear clock +1.03 min | quadratic +1.14 best +1.10 archive +1.33
+TESS sector 40 BTJD 2404.8: off linear clock -0.43 min | quadratic -0.65 best -0.37 archive +0.76
+TESS sector 54 BTJD 2782.9: off linear clock -1.02 min | quadratic -0.69 best -0.98 archive -0.32
+TESS sector 81 BTJD 3520.3: off linear clock +1.09 min | quadratic +1.05 best +1.12 archive -0.53
+season clock minus linear clock, and the three curves (min)
+  BTJD 1733 seen -0.30 +- 0.42 | quadratic +0.99 best +0.35 archive +0.67
+  BTJD 1985 seen -0.20 +- 0.41 | quadratic +0.15 best -0.29 archive +0.58
+  BTJD 2100 seen +1.58 +- 0.22 | quadratic -0.15 best +0.35 archive +1.41
+  BTJD 2339 seen -1.93 +- 0.32 | quadratic -0.58 best -2.37 archive -1.21
+  BTJD 2459 seen +0.50 +- 0.41 | quadratic -0.69 best +0.38 archive +1.54
+  BTJD 2535 seen +2.98 +- 1.12 | quadratic -0.73 best +0.31 archive +1.45
+  BTJD 2693 seen -1.89 +- 0.54 | quadratic -0.74 best -2.57 archive -1.56
+  BTJD 2811 seen +0.79 +- 0.36 | quadratic -0.67 best -0.14 archive +0.50
+  BTJD 2896 seen +3.34 +- 0.91 | quadratic -0.58 best +1.42 archive +1.95
+  BTJD 3074 seen +0.71 +- 0.70 | quadratic -0.29 best -0.62 archive -0.45
+  BTJD 3187 seen -0.34 +- 0.43 | quadratic -0.03 best +0.05 archive -0.42
+  BTJD 3270 seen +0.95 +- 1.28 | quadratic +0.18 best +2.56 archive +1.82
+  BTJD 3440 seen +2.65 +- 0.36 | quadratic +0.75 best +2.57 archive +1.26
+  BTJD 3538 seen +0.15 +- 0.48 | quadratic +1.12 best +1.13 archive -0.67
+  BTJD 3635 seen +1.43 +- 1.28 | quadratic +1.54 best +3.65 archive +1.02
+  BTJD 3797 seen +4.64 +- 0.61 | quadratic +2.33 best +6.26 archive +2.93
+  BTJD 3898 seen +5.99 +- 0.53 | quadratic +2.88 best +5.06 archive +1.15
+  BTJD 3992 seen +4.69 +- 2.06 | quadratic +3.43 best +4.88 archive +0.10
+  BTJD 4157 seen +7.62 +- 0.25 | quadratic +4.49 best +9.83 archive +3.83
+  BTJD 4271 seen +7.63 +- 0.26 | quadratic +5.30 best +9.80 archive +3.04
+  BTJD 4359 seen +7.13 +- 1.04 | quadratic +5.97 best +8.70 archive +1.19
