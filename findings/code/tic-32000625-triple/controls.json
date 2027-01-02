@@ -1,0 +1,14 @@
+{
+  "linear_clock": {
+    "jitter_min": 0.2875322374465221,
+    "sector_min": 2.437622298207688,
+    "split_min": 0.21207433922526972
+  },
+  "ln_evidence_light_time_only_minus_triple": -0.05176944214038315,
+  "draws_weighed": 600,
+  "effective_draws": 262.2641274794823,
+  "ln_ratio_range": [
+    -4.543497428927367,
+    2.638909558418163
+  ]
+}
