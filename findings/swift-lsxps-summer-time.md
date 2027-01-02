@@ -240,7 +240,7 @@ Anyone matching LSXPS detection times with other data to better than two hours, 
 A written rule for comparing time columns was run first on 40,000 rows of this table. It set this case aside, because the catalogue authors' own page shows the same date. The counts over all rows were made after that run.
 
 - We do not know how the offset arises.
-- The downloadable files and programming interface at swift.ac.uk were not opened.
+- The downloadable Sources table at swift.ac.uk carries the same shift: in its first 1,855 rows, all 1,310 summer dates are one hour late and all 545 winter dates agree. The programming interface gave the same shift for 22 sources. The other downloadable tables were not opened.
 - The transient, dataset and detection tables were not examined.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
