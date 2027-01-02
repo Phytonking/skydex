@@ -8372,6 +8372,10 @@
       "at": "2026-12-27T21:12:09Z",
       "sha": "d9bf7aa"
     },
+    "hidden-third-stars-calm-pairs": {
+      "at": "2027-01-02T17:31:00Z",
+      "sha": "c3b3633"
+    },
     "hidden-third-stars-close-pairs": {
       "at": "2027-01-02T15:36:07Z",
       "sha": "d88f4ea"
@@ -34009,7 +34013,9 @@
     "6914": "/dso0877-kuiper-belt-tno-2014-2023#followup-locked-in-5-3-resonance",
     "6915": "/dso0229-tilted-scattered-tno-2009-2018#followup-stable-for-100-million-years",
     "6916": "/dso0235-polar-orbit-tno-2013-2022#followup-hundred-million-year-orbit",
-    "6917": "/gaia-dr4-velocity-flag-false-alarms-faint-stars"
+    "6917": "/gaia-dr4-velocity-flag-false-alarms-faint-stars",
+    "6918": "/hidden-third-stars-calm-pairs",
+    "6919": "/2000-co114"
   },
   "verifications": {
     "jws059": [
