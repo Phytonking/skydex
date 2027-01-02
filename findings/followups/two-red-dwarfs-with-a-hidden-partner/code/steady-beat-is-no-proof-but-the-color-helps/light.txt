@@ -1,0 +1,54 @@
+J1150+5218 period 0.2034706 d (0.2034704 to 0.2034708) DESI at BTJD 2309.73154
+   Gaia G    141 points, egg wave 7.2%, next dip minus other dip +4.1 +- 0.5%, racing-away peak minus other peak -5.4 +- 0.5%
+   Gaia BP   111 points, egg wave 5.5%, next dip minus other dip -10.1 +- 9.5%, racing-away peak minus other peak -1.4 +- 11.5%
+   Gaia RP    87 points, egg wave 8.0%, next dip minus other dip +2.8 +- 2.4%, racing-away peak minus other peak -3.6 +- 2.8%
+   ZTF g     642 points, egg wave 5.4%, next dip minus other dip -5.5 +- 2.8%, racing-away peak minus other peak -10.8 +- 2.8%
+   ZTF r     899 points, egg wave 7.1%, next dip minus other dip +4.8 +- 0.9%, racing-away peak minus other peak -6.9 +- 0.9%
+   ZTF i     205 points, egg wave 7.2%, next dip minus other dip +3.8 +- 0.7%, racing-away peak minus other peak -6.1 +- 0.7%
+   DESI at -0.035 turn before the peak; red light together: next dip is +4.08 +- 0.36%
+J1734+1347 period 0.1407821 d (0.1407819 to 0.1407823) DESI at BTJD 2730.93286
+   Gaia G    129 points, egg wave 5.5%, next dip minus other dip +2.2 +- 0.7%, racing-away peak minus other peak -0.9 +- 0.7%
+   Gaia BP   115 points, egg wave 4.6%, next dip minus other dip -26.9 +- 17.2%, racing-away peak minus other peak -32.8 +- 15.5%
+   Gaia RP   107 points, egg wave 4.0%, next dip minus other dip -3.2 +- 4.9%, racing-away peak minus other peak -2.7 +- 4.3%
+   ZTF g     387 points, egg wave 2.2%, next dip minus other dip +6.9 +- 3.3%, racing-away peak minus other peak +1.2 +- 3.0%
+   ZTF r    1029 points, egg wave 4.8%, next dip minus other dip -0.1 +- 1.4%, racing-away peak minus other peak +1.7 +- 1.3%
+   DESI at 0.115 turn before the peak; red light together: next dip is +1.65 +- 0.61%
+J1041+5004 period 0.0933459 d (0.0933458 to 0.0933459) DESI at BTJD 2629.80449
+   Gaia G    136 points, egg wave 15.5%, next dip minus other dip -3.6 +- 0.6%, racing-away peak minus other peak -2.3 +- 0.5%
+   Gaia BP   113 points, egg wave 21.9%, next dip minus other dip +22.0 +- 13.5%, racing-away peak minus other peak -15.3 +- 13.4%
+   Gaia RP    87 points, egg wave 12.8%, next dip minus other dip +2.3 +- 4.4%, racing-away peak minus other peak -4.5 +- 4.4%
+   ZTF g     496 points, egg wave 16.6%, next dip minus other dip -11.7 +- 4.6%, racing-away peak minus other peak -3.1 +- 3.2%
+   ZTF r    1096 points, egg wave 18.5%, next dip minus other dip -3.4 +- 0.9%, racing-away peak minus other peak -1.5 +- 0.7%
+   ZTF i     124 points, egg wave 14.1%, next dip minus other dip -2.9 +- 1.1%, racing-away peak minus other peak -4.5 +- 1.1%
+   DESI at 0.116 turn before the peak; red light together: next dip is -3.36 +- 0.44%
+J1618+5604 period 0.1018891 d (0.1018891 to 0.1018891) DESI at BTJD 2333.89604
+   Gaia G     62 points, egg wave 9.2%, next dip minus other dip -1.3 +- 0.6%, racing-away peak minus other peak -0.6 +- 0.9%
+   Gaia BP    54 points, egg wave 10.0%, next dip minus other dip +14.2 +- 23.1%, racing-away peak minus other peak -8.4 +- 27.7%
+   Gaia RP    52 points, egg wave 8.3%, next dip minus other dip -4.7 +- 4.5%, racing-away peak minus other peak -2.4 +- 5.4%
+   ZTF g    1137 points, egg wave 9.4%, next dip minus other dip +2.9 +- 2.4%, racing-away peak minus other peak -2.0 +- 2.1%
+   ZTF r    1742 points, egg wave 10.7%, next dip minus other dip -2.1 +- 0.5%, racing-away peak minus other peak -1.1 +- 0.5%
+   ZTF i     313 points, egg wave 8.9%, next dip minus other dip -0.9 +- 0.7%, racing-away peak minus other peak -2.3 +- 0.6%
+   DESI at 0.088 turn before the peak; red light together: next dip is -1.55 +- 0.35%
+J1248+5408 period 0.1490339 d (0.1490338 to 0.1490340) DESI at BTJD 2712.69249
+   Gaia G    108 points, egg wave 6.3%, next dip minus other dip +1.9 +- 0.5%, racing-away peak minus other peak -4.5 +- 0.5%
+   Gaia BP    72 points, egg wave 3.8%, next dip minus other dip +3.5 +- 4.4%, racing-away peak minus other peak -12.9 +- 5.2%
+   Gaia RP    70 points, egg wave 7.1%, next dip minus other dip +1.0 +- 1.4%, racing-away peak minus other peak -5.7 +- 1.4%
+   ZTF g     720 points, egg wave 4.2%, next dip minus other dip +3.4 +- 0.9%, racing-away peak minus other peak +0.4 +- 0.9%
+   ZTF r     799 points, egg wave 7.2%, next dip minus other dip +3.9 +- 0.7%, racing-away peak minus other peak -2.8 +- 0.6%
+   ZTF i     209 points, egg wave 7.1%, next dip minus other dip +0.7 +- 0.4%, racing-away peak minus other peak -1.3 +- 0.5%
+   DESI at -0.016 turn before the peak; red light together: next dip is +1.72 +- 0.29%
+J0308-0054 period 0.1859597 d (0.1859597 to 0.1859598) DESI at BTJD 2568.76308
+   Gaia G     74 points, egg wave 13.1%, next dip minus other dip -4.2 +- 0.6%, racing-away peak minus other peak -0.7 +- 0.5%
+   Gaia BP    62 points, egg wave 16.6%, next dip minus other dip +3.1 +- 6.6%, racing-away peak minus other peak -0.2 +- 5.4%
+   Gaia RP    60 points, egg wave 12.8%, next dip minus other dip -6.0 +- 2.9%, racing-away peak minus other peak -3.0 +- 2.5%
+   ZTF g     443 points, egg wave 17.2%, next dip minus other dip +3.3 +- 1.6%, racing-away peak minus other peak +0.6 +- 1.2%
+   ZTF r     454 points, egg wave 15.8%, next dip minus other dip -5.5 +- 0.6%, racing-away peak minus other peak -1.3 +- 0.5%
+   ZTF i     101 points, egg wave 12.5%, next dip minus other dip -7.1 +- 0.8%, racing-away peak minus other peak -0.7 +- 0.7%
+   DESI at -0.017 turn before the peak; red light together: next dip is -5.36 +- 0.35%
+J1021+0753 period 0.0956314 d (0.0956313 to 0.0956315) DESI at BTJD 2689.62827
+   Gaia G     63 points, egg wave 7.9%, next dip minus other dip +0.2 +- 0.9%, racing-away peak minus other peak +0.7 +- 0.9%
+   Gaia BP    55 points, egg wave 23.0%, next dip minus other dip -9.7 +- 37.9%, racing-away peak minus other peak +16.8 +- 35.1%
+   Gaia RP    54 points, egg wave 8.8%, next dip minus other dip -2.7 +- 5.1%, racing-away peak minus other peak +4.3 +- 4.8%
+   ZTF g      94 points, egg wave 7.2%, next dip minus other dip +1.1 +- 8.8%, racing-away peak minus other peak +14.0 +- 10.5%
+   ZTF r     318 points, egg wave 8.1%, next dip minus other dip -3.6 +- 3.7%, racing-away peak minus other peak -5.0 +- 3.1%
+   DESI at -0.014 turn before the peak; red light together: next dip is -0.11 +- 0.86%

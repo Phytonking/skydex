@@ -1,0 +1,32 @@
+the seven: wave twice per orbit
+J1150+5218           146.499 min: green 5.2+-1.0%, red 7.5+-0.3%, near infrared 7.6+-0.4% | green/red 0.70 +- 0.14
+   once per orbit    292.998 min: green 1.2+-1.0%, red 4.7+-0.4%, near infrared 4.8+-0.6% | green/red 0.26 +- 0.20
+J1734+1347           101.363 min: green 2.1+-0.9%, red 5.2+-0.4%, near infrared - | green/red 0.40 +- 0.18
+J1041+5004           67.209 min: green 15.4+-1.1%, red 18.5+-0.3%, near infrared 14.6+-0.4% | green/red 0.83 +- 0.06
+J1618+5604           73.360 min: green 10.0+-0.7%, red 10.7+-0.2%, near infrared 8.7+-0.2% | green/red 0.94 +- 0.07
+J1248+5408           107.304 min: green 4.3+-0.3%, red 7.0+-0.2%, near infrared 7.2+-0.2% | green/red 0.61 +- 0.05
+   once per orbit    214.609 min: green 2.7+-0.3%, red 2.5+-0.3%, near infrared 2.0+-0.5% | green/red 1.10 +- 0.19
+J0308-0054           133.891 min: green 16.6+-0.5%, red 15.5+-0.2%, near infrared 12.6+-0.4% | green/red 1.07 +- 0.03
+   once per orbit    267.782 min: green -0.2+-1.0%, red 1.2+-0.8%, near infrared 2.9+-1.3% | green/red -0.19 +- 0.82
+J1021+0753           68.855 min: green 4.1+-2.9%, red 8.4+-1.2%, near infrared - | green/red 0.49 +- 0.35
+comparison stars
+1963420561093882368  130.021 min: green 10.5+-0.3%, red 10.4+-0.1%, near infrared 7.4+-0.3% | green/red 1.01 +- 0.03
+      Gaia scores: stretched 0.439, spots 0.432, eclipsing 0.038
+507285188704431872   147.575 min: green 8.1+-0.6%, red 6.9+-0.2%, near infrared 4.9+-0.5% | green/red 1.17 +- 0.09
+      Gaia scores: stretched 0.623, spots 0.477, eclipsing 0.031
+1380807766345093632  182.416 min: green 3.8+-0.1%, red 3.7+-0.1%, near infrared 3.1+-0.1% | green/red 1.03 +- 0.04
+      Gaia scores: stretched 0.273, spots 0.727, eclipsing 0.083
+1834123044541874176  86.801 min: green 7.8+-0.4%, red 8.4+-0.1%, near infrared 8.4+-0.3% | green/red 0.92 +- 0.05
+      Gaia scores: stretched 0.183, spots 0.239, eclipsing 0.009
+3085740080112317440  129.551 min: green 4.9+-0.7%, red 4.2+-0.1%, near infrared - | green/red 1.16 +- 0.18
+      Gaia scores: stretched 0.022, spots 0.797, eclipsing 0.001
+1944557305242526848  160.041 min: green 3.0+-0.4%, red 4.4+-0.1%, near infrared - | green/red 0.66 +- 0.09
+      Gaia scores: stretched 5.334, spots 0.096, eclipsing 0.795
+402816495836601856   194.721 min: green -7.8+-0.3%, red 6.9+-0.2%, near infrared 2.8+-0.5% | green/red -1.13 +- 0.05
+      Gaia scores: stretched 0.193, spots 0.063, eclipsing 0.633
+1613395260628589952  124.884 min: green 5.7+-0.2%, red 5.9+-0.1%, near infrared 4.6+-0.1% | green/red 0.97 +- 0.04
+      Gaia scores: stretched 0.008, spots 0.868, eclipsing 0.008
+4288206918711553792  99.462 min: green 2.0+-0.3%, red 2.9+-0.2%, near infrared - | green/red 0.67 +- 0.09
+      Gaia scores: stretched 0.401, spots 0.117, eclipsing 0.016
+442676197527494784   215.052 min: green 3.5+-0.3%, red 2.7+-0.1%, near infrared 2.3+-0.4% | green/red 1.28 +- 0.13
+      Gaia scores: stretched 0.098, spots 0.670, eclipsing 0.027

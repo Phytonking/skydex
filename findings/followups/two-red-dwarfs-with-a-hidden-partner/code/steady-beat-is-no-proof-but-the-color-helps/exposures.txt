@@ -1,0 +1,7 @@
+J1150+5218 sv2-bright-5628 exposure 83422 start MJD 59309.22608, 301 s, speed 238.8 +- 3.5 km/s, warning flag 0; finding 232.5
+J1734+1347 main-dark-32276 exposure 137380 start MJD 59730.42167, 1008 s, speed 210.3 +- 2.3 km/s, warning flag 8; finding 212.6
+J1041+5004 main-bright-5944 exposure 122763 start MJD 59629.29564, 620 s, speed 235.1 +- 2.1 km/s, warning flag 0; finding 226.3
+J1618+5604 sv3-backup-10159 exposure 86509 start MJD 59333.39238, 222 s, speed 238.7 +- 3.7 km/s, warning flag 0; finding 226.4
+J1248+5408 main-bright-11158 exposure 134434 start MJD 59712.18517, 933 s, speed 195.8 +- 0.8 km/s, warning flag 0; finding 198.1
+J0308-0054 main-bright-23202 exposure 114749 start MJD 59568.24952, 1534 s, speed 221.9 +- 0.9 km/s, warning flag 0; finding 232.2
+J1021+0753 main-bright-27537 exposure 130957 start MJD 59689.12155, 446 s, speed 379.0 +- 4.6 km/s, warning flag 0; finding 381.7

@@ -1,0 +1,29 @@
+J1150+5218           cycle 146.4989 min, 8 stretches, wander 0.027 of a cycle (largest 0.049, own error 0.015), wave 7.5%, strongest/weakest 1.6, strength 334
+J1734+1347           cycle 101.3634 min, 8 stretches, wander 0.034 of a cycle (largest 0.080, own error 0.023), wave 5.3%, strongest/weakest 1.5, strength 177
+J1041+5004           cycle 67.2090 min, 9 stretches, wander 0.014 of a cycle (largest 0.027, own error 0.005), wave 17.8%, strongest/weakest 1.3, strength 594
+J1618+5604           cycle 73.3601 min, 9 stretches, wander 0.012 of a cycle (largest 0.029, own error 0.008), wave 10.7%, strongest/weakest 1.2, strength 893
+J1248+5408           cycle 107.3045 min, 8 stretches, wander 0.012 of a cycle (largest 0.020, own error 0.011), wave 6.4%, strongest/weakest 1.2, strength 422
+J0308-0054           cycle 133.8909 min, 7 stretches, wander 0.010 of a cycle (largest 0.020, own error 0.004), wave 15.4%, strongest/weakest 1.2, strength 259
+J1021+0753 no clear cycle in any single year
+comparison stars: 95 | with a wave that can be followed over all years: 18 | others: {'too little light': 18, 'no clear cycle in any single year': 46, 'cycle seen in single years, but not kept over all years': 13}
+1963420561093882368  cycle 130.0210 min, 9 stretches, wander 0.011 of a cycle (largest 0.020, own error 0.005), wave 10.0%, strongest/weakest 1.3, strength 563
+507285188704431872   cycle 147.5754 min, 9 stretches, wander 0.016 of a cycle (largest 0.029, own error 0.014), wave 6.7%, strongest/weakest 1.5, strength 429
+1380807766345093632  cycle 182.4164 min, 9 stretches, wander 0.018 of a cycle (largest 0.030, own error 0.010), wave 3.4%, strongest/weakest 1.8, strength 885
+1834123044541874176  cycle 86.8014 min, 9 stretches, wander 0.018 of a cycle (largest 0.037, own error 0.006), wave 8.8%, strongest/weakest 1.2, strength 993
+3085740080112317440  cycle 129.5511 min, 5 stretches, wander 0.020 of a cycle (largest 0.043, own error 0.018), wave 4.1%, strongest/weakest 1.6, strength 282
+1944557305242526848  cycle 160.0407 min, 9 stretches, wander 0.026 of a cycle (largest 0.088, own error 0.023), wave 4.0%, strongest/weakest 1.8, strength 763
+402816495836601856   cycle 194.7211 min, 9 stretches, wander 0.034 of a cycle (largest 0.075, own error 0.012), wave 6.5%, strongest/weakest 3.1, strength 711
+1613395260628589952  cycle 124.8836 min, 9 stretches, wander 0.036 of a cycle (largest 0.085, own error 0.009), wave 5.3%, strongest/weakest 1.7, strength 1602
+4288206918711553792  cycle 99.4615 min, 8 stretches, wander 0.039 of a cycle (largest 0.088, own error 0.021), wave 3.1%, strongest/weakest 1.5, strength 309
+442676197527494784   cycle 215.0521 min, 9 stretches, wander 0.047 of a cycle (largest 0.133, own error 0.020), wave 2.8%, strongest/weakest 3.1, strength 315
+1001268859382212480  cycle 90.5603 min, 4 stretches, wander 0.066 of a cycle (largest 0.099, own error 0.057), wave 0.8%, strongest/weakest 1.6, strength 28
+4230445346638791808  cycle 143.8086 min, 4 stretches, wander 0.099 of a cycle (largest 0.159, own error 0.046), wave 1.2%, strongest/weakest 2.4, strength 28
+2199838753889266176  cycle 143.5698 min, 4 stretches, wander 0.103 of a cycle (largest 0.123, own error 0.072), wave 0.6%, strongest/weakest 2.6, strength 25
+465701796380969856   cycle 120.2859 min, 6 stretches, wander 0.104 of a cycle (largest 0.233, own error 0.053), wave 0.9%, strongest/weakest 2.0, strength 54
+441596172170886912   cycle 130.0525 min, 6 stretches, wander 0.119 of a cycle (largest 0.237, own error 0.040), wave 1.5%, strongest/weakest 2.3, strength 57
+535138670090963584   cycle 104.6240 min, 5 stretches, wander 0.181 of a cycle (largest 0.363, own error 0.059), wave 1.7%, strongest/weakest 3.1, strength 15
+436697538629398656   cycle 127.6622 min, 7 stretches, wander 0.191 of a cycle (largest 0.482, own error 0.033), wave 1.4%, strongest/weakest 4.6, strength 77
+431327966221940608   cycle 204.1486 min, 4 stretches, wander 0.196 of a cycle (largest 0.483, own error 0.056), wave 1.1%, strongest/weakest 2.0, strength 14
+comparison stars with a wave of at least 2.5%: 10
+J1150+5218 wander 0.027: comparison stars as steady: 6 of 10; as steady and with a wave as constant (strongest/weakest 1.6): 3
+J1734+1347 wander 0.034: comparison stars as steady: 6 of 10; as steady and with a wave as constant (strongest/weakest 1.5): 3
