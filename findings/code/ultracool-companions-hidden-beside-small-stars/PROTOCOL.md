@@ -12,3 +12,5 @@ Changes and choices made after the query:
 - Firm = measured BP-RP more than 3 sigma redder than it would be with a white dwarf companion. Probable = 2.5 to 3 sigma.
 - Left out by hand: three pairs known to SIMBAD or WDS (2MASS J1707-0558, SIPS J1930-1943, SIPS J2145-6158); 50839703979318272 (pseudocolour 1.52); 1274622533970720256 (RUWE 1.6, motion at the limit); 4789639815016624640 (earlier Gaia entry, already in a paper).
 - 32 more new pairs failed the type test and are not listed as ultracool.
+
+Correction, 2027-01-02: Gaia numbers can change between DR3 and DR4. All pairs were compared again with DR3 by position, and with Shariat et al. 2025. The middle star of J1629-4304 was already listed there.

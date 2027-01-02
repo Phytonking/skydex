@@ -174,7 +174,7 @@ Every object moves, by 9 to 25 sigma, and differs from the motion of its star by
 | J0411-3140 | M8 ± 1.4 | 243 | 10.4 | 2,535 | 4883767218763828224 |
 | J0547-3511 | M8 ± 1.4 | 166 | 4.9 | 818 | 2888522397422960000 |
 
-J0352-4724 belongs to a pair of stars; the brighter one is Gaia DR4 4834657050873544832.
+J0352-4724 belongs to a pair of stars; the brighter one is Gaia DR4 4834657050873544832. El-Badry et al. (2021) list that pair, so the system has three known members.
 
 ![Euclid spectra of the companions (white) with the best-matching dwarf of known type (orange). The blue band marks water vapour.](findings/assets/euclid-dr1-13-more-ultracool-companions/spectra.webp)
 

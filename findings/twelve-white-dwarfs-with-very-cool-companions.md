@@ -130,7 +130,7 @@ known_check:
   - "GitHub code search and all Skydex files, by Gaia number"
   - "Gaia DR4's own tables of groups and resolved pairs"
   - "Not checked: ADS full text"
-  result: "None of the 12 was described as a white dwarf with an ultracool companion. El-Badry et al. 2021 list six as pairs: five as a white dwarf with an ordinary star and one, WDJ143222.15-445836.16, as two white dwarfs. Kervella et al. 2022 list common motion for four, including the close pair of the triple. Eight, including the triple, are in the automatic DR4 table of groups, without types."
+  result: "None of the 12 was described as a white dwarf with an ultracool companion. El-Badry et al. 2021 list six as pairs: five as a white dwarf with an ordinary star and one, WDJ143222.15-445836.16, as two white dwarfs. Kervella et al. 2022 list common motion for four, including the close pair of the triple, and Shariat et al. 2025 list the triple itself. Eight, including the triple, are in the automatic DR4 table of groups, without types."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -178,7 +178,7 @@ This gave 36 pairs. We removed those already published, then looked for each sta
 
 The five in rows 2 to 6 are in no published list that we checked. The first was listed as sharing motion (Kervella et al. 2022), and the last six as pairs (El-Badry et al. 2021). The cooling time leaves out the life of the star before it became a white dwarf, so each is a minimum age. The ranges cover measurement errors and the two colours, not errors in the models.
 
-**The triple.** Gaia DR3 2966488011035017856, a red dwarf of absolute magnitude 10.4 (near M3 to M4), lies 24.8 arcsec (2,600 au) from WDJ055024.35-194721.97. Its parallax is 9.64 ± 0.02 mas against 9.69 ± 0.12 mas, and the two move alike to 0.5 mas per year. Gaia's table of groups also joins the three. We used the red dwarf's more precise distance.
+**The triple.** Gaia DR3 2966488011035017856, a red dwarf of absolute magnitude 10.4 (near M3 to M4), lies 24.8 arcsec (2,600 au) from WDJ055024.35-194721.97. Its parallax is 9.64 ± 0.02 mas against 9.69 ± 0.12 mas, and the two move alike to 0.5 mas per year. Gaia's table of groups also joins the three. Shariat et al. (2025) had already listed this triple from DR3, without a type for the faint star; we missed that at first (credit added 2027-01-02). We used the red dwarf's more precise distance.
 
 **A useful clock.** WDJ054016.12-195005.11 is heavy, about 0.8 to 0.9 solar masses. Such a white dwarf comes from a star that lived only a few hundred million years, so its cooling time of 5.0 to 5.6 billion years is close to the full age of its M8 companion.
 

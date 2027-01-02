@@ -1,9 +1,9 @@
 ---
 id: ultracool-companions-hidden-beside-small-stars
-name: "29 dim companions hidden beside small stars, with two triples and a fourth star for HD 18498"
+name: "29 dim companions hidden beside small stars, 28 of them new, with two triples and a fourth star for HD 18498"
 batch_count: 29
-short_description: "Gaia DR4 separates 29 very small, dim companions from nearby red dwarfs; all but one get a first distance"
-claim: "Gaia DR4 shows 29 faint companions 0.27 to 1.5 arcsec (20 to 119 au) from red dwarfs 32 to 103 pc away. Distance and motion agree in each pair, and shifted positions give no chance pairs. Their absolute G of 14.3 to 16.9 is that of dwarfs near types M7 to L1. The colour of the blended light speaks against a white dwarf at more than 3 sigma for 23 and at 2.5 to 3 sigma for 5; the last is the inner member of a new triple, J1629-4304. LP 771-73, a known wide companion of HD 18498 AB, is itself a pair, which makes four stars. We found none of the 29 in the lists we checked. None has a spectrum of its own."
+short_description: "Gaia DR4 separates 29 very small, dim companions from nearby red dwarfs; 27 get a first distance"
+claim: "Gaia DR4 shows 29 faint companions 0.27 to 1.5 arcsec (20 to 119 au) from red dwarfs 32 to 103 pc away. Distance and motion agree in each pair, and shifted positions give no chance pairs. Their absolute G of 14.3 to 16.9 is that of dwarfs near types M7 to L1. The colour of the blended light speaks against a white dwarf at more than 3 sigma for 23 and at 2.5 to 3 sigma for 5; the last is a new inner member of J1629-4304, which makes it a triple. LP 771-73, a known wide companion of HD 18498 AB, is itself a pair, which makes four stars. We found 28 of the 29 in none of the lists we checked; the middle star of J1629-4304 was listed by Shariat et al. (2025). None has a spectrum of its own."
 claim_type: new discovery
 status: candidate
 kind: ultracool-companions
@@ -114,6 +114,8 @@ reproduce:
     label: Makes the final list and chart data
   - path: findings/code/ultracool-companions-hidden-beside-small-stars/wider_members.py
     label: Looks for wider members
+  - path: findings/code/ultracool-companions-hidden-beside-small-stars/position_check.py
+    label: Matches DR4 stars to DR3 by position and to the earlier lists
   - path: findings/code/ultracool-companions-hidden-beside-small-stars/known_check.py
     label: Checks lists of known objects
   repo: null
@@ -130,13 +132,14 @@ known_check:
   date: '2027-01-02'
   sources:
   - "El-Badry et al. 2021 pairs, by Gaia number"
+  - "Triples and quadruples of Shariat et al. 2025 (added after publication), by Gaia number, and by position for stars whose number changed between DR3 and DR4"
   - "SIMBAD, within 45 arcsec, and WDS, within 15 arcsec"
   - "UltracoolSheet, the Gaia ultracool companion catalogue and about 20 lists of nearby and cool stars, by position"
   - "C. Roske's DR4 companion list and the DR4 ultracool list of J. Gagné, by position"
   - "GitHub code search and all Skydex files, by Gaia number"
   - "Web search for four of the brighter stars by name"
   - "Not checked: ADS full text, and high-resolution imaging surveys that are not in WDS"
-  result: "No list we checked names any of the 29 companions. Three other pairs from the search were known and were removed. HD 18498 AB with LP 771-73 is a known wide system (WDS 02580-1550)."
+  result: "No list we checked names 28 of the companions. The middle star of J1629-4304 is in a quadruple of Shariat et al. 2025, under its DR3 number 5944589059624645504. Three other pairs from the search were known and were removed. HD 18498 AB with LP 771-73 is a known wide system (WDS 02580-1550)."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -254,15 +257,18 @@ The type comes from brightness alone, and dwarfs of one type differ by about hal
 | J0311-0900 | 5167372430533801856 | probable | 83 | 0.76 | 63 | 12.1 / 14.7 | M7 |
 | J1629-4304 | 5944589059625227776 | triple | 82 | 0.27 | 23 | 14.4 / 15.8 | M9 |
 
-Names use the position of the faint star in the year 2000. DR3 gave a parallax for only one of the 29 (J0835+6254).
+Names use the position of the faint star in the year 2000. DR3 gave a parallax for only two of the 29 (J0835+6254 and the middle star of J1629-4304).
 
 Three systems have more members:
 
-- **J1629-4304** is a new triple at 79 pc. Two dwarfs near M7 and M9 lie 0.27 arcsec (21 au) apart, 1.5 arcsec (119 au) from one near M6.
+- **J1629-4304** is a triple at 79 pc. Shariat et al. (2025) list the two brighter stars, with two far more distant stars, as a possible quadruple; the faintest star is new here. Two dwarfs near M7 and M9 lie 0.27 arcsec (21 au) apart, 1.5 arcsec (119 au) from one near M6.
 - **HD 18498.** The F5 star HD 18498 is a known close pair, with LP 771-73 as a known third star 144 arcsec away. J0258-1547 is LP 771-73, and DR4 splits it in two. An F star's age can be estimated, so this could give an age for two very small stars.
 - **J2012-1745** has a known wide companion, the red dwarf Gaia DR4 6872909230878231296, 12.5 arcsec (830 au) away.
 
 J1306+4603 is beside an M9 dwarf (2MASS J13060446+4603185). Both stars of that pair are close to the star and brown dwarf border.
+
+## Corrections
+- 2027-01-02: The middle star of J1629-4304 is not new, and DR3 did give it a parallax. Its Gaia number changed in DR4, so our check by number missed it. We have now compared all 29 with DR3 by position; the other 28 stand.
 
 ## Limitations
 - None of the companions has a spectrum of its own.
