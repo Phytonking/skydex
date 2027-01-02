@@ -9540,6 +9540,10 @@
       "at": "2026-12-28T07:01:38Z",
       "sha": "220d3bd"
     },
+    "kic-6775861-3d": {
+      "at": "2027-01-02T19:50:25Z",
+      "sha": "632e218"
+    },
     "kic-7505473-t-dwarf-companion": {
       "at": "2026-12-25T01:08:05Z",
       "sha": "0881bc1"
@@ -34230,7 +34234,8 @@
     "6968": "/tic-32000625-triple",
     "6969": "/glass-ib-visible-1905-1952#followup-in-view-again-in-1965",
     "6970": "/two-long-eclipses-in-cygnus#followup-both-stars-eclipsed-in-2011",
-    "6971": "/cosmos-web-vanished-high-z-galaxies"
+    "6971": "/cosmos-web-vanished-high-z-galaxies",
+    "6972": "/kic-6775861-3d"
   },
   "verifications": {
     "jws059": [
