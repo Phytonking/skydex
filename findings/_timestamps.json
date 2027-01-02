@@ -19302,6 +19302,10 @@
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
     },
+    "210p-christensen-jwst-spherex-gaseous-water/water-and-carbon-dioxide-in-numbers": {
+      "at": "2027-01-02T20:05:33Z",
+      "sha": "5f55811"
+    },
     "23-nearby-red-dwarf-systems-first-distances/fourteen-more-near-systems": {
       "at": "2027-01-01T22:57:03Z",
       "sha": "8bab198"
@@ -34251,7 +34255,8 @@
     "6973": "/hidden-third-stars-rest",
     "6974": "/roman-1028-red-star-two-hour-variation#followup-close-pair-fits-single-star-at-break-up",
     "6975": "/rr-lyrae-stars-rarely-fall-silent",
-    "6976": "/kic-6775861-3d"
+    "6976": "/kic-6775861-3d",
+    "6977": "/210p-christensen-jwst-spherex-gaseous-water#followup-water-and-carbon-dioxide-in-numbers"
   },
   "verifications": {
     "jws059": [
