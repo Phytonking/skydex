@@ -1,0 +1,310 @@
+{
+ "field_stars": 74,
+ "bands": {
+  "f062": {
+   "as_measured": -0.094,
+   "stars_first_visit": -0.01,
+   "stars_second_visit": 0.098,
+   "corrected_from_first": [
+    -0.084,
+    0.07
+   ],
+   "corrected_from_second": [
+    -0.097,
+    0.069
+   ],
+   "corrected": [
+    -0.09,
+    0.055
+   ],
+   "same_day": [
+    -0.004,
+    0.078
+   ],
+   "stars": 37,
+   "other_circles": {
+    "2 px": -0.142,
+    "6 px": -0.088
+   },
+   "finding_raw": -0.274,
+   "finding_corrected": -0.231
+  },
+  "f087": {
+   "as_measured": -0.397,
+   "stars_first_visit": -0.139,
+   "stars_second_visit": 0.0,
+   "corrected_from_first": [
+    -0.259,
+    0.073
+   ],
+   "corrected_from_second": [
+    -0.186,
+    0.081
+   ],
+   "corrected": [
+    -0.226,
+    0.06
+   ],
+   "same_day": [
+    -0.081,
+    0.095
+   ],
+   "stars": 55,
+   "other_circles": {
+    "2 px": -0.304,
+    "6 px": -0.249
+   },
+   "finding_raw": -0.54,
+   "finding_corrected": null
+  },
+  "f106": {
+   "as_measured": -0.302,
+   "stars_first_visit": -0.106,
+   "stars_second_visit": -0.019,
+   "corrected_from_first": [
+    -0.196,
+    0.055
+   ],
+   "corrected_from_second": [
+    -0.179,
+    0.05
+   ],
+   "corrected": [
+    -0.187,
+    0.04
+   ],
+   "same_day": [
+    -0.012,
+    0.052
+   ],
+   "stars": 62,
+   "other_circles": {
+    "2 px": -0.243,
+    "6 px": -0.118
+   },
+   "finding_raw": -0.39,
+   "finding_corrected": null
+  },
+  "f129": {
+   "as_measured": -0.284,
+   "stars_first_visit": -0.107,
+   "stars_second_visit": -0.014,
+   "corrected_from_first": [
+    -0.178,
+    0.049
+   ],
+   "corrected_from_second": [
+    -0.162,
+    0.043
+   ],
+   "corrected": [
+    -0.169,
+    0.036
+   ],
+   "same_day": [
+    -0.016,
+    0.053
+   ],
+   "stars": 66,
+   "other_circles": {
+    "2 px": -0.23,
+    "6 px": -0.106
+   },
+   "finding_raw": -0.356,
+   "finding_corrected": -0.281
+  },
+  "f158": {
+   "as_measured": -0.424,
+   "stars_first_visit": -0.158,
+   "stars_second_visit": -0.026,
+   "corrected_from_first": [
+    -0.265,
+    0.058
+   ],
+   "corrected_from_second": [
+    -0.24,
+    0.053
+   ],
+   "corrected": [
+    -0.252,
+    0.043
+   ],
+   "same_day": [
+    -0.025,
+    0.063
+   ],
+   "stars": 67,
+   "other_circles": {
+    "2 px": -0.278,
+    "6 px": -0.272
+   },
+   "finding_raw": -0.47,
+   "finding_corrected": -0.255
+  },
+  "f184": {
+   "as_measured": -0.31,
+   "stars_first_visit": -0.081,
+   "stars_second_visit": -0.005,
+   "corrected_from_first": [
+    -0.229,
+    0.088
+   ],
+   "corrected_from_second": [
+    -0.121,
+    0.079
+   ],
+   "corrected": [
+    -0.169,
+    0.067
+   ],
+   "same_day": [
+    -0.105,
+    0.098
+   ],
+   "stars": 66,
+   "other_circles": {
+    "2 px": -0.207,
+    "6 px": -0.246
+   },
+   "finding_raw": -0.295,
+   "finding_corrected": -0.198
+  },
+  "f213": {
+   "as_measured": -0.268,
+   "stars_first_visit": -0.078,
+   "stars_second_visit": -0.013,
+   "corrected_from_first": [
+    -0.19,
+    0.157
+   ],
+   "corrected_from_second": [
+    -0.235,
+    0.155
+   ],
+   "corrected": [
+    -0.213,
+    0.125
+   ],
+   "same_day": [
+    0.046,
+    0.185
+   ],
+   "stars": 66,
+   "other_circles": {
+    "2 px": -0.211,
+    "6 px": -0.119
+   },
+   "finding_raw": -0.26,
+   "finding_corrected": -0.149
+  }
+ },
+ "f158": {
+  "2026-11-05T15:03": {
+   "visit": "v03032",
+   "exposures": 6,
+   "stars_fainter_by": {
+    "2 px": 0.219,
+    "3.5 px": 0.158,
+    "6 px": 0.079
+   },
+   "candidate_fainter_by_corrected": 0.265,
+   "error": 0.049
+  },
+  "2026-11-05T17:40": {
+   "visit": "v03034",
+   "exposures": 2,
+   "stars_fainter_by": {
+    "2 px": 0.113,
+    "3.5 px": 0.08,
+    "6 px": 0.043
+   },
+   "candidate_fainter_by_corrected": 0.323,
+   "error": 0.077
+  },
+  "2026-11-05T18:11": {
+   "visit": "v03036",
+   "exposures": 3,
+   "stars_fainter_by": {
+    "2 px": 0.085,
+    "3.5 px": 0.065,
+    "6 px": 0.036
+   },
+   "candidate_fainter_by_corrected": 0.155,
+   "error": 0.057
+  },
+  "2026-11-05T20:58": {
+   "visit": "v03033",
+   "exposures": 6,
+   "stars_fainter_by": {
+    "2 px": 0.039,
+    "3.5 px": 0.026,
+    "6 px": 0.017
+   },
+   "candidate_fainter_by_corrected": 0.24,
+   "error": 0.045
+  },
+  "2026-11-05T23:26": {
+   "visit": "v03035",
+   "exposures": 2,
+   "stars_fainter_by": {
+    "2 px": 0.028,
+    "3.5 px": 0.022,
+    "6 px": 0.018
+   },
+   "candidate_fainter_by_corrected": 0.268,
+   "error": 0.071
+  },
+  "2026-11-05T23:57": {
+   "visit": "v03037",
+   "exposures": 3,
+   "stars_fainter_by": {
+    "2 px": 0.029,
+    "3.5 px": 0.021,
+    "6 px": 0.012
+   },
+   "candidate_fainter_by_corrected": 0.185,
+   "error": 0.057
+  },
+  "2026-11-16T22:09": {
+   "visit": "v05037",
+   "exposures": 4,
+   "stars_fainter_by": {
+    "2 px": 0.007,
+    "3.5 px": 0.01,
+    "6 px": 0.013
+   },
+   "candidate_fainter_by_corrected": 0.086,
+   "error": 0.046
+  },
+  "2026-11-16T22:38": {
+   "visit": "v05036",
+   "exposures": 3,
+   "stars_fainter_by": {
+    "2 px": 0.001,
+    "3.5 px": 0.001,
+    "6 px": 0.002
+   },
+   "candidate_fainter_by_corrected": 0.069,
+   "error": 0.051
+  },
+  "2026-11-16T22:48": {
+   "visit": "v05033",
+   "exposures": 9,
+   "stars_fainter_by": {
+    "2 px": 0.0,
+    "3.5 px": 0.0,
+    "6 px": 0.0
+   },
+   "candidate_fainter_by_corrected": 0.0,
+   "error": 0.035
+  }
+ },
+ "all_bands": {
+  "mean": -0.186,
+  "error": 0.019
+ },
+ "same_day_all_bands": {
+  "mean": -0.026,
+  "error": 0.027
+ }
+}
