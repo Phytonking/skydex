@@ -5,7 +5,7 @@ title: "AN Puppis: the missing third star, in a 373-day orbit that Gaia does not
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2027-01-02
-summary: "AN Puppis very likely has the third star the finding missed. Gaia positions show an unlisted orbit of 373 days, and that orbit foretells how early or late the TESS eclipses come: 4.0 minutes expected, 4.15 seen. CW Vel and ASAS J065416-0751.8 swing as much as expected."
+summary: "AN Puppis very likely has the third star the finding missed. Gaia positions show an unlisted orbit of 373 days, and that orbit foretells how early or late the TESS eclipses come: 4.0 minutes expected, 4.15 seen. CW Vel and ASAS J065416-0751.8 swing too, but that proves little."
 reproduce:
   command: cd findings/followups/five-binaries-eclipses-changed-century/code/an-puppis-has-a-third-star-in-373-days && bash fetch.sh && bash run.sh
   files:
@@ -64,6 +64,10 @@ reproduce:
     - path: findings/followups/five-binaries-eclipses-changed-century/code/an-puppis-has-a-third-star-in-373-days/strict4.py
       label: "The same test for all five"
     - path: findings/followups/five-binaries-eclipses-changed-century/code/an-puppis-has-a-third-star-in-373-days/strict4.txt
+      label: "Output"
+    - path: findings/followups/five-binaries-eclipses-changed-century/code/an-puppis-has-a-third-star-in-373-days/odds.py
+      label: "Random delays for the other four"
+    - path: findings/followups/five-binaries-eclipses-changed-century/code/an-puppis-has-a-third-star-in-373-days/odds.txt
       label: "Output"
     - path: findings/followups/five-binaries-eclipses-changed-century/code/an-puppis-has-a-third-star-in-373-days/ctrl.py
       label: "Blank sets, random delays, halves"
@@ -175,12 +179,12 @@ The orbit lasts almost one year, so Gaia's standard solution mixed it up with th
 
 | Star | Swing expected from Gaia | Swing in TESS eclipses | Verdict |
 |---|---|---|---|
-| CW Vel | 6.1 ± 1.7 min | 5.7 ± 1.3 min | clear swing, size agrees, shape only roughly |
-| ASAS J065416-0751.8 | 4.2 ± 0.5 min | 3.1 ± 0.6 min | clear swing, size agrees, shape only roughly |
+| CW Vel | 6.1 ± 1.7 min | 5.7 ± 1.3 min | clear swing, size agrees; not a proof |
+| ASAS J065416-0751.8 | 4.2 ± 0.5 min | 3.1 ± 0.6 min | clear swing, size agrees; not a proof |
 | V1216 Sco | 7.0 ± 1.1 min | 9.7 ± 4.6 min | fits, weak |
 | DN Cep | 3.4 ± 0.3 min | 4.1 ± 3.2 min | not settled |
 
-For CW Vel and ASAS J065416-0751.8 both kinds of eclipse move together. Gaia's orbit explains most of their misfit, but not all (3,256 falls to 1,095 and 675 to 81). Small changes to the orbit fit the times fully, to 1.9 and 0.3. For CW Vel this pushes the ovalness to the edge of our search (0.90), so we do not quote a new orbit. Three of the five, with AN Puppis, now show their third star in two ways.
+For CW Vel and ASAS J065416-0751.8 both kinds of eclipse move together. Gaia's orbit explains most of their misfit, but not all (3,256 falls to 1,095 and 675 to 81). Small changes to the orbit fit the times fully, to 1.9 and 0.3. For CW Vel this pushes the ovalness to the edge of our search (0.90), so we do not quote a new orbit. **This does not prove the link.** Random delays with the same misfit to a steady clock fit Gaia's orbit as well in 37% of cases for CW Vel and in 24% for ASAS J065416-0751.8, because only four visits exist.
 
 ## Controls
 
@@ -211,3 +215,7 @@ For CW Vel and ASAS J065416-0751.8 both kinds of eclipse move together. Gaia's o
 
 - **Time the eclipses of AN Puppis.** Against a steady clock they should come 4.5 ± 0.6 minutes early in mid-April 2027 and 3.4 ± 1.0 minutes late in mid-September 2027.
 - Spectra over a year: the pair as a whole should swing by about 30 km/s in total.
+
+## Correction
+
+- 2 January 2027: the first version said that CW Vel and ASAS J065416-0751.8 "now show their third star in two ways". We had not tested random delays for them. We now have, and the claim was too strong. The result for AN Puppis is unchanged.

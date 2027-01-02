@@ -1,0 +1,4 @@
+cw    4 visits, misfit 3256 -> 1095, size 0.93 of expected | random delays fit as well in 36.7%, and with the right size in 36.7%
+as    4 visits, misfit 675 -> 81, size 0.73 of expected | random delays fit as well in 23.6%, and with the right size in 23.6%
+v1216 5 visits, misfit 29 -> 6, size 1.38 of expected | random delays fit as well in 10.6%, and with the right size in 2.9%
+dn    4 visits, misfit 124 -> 91, size 1.19 of expected | random delays fit as well in 54.5%, and with the right size in 12.6%
