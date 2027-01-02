@@ -3,8 +3,8 @@ id: seven-distant-objects-coias-tracklets
 name: Seven distant-object candidates from COIAS volunteers' tracklets
 short_description: Seven icy bodies 41 to 70 au away, joined up from sightings made by COIAS volunteers
 claim: Twenty-nine unmatched Subaru tracklets measured by COIAS volunteers in 2015 to 2017 join into seven orbits at 41
-  to 70 au from the Sun. Each covers 31 to 62 days and 3 to 6 nights. This links existing sightings. It is not a
-  discovery of the bodies, and the orbits are still uncertain.
+  to 70 au from the Sun. Each covers 31 to 62 days and 3 to 6 nights. One of them, H504855, was already in the catalogue of F. M. Giorgi (HSC0747). This
+  links existing sightings. It is not a discovery of the bodies, and most orbits are still uncertain.
 claim_type: link of existing observations
 status: candidate
 kind: Trans-Neptunian object candidates
@@ -71,7 +71,7 @@ summary_rows:
   dim: tilt 13° · 15 positions · 3 nights · magnitude about 24.1
 - label: H504855
   value: 43 au from the Sun, orbit size 43 to 90 au
-  dim: tilt 3° · 12 positions · 3 nights · magnitude about 25.8
+  dim: already published as HSC0747 by F. M. Giorgi · tilt 3° · 12 positions · 3 nights · magnitude about 25.8
 viewer_data:
   orbits_file: findings/code/seven-distant-objects-coias-tracklets/orbits.csv
 reproduce:
@@ -101,7 +101,9 @@ known_check:
   - COIAS two-night candidate list by Mira-Ao, by tracklet name
   - Distant-object list by dkbk, by position
   - GitHub code search, by tracklet name
-  result: No published link found for any of the seven. H451680 is in the two-night list by Mira-Ao, so the volunteers already
+  - F. M. Giorgi catalogue, Zenodo 25157200, all detections and orbits, by position (added 2 January 2027)
+  result: H504855 is HSC0747 (FMG1141) in the Giorgi catalogue of 13 December 2026. No published link found for the other
+    six. H451680 is in the two-night list by Mira-Ao, so the volunteers already
     had it as a distant candidate. The nearest known distant body was at least 6 arcminutes away at the time in every case. The Rasbora1337 test of the
     COIAS pairs could not be opened and is unchecked.
 reported_to: not yet
@@ -109,7 +111,7 @@ reported_to: not yet
 
 ## Plain-language summary
 
-These look like seven small icy bodies beyond Neptune. The farthest is about 70 times as far from the Sun as the Earth is. Volunteers of the Japanese COIAS project spotted them in Subaru Telescope pictures, but the single sightings were never joined together. I worked out which ones belong to the same body.
+These look like seven small icy bodies beyond Neptune. The farthest is about 70 times as far from the Sun as the Earth is. Volunteers of the Japanese COIAS project spotted them in Subaru Telescope pictures, but the single sightings were never joined together. I worked out which ones belong to the same body. One of the seven had already been published by someone else.
 
 ## Introduction
 
@@ -147,4 +149,10 @@ Every tracklet used here was found and measured by COIAS volunteers. The finds a
 
 ## Corrections
 
-None so far.
+**2 January 2027: H504855 was already published.** The body made of H504855, H504863 and H504866 is HSC0747 (FMG1141) in the [catalogue of F. M. Giorgi](https://doi.org/10.5281/zenodo.25157200), dated 13 December 2026. I had not checked that catalogue before publishing. Credit for this link belongs to Giorgi.
+
+- Four measurements come from the same exposures on all three nights and agree to 0.3 arcsec or better.
+- The Giorgi orbit predicts our first and last positions to 0.4 arcsec.
+- That orbit covers 2016 to 2019 and is far better than mine: 43.41 au in size, nearly circular (e 0.016), tilt 2.70°. Mine allowed 43 to 90 au. The doubt about a chance link no longer applies to this body.
+
+None of the other six matches a detection or an orbit in that catalogue.
