@@ -22274,6 +22274,10 @@
       "at": "2026-12-26T05:44:28Z",
       "sha": "b4965cb"
     },
+    "hd-34260-eclipsing-binary/tidal-signal-eccentric-orbit": {
+      "at": "2027-01-02T19:13:31Z",
+      "sha": "07ed096"
+    },
     "hd-37044-16-year-orbit-hierarchical-triple/ultraviolet-light-of-the-hidden-stars": {
       "at": "2026-12-28T12:04:23Z",
       "sha": "bb33f61"
@@ -25029,6 +25033,10 @@
     "tyc-1477-344-1/archival-rv-check": {
       "at": "2026-12-10T01:20:52Z",
       "sha": "f891ec6"
+    },
+    "tyc-1716-599-1-eclipsing-binary/masses-from-dr4-orbit": {
+      "at": "2027-01-02T19:13:36Z",
+      "sha": "1c60a4d"
     },
     "tyc-1924-1119-1/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
@@ -34154,7 +34162,9 @@
     "6950": "/oppenheimer-2001-white-dwarfs-gaia-dr4",
     "6951": "/vizier-position-pair-blocks",
     "6952": "/fourteen-stars-with-deep-or-repeated-fadings#followup-asas-sn-confirms-six-one-is-faint-now",
-    "6953": "/cfht-d4tnol#followup-light-on-the-orbit-2021-2022"
+    "6953": "/cfht-d4tnol#followup-light-on-the-orbit-2021-2022",
+    "6954": "/tyc-1716-599-1-eclipsing-binary#followup-masses-from-dr4-orbit",
+    "6955": "/hd-34260-eclipsing-binary#followup-tidal-signal-eccentric-orbit"
   },
   "verifications": {
     "jws059": [
