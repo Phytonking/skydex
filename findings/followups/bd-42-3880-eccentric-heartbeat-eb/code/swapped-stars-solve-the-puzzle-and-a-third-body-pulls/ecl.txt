@@ -1,0 +1,24 @@
+kind 0 n 11 FWHM 5.32 h
+kind 1 n 11 FWHM 4.49 h
+sector 41 second day 2430.14 late -20.40 +- 2.25 min, depth 1.32%, noise 0.00068
+sector 41 second day 2444.49 late -17.01 +- 2.75 min, depth 1.38%, noise 0.00086
+sector 55 second day 2803.27 late -17.45 +- 2.67 min, depth 1.42%, noise 0.00090
+sector 55 main day 2806.74 late +2.06 +- 0.79 min, depth 5.75%, noise 0.00091
+sector 55 second day 2817.62 late -22.20 +- 2.39 min, depth 1.39%, noise 0.00072
+sector 55 main day 2821.09 late +2.65 +- 0.81 min, depth 5.75%, noise 0.00095
+sector 56 main day 2835.44 late +2.31 +- 0.52 min, depth 5.73%, noise 0.00103
+sector 56 main day 2849.79 late +1.66 +- 0.53 min, depth 5.71%, noise 0.00112
+sector 75 second day 3348.60 late -18.86 +- 1.66 min, depth 1.40%, noise 0.00097
+sector 75 main day 3352.08 late +3.02 +- 0.47 min, depth 5.72%, noise 0.00093
+sector 75 second day 3362.95 late -15.55 +- 1.57 min, depth 1.38%, noise 0.00091
+sector 75 main day 3366.43 late +3.22 +- 0.50 min, depth 5.74%, noise 0.00101
+sector 76 second day 3377.31 late -17.36 +- 1.61 min, depth 1.39%, noise 0.00093
+sector 76 main day 3380.78 late +3.26 +- 0.56 min, depth 5.69%, noise 0.00113
+sector 76 second day 3391.66 late -20.19 +- 1.88 min, depth 1.39%, noise 0.00104
+sector 82 second day 3535.17 late -15.25 +- 1.83 min, depth 1.39%, noise 0.00106
+sector 82 main day 3538.64 late +2.96 +- 0.50 min, depth 5.70%, noise 0.00098
+sector 82 second day 3549.52 late -13.67 +- 1.74 min, depth 1.37%, noise 0.00096
+sector 82 main day 3552.99 late +3.43 +- 0.51 min, depth 5.72%, noise 0.00102
+sector 83 second day 3563.87 late -19.16 +- 1.60 min, depth 1.40%, noise 0.00086
+sector 83 main day 3567.34 late +4.00 +- 0.56 min, depth 5.69%, noise 0.00110
+sector 83 main day 3581.69 late +3.59 +- 0.51 min, depth 5.74%, noise 0.00103

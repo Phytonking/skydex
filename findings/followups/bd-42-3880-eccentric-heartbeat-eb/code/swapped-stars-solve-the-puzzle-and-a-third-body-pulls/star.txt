@@ -1,0 +1,6 @@
+drift of star 1 alone 4.24 +- 0.68, star 2 alone 5.93 +- 0.68 km/s per 1000 days; middle speeds -11.16 +- 0.45 and -10.43 +- 0.46
+with 1.8 km/s added scatter: chi2 55.7 P 14.35107 e 0.4441 w1 190.19 K1 72.50 K2 81.53 drift terms [-10.81   5.07] errors [2.0000e-04 3.6100e-02 7.5000e-03 8.7000e-03 1.0291e+00 1.1208e+00
+ 2.7730e-01 4.6190e-01] | masses x sin^3 i 2.069 1.840 axis x sin i 39.15 suns
+without drift 176.4
+gain of the drift 120.7; shuffled visits: highest of 300 31.3
+closest approach at eclipse phase -0.098 (finding: brightening centred near -0.107)

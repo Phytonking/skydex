@@ -1,0 +1,10 @@
+main only: bend 0.4 +- 3.4 min per (1000 d)^2, foretold by a steady drift 12.2 | chi2 3.3, without bend 3.3 (11 times)
+second only: bend 5.5 +- 7.5 min per (1000 d)^2, foretold by a steady drift 12.2 | chi2 13.3, without bend 14.2 (11 times)
+both: bend 0.6 +- 2.5 min per (1000 d)^2, foretold by a steady drift 12.2 | chi2 17.7, without bend 17.8 (22 times)
+clock: main 3237.27130, period 14.350960 +- 0.000005 d; second eclipse at phase 0.75697 +- 0.00003
+mirror test, edges to 0.24 d, degree 1: main +2.9, second -17.3 min -> phase 0.75699
+mirror test, edges to 0.24 d, degree 2: main +2.9, second -18.7 min -> phase 0.75692
+mirror test, edges to 0.28 d, degree 1: main +2.9, second -17.3 min -> phase 0.75699
+mirror test, edges to 0.28 d, degree 2: main +2.9, second -17.3 min -> phase 0.75699
+mirror test, edges to 0.42 d, degree 1: main +2.9, second -18.0 min -> phase 0.75696
+mirror test, edges to 0.42 d, degree 2: main +2.9, second -17.3 min -> phase 0.75699

@@ -1,0 +1,10 @@
+numbers 49 straight drift alone: speeds chi2 28.6
+best: chi2 43.5 period 14.0 yr ovalness 0.6 pair moves 4.2 au, third body at least 2.5 suns
+within +1: period 11 to 82 yr, least mass nan to nan suns
+within +4: period 11 to 82 yr, least mass nan to nan suns
+within +9: period 10 to 82 yr, least mass nan to nan suns
+ovalness 0.0: best chi2 45.0 at 82.1 yr, least mass 469.7
+ovalness 0.3: best chi2 44.3 at 31.7 yr, least mass 7.7
+ovalness 0.6: best chi2 43.5 at 14.0 yr, least mass 2.5
+pull along the line of sight 1.85 km/s a year; on the sky 0.13 +- 0.02 km/s a year (0.0398 +- 0.0056 mas/yr^2 at 714 pc), if the third body is dark
+masses 2.15 +- 0.08 and 1.91 +- 0.07 suns

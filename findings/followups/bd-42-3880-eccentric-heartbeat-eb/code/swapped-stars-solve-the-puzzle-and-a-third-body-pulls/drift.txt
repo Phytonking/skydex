@@ -1,0 +1,8 @@
+drift of degree 0: chi2 941.9 (54 numbers, 7 free) rms 3.65 km/s worst 8.4 | P 14.35116 e 0.4428 w1 190.17 K1 72.68 K2 81.22 drift terms [-10.36] swapped 6
+    line-ups at eclipse phase 0.9984 +- 0.0054 (star 2 behind) and 0.7676 +- 0.0068 (star 1 behind); eclipses at 0 and 0.75797
+drift of degree 1: chi2 306.7 (54 numbers, 8 free) rms 2.03 km/s worst 6.1 | P 14.35110 e 0.4432 w1 190.17 K1 72.52 K2 81.46 drift terms [-10.83   5.08] swapped 6
+    line-ups at eclipse phase 0.9977 +- 0.0031 (star 2 behind) and 0.7671 +- 0.0036 (star 1 behind); eclipses at 0 and 0.75797
+drift of degree 2: chi2 296.4 (54 numbers, 9 free) rms 2.00 km/s worst 6.0 | P 14.35110 e 0.4436 w1 190.14 K1 72.68 K2 81.39 drift terms [-10.27   5.02  -1.53] swapped 6
+    line-ups at eclipse phase 0.9976 +- 0.0030 (star 2 behind) and 0.7672 +- 0.0038 (star 1 behind); eclipses at 0 and 0.75797
+drift of degree 3: chi2 273.5 (54 numbers, 10 free) rms 1.89 km/s worst 6.7 | P 14.35109 e 0.4437 w1 190.10 K1 72.44 K2 81.68 drift terms [-10.31   2.5   -1.12   4.7 ] swapped 6
+    line-ups at eclipse phase 0.9975 +- 0.0028 (star 2 behind) and 0.7672 +- 0.0037 (star 1 behind); eclipses at 0 and 0.75797
