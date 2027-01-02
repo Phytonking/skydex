@@ -1,0 +1,25 @@
+period 180.881 +- 0.213 (16-84% 180.723 to 181.131)
+size min 4.420 +- 0.401 (16-84% 4.009 to 4.725)
+farthest day 1608.999 +- 2.027 (16-84% 1606.952 to 1610.093)
+half axis mas 0.118 +- 0.011 (16-84% 0.110 to 0.127)
+other axis mas 0.061 +- 0.014 (16-84% 0.049 to 0.077)
+tilt 58.679 +- 8.678 (16-84% 49.022 to 66.121)
+parallax 0.404 +- 0.010 (16-84% 0.392 to 0.413)
+start -2.843 +- 0.363 (16-84% -3.044 to -2.437)
+period error -0.519 +- 0.161 (16-84% -0.664 to -0.365)
+Gaia brightness alone, 60-1000 d: best gain 40.5 at 180.0 d; shuffled: median 15.6, 95% 22.5, highest 28.6; as good 0 of 120
+a sin i 0.531 au, mass function 0.612 suns, swing 32.0 km/s
+pair 8 suns, tilt 90: third star 4.6 suns; full turn of the pair about 274 years / cos(angle) | distance of third star 1.46 au
+pair 8 suns, tilt 60: third star 5.6 suns; full turn of the pair about 243 years / cos(angle) | distance of third star 1.49 au
+pair 12 suns, tilt 90: third star 5.8 suns; full turn of the pair about 308 years / cos(angle) | distance of third star 1.63 au
+pair 12 suns, tilt 60: third star 7.0 suns; full turn of the pair about 272 years / cos(angle) | distance of third star 1.67 au
+pair 16 suns, tilt 90: third star 6.8 suns; full turn of the pair about 334 years / cos(angle) | distance of third star 1.78 au
+pair 16 suns, tilt 60: third star 8.2 suns; full turn of the pair about 295 years / cos(angle) | distance of third star 1.81 au
+pair 20 suns, tilt 90: third star 7.8 suns; full turn of the pair about 357 years / cos(angle) | distance of third star 1.90 au
+pair 20 suns, tilt 60: third star 9.3 suns; full turn of the pair about 315 years / cos(angle) | distance of third star 1.93 au
+clock: lateness(day) = -2.843 -0.519*(day-1500)/1000 + 4.42*cos(2pi(day-1609.0)/180.88) min, day = BJD-2457000
+eclipses most early around 2025-01-13
+eclipses most late around 2025-04-14
+eclipses most early around 2025-07-13
+eclipses most late around 2025-10-11
+eclipses most early around 2026-01-10

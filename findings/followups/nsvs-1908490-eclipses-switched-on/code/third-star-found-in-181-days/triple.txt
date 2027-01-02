@@ -1,0 +1,16 @@
+spectra 45 foretold swing +-33.2 km/s
+pair template 5 width 300 | third template 5 width 110: K1 400 K2 253 means -90 -66 w3 +1.60 | strengths 0.13 0.08 third 0.43 (67% of the lines) misfit 5919.9
+pair template 5 width 300 | third template 5 width 60: K1 400 K2 230 means -91 -65 w3 +1.73 | strengths 0.14 0.10 third 0.40 (62% of the lines) misfit 5920.1
+pair template 5 width 220 | third template 5 width 110: K1 390 K2 275 means -94 -66 w3 +1.57 | strengths 0.12 0.07 third 0.44 (69% of the lines) misfit 5921.1
+pair template 5 width 220 | third template 5 width 60: K1 385 K2 254 means -96 -65 w3 +1.71 | strengths 0.13 0.09 third 0.41 (65% of the lines) misfit 5921.3
+pair template 5 width 160 | third template 5 width 110: K1 400 K2 298 means -97 -67 w3 +1.53 | strengths 0.11 0.07 third 0.45 (71% of the lines) misfit 5921.7
+pair template 5 width 160 | third template 5 width 60: K1 400 K2 291 means -98 -66 w3 +1.59 | strengths 0.12 0.08 third 0.43 (69% of the lines) misfit 5922.1
+pair template 5 width 300 | third template 5 width 160: K1 400 K2 266 means -89 -66 w3 +1.50 | strengths 0.12 0.07 third 0.45 (71% of the lines) misfit 5922.2
+pair template 5 width 110 | third template 5 width 110: K1 400 K2 296 means -99 -67 w3 +1.53 | strengths 0.11 0.06 third 0.45 (72% of the lines) misfit 5922.3
+pair template 5 width 110 | third template 5 width 60: K1 400 K2 295 means -101 -67 w3 +1.58 | strengths 0.12 0.07 third 0.43 (70% of the lines) misfit 5922.8
+pair template 5 width 220 | third template 5 width 160: K1 392 K2 284 means -92 -66 w3 +1.49 | strengths 0.11 0.06 third 0.46 (73% of the lines) misfit 5923.4
+pair template 5 width 160 | third template 5 width 160: K1 400 K2 299 means -95 -67 w3 +1.46 | strengths 0.10 0.06 third 0.47 (74% of the lines) misfit 5924.1
+pair template 5 width 110 | third template 5 width 160: K1 400 K2 297 means -97 -67 w3 +1.46 | strengths 0.10 0.05 third 0.47 (75% of the lines) misfit 5924.7
+pair template 5 width 160 | third template 1 width 60: K1 400 K2 60 means -65 -72 w3 +4.30 | strengths 0.12 0.32 third 0.29 (40% of the lines) misfit 5925.9
+pair template 5 width 110 | third template 1 width 60: K1 400 K2 60 means -65 -70 w3 +4.39 | strengths 0.12 0.31 third 0.29 (40% of the lines) misfit 5926.2
+without third star: 19.8 more | third star still (w3=0): +16.9 | pair gone: +45.7

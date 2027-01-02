@@ -1,0 +1,15 @@
+no third star: Gaia 133.3 TESS 1556.0
+total 138.4 P 179.86 d e 0.900 w 231 Tp 1495.9 size 7.11 min = 0.855 au mass function 2.577 suns, swing 118.6 km/s | chi2 Gaia 85.5 TESS 52.8 | rest of TESS 0.16 min
+total 138.4 P 179.86 d e 0.900 w 231 Tp 1495.9 size 7.11 min = 0.855 au mass function 2.579 suns, swing 118.6 km/s | chi2 Gaia 85.5 TESS 52.8 | rest of TESS 0.16 min
+total 157.0 P 89.81 d e 0.900 w 305 Tp 1480.5 size 2.42 min = 0.291 au mass function 0.409 suns, swing 81.0 km/s | chi2 Gaia 106.3 TESS 50.7 | rest of TESS 0.16 min
+total 160.1 P 119.46 d e 0.900 w 291 Tp 1485.3 size 2.48 min = 0.298 au mass function 0.247 suns, swing 62.2 km/s | chi2 Gaia 111.4 TESS 48.7 | rest of TESS 0.15 min
+total 160.4 P 79.65 d e 0.900 w 317 Tp 1487.5 size 2.91 min = 0.350 au mass function 0.902 suns, swing 109.7 km/s | chi2 Gaia 104.3 TESS 56.1 | rest of TESS 0.16 min
+total 163.2 P 359.59 d e 0.748 w 202 Tp 1481.0 size 4.77 min = 0.574 au mass function 0.195 suns, swing 26.1 km/s | chi2 Gaia 113.4 TESS 49.8 | rest of TESS 0.15 min
+total 168.0 P 239.59 d e 0.900 w 247 Tp 1477.9 size 2.89 min = 0.348 au mass function 0.098 suns, swing 36.2 km/s | chi2 Gaia 124.9 TESS 43.1 | rest of TESS 0.14 min
+total 178.8 P 72.00 d e 0.900 w 309 Tp 1475.7 size 2.19 min = 0.264 au mass function 0.471 suns, swing 91.4 km/s | chi2 Gaia 124.3 TESS 54.5 | rest of TESS 0.16 min
+total 181.3 P 102.61 d e 0.900 w 292 Tp 1480.4 size 2.22 min = 0.266 au mass function 0.240 suns, swing 64.8 km/s | chi2 Gaia 132.3 TESS 49.0 | rest of TESS 0.15 min
+total 189.6 P 59.65 d e 0.900 w 338 Tp 1492.2 size 3.68 min = 0.443 au mass function 3.253 suns, swing 185.2 km/s | chi2 Gaia 117.5 TESS 72.1 | rest of TESS 0.19 min
+total 197.1 P 142.07 d e 0.900 w 306 Tp 1517.9 size 4.59 min = 0.552 au mass function 1.109 suns, swing 96.9 km/s | chi2 Gaia 137.0 TESS 60.0 | rest of TESS 0.17 min
+total 759.5 P 151.30 d e 0.900 w 319 Tp 1548.1 size 3.04 min = 0.366 au mass function 0.285 suns, swing 60.3 km/s | chi2 Gaia 418.0 TESS 341.5 | rest of TESS 0.40 min
+total 1035.8 P 219.63 d e 0.900 w 82 Tp 1565.8 size 1.92 min = 0.231 au mass function 0.034 suns, swing 26.2 km/s | chi2 Gaia 242.3 TESS 793.4 | rest of TESS 0.61 min
+total 1055.6 P 299.97 d e 0.900 w 203 Tp 1531.3 size 2.80 min = 0.337 au mass function 0.057 suns, swing 28.0 km/s | chi2 Gaia 137.3 TESS 918.2 | rest of TESS 0.66 min

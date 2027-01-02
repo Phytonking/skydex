@@ -1,0 +1,10 @@
+no orbit in the positions: 116.0
+e 0.01 total 162.5 (Gaia light 77.0, TESS 18.9, positions 66.5) P 180.94 d e 0.010 w 8 Tp 1568.7 size 4.60 min = 0.553 au mass function 0.687 suns, swing 33.2 km/s | chi2 Gaia 77.0 TESS 75.8 | rest of TESS 0.19 min
+e 0.10 total 161.9 (Gaia light 76.5, TESS 19.6, positions 65.7) P 181.04 d e 0.100 w 20 Tp 1576.5 size 4.81 min = 0.578 au mass function 0.785 suns, swing 34.9 km/s | chi2 Gaia 76.5 TESS 78.5 | rest of TESS 0.19 min
+e 0.20 total 161.6 (Gaia light 76.3, TESS 20.5, positions 64.9) P 181.17 d e 0.200 w 24 Tp 1580.3 size 4.99 min = 0.600 au mass function 0.879 suns, swing 36.8 km/s | chi2 Gaia 76.3 TESS 82.0 | rest of TESS 0.20 min
+e 0.30 total 162.0 (Gaia light 76.4, TESS 21.3, positions 64.3) P 181.28 d e 0.300 w 24 Tp 1582.4 size 5.21 min = 0.626 au mass function 0.997 suns, swing 39.4 km/s | chi2 Gaia 76.4 TESS 85.3 | rest of TESS 0.20 min
+e 0.40 total 163.2 (Gaia light 77.0, TESS 22.1, positions 64.1) P 181.36 d e 0.400 w 22 Tp 1582.9 size 5.54 min = 0.666 au mass function 1.196 suns, swing 43.6 km/s | chi2 Gaia 77.0 TESS 88.2 | rest of TESS 0.20 min
+e 0.50 total 165.2 (Gaia light 78.0, TESS 22.4, positions 64.7) P 181.30 d e 0.500 w 13 Tp 1579.6 size 6.23 min = 0.749 au mass function 1.707 suns, swing 51.9 km/s | chi2 Gaia 78.0 TESS 89.7 | rest of TESS 0.21 min
+e 0.60 total 167.8 (Gaia light 79.2, TESS 22.8, positions 65.8) P 181.16 d e 0.600 w 5 Tp 1575.9 size 7.17 min = 0.862 au mass function 2.602 suns, swing 64.7 km/s | chi2 Gaia 79.2 TESS 91.0 | rest of TESS 0.21 min
+e 0.70 total 170.9 (Gaia light 80.4, TESS 22.1, positions 68.3) P 180.84 d e 0.700 w 353 Tp 1567.8 size 8.90 min = 1.070 au mass function 4.998 suns, swing 90.1 km/s | chi2 Gaia 80.4 TESS 88.5 | rest of TESS 0.21 min
+e 0.80 total 172.9 (Gaia light 84.1, TESS 13.7, positions 75.0) P 180.11 d e 0.800 w 238 Tp 1496.8 size 6.63 min = 0.797 au mass function 2.082 suns, swing 80.2 km/s | chi2 Gaia 84.1 TESS 55.0 | rest of TESS 0.16 min

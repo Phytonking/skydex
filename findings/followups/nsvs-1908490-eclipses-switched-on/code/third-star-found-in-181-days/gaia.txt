@@ -1,0 +1,6 @@
+Gaia visits 129 in eclipse 26 mean curve late by -0.68 min
+steady clock: chi2 1703.3 (Gaia 147.3, TESS 1556.0); scatter of Gaia 0.0048
+visits left out 1
+Gaia alone steady 116.6 | best: 181.27 d 76.1 (size 5.01); 17.21 d 84.6 (size 3.94); 37.29 d 85.2 (size 4.03); 248.96 d 87.2 (size 3.59); 78.64 d 88.6 (size 3.25); 23.33 d 89.8 (size 3.26); 45.01 d 91.5 (size 3.20); 57.92 d 92.2 (size 3.16); 18.76 d 93.2 (size 3.58); 38.36 d 93.7 (size 3.32)
+TESS alone steady 1554.6 | best: 461.54 d 58.4 (size 18.37); 272.73 d 60.9 (size 7.83); 705.88 d 64.2 (size 24.79); 195.44 d 64.5 (size 4.84); 240.00 d 64.9 (size 7.00); 355.03 d 65.4 (size 9.20); 179.64 d 68.8 (size 4.31); 152.28 d 69.3 (size 3.35); 1090.91 d 70.3 (size 20.69); 125.52 d 74.3 (size 2.71)
+both steady 1688.4 | best: 181.27 d 157.9 (size 4.68); 120.24 d 197.1 (size 2.54); 90.36 d 206.8 (size 1.87); 80.21 d 213.0 (size 1.73); 102.92 d 218.0 (size 2.18); 143.54 d 219.3 (size 3.04); 72.64 d 232.4 (size 1.49); 65.93 d 234.8 (size 1.40); 60.54 d 250.6 (size 1.28); 361.45 d 257.2 (size 6.28)

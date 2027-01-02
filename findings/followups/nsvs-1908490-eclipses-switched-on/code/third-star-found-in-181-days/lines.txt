@@ -1,0 +1,14 @@
+Gaia, outer phase 0.06: 0 visits, late -14.0 min (-14.0 to +14.0), orbit +4.1
+Gaia, outer phase 0.19: 36 visits, late +1.6 min (+0.8 to +2.4), orbit +1.7
+Gaia, outer phase 0.31: 17 visits, late -2.0 min (-2.9 to -1.0), orbit -1.7
+Gaia, outer phase 0.44: 5 visits, late -3.1 min (-5.5 to -0.8), orbit -4.1
+Gaia, outer phase 0.56: 8 visits, late -4.3 min (-6.3 to -2.3), orbit -4.1
+Gaia, outer phase 0.69: 11 visits, late -3.5 min (-6.2 to -0.8), orbit -1.7
+Gaia, outer phase 0.81: 26 visits, late +1.5 min (+0.4 to +2.7), orbit +1.7
+Gaia, outer phase 0.94: 25 visits, late +5.4 min (+4.5 to +6.3), orbit +4.1
+eclipses most late around 2026-10-08 +-3 days: +0.1 min against the clock of the finding
+eclipses most early around 2027-01-07 +-3 days: -8.8 min against the clock of the finding
+eclipses most late around 2027-04-07 +-3 days: +0.0 min against the clock of the finding
+eclipses most early around 2027-07-07 +-4 days: -8.9 min against the clock of the finding
+eclipses most late around 2027-10-05 +-4 days: -0.1 min against the clock of the finding
+eclipses most early around 2028-01-03 +-4 days: -9.0 min against the clock of the finding

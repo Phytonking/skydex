@@ -1,0 +1,10 @@
+spectra 45 foretold swing +-33.2 km/s
+template 5 width 160: K1 420 K2 22 mean -70 w -1.10 strengths 0.10 0.52 misfit 5927.8, without outer swing +11.8
+template 5 width 110: K1 420 K2 22 mean -69 w -1.09 strengths 0.10 0.51 misfit 5928.0, without outer swing +11.9
+template 5 width 220: K1 420 K2 20 mean -70 w -1.07 strengths 0.09 0.54 misfit 5932.1, without outer swing +11.1
+template 5 width 300: K1 420 K2 19 mean -73 w -1.09 strengths 0.10 0.56 misfit 5944.2, without outer swing +11.2
+template 3 width 160: K1 420 K2 25 mean -80 w -1.12 strengths 0.10 0.48 misfit 5948.1, without outer swing +12.4
+template 3 width 110: K1 420 K2 25 mean -79 w -1.13 strengths 0.10 0.47 misfit 5949.3, without outer swing +12.7
+template 3 width 220: K1 420 K2 24 mean -80 w -1.12 strengths 0.10 0.49 misfit 5949.9, without outer swing +11.9
+template 1 width 220: K1 340 K2 48 mean -69 w -1.16 strengths 0.22 0.74 misfit 5951.5, without outer swing +13.9
+shuffled dates: gain median 1.6, 95% 10.8, highest 18.5; as good as real (11.8): 7 of 200; spread of w 0.55

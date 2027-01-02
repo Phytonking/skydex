@@ -1,0 +1,9 @@
+Gaia brightness alone: P 180.75 (+-1.00), size 5.08 min, farthest at day 1607.1
+   sector 58: drift seen -2.30 min in 25 days, foretold by Gaia alone -3.18
+   sector 85: drift seen -3.11 min in 25 days, foretold by Gaia alone -3.58
+TESS and Gaia brightness: P 180.75 (+-0.12), size 4.46 min, farthest at day 1610.6
+Gaia bp alone: 121 visits, steady 81.4, with 181 days 58.9, size 5.61 min, farthest at day 1611.7
+Gaia rp alone: 123 visits, steady 26.1, with 181 days 7.8, size 4.78 min, farthest at day 1609.6
+P 180: positions: gain 49.7, half axis 0.117 x 0.058 mas, tilt 60; widest at phase 110 deg, eclipses on time at phase 136 deg (mod 180), difference -26 line of nodes 105 deg
+P 181: positions: gain 49.4, half axis 0.118 x 0.062 mas, tilt 59; widest at phase 116 deg, eclipses on time at phase 127 deg (mod 180), difference -11 line of nodes 105 deg
+P 182: positions: gain 47.2, half axis 0.116 x 0.060 mas, tilt 59; widest at phase 124 deg, eclipses on time at phase 108 deg (mod 180), difference 16 line of nodes 103 deg

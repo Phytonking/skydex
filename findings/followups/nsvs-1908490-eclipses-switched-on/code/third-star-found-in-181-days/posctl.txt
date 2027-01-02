@@ -1,0 +1,25 @@
+COMPLETED 25 13 s
+459182379624271616 passes 113, extra scatter 0.025 mas, half axis at 181 d 0.008 mas, gain near 180 d 1.2, best anywhere 12.6 at 39.0 d, best above 60 d 8.3 at 72.1 d
+507224578120910592 passes 118, extra scatter 0.014 mas, half axis at 181 d 0.035 mas, gain near 180 d 24.4, best anywhere 29.3 at 31.4 d, best above 60 d 24.4 at 179.6 d
+507227945380026368 passes 118, extra scatter 0.013 mas, half axis at 181 d 0.013 mas, gain near 180 d 3.6, best anywhere 14.9 at 26.0 d, best above 60 d 8.7 at 85.0 d
+506843081952195712 passes 124, extra scatter 0.024 mas, half axis at 181 d 0.015 mas, gain near 180 d 5.6, best anywhere 12.2 at 22.2 d, best above 60 d 9.3 at 169.0 d
+506847102041278464 passes 122, extra scatter 0.017 mas, half axis at 181 d 0.006 mas, gain near 180 d 1.7, best anywhere 18.1 at 397.4 d, best above 60 d 18.1 at 397.4 d
+459169494722505856 passes 132, extra scatter 0.031 mas, half axis at 181 d 0.015 mas, gain near 180 d 6.0, best anywhere 14.9 at 64.2 d, best above 60 d 14.9 at 64.2 d
+506840844266935936 passes 121, extra scatter 0.026 mas, half axis at 181 d 0.022 mas, gain near 180 d 8.2, best anywhere 11.5 at 31.3 d, best above 60 d 10.3 at 107.9 d
+507238150222140672 passes 107, extra scatter 0.069 mas, half axis at 181 d 0.093 mas, gain near 180 d 17.0, best anywhere 42.6 at 1153.8 d, best above 60 d 42.6 at 1153.8 d
+459160217593264256 passes 126, extra scatter 0.015 mas, half axis at 181 d 0.006 mas, gain near 180 d 1.9, best anywhere 9.8 at 74.5 d, best above 60 d 9.8 at 74.5 d
+458785421567275264 passes 124, extra scatter 0.033 mas, half axis at 181 d 0.018 mas, gain near 180 d 2.8, best anywhere 9.6 at 24.5 d, best above 60 d 8.6 at 78.0 d
+506837653113422592 passes 120, extra scatter 0.024 mas, half axis at 181 d 0.015 mas, gain near 180 d 8.2, best anywhere 13.4 at 61.3 d, best above 60 d 13.4 at 61.3 d
+459160041493768704 passes 125, extra scatter 0.030 mas, half axis at 181 d 0.023 mas, gain near 180 d 4.7, best anywhere 10.7 at 28.4 d, best above 60 d 8.7 at 209.8 d
+507234164492756224 passes 107, extra scatter 0.068 mas, half axis at 181 d 0.051 mas, gain near 180 d 5.4, best anywhere 14.2 at 20.3 d, best above 60 d 10.2 at 550.5 d
+506833358146183040 passes 124, extra scatter 0.012 mas, half axis at 181 d 0.014 mas, gain near 180 d 3.7, best anywhere 14.3 at 29.7 d, best above 60 d 10.7 at 89.6 d
+459158740124549760 passes 125, extra scatter 0.019 mas, half axis at 181 d 0.020 mas, gain near 180 d 6.4, best anywhere 16.1 at 20.6 d, best above 60 d 14.1 at 115.4 d
+506838855704250624 passes 126, extra scatter 0.027 mas, half axis at 181 d 0.012 mas, gain near 180 d 2.0, best anywhere 8.7 at 68.6 d, best above 60 d 8.7 at 68.6 d
+459164856157948160 passes 126, extra scatter 0.033 mas, half axis at 181 d 0.031 mas, gain near 180 d 9.2, best anywhere 15.9 at 27.3 d, best above 60 d 14.5 at 62.6 d
+459120291579145216 passes 134, extra scatter 0.026 mas, half axis at 181 d 0.009 mas, gain near 180 d 1.4, best anywhere 7.9 at 20.3 d, best above 60 d 6.8 at 121.0 d
+506855657616167680 passes 117, extra scatter 0.031 mas, half axis at 181 d 0.018 mas, gain near 180 d 3.7, best anywhere 8.3 at 40.1 d, best above 60 d 7.7 at 62.6 d
+506865140903825408 passes 99, extra scatter 0.024 mas, half axis at 181 d 0.010 mas, gain near 180 d 5.9, best anywhere 22.8 at 1500.0 d, best above 60 d 22.8 at 1500.0 d
+458781470197473664 passes 122, extra scatter 0.027 mas, half axis at 181 d 0.012 mas, gain near 180 d 2.4, best anywhere 11.5 at 71.3 d, best above 60 d 11.5 at 71.3 d
+459213062871305216 passes 117, extra scatter 0.019 mas, half axis at 181 d 0.029 mas, gain near 180 d 10.5, best anywhere 20.0 at 145.6 d, best above 60 d 20.0 at 145.6 d
+459109811855634048 passes 128, extra scatter 0.046 mas, half axis at 181 d 0.040 mas, gain near 180 d 10.6, best anywhere 20.8 at 23.3 d, best above 60 d 10.6 at 184.6 d
+NSVS 1908490 passes 121, extra scatter 0.065 mas, half axis at 181 d 0.118 mas, gain near 180 d 49.5, best anywhere 49.5 at 179.6 d, best above 60 d 49.5 at 179.6 d
