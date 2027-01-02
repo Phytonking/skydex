@@ -18648,6 +18648,10 @@
       "at": "2026-12-28T02:23:36Z",
       "sha": "0afabca"
     },
+    "white-dwarf-two-masses": {
+      "at": "2027-01-02T18:05:13Z",
+      "sha": "a3e1d43"
+    },
     "white-dwarf-weighed-by-bent-light": {
       "at": "2026-12-25T09:07:19Z",
       "sha": "1385db0"
@@ -34074,7 +34078,9 @@
     "6927": "/sn-2008bk-webb-2026-source#followup-webb-source-confirmed-in-eight-exposures",
     "6928": "/roman-j034258-470415#followup-brightening-rechecked-with-74-stars",
     "6929": "/at-2023ljj-supernova-from-first-light#followup-tess-first-light-measured-again",
-    "6930": "/six-wide-pairs-eclipsing-every-181-days-to-four-years#followup-the-181-day-pair-is-two-giants"
+    "6930": "/six-wide-pairs-eclipsing-every-181-days-to-four-years#followup-the-181-day-pair-is-two-giants",
+    "6931": "/white-dwarf-two-masses",
+    "6932": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-roman-check-of-39-luna-2024-stars"
   },
   "verifications": {
     "jws059": [
