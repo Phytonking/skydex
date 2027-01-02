@@ -20382,6 +20382,10 @@
       "at": "2026-12-15T18:48:20Z",
       "sha": "329e893"
     },
+    "gaia-dr3-sb-tess-eleven-variables/dr4-inner-and-outer-orbits": {
+      "at": "2027-01-02T19:36:34Z",
+      "sha": "965cea3"
+    },
     "gaia-dr4-100pc-dyson-audit-dippers/asassn-neowise-tess-gaia-4498941035267186304": {
       "at": "2026-12-26T17:02:11Z",
       "sha": "f238ac7"
@@ -25369,6 +25373,10 @@
     "vlt-muse-desi043-highz-dspl/live-eso-muse-lens-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
+    },
+    "vlti-gravity-gaia-dr4-calibrator-audit/supplementary-dr4-solutions": {
+      "at": "2027-01-02T19:36:20Z",
+      "sha": "5e259ac"
     },
     "vrg52a/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
@@ -34189,7 +34197,11 @@
     "6958": "/j1253-1118-radio-fading",
     "6959": "/five-asteroids-comet-activity-hendrik#followup-tail-and-water-vapor-at-2010-ca54-in-may-2025",
     "6960": "/e09c-tno-01",
-    "6961": "/gaia-dr4-3635262660092409856-six-year-dimming#followup-it-began-between-march-2009-and-january-2010"
+    "6961": "/gaia-dr4-3635262660092409856-six-year-dimming#followup-it-began-between-march-2009-and-january-2010",
+    "6962": "/j1253-1118-radio-fading",
+    "6963": "/vlti-gravity-gaia-dr4-calibrator-audit#followup-supplementary-dr4-solutions",
+    "6964": "/gaia-dr3-sb-tess-eleven-variables#followup-dr4-inner-and-outer-orbits",
+    "6965": "/swift-lsxps-summer-time"
   },
   "verifications": {
     "jws059": [
