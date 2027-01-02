@@ -17440,6 +17440,10 @@
       "at": "2026-12-09T10:48:25Z",
       "sha": "2abfa71"
     },
+    "tyc-4226-807-1-heavy-white-dwarf": {
+      "at": "2027-01-02T19:39:46Z",
+      "sha": "2ce057b"
+    },
     "tyc-5538-1204-1": {
       "at": "2026-12-09T21:18:28Z",
       "sha": "1405af8"
@@ -34201,7 +34205,8 @@
     "6962": "/j1253-1118-radio-fading",
     "6963": "/vlti-gravity-gaia-dr4-calibrator-audit#followup-supplementary-dr4-solutions",
     "6964": "/gaia-dr3-sb-tess-eleven-variables#followup-dr4-inner-and-outer-orbits",
-    "6965": "/swift-lsxps-summer-time"
+    "6965": "/swift-lsxps-summer-time",
+    "6966": "/tyc-4226-807-1-heavy-white-dwarf"
   },
   "verifications": {
     "jws059": [
