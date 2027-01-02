@@ -1,0 +1,14 @@
+real: gain with A 1184, with A and B 1239; B adds 55.2; best [ 1.0386e+02  1.5640e+01  1.3655e+02  3.0000e-02 -4.1110e+01] shares [0.247 0.052]
+pair at rest (KP 0): worse by 50.2
+pair moves with C: worse by 372.6
+B alone turned in phase (A fixed): 0.00:+57 0.06:+42 0.12:+8 0.19:-0 0.25:-3 0.31:-4 0.38:-0 0.44:+1 0.50:-0 0.56:-6 0.62:-17 0.69:-24 0.75:-20 0.81:-5 0.88:+2 0.94:+29
+B swing (A fixed): -240:-3 -220:-2 -200:-1 -180:-1 -160:-0 -140:-0 -120:-1 -100:-3 -80:-0 -60:+0 -40:+1 -20:+2 0:+5 20:+14 40:+27 60:+39 80:+48 100:+53 120:+56 140:+57 160:+55 180:+51 200:+46 220:+41 240:+36
+A turned in phase: 0.00:+1182 0.08:+459 0.17:+31 0.25:-2 0.33:-0 0.42:-1 0.50:-50 0.58:-133 0.67:-191 0.75:-110 0.83:-3 0.92:+383
+283-day orbit of the pair turned in phase (A only, size 0 to 40): 0.00:1182 0.08:1156 0.17:1136 0.25:1130 0.33:1130 0.42:1130 0.50:1130 0.58:1130 0.67:1130 0.75:1132 0.83:1160 0.92:1179
+no B planted             B adds: median 3.6, highest 14.2, lowest 0.1 | moving pair beats rest: median 57 highest 106 lowest 21 | KA 104.2 +- 3.0 KP 15.5 +- 2.5 KB 150 +- 119 shares 0.247 +- 0.008, -0.003 +- 0.017
+A and B, KP as found     B adds: median 55.4, highest 104.9, lowest 31.5 | moving pair beats rest: median 59 highest 108 lowest 20 | KA 104.2 +- 2.9 KP 15.6 +- 2.7 KB 138 +- 16 shares 0.247 +- 0.007, 0.052 +- 0.007
+A and B, pair at rest    B adds: median 53.1, highest 102.0, lowest 27.3 | moving pair beats rest: median 1 highest 10 lowest -0 | KA 103.9 +- 3.1 KP -0.4 +- 2.5 KB 137 +- 15 shares 0.247 +- 0.008, 0.052 +- 0.008
+
+real	0m49.785s
+user	3m32.686s
+sys	0m0.701s

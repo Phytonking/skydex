@@ -1,0 +1,25 @@
+  -25.27 S/N   17 chi2/n 0.67  n 807 speed -49.342 expected -49.0 true 0 phase 0.94 wide 0.21
+  -25.20 S/N   15 chi2/n 0.66  n 807 speed -47.672 expected -49.0 true 0 phase 0.99 wide 0.20
+   74.01 S/N   20 chi2/n 0.76  n 807 speed -25.983 expected -25.2 true 0 phase 0.52 wide -0.69
+  348.02 S/N   18 chi2/n 0.74  n 807 speed -16.731 expected -20.2 true 0 phase 0.65 wide -0.87
+  397.07 S/N   20 chi2/n 0.78  n 807 speed -43.052 expected -45.6 true 0 phase 0.97 wide 0.08
+  432.23 S/N   20 chi2/n 0.81  n 807 speed -59.842 expected -58.4 true 0 phase 0.45 wide 0.56
+  432.30 S/N   20 chi2/n 0.64  n 807 speed -53.967 expected -58.4 true 0 phase 0.51 wide 0.56
+  448.81 S/N   17 chi2/n 0.78  n 807 speed -62.746 expected -62.3 true 0 phase 0.41 wide 0.70
+  448.99 S/N   18 chi2/n 0.73  n 807 speed -52.561 expected -62.3 true 0 phase 0.55 wide 0.70
+  519.49 S/N   20 chi2/n 0.80  n 807 speed -60.187 expected -59.6 true 0 phase 0.64 wide 0.60
+  519.82 S/N   20 chi2/n 0.74  n 807 speed -56.899 expected -59.5 true 0 phase 0.90 wide 0.60
+  772.87 S/N    4 chi2/n 0.08  n 807 speed -60.946 expected -65.4 true 8 phase 0.65 wide 0.82
+  894.10 S/N   20 chi2/n 0.74  n 807 speed -13.149 expected -12.8 true 0 phase 0.38 wide -1.15
+  915.92 S/N   20 chi2/n 0.72  n 807 speed -27.069 expected -20.8 true 0 phase 0.44 wide -0.86
+  949.83 S/N   20 chi2/n 0.74  n 807 speed -34.688 expected -38.8 true 0 phase 0.94 wide -0.18
+  990.62 S/N   18 chi2/n 0.71  n 807 speed -58.289 expected -55.9 true 0 phase 0.81 wide 0.46
+  990.79 S/N   19 chi2/n 0.79  n 807 speed -54.473 expected -55.9 true 0 phase 0.94 wide 0.46
+ 1000.37 S/N   16 chi2/n 0.79  n 807 speed -61.416 expected -58.7 true 0 phase 0.43 wide 0.57
+ 1118.91 S/N   21 chi2/n 0.74  n 807 speed -44.454 expected -42.0 true 0 phase 0.06 wide -0.06
+ 1270.15 S/N   20 chi2/n 0.68  n 807 speed -62.187 expected -54.6 true 0 phase 0.25 wide 0.41
+ 1270.22 S/N   20 chi2/n 0.87  n 807 speed -61.017 expected -54.6 true 0 phase 0.30 wide 0.41
+ 1296.89 S/N   16 chi2/n 0.70  n 807 speed -67.498 expected -61.9 true 0 phase 0.15 wide 0.69
+ 1710.29 S/N   19 chi2/n 0.80  n 807 speed -18.678 expected -23.1 true 0 phase 0.20 wide -0.77
+ 1831.53 S/N   18 chi2/n 0.78  n 807 speed -50.853 expected -52.6 true 0 phase 0.94 wide 0.34
+spectra 24 points 19368 chi2 14007.935533861855

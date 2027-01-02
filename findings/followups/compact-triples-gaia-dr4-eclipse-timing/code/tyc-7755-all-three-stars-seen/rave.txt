@@ -1,0 +1,6 @@
+Gaia single speeds: orbit alone chi2 68.4 (rms 4.06 km/s); with a pull by A 25.0 (rms 2.56), pull 0.12 of the gap, reach 56 km/s, K of C then 27.8
+  with the phase of A drawn at random (300): gain median 11.9, 95% 39.4, highest 44.0; real gain 43.3
+RAVE night BTJD -3479.08: RAVE says -51.9 +- 2.8
+  outer period -0.5 d: orbit alone -66.3, with the pull of A -63.5; A at 12
+  outer period +0.0 d: orbit alone -66.1, with the pull of A -63.3; A at 12
+  outer period +0.5 d: orbit alone -65.4, with the pull of A -62.6; A at 12

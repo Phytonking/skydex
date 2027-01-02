@@ -1,0 +1,17 @@
+main                               chi2 19112.3 KC 29.9 KA 104.0 KP 15.8 KB 131.2 phase -0.0002 g -40.8 light 0.246 0.053 | B/A 0.79 pair (inner) 1.73 pair (outer) 1.88 C 1.00
+velocity-orbit shape of Gaia       chi2 19140.1 KC 27.6 KA 105.0 KP 15.5 KB 136.5 phase +0.0008 g -42.1 light 0.245 0.054 | B/A 0.77 pair (inner) 1.87 pair (outer) 1.55 C 0.87
+without the weak spectrum          chi2 19027.2 KC 29.9 KA 103.5 KP 15.9 KB 130.3 phase +0.0003 g -41.0 light 0.247 0.053 | B/A 0.79 pair (inner) 1.70 pair (outer) 1.89 C 1.00
+first half                         chi2 8806.3 KC 29.3 KA 101.0 KP 17.8 KB 148.2 phase -0.0024 g -42.5 light 0.246 0.049 | B/A 0.68 pair (inner) 2.05 pair (outer) 1.96 C 1.19
+second half                        chi2 9619.0 KC 30.9 KA 107.2 KP 10.1 KB 142.4 phase +0.0017 g -36.7 light 0.251 0.061 | B/A 0.75 pair (inner) 2.06 pair (outer) 1.57 C 0.52
+F5 + G2, 40 and 40 km/s            chi2 19105.7 KC 29.9 KA 104.2 KP 15.7 KB 136.8 phase -0.0000 g -41.1 light 0.236 0.052 | B/A 0.76 pair (inner) 1.85 pair (outer) 1.88 C 0.99
+F2 + G2, 50 and 30 km/s            chi2 19107.5 KC 29.9 KA 104.7 KP 15.9 KB 134.1 phase -0.0016 g -42.5 light 0.277 0.048 | B/A 0.78 pair (inner) 1.81 pair (outer) 1.90 C 1.00
+F9 + G2, 40 and 40 km/s            chi2 19131.7 KC 30.0 KA 102.6 KP 15.1 KB 141.3 phase -0.0001 g -40.4 light 0.243 0.054 | B/A 0.73 pair (inner) 1.92 pair (outer) 1.84 C 0.93
+G2 + G8, 40 and 40 km/s            chi2 19105.3 KC 29.7 KA 103.0 KP 15.0 KB 140.9 phase +0.0002 g -40.4 light 0.250 0.063 | B/A 0.73 pair (inner) 1.92 pair (outer) 1.79 C 0.91
+F7 + F7, 40 and 40 km/s            chi2 19106.4 KC 30.1 KA 103.3 KP 16.3 KB 126.8 phase -0.0000 g -40.9 light 0.246 0.051 | B/A 0.81 pair (inner) 1.62 pair (outer) 1.96 C 1.06
+F7 + G8, 40 and 40 km/s            chi2 19088.0 KC 29.6 KA 104.7 KP 15.4 KB 138.5 phase +0.0003 g -41.0 light 0.248 0.060 | B/A 0.76 pair (inner) 1.91 pair (outer) 1.81 C 0.94
+F7 + K3, 40 and 40 km/s            chi2 19091.7 KC 29.6 KA 104.1 KP 15.6 KB 139.5 phase +0.0002 g -41.0 light 0.247 0.051 | B/A 0.75 pair (inner) 1.92 pair (outer) 1.83 C 0.97
+F7 + G2, 30 and 40 km/s            chi2 19125.7 KC 29.8 KA 105.7 KP 15.8 KB 134.9 phase -0.0006 g -41.1 light 0.231 0.048 | B/A 0.78 pair (inner) 1.85 pair (outer) 1.88 C 1.00
+F7 + G2, 50 and 40 km/s            chi2 19093.6 KC 30.0 KA 102.7 KP 15.2 KB 135.4 phase -0.0000 g -40.4 light 0.262 0.056 | B/A 0.76 pair (inner) 1.79 pair (outer) 1.86 C 0.94
+F7 + G2, 60 and 40 km/s            chi2 19102.3 KC 30.2 KA 101.0 KP 14.1 KB 137.9 phase +0.0009 g -40.2 light 0.279 0.059 | B/A 0.73 pair (inner) 1.81 pair (outer) 1.78 C 0.83
+F7 + G2, 40 and 20 km/s            chi2 19104.5 KC 29.9 KA 103.3 KP 16.4 KB 123.9 phase -0.0005 g -40.8 light 0.245 0.048 | B/A 0.83 pair (inner) 1.55 pair (outer) 1.94 C 1.07
+F7 + G2, 40 and 60 km/s            chi2 19094.1 KC 29.8 KA 104.3 KP 14.8 KB 136.8 phase +0.0003 g -40.7 light 0.249 0.060 | B/A 0.76 pair (inner) 1.86 pair (outer) 1.79 C 0.89
