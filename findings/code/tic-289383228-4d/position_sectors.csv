@@ -1,0 +1,9 @@
+sector,dips,free_loss_ppm,free_east,free_north,free_distance,free_planted_as_far_percent,free_planted_chi2_as_bad_percent,free_planted_beyond_15_arcsec_percent,weighted_loss_ppm,weighted_east,weighted_north,weighted_distance,weighted_planted_as_far_percent,weighted_planted_chi2_as_bad_percent,weighted_planted_beyond_15_arcsec_percent,simple_loss_ppm,simple_east,simple_north,simple_distance,simple_planted_as_far_percent,simple_planted_chi2_as_bad_percent,simple_planted_beyond_15_arcsec_percent
+19,6,239,6.0,-12.0,13.4,17,20,14,234,6.0,-12.0,13.4,16,23,12,339,6.0,-15.0,16.2,32,14,34
+25,5,299,27.0,-12.0,29.5,7,0,19,299,27.0,-12.0,29.5,6,0,21,121,24.0,-12.0,26.8,48,42,73
+26,6,413,3.0,-6.0,6.7,64,47,9,409,3.0,-6.0,6.7,66,49,11,428,3.0,-3.0,4.2,89,91,31
+52,6,275,0.0,0.0,0.0,100,100,5,266,0.0,0.0,0.0,100,100,5,319,0.0,0.0,0.0,100,100,20
+59,7,409,-6.0,-3.0,6.7,38,13,1,414,-6.0,-3.0,6.7,37,10,0,352,-6.0,0.0,6.0,54,46,1
+73,4,409,-9.0,-3.0,9.5,49,20,24,407,-9.0,-3.0,9.5,43,14,22,470,-6.0,0.0,6.0,78,60,30
+79,7,409,9.0,-9.0,12.7,19,14,12,412,9.0,-9.0,12.7,20,15,14,355,9.0,-6.0,10.8,43,29,28
+86,3,440,0.0,9.0,9.0,62,22,28,433,0.0,9.0,9.0,62,18,28,500,6.0,6.0,8.5,81,49,54

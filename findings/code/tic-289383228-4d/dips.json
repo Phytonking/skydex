@@ -1,0 +1,206 @@
+{
+ "TESS-SPOC": {
+  "dips": 42,
+  "depth_ppm": 342,
+  "error_ppm": 35,
+  "sigma": 9.8,
+  "largest_of_random_phases_ppm": 73,
+  "even_ppm": 341,
+  "even_error": 43,
+  "odd_ppm": 344,
+  "odd_error": 42,
+  "even_minus_odd_ppm": -3,
+  "even_minus_odd_error": 49,
+  "share_of_random_phases_with_such_a_difference": 0.939,
+  "half_an_orbit_later_ppm": 3,
+  "chi2_per_dip": 1.61,
+  "share_of_random_phases_with_such_a_chi2": 0.009,
+  "sectors": {
+   "19": [
+    289,
+    56
+   ],
+   "25": [
+    259,
+    72
+   ],
+   "26": [
+    416,
+    58
+   ],
+   "52": [
+    375,
+    96
+   ],
+   "59": [
+    351,
+    58
+   ],
+   "73": [
+    367,
+    74
+   ],
+   "79": [
+    333,
+    72
+   ],
+   "86": [
+    364,
+    96
+   ]
+  }
+ },
+ "QLP": {
+  "dips": 37,
+  "depth_ppm": 322,
+  "error_ppm": 57,
+  "sigma": 5.6,
+  "largest_of_random_phases_ppm": 145,
+  "even_ppm": 409,
+  "even_error": 84,
+  "odd_ppm": 234,
+  "odd_error": 62,
+  "even_minus_odd_ppm": 174,
+  "even_minus_odd_error": 99,
+  "share_of_random_phases_with_such_a_difference": 0.067,
+  "half_an_orbit_later_ppm": -18,
+  "chi2_per_dip": 1.59,
+  "share_of_random_phases_with_such_a_chi2": 0.508,
+  "sectors": {
+   "19": [
+    294,
+    61
+   ],
+   "25": [
+    46,
+    198
+   ],
+   "26": [
+    330,
+    108
+   ],
+   "52": [
+    541,
+    360
+   ],
+   "59": [
+    309,
+    63
+   ],
+   "73": [
+    365,
+    73
+   ],
+   "79": [
+    381,
+    79
+   ],
+   "86": [
+    235,
+    200
+   ]
+  }
+ },
+ "TARS": {
+  "dips": 43,
+  "depth_ppm": 385,
+  "error_ppm": 54,
+  "sigma": 7.1,
+  "largest_of_random_phases_ppm": 141,
+  "even_ppm": 415,
+  "even_error": 67,
+  "odd_ppm": 354,
+  "odd_error": 76,
+  "even_minus_odd_ppm": 61,
+  "even_minus_odd_error": 92,
+  "share_of_random_phases_with_such_a_difference": 0.581,
+  "half_an_orbit_later_ppm": 42,
+  "chi2_per_dip": 1.19,
+  "share_of_random_phases_with_such_a_chi2": 0.36,
+  "sectors": {
+   "19": [
+    324,
+    134
+   ],
+   "25": [
+    622,
+    183
+   ],
+   "26": [
+    277,
+    118
+   ],
+   "52": [
+    480,
+    104
+   ],
+   "59": [
+    288,
+    125
+   ],
+   "73": [
+    476,
+    145
+   ],
+   "79": [
+    380,
+    102
+   ],
+   "86": [
+    311,
+    181
+   ]
+  }
+ },
+ "all three averaged": {
+  "dips": 43,
+  "depth_ppm": 355,
+  "error_ppm": 49,
+  "sigma": 7.3,
+  "largest_of_random_phases_ppm": 105,
+  "even_ppm": 392,
+  "even_error": 59,
+  "odd_ppm": 317,
+  "odd_error": 61,
+  "even_minus_odd_ppm": 74,
+  "even_minus_odd_error": 72,
+  "share_of_random_phases_with_such_a_difference": 0.345,
+  "half_an_orbit_later_ppm": -7,
+  "chi2_per_dip": 1.03,
+  "share_of_random_phases_with_such_a_chi2": 0.804,
+  "sectors": {
+   "19": [
+    302,
+    69
+   ],
+   "25": [
+    373,
+    100
+   ],
+   "26": [
+    363,
+    68
+   ],
+   "52": [
+    473,
+    128
+   ],
+   "59": [
+    316,
+    69
+   ],
+   "73": [
+    403,
+    89
+   ],
+   "79": [
+    376,
+    65
+   ],
+   "86": [
+    303,
+    162
+   ]
+  }
+ }
+}

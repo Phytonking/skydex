@@ -1,0 +1,3 @@
+4 runs of 200000
+light and sky only: planet of this star 0.9787, planet of an unseen star 0.0211, no planet 0.0002 | not a planet of this star: single runs 0.0179 to 0.0262
+   cases above 0.0005: TP 0.7962, PTP 0.1825, STP 0.0210

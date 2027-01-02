@@ -1,0 +1,32 @@
+{
+ "name": "TIC 289383228",
+ "tic": 289383228,
+ "gaia": "547769859668152960",
+ "teff": 5936,
+ "radius": 1.19,
+ "radius_error": 0.05,
+ "mass": 1.08,
+ "tess_mag": 10.068,
+ "distance_pc": 179.2,
+ "sectors": [
+  19,
+  25,
+  26,
+  52,
+  59,
+  73,
+  79,
+  86
+ ],
+ "ra": 48.59757014608299,
+ "dec": 74.18981658311003,
+ "pmra": -0.6698804001322927,
+ "pmdec": -18.062074612094058,
+ "parallax": 5.581,
+ "limb_darkening": [
+  0.28,
+  0.27
+ ],
+ "epoch_of_position": 2016.0,
+ "source": "position and motion: Gaia DR3; temperature, radius, mass and brightness: TESS Input Catalog v8.2"
+}

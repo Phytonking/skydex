@@ -1,0 +1,50 @@
+{
+ "older half predicts newer": {
+  "periods_searched": 103248,
+  "strongest": [
+   {
+    "sigma": 11.6,
+    "period_d": 4.1189
+   },
+   {
+    "sigma": 8.85,
+    "period_d": 8.2378
+   },
+   {
+    "sigma": 8.85,
+    "period_d": 2.0595
+   }
+  ],
+  "predicted_within_h": 4.5,
+  "other_half_sigma": 10.73,
+  "off_by_h": -0.3,
+  "dips": 18,
+  "other_phases_highest_sigma": 2.19,
+  "other_windows": 18,
+  "other_windows_as_deep": 0
+ },
+ "newer half predicts older": {
+  "periods_searched": 83647,
+  "strongest": [
+   {
+    "sigma": 10.85,
+    "period_d": 4.1189
+   },
+   {
+    "sigma": 8.26,
+    "period_d": 8.2384
+   },
+   {
+    "sigma": 8.02,
+    "period_d": 20.5945
+   }
+  ],
+  "predicted_within_h": 5.5,
+  "other_half_sigma": 11.77,
+  "off_by_h": 0.3,
+  "dips": 23,
+  "other_phases_highest_sigma": 2.54,
+  "other_windows": 15,
+  "other_windows_as_deep": 0
+ }
+}
