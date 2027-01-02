@@ -1,0 +1,4 @@
+sector 6 n 958 middle 1479.3 step 1800 s scatter 0.00219  dips 0.1337 0.0138 mag
+sector 33 n 3461 middle 2214.7 step 600 s scatter 0.00353  dips 0.1207 0.0113 mag
+sector 87 n 9356 middle 3677.0 step 200 s scatter 0.00722  dips 0.0868 0.0062 mag
+sector 111 n 6773 middle 4380.7 step 200 s scatter 0.00591  dips 0.0694 0.0042 mag

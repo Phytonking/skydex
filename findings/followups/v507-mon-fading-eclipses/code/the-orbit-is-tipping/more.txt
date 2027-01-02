@@ -1,0 +1,22 @@
+rise and fall once per orbit, percent: as seen [np.float64(1.22), np.float64(1.25), np.float64(1.31), np.float64(1.22)] | own size if the cause is tilt [np.float64(1.56), np.float64(1.61), np.float64(1.69), np.float64(1.57)]
+rise and fall once per orbit, percent: as seen [np.float64(1.25), np.float64(1.26), np.float64(1.29), np.float64(1.19)] | own size if the cause is light [np.float64(1.27), np.float64(1.49), np.float64(2.45), np.float64(3.17)]
+sector   6 own      centre +0.07 +- 0.12 min, depth 9.02 +- 0.05 %, length 2.39 +- 0.02 h
+sector   6 aperture centre +0.33 +- 0.26 min, depth 3.90 +- 0.04 %, length 2.38 +- 0.03 h
+sector   6 entry    centre -0.08 +- 0.16 min, depth 10.49 +- 0.07 %, length 2.38 +- 0.03 h
+   time stamps against the entry: 0.3 s
+sector  33 own      centre +0.07 +- 0.11 min, depth 8.06 +- 0.04 %, length 2.27 +- 0.01 h
+sector  33 aperture centre -0.11 +- 0.20 min, depth 3.32 +- 0.03 %, length 2.27 +- 0.02 h
+sector  33 entry    centre -0.08 +- 0.13 min, depth 8.85 +- 0.05 %, length 2.27 +- 0.01 h
+   time stamps against the entry: 17.1 s
+sector  87 own      centre +0.45 +- 0.24 min, depth 5.28 +- 0.06 %, length 2.05 +- 0.02 h
+sector  87 aperture centre +0.32 +- 0.46 min, depth 2.11 +- 0.02 %, length 2.03 +- 0.03 h
+sector  87 entry    centre +0.37 +- 0.37 min, depth 5.65 +- 0.06 %, length 2.05 +- 0.02 h
+sector 111 own      centre -2.35 +- 0.34 min, depth 3.96 +- 0.07 %, length 1.87 +- 0.03 h
+sector 111 aperture centre -3.36 +- 0.68 min, depth 1.24 +- 0.04 %, length 1.87 +- 0.05 h
+sector 111 entry    centre -1.32 +- 0.35 min, depth 4.27 +- 0.05 %, length 1.82 +- 0.02 h
+{'survey': 'ASAS-SN', 'season': '2014/15', 'mean_year': '2015.08', 'light_lost_percent': '13.5', 'error': '0.4', 'points_near_mid_eclipse': '31', 'eclipses': '5', 'length_hours': '', 'length_error': ''}
+('tilt', 0, 0.3, 0) rate -0.366 deg/yr, scatter 0.06, tilt 2022 71.3; eclipses end at 65.6 deg, year 2037; main eclipse in 2014.9: 13.5 %, 2016.9 11.7, 2018.9 9.9, 2022.9 6.8, 2025.9 4.8
+('tilt', 1, 0.3, 0) rate -0.403 deg/yr, scatter 0.06, tilt 2022 74.2; eclipses end at 67.5 deg, year 2039; main eclipse in 2014.9: 14.2 %, 2016.9 12.4, 2018.9 10.7, 2022.9 7.5, 2025.9 5.4
+('tilt', 1, 0.15, 0) rate -0.579 deg/yr, scatter 0.07, tilt 2022 78.5; eclipses end at 70.0 deg, year 2037; main eclipse in 2014.9: 13.4 %, 2016.9 11.8, 2018.9 10.3, 2022.9 7.2, 2025.9 5.1
+('tilt', 1, 0.5, 0) rate -0.389 deg/yr, scatter 0.05, tilt 2022 74.6; eclipses end at 67.7 deg, year 2040; main eclipse in 2014.9: 14.5 %, 2016.9 12.8, 2018.9 11.1, 2022.9 8.0, 2025.9 5.9
+('both', 0, 0.3, 0) rate -0.350 deg/yr, scatter 0.11, tilt 2022 70.3; eclipses end at 64.9 deg, year 2037; main eclipse in 2014.9: 13.6 %, 2016.9 11.7, 2018.9 9.9, 2022.9 6.8, 2025.9 4.8
