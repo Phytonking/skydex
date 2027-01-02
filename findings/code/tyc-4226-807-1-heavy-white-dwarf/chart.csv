@@ -1,0 +1,163 @@
+phase,velocity_km_s,group
+0.2963,24.41,Gaia visits
+0.2968,28.86,Gaia visits
+0.297,22.64,Gaia visits
+0.2974,14.62,Gaia visits
+0.2976,21.97,Gaia visits
+0.2983,23.05,Gaia visits
+0.299,24.92,Gaia visits
+0.2995,24.32,Gaia visits
+0.2997,21.08,Gaia visits
+0.3004,22.7,Gaia visits
+0.3011,20.77,Gaia visits
+0.3018,23.45,Gaia visits
+0.3023,20.79,Gaia visits
+0.3025,25.4,Gaia visits
+0.303,9.6,Gaia visits
+0.3032,24.53,Gaia visits
+0.3037,16.77,Gaia visits
+0.3039,23.7,Gaia visits
+0.3044,15.78,Gaia visits
+0.3046,24.99,Gaia visits
+0.3051,22.78,Gaia visits
+0.3058,19.14,Gaia visits
+0.306,22.9,Gaia visits
+0.3065,26.51,Gaia visits
+0.3067,20.29,Gaia visits
+0.3073,22.99,Gaia visits
+0.308,23.29,Gaia visits
+0.3085,19.82,Gaia visits
+0.3087,25.81,Gaia visits
+0.3094,22.98,Gaia visits
+0.3099,22.67,Gaia visits
+0.3101,26.71,Gaia visits
+0.3106,19.1,Gaia visits
+0.3108,24.39,Gaia visits
+0.3115,23.23,Gaia visits
+0.3122,19.42,Gaia visits
+0.3127,23.14,Gaia visits
+0.3129,24.47,Gaia visits
+0.3148,23.27,Gaia visits
+0.3155,20.21,Gaia visits
+0.3162,19.27,Gaia visits
+0.3175,32.73,Gaia visits
+0.3217,26.07,Gaia visits
+0.6164,8.4,Gaia visits
+0.3161,23.62,Gaia visits
+0.4912,14.46,Gaia visits
+0.5873,12.34,Gaia visits
+0.6621,6.56,Gaia visits
+0.8328,-4.12,Gaia visits
+0.9262,-3.89,Gaia visits
+0.0072,-0.36,Gaia visits
+0.1853,16.07,Gaia visits
+0.5373,19.4,Gaia visits
+0.7078,-0.04,Gaia visits
+0.8005,0.12,Gaia visits
+0.8789,-6.36,Gaia visits
+0.9728,0.42,Gaia visits
+0.973,-3.77,Gaia visits
+0.2325,18.98,Gaia visits
+0.3328,25.22,Gaia visits
+0.4102,19.75,Gaia visits
+0.5086,15.59,Gaia visits
+0.5832,15.28,Gaia visits
+0.8461,-7.69,Gaia visits
+0.9252,-1.75,Gaia visits
+0.0198,0.85,Gaia visits
+0.2801,20.6,Gaia visits
+0.4567,25.72,Gaia visits
+0.6291,8.69,Gaia visits
+0.7229,1.95,Gaia visits
+0.7232,-1.33,Gaia visits
+0.7993,-1.88,Gaia visits
+0.892,-5.27,Gaia visits
+0.0671,7.31,Gaia visits
+0.1488,11.06,Gaia visits
+0.3108,21.03,Gaia visits
+0.311,24.59,Gaia visits
+0.4904,18.57,Gaia visits
+0.5855,15.7,Gaia visits
+0.6631,5.47,Gaia visits
+0.7568,1.29,Gaia visits
+0.0,-0.05,Orbit
+0.0125,0.81,Orbit
+0.025,1.72,Orbit
+0.0375,2.69,Orbit
+0.05,3.71,Orbit
+0.0625,4.76,Orbit
+0.075,5.84,Orbit
+0.0875,6.95,Orbit
+0.1,8.07,Orbit
+0.1125,9.21,Orbit
+0.125,10.34,Orbit
+0.1375,11.47,Orbit
+0.15,12.58,Orbit
+0.1625,13.67,Orbit
+0.175,14.74,Orbit
+0.1875,15.77,Orbit
+0.2,16.75,Orbit
+0.2125,17.7,Orbit
+0.225,18.59,Orbit
+0.2375,19.42,Orbit
+0.25,20.19,Orbit
+0.2625,20.89,Orbit
+0.275,21.53,Orbit
+0.2875,22.09,Orbit
+0.3,22.57,Orbit
+0.3125,22.97,Orbit
+0.325,23.3,Orbit
+0.3375,23.54,Orbit
+0.35,23.69,Orbit
+0.3625,23.77,Orbit
+0.375,23.76,Orbit
+0.3875,23.67,Orbit
+0.4,23.49,Orbit
+0.4125,23.24,Orbit
+0.425,22.9,Orbit
+0.4375,22.49,Orbit
+0.45,22.0,Orbit
+0.4625,21.45,Orbit
+0.475,20.82,Orbit
+0.4875,20.13,Orbit
+0.5,19.38,Orbit
+0.5125,18.57,Orbit
+0.525,17.71,Orbit
+0.5375,16.81,Orbit
+0.55,15.86,Orbit
+0.5625,14.87,Orbit
+0.575,13.86,Orbit
+0.5875,12.82,Orbit
+0.6,11.75,Orbit
+0.6125,10.68,Orbit
+0.625,9.6,Orbit
+0.6375,8.51,Orbit
+0.65,7.43,Orbit
+0.6625,6.37,Orbit
+0.675,5.32,Orbit
+0.6875,4.29,Orbit
+0.7,3.29,Orbit
+0.7125,2.33,Orbit
+0.725,1.41,Orbit
+0.7375,0.55,Orbit
+0.75,-0.27,Orbit
+0.7625,-1.03,Orbit
+0.775,-1.72,Orbit
+0.7875,-2.34,Orbit
+0.8,-2.89,Orbit
+0.8125,-3.36,Orbit
+0.825,-3.75,Orbit
+0.8375,-4.06,Orbit
+0.85,-4.28,Orbit
+0.8625,-4.41,Orbit
+0.875,-4.45,Orbit
+0.8875,-4.4,Orbit
+0.9,-4.26,Orbit
+0.9125,-4.03,Orbit
+0.925,-3.71,Orbit
+0.9375,-3.3,Orbit
+0.95,-2.81,Orbit
+0.9625,-2.23,Orbit
+0.975,-1.58,Orbit
+0.9875,-0.85,Orbit
+1.0,-0.05,Orbit
