@@ -1,16 +1,16 @@
 ---
 id: five-uranian-moon-linkages
-name: Five Candidate Uranian Moon Linkages
+name: 5 questionable linkages that may have actual Uranian moving object data under them
 batch_count: 5
 discoverer: James Mifflin (@JM12344321)
 moving: true
-status: candidate
+status: questionable
 discovered_date: '2026-12-30'
-short_description: M12 spans six nights from 2004 to 2010. Four more tracks link the 2021 and 2024 Subaru images.
-claim: I linked 36 positions into five candidate orbits around Uranus. M12 has a fitted period of 1,140.97 days
-  and a radial RMS of 0.234″ in Find_Orb.
+short_description: I accept Maia K’s audit and no longer consider any of these five linkages reliable.
+claim: Some detections may be real moving objects in the Uranus field. The evidence does not establish that
+  the detections grouped under each label belong to the same object across observing seasons.
 claim_type: link
-kind: Uranian satellite candidates
+kind: Moving-object linkages in the Uranus field
 uat:
 - Uranian satellites
 - Orbit determination
@@ -155,14 +155,14 @@ images:
   fov_arcsec: 16
   scale_label: 16″ field
 summary_rows:
-- label: MPC submission
-  value: 5 tracks, 36 positions
-- label: M12 arc
-  value: 6 nights in 2004, 2008 and 2010
-- label: M12 period
-  value: 1,140.97 days
-- label: M12 radial RMS
-  value: 0.234″
+- label: Reassessment
+  value: All 5 linkages questionable
+- label: Original MPC submission
+  value: 36 positions
+- label: M12 mean east residual
+  value: +0.240″ to −0.318″ overnight
+- label: M2 nominal orbit
+  value: Escapes Uranus in the simulation
 viewer: data-plot
 reproduce:
   data_inputs: The five PSV files in the main folder match the astrometry sent to the MPC. The appendix contains
@@ -243,29 +243,31 @@ reproduce:
 
 ## Plain-language summary
 
-M12 is the one I'm most excited about. I traced it from two nights at CFHT in 2004 through three nights at Subaru in 2008 to a sixth night at CFHT in 2010. I sent M12 and four other linkages to the Minor Planet Center for review on December 30, 2026.
+Thanks to Maia K (@thunkii) for [independently checking these five linkages](https://skydex.org/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit). I agree with the concerns Maia raised about M12 and M1–M4. I’m keeping the measurements because even a genuine moving object in one set of images can be matched to the wrong source years later.
 
 ## Orbit explorer
 
 [Open the interactive orbit map](https://uranus-orbits.snappy-shore-2778.chatgpt.site/)
 
-Drag to rotate the view around Uranus. Click any orbit and choose **Compare** to isolate a pair. Try [M12 and D31 in September 2008](https://uranus-orbits.snappy-shore-2778.chatgpt.site/#2008/M12,D31). The dotted line marks the shortest gap between the paths. The dots show where the fits place each object on the selected date.
+The red paths show the original trial orbits. Use **Compare** to view two fits together, for example [M12 and D31 in September 2008](https://uranus-orbits.snappy-shore-2778.chatgpt.site/#2008/M12,D31).
 
-![M12 and the other candidate paths around Uranus, with the known moons in white and a magnified view of the inner system](findings/assets/five-uranian-moon-linkages/orbit-map.webp)
+![M12 and the other trial paths around Uranus, with the known moons in white and a magnified view of the inner system](findings/assets/five-uranian-moon-linkages/orbit-map.webp)
 
-The five tracks in this post are red. M5 and M6 are light red. Green marks the extant tracklets u24112b and u24116a. Light green marks u24112c, u24108b and D31.
+Light red marks M5 and M6. Green marks u24112b and u24116a, and light green marks u24112c, u24108b and D31.
 
 ## Introduction
 
-For M12, the September 29 images were the key test. The two panels show the first 30 and last 29 exposures from that night in 2008. The source stays close to the center in both groups.
+For M12, I linked two CFHT nights in 2004, three Subaru nights in 2008 and one CFHT night in 2010. The September 29, 2008 peak appears in both halves of that night’s data. That check tells us little about the matches to 2004 and 2010.
 
-The other four linkages connect Subaru images from September 8, 2021 and December 2 and 3, 2024.
+For M1–M4, I paired sources from September 8, 2021 with detections on December 2 and 3, 2024.
 
 ## Methods
 
-I shifted and stacked the images to follow each source, then measured its position in separate groups of exposures. I fitted the same positions with Find_Orb and Cerati. Each point on the plot shows the east and north residuals for one of the 36 positions in Find_Orb.
+I shifted and stacked separate groups of exposures and fitted the resulting positions with Find_Orb and Cerati. The plot shows the east and north residuals from Find_Orb.
 
 ## Results
+
+These are the original fits to the 36 positions I submitted to the Minor Planet Center on December 30, 2026.
 
 | Track | Positions | Nights | Find_Orb period (days) | Find_Orb RMS | Cerati RMS |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -277,9 +279,13 @@ I shifted and stacked the images to follow each source, then measured its positi
 
 ## Discussion
 
-Find_Orb retained all 12 M12 positions. The largest residual was 0.376″.
+**M12.** The fitted orbit stayed stable in Maia’s integration, but the mean east residual changed from +0.240″ on September 1, 2008 to −0.318″ on September 2. The overall RMS hides that overnight shift. This link needs a fresh reduction against Gaia to explain the shift, a brightness check and a recovery in another season.
 
-For M4, two September sources gave nearly identical residuals. I chose Y026 because both of its measured centers were within 0.063″ of the prediction. I also tried all 720 ways of pairing the first six exposures with the last six. Y026 met the score threshold of 3 in 584 pairings, compared with 172 for Y071. These tests reuse the same 12 exposures.
+**M2.** Despite the 0.019″ RMS, the submitted orbit escapes Uranus in Maia’s simulation. That rules out this particular orbit for a permanent moon.
+
+**M1, M3 and M4.** With just two observing seasons, the orbits are poorly constrained. Maia found large excursions for M1 and M4, and M3’s simulated path crosses the orbital distance of Oberon. Independent recoveries with consistent brightness would help distinguish the alternatives.
+
+M4 illustrates the problem. I chose Y026 for 2021. It passed 584 of 720 exposure pairings versus 172 for Y071. Those tests reuse the same 12 exposures. Pairing the December track with Y071 actually gives a slightly smaller radial RMS (0.0766″ versus 0.0782″).
 
 ## Appendix for M5 and M6
 
@@ -288,3 +294,7 @@ For M4, two September sources gave nearly identical residuals. I chose Y026 beca
 For **M5**, Y001 passed 716 of 720 pairings. The best fit to the separate time groups crosses Uranus's Hill radius in the integration. A nearby 5,192-day solution stays inside it and fits three reductions.
 
 For **M6**, Y076 lies closer to the prediction but passed only 14 pairings. Y088 passed 674. I've included both fits so the two September matches can be compared against the same December track.
+
+## Corrections
+
+2027-01-02 — After reviewing [Maia K’s December 31 audit](https://skydex.org/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit), I downgraded all five proposed linkages to questionable. I’ve kept the original measurements, trial fits and submission history so others can reassess the individual detections.
