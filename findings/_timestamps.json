@@ -15144,6 +15144,10 @@
       "at": "2026-12-31T20:00:44Z",
       "sha": "ed3b4cc"
     },
+    "swift-lsxps-summer-time": {
+      "at": "2027-01-02T18:36:06Z",
+      "sha": "5293c0a"
+    },
     "sx-phe-timing-orbits": {
       "at": "2026-12-26T14:17:58Z",
       "sha": "890879a"
@@ -34092,7 +34096,8 @@
     "6933": "/lofar-sharp-images-candidate-hosts",
     "6934": "/toi-503-b-orbit-tilt",
     "6935": "/ngc6822-vst-new-variables-scheve",
-    "6936": "/rosat-observation-log-mjd-day"
+    "6936": "/rosat-observation-log-mjd-day",
+    "6937": "/swift-lsxps-summer-time"
   },
   "verifications": {
     "jws059": [
