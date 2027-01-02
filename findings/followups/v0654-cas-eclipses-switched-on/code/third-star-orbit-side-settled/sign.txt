@@ -1,0 +1,43 @@
+COMPLETED 41 22 s
+stars 40
+5617564305441069440 Orbital P 316 expected swing 18.1 km/s, 93 speeds: w = +0.95 +- 0.00
+1667282359865559296 Orbital P 817 expected swing 7.8 km/s, 23 speeds: w = +0.99 +- 0.02
+3191944863174316672 Orbital P 885 expected swing 7.5 km/s, 30 speeds: w = -1.01 +- 0.03
+1995033410178846464 Orbital P 737 expected swing 10.5 km/s, 60 speeds: w = -1.00 +- 0.01
+2237427208144646656 Orbital P 678 expected swing 7.3 km/s, 32 speeds: w = -0.99 +- 0.02
+827708333300617472 Orbital P 613 expected swing 4.8 km/s, 42 speeds: w = -0.77 +- 0.11
+1825202981620830336 Orbital P 292 expected swing 8.8 km/s, 18 speeds: w = +0.98 +- 0.06
+2223552299115074560 Orbital P 854 expected swing 3.4 km/s, 43 speeds: w = -0.98 +- 0.06
+4286114238836965760 Orbital P 261 expected swing 39.3 km/s, 26 speeds: w = -1.33 +- 0.02
+2789534843041237120 Orbital P 894 expected swing 5.2 km/s, 20 speeds: w = -0.98 +- 0.08
+5789996144175496064 Orbital P 707 expected swing 7.3 km/s, 35 speeds: w = -0.96 +- 0.11
+3899695378371470848 Orbital P 518 expected swing 10.7 km/s, 21 speeds: w = -1.08 +- 0.02
+5510725138519677952 Orbital P 232 expected swing 11.0 km/s, 28 speeds: w = +1.41 +- 0.05
+6890960020646359040 Orbital P 377 expected swing 13.3 km/s, 18 speeds: w = -1.04 +- 0.03
+377189323630897280 Orbital P 499 expected swing 3.3 km/s, 34 speeds: w = +0.62 +- 0.39
+6755377798721600768 Orbital P 496 expected swing 10.9 km/s, 45 speeds: w = -1.00 +- 0.01
+1175673256339448960 Orbital P 770 expected swing 11.1 km/s, 37 speeds: w = -0.70 +- 0.36
+5823116458086067072 Orbital P 598 expected swing 8.4 km/s, 19 speeds: w = -0.56 +- 0.42
+505113447082366336 Orbital P 871 expected swing 8.7 km/s, 41 speeds: w = -0.53 +- 0.18
+3364468747355030016 Orbital P 419 expected swing 11.2 km/s, 29 speeds: w = +0.77 +- 0.24
+5282689553654192384 Orbital P 801 expected swing 9.8 km/s, 32 speeds: w = -0.61 +- 0.10
+3051455761373847040 Orbital P 808 expected swing 6.7 km/s, 20 speeds: w = +0.96 +- 0.04
+1643326200519561600 Orbital P 530 expected swing 5.4 km/s, 22 speeds: w = +0.75 +- 0.21
+2954336345969654144 Orbital P 253 expected swing 12.4 km/s, 42 speeds: w = +0.63 +- 0.10
+5490184543324222592 Orbital P 510 expected swing 8.7 km/s, 31 speeds: w = +0.88 +- 0.09
+6076558939159076608 Orbital P 212 expected swing 14.3 km/s, 29 speeds: w = -0.50 +- 0.12
+6613905939672829056 Orbital P 293 expected swing 14.4 km/s, 17 speeds: w = -1.00 +- 0.04
+5537733984521291776 Orbital P 831 expected swing 6.9 km/s, 21 speeds: w = -0.59 +- 0.38
+487984052349384960 Orbital P 325 expected swing 13.9 km/s, 71 speeds: w = -0.74 +- 0.07
+4477206714053604096 Orbital P 511 expected swing 8.7 km/s, 43 speeds: w = -0.17 +- 0.03
+6448138034752950144 Orbital P 585 expected swing 10.5 km/s, 32 speeds: w = -0.77 +- 0.16
+310585135467506944 Orbital P 452 expected swing 9.4 km/s, 30 speeds: w = +0.57 +- 0.04
+2902258252591368576 Orbital P 343 expected swing 9.6 km/s, 56 speeds: w = -0.89 +- 0.05
+5454046138739970432 Orbital P 616 expected swing 7.2 km/s, 48 speeds: w = -1.79 +- 0.38
+3369620131131370880 Orbital P 619 expected swing 15.9 km/s, 45 speeds: w = -1.24 +- 0.02
+6062034218792319616 Orbital P 246 expected swing 17.8 km/s, 20 speeds: w = +0.95 +- 0.01
+1450587378447849344 Orbital P 485 expected swing 5.4 km/s, 29 speeds: w = +0.75 +- 0.19
+4159282858166638848 Orbital P 535 expected swing 8.0 km/s, 30 speeds: w = -1.08 +- 0.06
+5589856917351579136 Orbital P 763 expected swing 7.8 km/s, 31 speeds: w = +1.54 +- 1.36
+4724323017529909248 Orbital P 691 expected swing 5.1 km/s, 41 speeds: w = -0.94 +- 0.02
+clear cases 32 | direction as listed (w>0): 10 | swapped (w<0): 22 | size right within 10 percent: 17, as listed 5, swapped 12

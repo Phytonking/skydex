@@ -1,0 +1,42 @@
+
+== mine, main eclipses, aperture 1.5 37 eclipses; error taken 0.40 min each
+no outer orbit: chi2 2240.0, scatter 3.11 min
+Gaia orbit as listed: chi2 7266.2, scatter 5.61 min
+Gaia orbit as swapped: chi2 275.6, scatter 1.09 min
+free factor: w = -1.14 (formal +-0.03), chi2 244.9, scatter 1.03 min
+  leaving out one sector: {17: -1.12, 18: -1.08, 24: -0.48, 57: -1.16, 58: -1.19, 77: -1.15, 78: -1.17, 84: -1.19, 85: -1.16}
+  Gaia values varied within their errors: w median -1.09, 16-84% -1.55 to -0.73; above 0 in 15 of 2000
+orbit free within Gaia errors, listed: chi2 data 42.4 + Gaia 92.5; scatter 0.43 min; P 574.2 e 0.398 w 190 Tp 776 a 0.690 i 100.2
+orbit free within Gaia errors, swapped: chi2 data 38.2 + Gaia 31.8; scatter 0.41 min; P 573.9 e 0.384 w 341 Tp 737 a 0.688 i 100.2
+
+== mine, main eclipses, aperture 2.5 37 eclipses; error taken 0.40 min each
+no outer orbit: chi2 2272.4, scatter 3.13 min
+Gaia orbit as listed: chi2 7318.2, scatter 5.63 min
+Gaia orbit as swapped: chi2 288.4, scatter 1.12 min
+free factor: w = -1.15 (formal +-0.03), chi2 254.9, scatter 1.05 min
+  leaving out one sector: {17: -1.13, 18: -1.08, 24: -0.48, 57: -1.16, 58: -1.2, 77: -1.16, 78: -1.17, 84: -1.2, 85: -1.17}
+  Gaia values varied within their errors: w median -1.10, 16-84% -1.57 to -0.73; above 0 in 15 of 2000
+orbit free within Gaia errors, listed: chi2 data 44.2 + Gaia 95.4; scatter 0.44 min; P 574.1 e 0.404 w 188 Tp 774 a 0.694 i 100.1
+orbit free within Gaia errors, swapped: chi2 data 39.7 + Gaia 33.7; scatter 0.41 min; P 574.0 e 0.391 w 341 Tp 736 a 0.692 i 100.2
+
+== mine, second eclipses 38 eclipses; error taken 3.00 min each
+no outer orbit: chi2 83.6, scatter 4.45 min
+Gaia orbit as listed: chi2 189.6, scatter 6.70 min
+Gaia orbit as swapped: chi2 37.8, scatter 2.99 min
+free factor: w = -1.26 (formal +-0.18), chi2 35.8, scatter 2.91 min
+  leaving out one sector: {17: -1.15, 18: -1.24, 24: -0.38, 57: -1.29, 58: -1.39, 77: -1.28, 78: -1.28, 84: -1.3, 85: -1.31}
+  Gaia values varied within their errors: w median -1.22, 16-84% -1.81 to -0.84; above 0 in 17 of 2000
+orbit free within Gaia errors, listed: chi2 data 43.2 + Gaia 34.5; scatter 3.20 min; P 572.2 e 0.303 w 253 Tp 826 a 0.565 i 102.3
+orbit free within Gaia errors, swapped: chi2 data 35.9 + Gaia 0.8; scatter 2.92 min; P 568.3 e 0.251 w 323 Tp 729 a 0.581 i 102.0
+
+== the entry's times, main eclipses 38 eclipses; error taken 0.40 min each
+no outer orbit: chi2 3605.6, scatter 3.90 min
+Gaia orbit as listed: chi2 8329.6, scatter 5.92 min
+Gaia orbit as swapped: chi2 1983.3, scatter 2.89 min
+free factor: w = -1.02 (formal +-0.03), chi2 1982.5, scatter 2.89 min
+  leaving out one sector: {17: -0.95, 18: -0.97, 24: -0.11, 57: -1.15, 58: -1.01, 77: -1.03, 78: -1.04, 84: -1.09, 85: -1.06}
+  Gaia values varied within their errors: w median -0.98, 16-84% -1.50 to -0.64; above 0 in 10 of 2000
+orbit free within Gaia errors, listed: chi2 data 1609.4 + Gaia 103.1; scatter 2.60 min; P 575.6 e 0.446 w 180 Tp 762 a 0.682 i 100.3
+orbit free within Gaia errors, swapped: chi2 data 1604.6 + Gaia 35.6; scatter 2.60 min; P 576.1 e 0.438 w 339 Tp 730 a 0.675 i 100.4
+
+entry's times minus mine: 37 eclipses, mean 0.16, scatter 0.58 min

@@ -1,0 +1,43 @@
+COMPLETED 41 5 s
+stars 40
+1721259786559139200 AstroSpectroSB1 P 652 expected swing 7.9 km/s, 30 speeds: w = +0.98 +- 0.02
+5315801960503944960 AstroSpectroSB1 P 823 expected swing 6.6 km/s, 25 speeds: w = +1.03 +- 0.04
+2284898691391297024 AstroSpectroSB1 P 243 expected swing 9.3 km/s, 27 speeds: w = +1.00 +- 0.02
+2575867160732150400 AstroSpectroSB1 P 266 expected swing 10.6 km/s, 25 speeds: w = +1.02 +- 0.02
+2345323486765752320 AstroSpectroSB1 P 764 expected swing 9.3 km/s, 30 speeds: w = +0.98 +- 0.02
+3314151251273992832 AstroSpectroSB1 P 849 expected swing 5.9 km/s, 18 speeds: w = +1.02 +- 0.03
+3881639542017431040 AstroSpectroSB1 P 411 expected swing 5.1 km/s, 38 speeds: w = +0.98 +- 0.04
+2230242655571565696 AstroSpectroSB1 P 233 expected swing 13.6 km/s, 21 speeds: w = +1.09 +- 0.01
+3471605920576114688 AstroSpectroSB1 P 874 expected swing 6.7 km/s, 25 speeds: w = +0.96 +- 0.02
+6607076937376969216 AstroSpectroSB1 P 211 expected swing 16.0 km/s, 36 speeds: w = +0.97 +- 0.01
+778526838887885568 AstroSpectroSB1 P 295 expected swing 14.4 km/s, 39 speeds: w = +1.08 +- 0.01
+2417565214641993856 AstroSpectroSB1 P 551 expected swing 7.7 km/s, 31 speeds: w = +0.96 +- 0.02
+3562873597658743936 AstroSpectroSB1 P 589 expected swing 8.3 km/s, 48 speeds: w = +0.96 +- 0.02
+6382116793910721792 AstroSpectroSB1 P 223 expected swing 5.0 km/s, 32 speeds: w = +0.97 +- 0.04
+1349392898073391872 AstroSpectroSB1 P 727 expected swing 10.0 km/s, 24 speeds: w = +0.97 +- 0.02
+1921086099239087232 AstroSpectroSB1 P 669 expected swing 7.0 km/s, 45 speeds: w = +0.89 +- 0.02
+4499000615051539584 AstroSpectroSB1 P 448 expected swing 9.9 km/s, 68 speeds: w = +0.99 +- 0.01
+2124377862116331776 AstroSpectroSB1 P 238 expected swing 10.1 km/s, 23 speeds: w = +0.96 +- 0.03
+4756597875699224576 AstroSpectroSB1 P 531 expected swing 19.2 km/s, 27 speeds: w = +0.95 +- 0.01
+5474052921036937216 AstroSpectroSB1 P 802 expected swing 6.3 km/s, 28 speeds: w = +0.95 +- 0.03
+5580641261861853440 AstroSpectroSB1 P 297 expected swing 14.7 km/s, 39 speeds: w = +1.20 +- 0.01
+395252478614780800 AstroSpectroSB1 P 683 expected swing 8.6 km/s, 42 speeds: w = +0.99 +- 0.01
+837425237247462656 AstroSpectroSB1 P 300 expected swing 5.8 km/s, 72 speeds: w = +0.99 +- 0.01
+3047506693565247360 AstroSpectroSB1 P 519 expected swing 10.5 km/s, 55 speeds: w = +0.98 +- 0.01
+1277547647218986112 AstroSpectroSB1 P 308 expected swing 4.2 km/s, 51 speeds: w = +1.02 +- 0.03
+2046744399798523648 AstroSpectroSB1 P 756 expected swing 8.4 km/s, 49 speeds: w = +0.98 +- 0.01
+3494469131004257536 AstroSpectroSB1 P 691 expected swing 5.0 km/s, 29 speeds: w = +1.00 +- 0.03
+1230548129335143936 AstroSpectroSB1 P 878 expected swing 5.6 km/s, 25 speeds: w = +0.99 +- 0.03
+1769718218932376832 AstroSpectroSB1 P 216 expected swing 13.5 km/s, 22 speeds: w = +1.01 +- 0.01
+6550822593900221824 AstroSpectroSB1 P 283 expected swing 10.7 km/s, 33 speeds: w = +0.95 +- 0.02
+28689767357622784 AstroSpectroSB1 P 461 expected swing 5.8 km/s, 20 speeds: w = +1.32 +- 0.12
+2796135383141359872 AstroSpectroSB1 P 505 expected swing 9.2 km/s, 16 speeds: w = +0.97 +- 0.02
+2834926290809762816 AstroSpectroSB1 P 246 expected swing 18.8 km/s, 31 speeds: w = +1.11 +- 0.01
+2909011659168413952 AstroSpectroSB1 P 251 expected swing 16.1 km/s, 34 speeds: w = +0.96 +- 0.03
+5466110667513478400 AstroSpectroSB1 P 748 expected swing 12.6 km/s, 59 speeds: w = +1.10 +- 0.01
+3404413596772840960 AstroSpectroSB1 P 853 expected swing 6.3 km/s, 23 speeds: w = +1.02 +- 0.03
+6887824625801653120 AstroSpectroSB1 P 260 expected swing 14.3 km/s, 28 speeds: w = +1.06 +- 0.02
+2221658390335751424 AstroSpectroSB1 P 419 expected swing 18.9 km/s, 36 speeds: w = +1.00 +- 0.01
+2934909556057640320 AstroSpectroSB1 P 737 expected swing 7.9 km/s, 22 speeds: w = +1.00 +- 0.02
+4987040050993386368 AstroSpectroSB1 P 369 expected swing 22.9 km/s, 33 speeds: w = +1.16 +- 0.03
+clear cases 40 | direction as listed (w>0): 40 | swapped (w<0): 0 | size right within 10 percent: 34, as listed 34, swapped 0

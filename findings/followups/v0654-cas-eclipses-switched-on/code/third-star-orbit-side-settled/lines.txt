@@ -1,0 +1,9 @@
+sector 17 phase 0.85 seen +4.4 swapped +3.6 listed -3.6 min
+sector 18 phase 0.90 seen +5.0 swapped +3.8 listed -3.8 min
+sector 24 phase 0.19 seen -5.2 swapped -3.7 listed +3.7 min
+sector 57 phase 0.78 seen +2.2 swapped +2.6 listed -2.6 min
+sector 58 phase 0.83 seen +2.9 swapped +3.4 listed -3.4 min
+sector 77 phase 0.73 seen +0.7 swapped +1.5 listed -1.5 min
+sector 78 phase 0.79 seen +1.5 swapped +2.7 listed -2.7 min
+sector 84 phase 0.07 seen +1.4 swapped -0.2 listed +0.2 min
+sector 85 phase 0.11 seen -1.3 swapped -1.6 listed +1.6 min
