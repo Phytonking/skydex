@@ -1,0 +1,9 @@
+Cepheus, speeds alone: P 210.70 +- 0.25, giant in front at 1439.5 +- 1.5, e 0.014 (redraws up to 0.054), K 28.32 +- 0.53, misfit 55.1 of 37
+   worst readings [(982.2, -100.3, 3.1), (1856.2, -61.7, 1.8), (1222.3, -64.7, 1.7)]
+Aquila speeds [(475, 56.2, 5.8, 47.9), (555, 50.7, 5.2, 51.4), (555, 50.8, 5.7, 51.5), (656, 55.0, 6.1, 56.6), (855, 72.3, 5.0, 69.2), (1235, 49.8, 8.2, 49.2), (1258, 46.3, 7.5, 50.2), (1408, 48.7, 5.6, 57.8), (1408, 65.1, 6.5, 57.8), (1440, 56.0, 6.1, 59.9)]
+   constant speed 18.4, orbit shape from light 7.1 with swing 15.0 +- 4.4; shifted clocks as good with a positive swing: 37 of 146
+   Aquila speeds with the orbit shifted by 391 d: misfit 17.2, swing 3.9 +- 3.5
+   Aquila speeds with the orbit shifted by 401 d: misfit 16.0, swing 6.3 +- 4.0
+   Aquila speeds with the orbit shifted by 412 d: misfit 13.4, swing 11.1 +- 4.9
+   Aquila speeds with the orbit shifted by 422 d: misfit 9.7, swing 17.8 +- 6.0
+   Aquila speeds with the orbit shifted by 433 d: misfit 5.7, swing 24.6 +- 6.9
