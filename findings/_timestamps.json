@@ -15056,6 +15056,10 @@
       "at": "2026-12-26T05:42:58Z",
       "sha": "55190e8"
     },
+    "supergiants-of-1964-list-gaia-dr4": {
+      "at": "2027-01-02T16:59:40Z",
+      "sha": "921b76a"
+    },
     "supergiants-same-variability-ten-years-apart": {
       "at": "2026-12-27T15:05:09Z",
       "sha": "3a058d8"
@@ -18759,6 +18763,10 @@
     "wrong-limb-darkened-diameters-jmdc-vizier": {
       "at": "2027-01-01T19:16:12Z",
       "sha": "a209bc0"
+    },
+    "wrong-names-southern-catalina-rr-lyrae": {
+      "at": "2027-01-02T16:59:05Z",
+      "sha": "3d1e10b"
     },
     "wrong-star-rows-in-three-orbit-catalogues": {
       "at": "2027-01-01T18:08:47Z",
@@ -33921,11 +33929,13 @@
     "6882": "/shcg009-subaru-decam-detached-tno#followup-which-nights-decide-the-class",
     "6883": "/tic-328034754-disappearing-eclipses#followup-eclipses-of-2026-are-late-not-shallow",
     "6884": "/hidden-third-stars-close-pairs",
+    "6886": "/supergiants-of-1964-list-gaia-dr4",
     "6887": "/double-stars-1985-gaia-dr4",
     "6888": "/makemake-mk2-mutual-events",
     "6889": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple#followup-tic12431632-eclipse-astrometry",
     "6890": "/dp1054-large-tno-2017-2021",
     "6891": "/beers-2000-types-gaia-dr4",
+    "6892": "/wrong-names-southern-catalina-rr-lyrae",
     "6893": "/tic-93316328-triple#followup-third-star-confirmed-planning-clock-is-off",
     "6894": "/uranus-subaru-2008-2024",
     "6895": "/gdr4-mdwarf-astrometric-bd-candidates#followup-three-orbits-check",
@@ -33940,7 +33950,8 @@
     "6906": "/star-with-two-eclipses-23-days-apart-every-513-days#followup-gaia-speeds-confirm-a-giant-and-a-warmer-star",
     "6907": "/gj-3822-b-second-telescope",
     "6908": "/vizier-position-pair-blocks",
-    "6909": "/gaia-dr4-single-lined-orbits-of-double-lined-stars"
+    "6909": "/gaia-dr4-single-lined-orbits-of-double-lined-stars",
+    "6910": "/sky-hunt-itf-links-2026-12"
   },
   "verifications": {
     "jws059": [
