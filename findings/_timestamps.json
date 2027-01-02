@@ -20654,6 +20654,10 @@
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
     },
+    "gaia-dr4-3635262660092409856-six-year-dimming/it-began-between-march-2009-and-january-2010": {
+      "at": "2027-01-02T19:33:15Z",
+      "sha": "0312c53"
+    },
     "gaia-dr4-3788606324138190848-eclipse-period/paradigma-candidates-check": {
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
@@ -34184,7 +34188,8 @@
     "6957": "/j1508-3733-radio-fading",
     "6958": "/j1253-1118-radio-fading",
     "6959": "/five-asteroids-comet-activity-hendrik#followup-tail-and-water-vapor-at-2010-ca54-in-may-2025",
-    "6960": "/e09c-tno-01"
+    "6960": "/e09c-tno-01",
+    "6961": "/gaia-dr4-3635262660092409856-six-year-dimming#followup-it-began-between-march-2009-and-january-2010"
   },
   "verifications": {
     "jws059": [
