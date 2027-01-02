@@ -117,7 +117,7 @@ Shifting a position by 10 to 26 arcsec leaves the neighbourhood of the radio sou
 The matched galaxies are faint: the median z magnitude is 21.9, and 15 of the 33 test matches are fainter than 22. The median offset from the radio part is 0.26 arcsec.
 
 ## Already linked
-For 13 of the 55 matches, SIMBAD or a published radio-galaxy table already ties the radio source to the same galaxy (9 of the 33 in the test sample). These are marked in the data file with the name or paper. They show that the method can find real hosts. The DR2 list simply did not carry them. The other matches have no such link that we found. For two of them (ILTJ132131.03+382254.4 and ILTJ140253.28+330200.0) the DRAGNs catalogue lists a WISE host within 2 arcsec of our galaxy, which may be the same object.
+For 13 of the 55 matches, SIMBAD or a published radio-galaxy table already ties the radio source to the same galaxy (9 of the 33 in the test sample). These are marked in the data file with the name or paper. They show that the method can find real hosts. The DR2 list simply did not carry them. The other matches have no such link to the same galaxy that we found. For four of them (ILTJ125727.76+342850.3, ILTJ132131.03+382254.4, ILTJ132711.77+283756.1 and ILTJ133839.60+302003.2) SIMBAD links the radio source to a different galaxy 2 to 3 arcsec from ours, so treat those four as doubtful. For ILTJ132131.03+382254.4 and ILTJ140253.28+330200.0 the DRAGNs catalogue lists a WISE host within 2 arcsec of our galaxy.
 
 ## Limits
 - Each row is a candidate. Some are chance alignments, and no single row should be used as an identification without a further check.
