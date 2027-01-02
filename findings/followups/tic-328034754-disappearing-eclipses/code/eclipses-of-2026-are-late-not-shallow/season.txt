@@ -1,0 +1,35 @@
+ATLAS bins 1291 to BTJD 4400.8
+  2016 noise 0.018 bins within 6 h A 3 B 3 | no eclipse 81.5 | tilt 86.00 (86.00-86.25) depth 0.231 shifts A +0.07 B -0.30 d misfit 10.3 | with no shift: tilt 86.25 depth 0.248 misfit 41.5
+  2017 noise 0.029 bins within 6 h A 6 B 4 | no eclipse 14.7 | tilt 82.00 (80.50-82.25) depth 0.020 shifts A -0.12 B +0.09 d misfit 13.8 | with no shift: tilt 80.50 depth 0.000 misfit 14.7
+  2018 noise 0.025 bins within 6 h A 3 B 6 | no eclipse 67.4 | tilt 83.00 (82.75-83.25) depth 0.057 shifts A +0.30 B +0.13 d misfit 52.5 | with no shift: tilt 80.50 depth 0.000 misfit 67.4
+  2019 noise 0.035 bins within 6 h A 5 B 3 | no eclipse 34.1 | tilt 85.25 (80.50-86.50) depth 0.182 shifts A +0.20 B +0.10 d misfit 33.2 | with no shift: tilt 80.50 depth 0.000 misfit 34.1
+  2020 noise 0.026 bins within 6 h A 8 B 7 | no eclipse 62.7 | tilt 82.50 (82.00-82.75) depth 0.037 shifts A -0.07 B -0.24 d misfit 57.3 | with no shift: tilt 82.00 depth 0.020 misfit 62.0
+  2021 noise 0.027 bins within 6 h A 7 B 7 | no eclipse 30.8 | tilt 82.75 (82.50-82.75) depth 0.046 shifts A -0.19 B +0.08 d misfit 23.2 | with no shift: tilt 82.25 depth 0.028 misfit 28.8
+  2022 noise 0.025 bins within 6 h A 3 B 3 | no eclipse 118.9 | tilt 90.00 (89.25-90.00) depth 0.500 shifts A -0.06 B -0.08 d misfit 60.5 | with no shift: tilt 86.75 depth 0.283 misfit 89.4
+  2023 noise 0.024 bins within 6 h A 5 B 4 | no eclipse 156.0 | tilt 90.00 (89.25-90.00) depth 0.500 shifts A +0.05 B +0.04 d misfit 68.0 | with no shift: tilt 87.25 depth 0.318 misfit 75.5
+  2024 noise 0.023 bins within 6 h A 8 B 7 | no eclipse 218.8 | tilt 86.25 (86.25-86.25) depth 0.248 shifts A +0.03 B +0.01 d misfit 61.6 | with no shift: tilt 86.00 depth 0.231 misfit 80.7
+  2025 noise 0.018 bins within 6 h A 8 B 13 | no eclipse 467.4 | tilt 87.25 (87.25-87.50) depth 0.318 shifts A +0.04 B +0.02 d misfit 191.4 | with no shift: tilt 88.25 depth 0.388 misfit 273.7
+  2026 noise 0.020 bins within 6 h A 4 B 7 | no eclipse 197.6 | tilt 86.25 (86.00-86.50) depth 0.248 shifts A +0.01 B +0.07 d misfit 93.0 | with no shift: tilt 85.00 depth 0.166 misfit 132.3
+ZTF bins 1559 to BTJD 3969.8
+  2018 noise 0.009 bins within 6 h A 16 B 21 | no eclipse 129.5 | tilt 81.75 (81.50-81.75) depth 0.013 shifts A -0.01 B +0.00 d misfit 123.3 | with no shift: tilt 81.75 depth 0.013 misfit 123.5
+  2019 noise 0.009 bins within 6 h A 14 B 12 | no eclipse 53.1 | tilt 81.50 (81.25-81.50) depth 0.007 shifts A -0.24 B +0.17 d misfit 51.7 | with no shift: tilt 80.50 depth 0.000 misfit 53.1
+  2020 noise 0.009 bins within 6 h A 8 B 9 | no eclipse 33.9 | tilt 81.50 (81.25-81.75) depth 0.007 shifts A -0.04 B +0.00 d misfit 32.5 | with no shift: tilt 81.25 depth 0.003 misfit 33.3
+  2021 noise 0.008 bins within 6 h A 0 B 15 | no eclipse 31.1 | tilt 82.00 (81.50-82.25) depth 0.020 shifts A +0.16 B -0.30 d misfit 28.2 | with no shift: tilt 81.75 depth 0.013 misfit 29.6
+  2022 noise 0.010 bins within 6 h A 12 B 10 | no eclipse 329.8 | tilt 86.50 (86.50-86.50) depth 0.265 shifts A -0.02 B +0.04 d misfit 193.8 | with no shift: tilt 86.00 depth 0.231 misfit 242.4
+  2023 noise 0.009 bins within 6 h A 5 B 7 | no eclipse 257.4 | tilt 89.25 (89.25-89.25) depth 0.455 shifts A +0.03 B +0.01 d misfit 31.7 | with no shift: tilt 88.50 depth 0.405 misfit 123.4
+  2024 noise 0.008 bins within 6 h A 6 B 14 | no eclipse 426.2 | tilt 87.25 (87.25-87.25) depth 0.318 shifts A +0.02 B +0.01 d misfit 233.2 | with no shift: tilt 87.50 depth 0.335 misfit 264.5
+  2025 noise 0.009 bins within 6 h A 2 B 7 | no eclipse 186.8 | tilt 87.50 (87.50-87.50) depth 0.335 shifts A +0.04 B +0.03 d misfit 51.1 | with no shift: tilt 88.50 depth 0.405 misfit 128.9
+ASASSN bins 1557 to BTJD 4395.7
+  dilution fixed from 2024 and 2025 with the tilt of TESS and ZTF: 0.16 [(86.6, 0.1), (83.1, 0.12), (81.1, 0.14), (80.5, 0.16), (81.2, 0.18), (83.3, 0.2), (86.0, 0.22), (89.6, 0.24), (94.2, 0.26), (99.7, 0.28), (106.2, 0.3), (113.6, 0.32), (122.0, 0.34)]
+  2015 noise 0.015 bins within 6 h A 1 B 4 | no eclipse 23.6 | tilt 84.25 (82.75-85.25) depth 0.121 shifts A -0.11 B -0.13 d misfit 20.4 | with no shift: tilt 80.50 depth 0.000 misfit 23.6
+  2016 noise 0.019 bins within 6 h A 3 B 1 | no eclipse 15.7 | tilt 84.50 (83.25-85.75) depth 0.135 shifts A -0.30 B +0.03 d misfit 12.5 | with no shift: tilt 84.00 depth 0.107 misfit 14.2
+  2017 noise 0.029 bins within 6 h A 1 B 4 | no eclipse 8.5 | tilt 88.75 (80.50-90.00) depth 0.422 shifts A +0.14 B +0.14 d misfit 7.8 | with no shift: tilt 82.50 depth 0.037 misfit 8.3
+  2018 noise 0.026 bins within 6 h A 7 B 7 | no eclipse 17.7 | tilt 84.75 (83.00-86.00) depth 0.150 shifts A -0.20 B -0.30 d misfit 15.6 | with no shift: tilt 82.25 depth 0.028 misfit 17.6
+  2019 noise 0.033 bins within 6 h A 9 B 7 | no eclipse 25.2 | tilt 82.00 (80.50-84.25) depth 0.020 shifts A -0.29 B -0.09 d misfit 25.0 | with no shift: tilt 80.50 depth 0.000 misfit 25.2
+  2020 noise 0.024 bins within 6 h A 7 B 11 | no eclipse 25.2 | tilt 83.00 (81.50-83.75) depth 0.057 shifts A -0.30 B -0.28 d misfit 24.0 | with no shift: tilt 80.50 depth 0.000 misfit 25.2
+  2021 noise 0.025 bins within 6 h A 5 B 4 | no eclipse 31.1 | tilt 83.75 (82.00-85.00) depth 0.094 shifts A -0.04 B +0.30 d misfit 29.6 | with no shift: tilt 80.50 depth 0.000 misfit 31.1
+  2022 noise 0.024 bins within 6 h A 4 B 6 | no eclipse 33.5 | tilt 86.25 (85.25-87.50) depth 0.248 shifts A +0.06 B +0.17 d misfit 24.6 | with no shift: tilt 86.00 depth 0.231 misfit 29.0
+  2023 noise 0.030 bins within 6 h A 5 B 5 | no eclipse 48.2 | tilt 90.00 (88.75-90.00) depth 0.500 shifts A -0.12 B +0.03 d misfit 17.3 | with no shift: tilt 90.00 depth 0.500 misfit 22.2
+  2024 noise 0.024 bins within 6 h A 9 B 9 | no eclipse 87.2 | tilt 87.00 (86.25-87.75) depth 0.300 shifts A -0.04 B +0.00 d misfit 61.5 | with no shift: tilt 87.00 depth 0.300 misfit 63.3
+  2025 noise 0.028 bins within 6 h A 10 B 5 | no eclipse 42.3 | tilt 88.50 (87.50-90.00) depth 0.405 shifts A -0.01 B +0.07 d misfit 18.2 | with no shift: tilt 88.50 depth 0.405 misfit 20.4
+  2026 noise 0.023 bins within 6 h A 17 B 15 | no eclipse 132.7 | tilt 87.25 (86.75-87.75) depth 0.318 shifts A +0.02 B +0.08 d misfit 75.5 | with no shift: tilt 87.00 depth 0.300 misfit 85.2
