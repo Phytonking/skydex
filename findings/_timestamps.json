@@ -8876,6 +8876,10 @@
       "at": "2026-12-27T05:04:37Z",
       "sha": "fdd1602"
     },
+    "j1253-1118-radio-fading": {
+      "at": "2027-01-02T19:16:32Z",
+      "sha": "69d74ce"
+    },
     "j1332-3541-hypervelocity-white-dwarf-rhythm": {
       "at": "2026-12-23T08:04:28Z",
       "sha": "7851baf"
@@ -34165,7 +34169,9 @@
     "6953": "/cfht-d4tnol#followup-light-on-the-orbit-2021-2022",
     "6954": "/tyc-1716-599-1-eclipsing-binary#followup-masses-from-dr4-orbit",
     "6955": "/hd-34260-eclipsing-binary#followup-tidal-signal-eccentric-orbit",
-    "6956": "/2000-co114"
+    "6956": "/2000-co114",
+    "6957": "/j1508-3733-radio-fading",
+    "6958": "/j1253-1118-radio-fading"
   },
   "verifications": {
     "jws059": [
