@@ -1,0 +1,21 @@
+visits 91 out of eclipse 74 level scatter 0.88%
+146.195 (2015.3) B measured 0.0095  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+201.437 (2015.5) B measured 0.1271  model 0.1236 +- 0.0047  tilt of 2026 0.1640 +- 0.0056
+481.704 (2016.3) A measured 0.0780  model 0.0854 +- 0.0036  tilt of 2026 0.1111 +- 0.0044
+556.480 (2016.5) A measured -0.0002  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+577.163 (2016.5) A measured 0.0010  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+847.046 (2017.3) A measured 0.0024  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+898.600 (2017.4) B measured 0.1013  model 0.0923 +- 0.0062  tilt of 2026 0.1172 +- 0.0064
+939.761 (2017.5) B measured 0.0155  model 0.0003 +- 0.0024  tilt of 2026 0.0031 +- 0.0044
+939.835 (2017.5) B measured 0.0082  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+950.591 (2017.5) B measured 0.0151  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+1026.530 (2017.8) B measured 0.1443  model 0.1373 +- 0.0035  tilt of 2026 0.1698 +- 0.0056
+1042.785 (2017.8) B measured 0.1641  model 0.1481 +- 0.0031  tilt of 2026 0.1835 +- 0.0062
+1126.804 (2018.0) A measured 0.0603  model 0.0829 +- 0.0037  tilt of 2026 0.1022 +- 0.0047
+1496.016 (2019.0) B measured 0.0125  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+1681.934 (2019.5) A measured 0.0844  model 0.0986 +- 0.0031  tilt of 2026 0.1147 +- 0.0043
+1682.434 (2019.5) B measured -0.0005  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+1682.508 (2019.5) B measured -0.0072  model 0.0000 +- 0.0000  tilt of 2026 0.0000 +- 0.0000
+growing (the finding) visits 7 mean difference -0.0012, rms 0.0129, misfit 12.8 with 0.0088 added
+tilt frozen at 2026 visits 7 mean difference -0.0290, rms 0.0303, misfit 62.3 with 0.0088 added
+model: eclipses in 2006-2008 off the straight clock by -3.3 min (-3.6 to -3.0); delays there by family {'prograde_low': -3.2, 'prograde_high': -3.6, 'retrograde_low': -3.3, 'retrograde_high': -3.6} 95% range -3.9 to -2.7

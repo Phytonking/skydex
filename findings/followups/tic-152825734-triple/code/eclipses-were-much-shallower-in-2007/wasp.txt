@@ -1,0 +1,2 @@
+stars 91 images 11167 cameras {'221': 3, '227': 11164} comparison 63 noise of the star 0.111 mag, neighbours 0.074
+dates -3137.4 -2581.6 good readings of the star 11065
