@@ -1,0 +1,4 @@
+# Two places measured by us in added public pictures of the Dark Energy Camera (station W84), each the sum of one night. NOT sent to the Minor Planet Center.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|mag|band
+D4TNOL|CCD|W84|2021-09-28T02:07:00Z|354.444663|-6.367797|0.104|0.104|25.45|VR
+D4TNOL|CCD|W84|2022-08-23T07:40:00Z|356.367089|-5.368488|0.113|0.113|25.54|VR
