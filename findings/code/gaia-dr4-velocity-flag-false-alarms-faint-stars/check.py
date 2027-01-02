@@ -4,6 +4,7 @@
 counts.csv         stars and flagged stars per survey and brightness bin
 robust_counts.csv  totals for stars that also have Gaia's outlier-free scatter
 flagged_stars.csv  every star with rv_renormalised_gof above 20, before or after recomputing it
+orbit_stars.csv    every star at GRVS 11.75 to 12 with a velocity orbit in Gaia DR4 and the flag above 20
 """
 import csv, math, os, statistics
 
@@ -46,3 +47,10 @@ for (sample, which), t in total.items():
           f"(unflagged stars, at least one: {100 * t['not_above_20_with_dropped_transit'] / t['not_above_20']:.1f}%)")
     print(f"      recomputed flag above 20: {still}/{t['stars']} = {100 * still / t['stars']:.2f}%; above 4: {100 * t['recomputed_above_4'] / t['stars']:.1f}%; "
           f"documented three-part rule: {100 * t['three_part_rule'] / t['stars']:.1f}%, same rule with flag above 20: {100 * t['three_part_rule_and_above_20'] / t['stars']:.2f}%")
+
+print("\nFlagged stars at GRVS 11.75 to 12 with a velocity orbit in Gaia DR4")
+orbits = rows("orbit_stars.csv")
+for name, tables in (("orbit table and its supplement", ("main", "supplement")), ("rvs_two_body_orbit", ("rvs",))):
+    here = {r["source_id"]: r for r in orbits if r["table"] in tables}
+    still = sum(recompute(r) > 20 for r in here.values())
+    print(f"  {name}: {still} of {len(here)} stay above 20 without outlier transits ({100 * still / len(here):.0f}%)")

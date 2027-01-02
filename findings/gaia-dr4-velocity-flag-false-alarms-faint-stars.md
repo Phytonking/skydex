@@ -42,6 +42,8 @@ reproduce:
       label: "Totals with outlier velocities left out, and for the documented rule"
     - path: findings/code/gaia-dr4-velocity-flag-false-alarms-faint-stars/chart.csv
       label: "The numbers in the chart"
+    - path: findings/code/gaia-dr4-velocity-flag-false-alarms-faint-stars/orbit_stars.csv
+      label: "Flagged faint stars with a velocity orbit in Gaia DR4"
   data_inputs: "Repeat velocities from GALAH DR4, RAVE DR6, LAMOST DR11 (medium resolution) and APOGEE DR17; Gaia DR4 gaia_source and all_source_rvs (ESA archive). The full star lists are not attached."
 credit:
   observed_by: "ESA Gaia; GALAH, RAVE, LAMOST and APOGEE surveys"
@@ -108,9 +110,12 @@ For this flag the false alarms come mainly from a few outlying velocities, which
 What to do:
 
 - In a list of 1,000 steady stars at GRVS 11.75 to 12, expect about 60 to 90 with the flag above 20, and about 90 to 160 above 4.
-- Compare `rv_uwe` with `rv_uwe_robust`. If the scatter vanishes without the outliers, look at the single velocities before claiming a partner. Do not use this as a filter by itself: of 18 faint stars that have a velocity orbit in Gaia DR4 and a flag above 20, only 2 stay above 20 without the outliers, and 9 stay above 4. That sample is small and was not chosen at random.
+- Compare `rv_uwe` with `rv_uwe_robust`. If the scatter vanishes without the outliers, look at the single velocities before claiming a partner. Do not use this as a filter by itself. At GRVS 11.75 to 12, Gaia DR4's orbit table and its supplement hold 933 stars with a velocity orbit and a flag above 20. Of these, 749 (80%) stay above 20 without the outliers, so such a cut would lose about 1 in 5. In Gaia's separate table `rvs_two_body_orbit`, only 100 of 410 (24%) stay above 20; we do not know why the tables differ.
 - The documentation (section 25.2.5) suggests requiring `rv_chisq_pvalue` below 0.01, the flag above 4 and at least 10 good velocities together. That helps. With the flag above 20 in this rule, 2.6% and 1.3% of steady faint stars remain.
 
-Limits: a star on a very stretched orbit changes speed only briefly, and leaving out outliers could hide it. We tested how many real pairs are lost only on those 18 stars. The ground-based visits and Gaia's were made at different times, so some flagged stars may be real variables, and the rates are upper limits. We had seen a rise in earlier APOGEE counts before we planned this test. The flag was empty for 6% of the first sample. Stars brighter than GRVS 9 also show a raised share (2 to 5%), which we did not study. Stars fainter than GRVS 12 have no flag and are not covered.
+Limits: a star on a very stretched orbit changes speed only briefly, and leaving out outliers could hide it. We tested how many real pairs are lost only on stars with a velocity orbit in Gaia DR4, which are not a fair sample of all pairs. The ground-based visits and Gaia's were made at different times, so some flagged stars may be real variables, and the rates are upper limits. We had seen a rise in earlier APOGEE counts before we planned this test. The flag was empty for 6% of the first sample. Stars brighter than GRVS 9 also show a raised share (2 to 5%), which we did not study. Stars fainter than GRVS 12 have no flag and are not covered.
+
+## Corrections
+- 2 January 2027: The count of 2 in 18 faint orbit stars could not be reproduced. It is replaced by a count of all such stars in Gaia DR4. The main results are unchanged.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (mainly Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
