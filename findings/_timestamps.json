@@ -12276,6 +12276,10 @@
       "at": "2026-12-16T21:42:08Z",
       "sha": "e5998db"
     },
+    "roman-bulge-j175038-301638-microlensing": {
+      "at": "2027-01-02T17:42:42Z",
+      "sha": "7a6a2cc"
+    },
     "roman-bulge-microlensing-claims-recheck": {
       "at": "2026-12-13T21:50:51Z",
       "sha": "a254bac"
@@ -34015,7 +34019,8 @@
     "6916": "/dso0235-polar-orbit-tno-2013-2022#followup-hundred-million-year-orbit",
     "6917": "/gaia-dr4-velocity-flag-false-alarms-faint-stars",
     "6918": "/hidden-third-stars-calm-pairs",
-    "6919": "/2000-co114"
+    "6919": "/2000-co114",
+    "6920": "/roman-bulge-j175038-301638-microlensing"
   },
   "verifications": {
     "jws059": [
