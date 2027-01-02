@@ -1,0 +1,2 @@
+a readings 381 closest to an eclipse 59 d in eclipse 0 largest visit offset 0.011 mag
+b readings 406 closest to an eclipse 20 d in eclipse 0 largest visit offset 0.045 mag
