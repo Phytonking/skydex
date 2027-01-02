@@ -1,0 +1,14 @@
+63 neighbours, half axis below 1 mas; highest gains:
+  5620072497624603776 gain 111.2 P 365.8 extra scatter 0.038 (before 0.074) half axis 1.00 mas parallax -0.46 -> AN Pup times chi2 38 size 4.5 min
+  5620007935673412992 gain 88.6 P 410.0 extra scatter 0.000 (before 0.041) half axis 0.08 mas parallax 0.54 -> AN Pup times chi2 118 size 2.1 min
+  5619968903009767680 gain 49.6 P 365.6 extra scatter 0.013 (before 0.027) half axis 0.78 mas parallax 0.07 -> AN Pup times chi2 61 size 4.0 min
+  5620252886249478400 gain 46.1 P 401.3 extra scatter 0.036 (before 0.051) half axis 0.16 mas parallax 0.37 -> AN Pup times chi2 106 size 2.9 min
+  5620070539119529472 gain 44.2 P 401.9 extra scatter 0.048 (before 0.060) half axis 0.15 mas parallax 0.30 -> AN Pup times chi2 147 size 5.0 min
+  5619198660758277248 gain 41.5 P 365.5 extra scatter 0.040 (before 0.050) half axis 1.00 mas parallax -0.07 -> AN Pup times chi2 51 size 4.1 min
+gain median 11.6 | AN Pup times against neighbour orbits: as good as its own (22.4) in 0 of 63; best 25, median 115
+  AN Pup held at 360.00 d: positions +23.1 above best, e 0.22 half axis 0.24 mas parallax 0.19; times chi2 30
+  AN Pup held at 365.25 d: positions +34.6 above best, e 0.36 half axis 0.18 mas parallax 0.26; times chi2 22
+  AN Pup held at 368.00 d: positions +3.7 above best, e 0.09 half axis 0.49 mas parallax 0.76; times chi2 33
+  AN Pup held at 373.00 d: positions +0.1 above best, e 0.28 half axis 0.24 mas parallax 0.50; times chi2 22
+  AN Pup held at 378.00 d: positions +3.3 above best, e 0.55 half axis 0.21 mas parallax 0.44; times chi2 37
+  AN Pup held at 385.00 d: positions +22.8 above best, e 0.90 half axis 0.30 mas parallax 0.40; times chi2 270

@@ -1,0 +1,7 @@
+times alone     P 361.0 e 0.80 Tp 2622 chi2 20.9 for 6 | a_AB sin i 0.529 au w 303
+positions alone P 372.8 e 0.27 Tp 2754 extra scatter 0.0056 mas -2lnL -645.3 | parallax 0.5033 pm -2.697 2.919 | half axis 0.242 mas i 91.8 w 35.3 node 91.6
+positions, no orbit: extra scatter 0.0724 -2lnL -469.1 parallax 0.3253
+both            P 372.9 e 0.280 Tp 2381.3 extra scatter 0.0056 | times chi2 22.2, positions -645.2 | parallax 0.4996 half axis 0.239 mas = 0.478 au, i 92.5 w 34.9 node 91.6 | times: a_AB sin i 0.517 au w 31.0 gap 3.20 min
+leftover minutes [ 0.16  0.75 -0.04 -0.27  0.07 -0.31 -0.4   0.09 -1.57  0.18  0.57 -0.21
+  0.13  0.9 ]
+errors: P 3.3 e 0.195 parallax 0.1028 half axis 0.0921 i 12.4 w(positions, mod 180) 15.4 node 2.5 | a_AB sin i 0.122 w(times) 32.0 gap 0.44

@@ -1,0 +1,8 @@
+times at 372.9 d: chi2 21.4 (coarse grid) from 270.3
+  random swings, every sector random: as good a fit in 121 of 2000; median chi2 323 -> 129
+  random swings, 108-111 on a straight slide: as good a fit in 856 of 2000; median chi2 219 -> 28
+positions, gain of an orbit of 330-410 d: AN Pup 176.2 | blank sets: median 8.8 highest 27.5 | leftovers shuffled: median 12.9 highest 26.7
+  first half   59 passes: gain 60.2 P 355.3 parallax 0.263 half axis 0.168 i 88 w 260 node 168
+  second half  59 passes: gain 88.4 P 373.0 parallax 0.573 half axis 0.306 i 84 w 8 node 95
+  odd passes   59 passes: gain 87.8 P 374.4 parallax 0.472 half axis 0.215 i 96 w 35 node 91
+  even passes  59 passes: gain 87.8 P 367.2 parallax 0.993 half axis 0.716 i 64 w 46 node 97

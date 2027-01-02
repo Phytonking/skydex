@@ -1,0 +1,5 @@
+speeds 35 scatter 25.3 typical error 17.4; expected outer speeds -11.9 to 19.5 km/s over the orbit
+no orbit     chi2(own errors) 125.8 extra 20.0 -2lnL 261.5 values [56.52] +- [4.38]
+inner        chi2(own errors) 64.0 extra 13.0 -2lnL 245.7 values [54.74 22.67  7.55] +- [3.59 5.68 4.6 ]
+inner+outer  chi2(own errors) 55.9 extra 11.5 -2lnL 243.8 values [54.9  22.66  9.07  0.5 ] +- [3.41 5.44 4.42 0.34]
+outer part in units of the expected one 0.63; same after shuffling the dates of the outer part: spread 0.43

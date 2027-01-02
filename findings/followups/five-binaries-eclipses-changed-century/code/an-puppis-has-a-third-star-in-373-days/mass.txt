@@ -1,0 +1,6 @@
+mass function 0.114+-0.019
+pair 5 suns: third star 1.73+-0.12 suns, distance from pair 1.91 au, one full turn of the pair orbit 665+-102 yr / cos(tilt); tilt of the eclipse angle can change by up to 0.26+-0.12 deg/yr; 0.2-0.3 deg/yr for mutual tilts 35 to 64 deg (or mirror)
+pair 7 suns: third star 2.12+-0.14 suns, distance from pair 2.12 au, one full turn of the pair orbit 736+-113 yr / cos(tilt); tilt of the eclipse angle can change by up to 0.23+-0.11 deg/yr; 0.2-0.3 deg/yr for mutual tilts 38 to 61 deg (or mirror)
+pair 9 suns: third star 2.47+-0.16 suns, distance from pair 2.29 au, one full turn of the pair orbit 794+-122 yr / cos(tilt); tilt of the eclipse angle can change by up to 0.22+-0.10 deg/yr; 0.2-0.3 deg/yr for mutual tilts 42 to 56 deg (or mirror)
+pair 12 suns: third star 2.94+-0.19 suns, distance from pair 2.50 au, one full turn of the pair orbit 867+-134 yr / cos(tilt); tilt of the eclipse angle can change by up to 0.20+-0.09 deg/yr; 0.2-0.3 deg/yr for mutual tilts none
+smallest angle between the two orbits (pair seen at 67.5 or 112.5): median 19 deg, 5% low 9

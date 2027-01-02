@@ -1,0 +1,14 @@
+sector 7 main place 0.649 late -4.43 +- 0.39, Gaia positions say -4.44
+sector 34 main place 0.624 late -3.76 +- 0.39, Gaia positions say -4.32
+sector 88 main place 0.549 late -3.84 +- 0.37, Gaia positions say -3.60
+sector 108 main place 0.159 late +2.86 +- 0.37, Gaia positions say +3.08
+sector 109 main place 0.233 late +2.31 +- 0.36, Gaia positions say +2.13
+sector 110 main place 0.306 late +0.53 +- 0.37, Gaia positions say +0.76
+sector 111 main place 0.364 late -0.78 +- 0.44, Gaia positions say -0.41
+sector 7 second place 0.645 late -4.49 +- 0.47, Gaia positions say -4.43
+sector 34 second place 0.628 late -6.11 +- 0.47, Gaia positions say -4.34
+sector 88 second place 0.547 late -3.60 +- 0.43, Gaia positions say -3.58
+sector 108 second place 0.159 late +3.70 +- 0.47, Gaia positions say +3.08
+sector 109 second place 0.237 late +1.96 +- 0.45, Gaia positions say +2.06
+sector 110 second place 0.304 late +1.01 +- 0.47, Gaia positions say +0.80
+sector 111 second place 0.362 late +0.58 +- 0.50, Gaia positions say -0.36

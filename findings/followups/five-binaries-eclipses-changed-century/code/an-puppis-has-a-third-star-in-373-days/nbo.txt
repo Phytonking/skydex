@@ -1,0 +1,7 @@
+neighbours 63 gain of an orbit of 330-410 d in -2lnL: median 11.2; AN Pup 176.2; highest:
+  5620072497624603776 passes 120 extra scatter without orbit 0.074 mas, gain 130.6, half axis 22.684 mas, P 365
+  5620252886249478400 passes 129 extra scatter without orbit 0.051 mas, gain 52.1, half axis 18.747 mas, P 365
+  5619968903009767680 passes 136 extra scatter without orbit 0.027 mas, gain 49.6, half axis 0.780 mas, P 366
+  5619198660758277248 passes 157 extra scatter without orbit 0.050 mas, gain 47.5, half axis 12.906 mas, P 365
+  5620070539119529472 passes 138 extra scatter without orbit 0.060 mas, gain 44.4, half axis 0.179 mas, P 402
+extra scatter without orbit, neighbours: median 0.015

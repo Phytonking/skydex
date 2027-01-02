@@ -1,0 +1,10 @@
+Gaia alone: P 372.8 e 0.27 Tp 2754 w 35 i 92 -> expects a swing of half height 3.99 min (0.480 au); times measure +4.15 +- 0.39 min; chi2 22.4 for 10, without orbit 270.3
+random swings as good: every sector random 67, 108-111 on a slide 848, of 10000 each; with a size within 30% of Gaia's: 14 and 214
+   rival orbit 53.4 d: times chi2 264
+   rival orbit 62.8 d: times chi2 243
+   rival orbit 94.2 d: times chi2 247
+   rival orbit 126.5 d: times chi2 141
+   rival orbit 294.0 d: times chi2 242
+   rival orbit 341.7 d: times chi2 116
+   rival orbit 432.7 d: times chi2 234
+   rival orbit 490.5 d: times chi2 239
