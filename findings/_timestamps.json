@@ -10388,6 +10388,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "n95-9-northern-tno-candidate": {
+      "at": "2027-01-02T18:40:56Z",
+      "sha": "9297588"
+    },
     "nasa-ps-transit-radius-consistency": {
       "at": "2026-12-18T20:57:57Z",
       "sha": "2ded7c0"
@@ -34107,7 +34111,8 @@
     "6936": "/rosat-observation-log-mjd-day",
     "6937": "/swift-lsxps-summer-time",
     "6938": "/sixteen-giant-stars-eclipsed-on-long-orbits#followup-fourteen-confirmed-two-weighed",
-    "6939": "/cra-recurrent-nova-1905-1948#followup-partner-every-2-days"
+    "6939": "/cra-recurrent-nova-1905-1948#followup-partner-every-2-days",
+    "6940": "/n95-9-northern-tno-candidate"
   },
   "verifications": {
     "jws059": [
