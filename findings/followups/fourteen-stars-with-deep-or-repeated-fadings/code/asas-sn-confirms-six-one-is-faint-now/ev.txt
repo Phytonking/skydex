@@ -1,0 +1,75 @@
+
+== f01 285394121485783808 ZTF nights 930 {'g': 422, 'r': 508} ASAS-SN g (2262, 1.436, 'mJy, error 0.083')
+   ZTF 59250-59254 n5 max 1.24 mag (67%) | ASAS-SN n13 mean flux 0.50 +- 0.02
+
+== f02 4212504061366170880 ZTF nights 1946 {'g': 856, 'i': 57, 'r': 1033} ASAS-SN g (3568, 1.175, 'mJy, error 0.156')
+   ZTF 60839-60839 n1 max 0.12 mag (10%)
+   ZTF 60879-60903 n28 max 0.39 mag (30%) | ASAS-SN n60 mean flux 0.93 +- 0.02
+   ZTF 60953-60953 n1 max 0.14 mag (12%) | ASAS-SN n3 mean flux 0.59 +- 0.21
+
+== f03 511462297796230656 ZTF nights 1483 {'g': 663, 'i': 118, 'r': 702} ASAS-SN g (2424, 0.223, 'mJy, error 0.472')
+   ZTF 60525-60531 n6 max 2.41 mag (89%) | ASAS-SN n6 mean flux -0.01 +- 0.18
+
+== f04 4265464792085799040 ZTF nights 849 {'g': 458, 'r': 391} ASAS-SN g (3957, 1.94, 'mJy, error 0.092')
+   ZTF 60543-60571 n16 max 2.00 mag (84%) | ASAS-SN n55 mean flux 0.86 +- 0.01
+
+== f05 2298656949109480448 ZTF nights 1340 {'g': 557, 'i': 196, 'r': 587} ASAS-SN g (4433, 1.001, 'mJy, error 0.130')
+   ZTF 60811-60969 n91 max 0.67 mag (46%) | ASAS-SN n306 mean flux 0.67 +- 0.01
+
+== f06 2069515702223617408 ZTF nights 3056 {'g': 1246, 'i': 258, 'r': 1552} ASAS-SN g None
+   ZTF 59098-59199 n176 max 0.90 mag (56%)
+   ZTF 59391-59391 n1 max 0.26 mag (21%)
+   ZTF 59888-59907 n2 max 0.25 mag (20%)
+   ZTF 60807-60807 n1 max 0.25 mag (20%)
+
+== f07 2060500256639805952 ZTF nights 1520 {'g': 734, 'i': 87, 'r': 699} ASAS-SN g None
+   ZTF 60428-60428 n1 max 0.47 mag (35%)
+   ZTF 60758-60969 n102 max 1.73 mag (79%)
+
+== f08 199671006666144128 ZTF nights 1191 {'g': 507, 'i': 29, 'r': 655} ASAS-SN g (1887, 0.404, 'mJy, error 0.308')
+   ZTF 59091-59117 n16 max 0.77 mag (50%) | ASAS-SN n21 mean flux 0.84 +- 0.07
+   ZTF 59253-59253 n1 max 0.21 mag (17%)
+
+== f09 2067784624247060992 ZTF nights 3095 {'g': 1290, 'i': 250, 'r': 1555} ASAS-SN g (1955, 2.926, 'mJy, error 0.054')
+   ZTF 59008-59008 n1 max 0.35 mag (27%) | ASAS-SN n3 mean flux 0.92 +- 0.04
+   ZTF 59121-59181 n43 max 0.29 mag (23%) | ASAS-SN n69 mean flux 0.99 +- 0.01
+   ZTF 59415-59550 n136 max 0.94 mag (58%) | ASAS-SN n145 mean flux 0.94 +- 0.00
+   ZTF 59798-59867 n67 max 0.41 mag (31%) | ASAS-SN n15 mean flux 0.92 +- 0.01
+   ZTF 60082-60198 n132 max 0.53 mag (38%) | ASAS-SN n99 mean flux 0.96 +- 0.01
+   ZTF 60456-60527 n33 max 0.31 mag (24%) | ASAS-SN n62 mean flux 0.98 +- 0.01
+   ZTF 60548-60552 n5 max 0.25 mag (20%)
+
+== f10 1821375375483136256 ZTF nights 1405 {'g': 651, 'i': 78, 'r': 676} ASAS-SN g None
+   ZTF 59158-59158 n1 max 1.19 mag (66%)
+   ZTF 60757-60899 n30 max 1.11 mag (63%)
+   ZTF 60932-60932 n1 max 0.34 mag (26%)
+
+== f11 264094652813473408 ZTF nights 881 {'g': 420, 'r': 461} ASAS-SN g None
+   ZTF 58800-58804 n4 max 0.27 mag (22%)
+   ZTF 58906-58909 n2 max 0.27 mag (22%)
+   ZTF 59055-59097 n12 max 0.76 mag (50%)
+   ZTF 59218-59224 n3 max 0.40 mag (30%)
+
+== f12 4185606983283430016 ZTF nights 835 {'g': 366, 'i': 57, 'r': 412} ASAS-SN g (2975, 0.848, 'mJy, error 0.162')
+   ZTF 59683-59770 n19 max 1.99 mag (84%) | ASAS-SN n81 mean flux 0.67 +- 0.02
+   ZTF 59811-59811 n2 max 0.84 mag (53%)
+   ZTF 59853-59853 n1 max 0.51 mag (37%) | ASAS-SN n6 mean flux 0.72 +- 0.08
+
+== f13 4152679912876404224 ZTF nights 845 {'g': 387, 'r': 458} ASAS-SN g None
+   ZTF 58715-58724 n5 max 0.83 mag (53%)
+   ZTF 59008-59036 n16 max 1.01 mag (60%)
+   ZTF 59256-59257 n2 max 1.15 mag (65%)
+   ZTF 59391-59414 n12 max 1.05 mag (62%)
+   ZTF 59466-59491 n11 max 0.97 mag (59%)
+   ZTF 59696-59712 n7 max 1.10 mag (63%)
+   ZTF 60076-60087 n8 max 1.51 mag (75%)
+   ZTF 60387-60398 n5 max 0.95 mag (58%)
+   ZTF 60750-60771 n5 max 0.88 mag (55%)
+
+== f14 4301016538419333376 ZTF nights 1084 {'g': 484, 'r': 600} ASAS-SN g (6899, 0.723, 'mJy, error 0.250')
+   ZTF 58228-58246 n5 max 0.81 mag (52%) | ASAS-SN n6 mean flux 0.83 +- 0.11
+   ZTF 59805-59914 n62 max 1.25 mag (68%) | ASAS-SN n147 mean flux 0.70 +- 0.02
+   ZTF 60054-60067 n10 max 1.29 mag (69%) | ASAS-SN n27 mean flux 0.61 +- 0.04
+   ZTF 60352-60358 n6 max 0.88 mag (55%)
+   ZTF 60817-60826 n8 max 2.26 mag (87%) | ASAS-SN n30 mean flux 0.49 +- 0.03
+   ZTF 60913-60969 n24 max 1.23 mag (67%) | ASAS-SN n60 mean flux 0.67 +- 0.03
