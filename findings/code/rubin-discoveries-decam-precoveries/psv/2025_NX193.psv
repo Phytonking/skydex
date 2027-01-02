@@ -1,0 +1,39 @@
+# version=2017
+# 2025 NX193: our archival positions. Blocks: (1) arXiv:2611.38833 ancillary file archival_positions_ades.psv, (2) rows sent to the MPC, one block per submission, exactly as sent, (3) our other rows, not sent.
+# (1) arXiv:2611.38833 (Cerati 2026), DECam W84. These measurements were not sent to the MPC; some exposures were measured again and sent (block 2).
+# observatory
+! mpcCode W84
+# submitter
+! name G. Cerati
+# measurers
+! name G. Cerati
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (CTIO Blanco 4m), NOIRLab Astro Data Archive. Supplement to Cerati (2026),
+! line Precovering Rubin TNO Discoveries in 13 Years of DECam Archival Data; = archival_positions.csv.
+! line Each row measured on its own exposure (PSF fit, Gaia DR3); obsTime = DATE-OBS + EXPTIME/2 (UTC).
+! line rmsRA = rmsDec = PSF-fit error, floor 0.100 arcsec. mag: Gaia G scale, no colour term.
+! line remarks: exposure, filter, S/N, tier; fallback = alternative frame of the same exposure.
+! line Not yet submitted to the MPC: archival W84 data go through the MPC SARC review first.
+permID|provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|band|photCat|remarks
+|2025 NX193|CCD|W84|2021-08-18T00:27:00.726Z|301.3603391|-18.7562780|0.100|0.100|Gaia3|21.69|G|Gaia3|c4d_210818_002615_ooi_z filter z S/N 7.8 secure
+|2025 NX193|CCD|W84|2022-09-04T00:16:09.171Z|302.2482317|-18.7982103|0.115|0.115|Gaia3|22.68|G|Gaia3|c4d_220904_001524_ooi_i filter i S/N 6.9 secure
+# (3) our other rows of this object, never sent to the MPC
+# observatory
+! mpcCode W84
+# submitter
+! name G. Cerati
+# comment
+! line Archival DECam images (CTIO Blanco 4m), NOIRLab Astro Data Archive: programmes 2014B-0404 (PI Schlegel), 2019A-0305 (PI Drlica-Wagner) and 2022A-246202 (PI Sheppard).
+! line Measured on single exposures, tied to Gaia DR3; obsTime = DATE-OBS + 0.53 s + EXPTIME/2 (UTC).
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+2025 NX193|CCD|W84|2021-07-27T07:35:42.556Z|301.743205|-18.663408|0.147|0.147|Gaia3|21.89|0.19|z
+2025 NX193|CCD|W84|2022-08-29T23:48:08.966Z|302.316929|-18.779636|0.027|0.027|Gaia3|22.75|0.03|VR
+2025 NX193|CCD|W84|2022-09-15T04:41:34.836Z|302.118619|-18.835180|0.101|0.101|Gaia3|22.31|0.17|i
+2025 NX193|CCD|W84|2023-06-16T08:27:15.290Z|304.734841|-18.430771|0.065|0.065|Gaia3|22.62|0.11|r
+2025 NX193|CCD|W84|2023-07-16T02:07:57.254Z|304.245007|-18.550325|0.107|0.107|Gaia3|23.67|0.18|g
+2025 NX193|CCD|W84|2023-07-28T02:57:38.318Z|304.022568|-18.605256|0.080|0.080|Gaia3|21.89|0.14|z
+2025 NX193|CCD|W84|2023-08-05T05:49:08.112Z|303.873260|-18.642642|0.077|0.077|Gaia3|22.06|0.14|z

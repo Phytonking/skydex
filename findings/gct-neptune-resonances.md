@@ -18,7 +18,7 @@ identifiers:
   - "GCT survey numbers (catalog.csv)"
 summary_rows:
   - label: tested
-    value: "579 objects (557 on 27 Dec 2026, the others later), 25 orbits each, 10 million years"
+    value: "581 objects (557 on 27 Dec 2026, the others later), 25 orbits each, 10 million years"
   - label: locked for the whole time
     value: "132: 56 in 3:2 · 19 in 7:4 · 14 in 2:1 · 10 in 5:2 · 6 Trojans · 27 in 14 others"
     dim: "of the first 124, 37 had no resonance label before and 39 a provisional one"
@@ -112,7 +112,7 @@ viewer_data:
            [42.82, 0.042], [64.53, 0.4541], [42.47, 0.0144], [45.14, 0.1758], [45.75, 0.0648], [44.38, 0.097], [43.92, 0.0343], [44.11, 0.0519],
            [45.55, 0.036], [71.19, 0.5813], [46.05, 0.1922], [43.18, 0.0348], [44.3, 0.0827], [46.36, 0.1747], [55.51, 0.3145], [43.79, 0.1548],
            [44.31, 0.0657], [46.58, 0.0932], [41.4, 0.0973], [45.67, 0.0724], [44, 0.0398], [46.52, 0.0853], [53.75, 0.2754], [39.01, 0.0358],
-           [41.38, 0.101], [43.76, 0.0491], [43.84, 0.0681], [50.05, 0.2639], [55.39, 0.233]]
+           [41.38, 0.101], [43.76, 0.0491], [43.84, 0.0681], [50.05, 0.2639], [55.39, 0.233], [45.9, 0.1498], [41.49, 0.0705]]
   export_pill: "132 Neptune resonants · GCT survey · 25 orbits x 10 Myr each"
 images:
   figure: findings/assets/gct-neptune-resonances/figure.webp
@@ -134,7 +134,7 @@ credit:
   found_by: "Objects: GCT survey (G. Cerati); independent reports by others are listed per object in catalog.csv. Resonances already published here: GCT0341 in 7:4 by Nassim Louissi (as AQR33A); GCT0053 in 7:2, checked independently by Lamps (@AppleLamps)."
 data:
   survey: "GCT survey (gct-archive-407-tnos)"
-  release: "2026-12-26, 559 objects; 3 objects added on 2026-12-31, 15 on 2027-01-01 and 4 on 2027-01-02"
+  release: "2026-12-26, 559 objects; 3 objects added on 2026-12-31, 15 on 2027-01-01 and 6 on 2027-01-02"
   usage_rules: "Orbits only; no astrometry in this entry."
 known_check:
   date: "2027-01-01"
@@ -144,7 +144,7 @@ reported_to: "Nothing to report: no new astrometry."
 ---
 
 ## Plain-language summary
-Some objects beyond Neptune go around the Sun in step with it: for example two turns of theirs for every three of Neptune, as Pluto does. This rhythm keeps them safe from close encounters. I followed the orbits of 579 objects of my survey for 10 million years, and 132 of them stay in step all the time.
+Some objects beyond Neptune go around the Sun in step with it: for example two turns of theirs for every three of Neptune, as Pluto does. This rhythm keeps them safe from close encounters. I followed the orbits of 581 objects of my survey for 10 million years, and 132 of them stay in step all the time.
 
 ## Introduction
 The survey page (gct-archive-407-tnos, arXiv:2611.14330) gives each object a class. For many objects the resonance was a guess from the size of the orbit, marked "provisional", and most of the less common resonances were never tested. This entry tests all of them in the same way.
@@ -189,7 +189,7 @@ Two more were added to this page on 1 January 2027: GCT0754 (3:2) and GCT0767 (7
 
 GCT0771 was added on 2 January 2027. It goes around the Sun once while Neptune goes around three times (3:1), and all 25 orbits stay locked.
 
-GCT0773 (2:1) and GCT0774 (3:2) were added the same day. In each, all 25 orbits stay locked. The angle of GCT0773 stays on one side, around 280 degrees, as is common in the 2:1 resonance. I also tested GCT0772, which is close to the 5:2 resonance: 9 of its 25 orbits stay in it at least half of the time and none all the time, so I do not count it.
+GCT0773 (2:1) and GCT0774 (3:2) were added the same day. In each, all 25 orbits stay locked. The angle of GCT0773 stays on one side, around 280 degrees, as is common in the 2:1 resonance. I also tested GCT0772, which is close to the 5:2 resonance: 9 of its 25 orbits stay in it at least half of the time and none all the time, so I do not count it. GCT0775 and GCT0776, added the same day, are not in a resonance either: for GCT0776, 4 of the 25 orbits stay in the 8:5 in one to four of the ten 1-million-year windows, and the test asks for at least five.
 
 2026 HQ26 is not in the survey, because Rubin discovered it. I found it in older CFHT images ([rubin-discoveries-decam-precoveries](https://skydex.org/rubin-discoveries-decam-precoveries)), and with those its orbit (a 65.95 AU, perihelion 44.34 AU) passes the same test: all 25 orbits stay locked in the 13:4 resonance. It is not counted in the 132.
 
@@ -210,3 +210,4 @@ The half-step check covers only the resonances of order 5 or higher.
 - 2027-01-01: one more tested object, GCT0770 (575 tested now, 574 before). None of its 25 orbits is in a resonance, so the list of 129 does not change.
 - 2027-01-02: added GCT0771, in the 3:1 resonance (129 before, 130 now; 576 objects tested, 575 before). The results of the other objects do not change.
 - 2027-01-02: added GCT0773 in the 2:1 resonance and GCT0774 in the 3:2 (130 before, 132 now), and one more tested object that is not counted, GCT0772 (579 tested, 576 before). The results of the other objects do not change.
+- 2027-01-02: two more tested objects, GCT0775 and GCT0776 (581 tested now, 579 before). Neither is in a resonance, so the list of 132 does not change.
