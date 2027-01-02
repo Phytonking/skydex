@@ -23942,9 +23942,17 @@
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
     },
+    "sn-2008bk-webb-2026-source/webb-source-confirmed-in-eight-exposures": {
+      "at": "2027-01-02T17:51:57Z",
+      "sha": "e87fe77"
+    },
     "sn-2011ja-candidate-light-echo/rim-vs-cosmic-rays": {
       "at": "2026-12-26T20:33:27Z",
       "sha": "957c189"
+    },
+    "sn-2023rve-pre-explosion-source/position-and-brightness-rechecked": {
+      "at": "2027-01-02T17:51:38Z",
+      "sha": "0fb1dc0"
     },
     "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": {
       "at": "2026-12-15T17:31:21Z",
@@ -27205,8 +27213,14 @@
       "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/evidence.webp",
       "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/motion.webp"
     ],
+    "sn-2008bk-webb-2026-source/webb-source-confirmed-in-eight-exposures": [
+      "findings/followups/sn-2008bk-webb-2026-source/assets/webb-source-confirmed-in-eight-exposures/figure.webp"
+    ],
     "sn-2011ja-candidate-light-echo/rim-vs-cosmic-rays": [
       "findings/followups/sn-2011ja-candidate-light-echo/assets/rim-vs-cosmic-rays/mask.webp"
+    ],
+    "sn-2023rve-pre-explosion-source/position-and-brightness-rechecked": [
+      "findings/followups/sn-2023rve-pre-explosion-source/assets/position-and-brightness-rechecked/figure.webp"
     ],
     "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": [
       "findings/followups/southern-cvz-high-eccentricity-detached-ebs/assets/corrected-t0-timing-and-eccentricity/figure.webp"
@@ -34035,7 +34049,11 @@
     "6920": "/roman-bulge-j175038-301638-microlensing",
     "6921": "/beehive-js196-js142-giant-planets",
     "6922": "/rosat-2rxs-observation-dates",
-    "6923": "/tic-289383228-4d"
+    "6923": "/tic-289383228-4d",
+    "6924": "/gct-archive-407-tnos",
+    "6925": "/beehive-js196-js142-giant-planets",
+    "6926": "/sn-2023rve-pre-explosion-source#followup-position-and-brightness-rechecked",
+    "6927": "/sn-2008bk-webb-2026-source#followup-webb-source-confirmed-in-eight-exposures"
   },
   "verifications": {
     "jws059": [
