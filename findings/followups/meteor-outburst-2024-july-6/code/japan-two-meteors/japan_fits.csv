@@ -1,0 +1,4 @@
+day_utc,time_utc,sun_longitude_deg,ra_deg,ra_error_deg,dec_deg,dec_error_deg,speed_kms,distance_deg,distance_moving_with_sun_deg,closest_to_sun_au,closest_to_sun_error_au,tilt_deg,tilt_error_deg,cameras,direction_error_deg
+2009/06/26,16:18:32,95.0603,337.920,6.945,-26.508,0.907,58.088,0.64,8.77,0.312,0.117,135.3028,2.8882,2,6.279
+2024/07/06,18:43:54,104.8386,338.378,0.408,-26.078,0.120,54.908,0.30,0.29,0.171,0.005,119.0502,0.4808,3,0.385
+2024/07/06,19:04:10,104.8520,338.200,5.885,-26.049,4.317,53.875,0.44,0.44,0.158,0.078,117.2461,13.1945,2,6.826
