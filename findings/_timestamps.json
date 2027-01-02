@@ -8396,6 +8396,10 @@
       "at": "2027-01-02T15:36:07Z",
       "sha": "d88f4ea"
     },
+    "hidden-third-stars-rest": {
+      "at": "2027-01-02T19:52:41Z",
+      "sha": "65d6bbd"
+    },
     "hidden-white-dwarfs-within-40-parsecs": {
       "at": "2026-12-28T18:28:49Z",
       "sha": "1421933"
@@ -23442,6 +23446,10 @@
       "at": "2026-12-31T21:25:17Z",
       "sha": "8078d0c"
     },
+    "roman-1028-red-star-two-hour-variation/close-pair-fits-single-star-at-break-up": {
+      "at": "2027-01-02T19:53:46Z",
+      "sha": "1e42d05"
+    },
     "roman-1043-pooled-period-search/sid-549071-no-steady-period": {
       "at": "2026-12-31T22:10:51Z",
       "sha": "0414245"
@@ -34235,7 +34243,9 @@
     "6969": "/glass-ib-visible-1905-1952#followup-in-view-again-in-1965",
     "6970": "/two-long-eclipses-in-cygnus#followup-both-stars-eclipsed-in-2011",
     "6971": "/cosmos-web-vanished-high-z-galaxies",
-    "6972": "/kic-6775861-3d"
+    "6972": "/kic-6775861-3d",
+    "6973": "/hidden-third-stars-rest",
+    "6974": "/roman-1028-red-star-two-hour-variation#followup-close-pair-fits-single-star-at-break-up"
   },
   "verifications": {
     "jws059": [
