@@ -4668,6 +4668,10 @@
       "at": "2026-12-27T23:58:08Z",
       "sha": "5df98c3"
     },
+    "forty-quadruple-star-candidates-tess-gaia-dr4": {
+      "at": "2027-01-02T16:57:09Z",
+      "sha": "ade2d9a"
+    },
     "forty-six-new-rapid-pulsators-przybylski-pattern": {
       "at": "2027-01-02T05:27:34Z",
       "sha": "e3738e0"
@@ -11496,6 +11500,14 @@
       "at": "2026-12-27T21:54:13Z",
       "sha": "eddf98d"
     },
+    "register-12575-candidate-triple-stars": {
+      "at": "2027-01-02T16:57:09Z",
+      "sha": "ade2d9a"
+    },
+    "register-1327-comets-and-asteroids": {
+      "at": "2027-01-02T16:57:04Z",
+      "sha": "61de819"
+    },
     "remnant-candidates-radio-color-lofar-meerkat": {
       "at": "2026-12-29T20:33:00Z",
       "sha": "47ca895"
@@ -17051,6 +17063,10 @@
     "trappist-1-gaia-dr4-joint-outer-planet-limits": {
       "at": "2026-12-15T17:13:01Z",
       "sha": "dec38c7"
+    },
+    "triple-star-compendium-148-lists": {
+      "at": "2027-01-02T16:57:09Z",
+      "sha": "ade2d9a"
     },
     "triple-white-dwarf-candidate-j0247-2218": {
       "at": "2026-12-24T09:59:09Z",
@@ -33869,6 +33885,7 @@
     "6846": "/fourteen-stars-with-deep-or-repeated-fadings",
     "6847": "/fifty-four-eclipsing-cataclysmic-variables#followup-two-year-faint-state-gaia-dr3-6012801382286959488",
     "6848": "/cfht-d4tnoa",
+    "6849": "/forty-quadruple-star-candidates-tess-gaia-dr4",
     "6850": "/c087xf5-active-candidate",
     "6851": "/2000-co114",
     "6852": "/lofar-sharp-images-candidate-hosts",
@@ -33892,6 +33909,7 @@
     "6870": "/tess-10-sector-frozen-rules-kilonova-search",
     "6871": "/gaia-dr4-1834262888673609088-dipper",
     "6872": "/cfht-d1tnob",
+    "6873": "/register-1327-comets-and-asteroids",
     "6874": "/decam-archive-32-tnos-landi",
     "6875": "/five-itf-objects-comet-orbits",
     "6876": "/tic-61024636-second-transit",
@@ -33921,7 +33939,8 @@
     "6904": "/dso0121-red-scattered-tno-2014-2019#followup-locked-in-5-2-resonance",
     "6906": "/star-with-two-eclipses-23-days-apart-every-513-days#followup-gaia-speeds-confirm-a-giant-and-a-warmer-star",
     "6907": "/gj-3822-b-second-telescope",
-    "6908": "/vizier-position-pair-blocks"
+    "6908": "/vizier-position-pair-blocks",
+    "6909": "/gaia-dr4-single-lined-orbits-of-double-lined-stars"
   },
   "verifications": {
     "jws059": [
