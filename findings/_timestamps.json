@@ -13888,6 +13888,10 @@
       "at": "2027-01-02T17:46:47Z",
       "sha": "2fc0107"
     },
+    "rosat-observation-log-mjd-day": {
+      "at": "2027-01-02T18:26:16Z",
+      "sha": "396bcc2"
+    },
     "rr-lyrae-companions-068-mode": {
       "at": "2026-12-15T17:45:10Z",
       "sha": "fe0f490"
@@ -34087,7 +34091,8 @@
     "6932": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-roman-check-of-39-luna-2024-stars",
     "6933": "/lofar-sharp-images-candidate-hosts",
     "6934": "/toi-503-b-orbit-tilt",
-    "6935": "/ngc6822-vst-new-variables-scheve"
+    "6935": "/ngc6822-vst-new-variables-scheve",
+    "6936": "/rosat-observation-log-mjd-day"
   },
   "verifications": {
     "jws059": [
