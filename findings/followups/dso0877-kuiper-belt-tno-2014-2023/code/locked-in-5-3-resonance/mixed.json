@@ -1,0 +1,158 @@
+{
+ "angles": {
+  "main": [
+   {
+    "nodes": 0,
+    "n_locked_whole_run": 41,
+    "half_swing": 60.5,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 1.0,
+     "pieces of 1 Myr": 1.0
+    }
+   },
+   {
+    "nodes": 2,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 1.0,
+     "pieces of 1 Myr": 0.0
+    }
+   }
+  ],
+  "moved": [
+   {
+    "nodes": 0,
+    "n_locked_whole_run": 1,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.109,
+     "pieces of 1 Myr": 0.1
+    }
+   },
+   {
+    "nodes": 2,
+    "n_locked_whole_run": 0,
+    "half_swing": 180.0,
+    "share_of_time_locked": {
+     "pieces of 0.1 Myr": 0.104,
+     "pieces of 1 Myr": 0.09
+    }
+   }
+  ]
+ },
+ "main_share_of_time_any_angle_locked": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "moved_share_of_time_any_angle_locked": [
+  0.0,
+  0.0,
+  0.02,
+  0.0,
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  0.07,
+  0.0
+ ],
+ "without_year": {
+  "2018": {
+   "a": 42.3069,
+   "a_error": 0.0361,
+   "orbits": 11,
+   "n_locked_2Myr": 11,
+   "half_swing": [
+    45.7,
+    44.6,
+    50.8,
+    62.8,
+    38.0,
+    46.2,
+    67.3,
+    54.3,
+    67.1,
+    60.7,
+    69.5
+   ]
+  },
+  "2021": {
+   "a": 42.3046,
+   "a_error": 0.0404,
+   "orbits": 11,
+   "n_locked_2Myr": 11,
+   "half_swing": [
+    44.3,
+    44.5,
+    57.5,
+    61.3,
+    39.8,
+    48.9,
+    67.2,
+    57.4,
+    71.6,
+    58.2,
+    68.6
+   ]
+  },
+  "2023": {
+   "a": 42.3114,
+   "a_error": 0.1223,
+   "orbits": 11,
+   "n_locked_2Myr": 11,
+   "half_swing": [
+    48.1,
+    50.3,
+    97.2,
+    106.6,
+    37.1,
+    147.0,
+    133.6,
+    95.4,
+    140.6,
+    95.5,
+    133.6
+   ]
+  }
+ }
+}
