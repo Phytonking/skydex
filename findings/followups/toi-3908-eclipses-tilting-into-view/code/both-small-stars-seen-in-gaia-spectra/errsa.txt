@@ -1,0 +1,10 @@
+main (M0)                  chi2 47398.7 KC 26.9 KA 79.9 KB 88.7 KP 24.3 phase -0.0077 g -19.6 light 0.126 0.084 | A 0.77 B 0.69 pair (2.9 d) 1.46 pair (248 d) 1.61 C 1.45
+M0, 6 km/s                 chi2 47398.0 KC 26.9 KA 78.9 KB 88.0 KP 23.3 phase -0.0061 g -19.0 light 0.125 0.084 | A 0.74 B 0.67 pair (2.9 d) 1.41 pair (248 d) 1.55 C 1.34
+M0, 20 km/s                chi2 47400.2 KC 27.0 KA 81.9 KB 88.3 KP 25.4 phase -0.0088 g -20.5 light 0.128 0.086 | A 0.78 B 0.72 pair (2.9 d) 1.50 pair (248 d) 1.69 C 1.59
+M2, 12 km/s                chi2 47400.8 KC 26.8 KA 83.1 KB 90.3 KP 25.3 phase -0.0064 g -21.5 light 0.119 0.077 | A 0.83 B 0.76 pair (2.9 d) 1.59 pair (248 d) 1.66 C 1.57
+K5, 12 km/s                chi2 47390.1 KC 27.2 KA 81.3 KB 86.2 KP 24.1 phase -0.0033 g -19.0 light 0.113 0.082 | A 0.74 B 0.69 pair (2.9 d) 1.43 pair (248 d) 1.63 C 1.44
+K3, 12 km/s                chi2 47390.9 KC 27.3 KA 81.5 KB 85.9 KP 24.7 phase -0.0029 g -19.1 light 0.116 0.086 | A 0.73 B 0.69 pair (2.9 d) 1.43 pair (248 d) 1.68 C 1.52
+G8, 12 km/s                chi2 47403.0 KC 27.2 KA 83.9 KB 83.6 KP 26.5 phase -0.0014 g -20.6 light 0.122 0.094 | A 0.71 B 0.72 pair (2.9 d) 1.43 pair (248 d) 1.79 C 1.74
+without weak spectra       chi2 44932.1 KC 26.9 KA 84.9 KB 90.6 KP 25.5 phase -0.0066 g -22.0 light 0.125 0.081 | A 0.85 B 0.80 pair (2.9 d) 1.64 pair (248 d) 1.68 C 1.59
+first half                 chi2 24206.2 KC 28.5 KA 86.5 KB 87.9 KP 23.6 phase -0.0040 g -21.7 light 0.145 0.093 | A 0.81 B 0.80 pair (2.9 d) 1.61 pair (248 d) 1.76 C 1.46
+second half                chi2 22692.7 KC 25.6 KA 77.9 KB 103.3 KP 34.6 phase -0.0316 g -22.7 light 0.106 0.067 | A 1.03 B 0.78 pair (2.9 d) 1.81 pair (248 d) 2.11 C 2.85
