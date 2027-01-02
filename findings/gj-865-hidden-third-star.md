@@ -90,8 +90,9 @@ known_check:
   - "SIMBAD with the titles of linked papers; WDS; GitHub code search by Gaia number; web searches by name"
   - "Skydex by Gaia number and name, including the two earlier pages on overweight stars"
   - "Kirkpatrick et al. 2024 (arXiv:2312.03639, table 4); Bergfors et al. 2010 (arXiv:1006.2377)"
+  - "Added after publication: exopo.st (Thompson et al. 2026, arXiv:2611.12841, Gaia DR4 set of 22 December 2026) and OpenOrbit v2.4 (arXiv:2612.30798)"
   - "Not checked: ADS full text, lists of spectroscopic binaries in VizieR, the ESO archive (did not answer)"
-  result: "All three pairs are known as pairs. GJ 865 was called a triple in older lists, but the 2024 census traces that third star to a likely catalogue misprint. We found no published sign of extra mass in any of the three."
+  result: "All three pairs are known as pairs. GJ 865 was called a triple in older lists, but the 2024 census traces that third star to a likely catalogue misprint. We found no published sign of extra mass in GJ 865. The automatic fits of exopo.st do have signs for the other two (see the correction)."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -155,8 +156,8 @@ We used pairs in Gaia's table whose curved paths are measured for both stars. Fo
 | Star that is too heavy | Distance | Share of fainter star | Expected | Status |
 | --- | --- | --- | --- | --- |
 | GJ 865 A | 13.7 pc | 0.389 | 0.485 | new |
-| HD 221871 A | 43 pc | 0.182 | 0.338 | new, see below |
-| TYC 3222-1936-1, brighter star | 87 pc | 0.353 | 0.463 | new |
+| HD 221871 A | 43 pc | 0.182 | 0.338 | 27-day body also in exopo.st, see below |
+| TYC 3222-1936-1, brighter star | 87 pc | 0.353 | 0.463 | heavy partner also in exopo.st |
 | GSC 03672-01578, brighter star | 80 pc | 0.354 | 0.480 | SIMBAD already lists a spectroscopic binary |
 | HD 29125 A | 61 pc | 0.251 | 0.353 | known double (Jenkins et al. 2011) |
 | RX J1216.2+5053 | 38 pc | 0.366 | 0.469 | published (Babusiaux et al. 2026) |
@@ -174,6 +175,9 @@ The rule picks up HD 29125 A, where a spectrum has shown two stars, without bein
 
 ## HD 221871: a conflict
 This star shows a strong extra wobble with a best period near 27 days. Such an orbit, seen nearly from the side, should shift the star's velocity by tens of km/s. Gaia's mean velocity has an error of only 0.22 km/s over 41 visits, so shifts that large seem ruled out. We therefore do not claim this orbit, and the extra mass is less certain than in the other two.
+
+## Correction, 2 January 2027
+The first version of this page called all three cases new. We had not checked exopo.st, a website with automatic fits to Gaia data. Its set of 22 December 2026 gives one star of TYC 3222-1936-1 a partner of about 1.16 solar masses, close to the 1.2 we find. For HD 221871 it lists a body on an orbit of about 27 days, the same wobble we describe, and an outer companion. These fits rest on very few random draws, and the conflict with the steady velocity of HD 221871 remains. GJ 865 is not in exopo.st, and none of the three is in the OpenOrbit catalogue.
 
 ## Limitations
 - Nobody has seen the third stars. The evidence is the mass alone.

@@ -137,8 +137,9 @@ known_check:
   - "Robo-AO (Lamman et al. 2020) and Winters et al. 2019, by position"
   - "POKEMON I, II and IV, SOAR (Vrijmoet et al. 2022), Mason et al. 2018 and VLT/NaCo (arXiv:2302.03746), by position or Gaia number"
   - "Gaia DR4 tables nss_resolved_pair, optical_pair and nss_multiplicity; all Skydex files by Gaia number"
+  - "Added after publication: exopo.st (Thompson et al. 2026, arXiv:2611.12841, with its Gaia DR4 sets) and OpenOrbit v2.4 (arXiv:2612.30798), by Gaia number"
   - "Not checked: ADS full text, GitHub, and papers that suspected a pair without splitting it"
-  result: "None of the 420 is in these lists of pairs, except that nss_multiplicity links 401 by number. 4,929 other pairs from the search are in nss_resolved_pair and are not claimed. 2MASS J01460119-4545263 was named a possible binary from its spectrum (Bardalez Gagliuffi et al. 2014)."
+  result: "None of the 420 is in the first five groups of lists, except that nss_multiplicity links 401 by number. In 82 of the 420 pairs, the automatic fits of exopo.st (December 2026) give at least one star a companion with a chance above 90%, which will often be the partner listed here. OpenOrbit has an orbit for one star in the 420 pairs. 4,929 other pairs from the search are in nss_resolved_pair and are not claimed. 2MASS J01460119-4545263 was named a possible binary from its spectrum (Bardalez Gagliuffi et al. 2014)."
 reported_to: not yet
 viewer: data-plot
 viewer_data:

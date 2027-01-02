@@ -2,8 +2,8 @@
 id: gj-2033-nearby-quadruple
 name: "GJ 2033, a red dwarf pair 72 light-years away, is probably four stars"
 short_description: "Star B of a nearby red dwarf pair circles an unseen companion of 0.12 solar masses; star A has one too"
-claim: "GJ 2033 (LP 714-58) is a pair of red dwarfs 3 arcsec apart at 22 pc. Gaia DR4 visits show star B moving on an orbit with a period of about 14 years (12 to 17.5) around an unseen companion of about 0.12 solar masses. We found no earlier report of this companion. Star A also has one: Gaia DR3 gave it an orbit of 5.0 ± 0.5 years in 2022. Three public HARPS velocities, which change by 3.7 km/s, support that orbit and give its companion about 0.16 solar masses. The system then has four bodies in two close pairs."
-claim_type: new discovery
+claim: "GJ 2033 (LP 714-58) is a pair of red dwarfs 3 arcsec apart at 22 pc. Gaia DR4 visits show star B moving on an orbit with a period of about 14 years (12 to 17.5) around an unseen companion of about 0.12 solar masses. An automatic fit on exopo.st listed such a companion in December 2026, before us, with periods from 12 to 17 years. Star A also has one: Gaia DR3 gave it an orbit of 5.0 ± 0.5 years in 2022. Three public HARPS velocities, which change by 3.7 km/s, support that orbit and give its companion about 0.16 solar masses. The system then has four bodies in two close pairs."
+claim_type: confirmation
 status: candidate
 kind: quadruple system of low-mass stars
 uat:
@@ -65,7 +65,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia / DPAC; ESO HARPS"
   measured_by: "Gaia DPAC (visits; orbit of star A in DR3); HARPS RVBank, Trifonov et al. 2020 (velocities); orbits fitted by Avi Agola (@Phytonking) with Claude Code (Anthropic)"
-  found_by: "Companion of star A: Gaia DR3 (2022). Companion of star B: Avi Agola (@Phytonking) with Claude Code (Anthropic). Wide pair: Hipparcos (HDS 544)"
+  found_by: "Companion of star A: Gaia DR3 (2022). Companion of star B: first listed by the automatic fits of exopo.st (Thompson and colleagues, December 2026); found again on its own and measured by Avi Agola (@Phytonking) with Claude Code (Anthropic). Wide pair: Hipparcos (HDS 544)"
 data:
   survey: Gaia
   release: Gaia DR4
@@ -76,8 +76,9 @@ known_check:
   - "Gaia DR3 and DR4 tables of orbits, accelerations, velocity trends and pairs"
   - "SIMBAD with the titles of linked papers; WDS; GitHub code search by Gaia number; Skydex; a web search by name"
   - "Texts of Tokovinin et al. 2020 (arXiv:2005.05305), Horch et al. 2021 (arXiv:2104.07760), Makarov 2021 (arXiv:2109.11951) and the HARPS M dwarf paper of 2025 (arXiv:2502.06513)"
+  - "Added after publication: exopo.st (Thompson et al. 2026, arXiv:2611.12841, with its Gaia DR4 sets of 4, 15 and 22 December 2026) and OpenOrbit v2.4 (arXiv:2612.30798)"
   - "Not checked: ADS full text, the separate data tables of those papers, the ESO archive"
-  result: "Star A has an orbit in Gaia DR3 and a velocity trend in DR3 and DR4. Star B has no orbit in either release. We found no mention of a companion of star B."
+  result: "Star A has an orbit in Gaia DR3 and a velocity trend in DR3 and DR4. Star B has no orbit in either release. OpenOrbit does not list it. The automatic fits of exopo.st do: 168 Jupiter masses and 17.3 years (4 December), 157 and 15.6 (15 December), 240 and 11.6 (22 December)."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -106,7 +107,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-GJ 2033 looks like two small red stars side by side, 72 light-years away. Gaia shows that each of them also swings around something unseen. For star A this was known since 2022. For star B it is new: its path bends around a dim body of about 0.12 solar masses, most likely a very small red star. That makes four bodies where telescopes see two.
+GJ 2033 looks like two small red stars side by side, 72 light-years away. Gaia shows that each of them also swings around something unseen. For star A this was known since 2022. For star B an automatic fit on exopo.st had it a few weeks before us: its path bends around a dim body of about 0.12 solar masses, most likely a very small red star. That makes four bodies where telescopes see two.
 
 ## How we found it
 We looked for stars in close pairs that are pulled much harder than their visible partner could do. 128 stars passed. For most of the best ones ESA already lists an orbit, and our periods agree. In GJ 2033 both stars are pulled. They are some 70 au apart, so they move each other very little.
@@ -118,6 +119,9 @@ We looked for stars in close pairs that are pulled much harder than their visibl
 
 ## Evidence for the companion of star A
 The period, 5.4 years (5.0 to 6.4), agrees with the orbit in Gaia DR3. HARPS measured 46.12 km/s in November 2010 and 49.76 and 49.81 km/s in August and September 2012. The orbit from Gaia fits that change with a companion of about 0.16 solar masses.
+
+## Correction, 2 January 2027
+The first version of this page called the companion of star B a new discovery. That was wrong. The website exopo.st fits Gaia data by machine for many near stars, and three of its sets from December 2026 already give star B a companion of 0.15 to 0.23 solar masses with a period of 11.6 to 17.3 years. We had not checked it. Our fit was made without knowing theirs. It uses the same Gaia visits, so it supports their result but is not fully independent.
 
 ## Limitations
 - The period of star B is uncertain, and another unseen body could change it.

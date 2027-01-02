@@ -78,8 +78,9 @@ known_check:
   - "SIMBAD and the titles of its 14 linked papers; WDS; GitHub code search; arXiv and web searches by name"
   - "Merc et al. 2021 (arXiv:2107.05953), Vrijmoet et al. 2022 (arXiv:2202.04688), Kirkpatrick et al. 2024 (arXiv:2312.03639, table 4)"
   - "Recent paper on hidden white dwarfs within 20 pc (arXiv:2607.11320); Skydex, including hidden-white-dwarfs-within-40-parsecs"
+  - "Added after publication: exopo.st (Thompson et al. 2026, arXiv:2611.12841, with its Gaia DR4 sets) and OpenOrbit v2.4 (arXiv:2612.30798)"
   - "Not checked: ADS full text and the white dwarf lists by position"
-  result: "The pair is known and a white dwarf was suggested in 2021, next to a second option of two red dwarfs. The 2024 census repeats both options and adopts types M3.5 and M6.5 with 0.295 and 0.102 solar masses. We found no published mass measurement."
+  result: "The pair is known and a white dwarf was suggested in 2021, next to a second option of two red dwarfs. The 2024 census repeats both options and adopts types M3.5 and M6.5 with 0.295 and 0.102 solar masses. We found no mass measurement in papers. The automatic fits of exopo.st from December 2026 do give one (see the correction). OpenOrbit has no orbit for the star."
 reported_to: not yet
 viewer: data-plot
 viewer_data:
@@ -144,6 +145,9 @@ With the first two added, the companion has 0.66 (0.51 to 0.99) solar masses, th
 **The colour.** The companion is 1.8 magnitudes fainter than the red dwarf in Gaia's G band, but 3.5 fainter in the redder I band (Vrijmoet et al. 2022). A fainter red dwarf would be redder, so the difference would shrink in I. SkyMapper finds the system at magnitude 13.95 in the ultraviolet u band, nearly as bright as the companion is in G (13.91). Red dwarfs give very little light there.
 
 **Other explanations.** Two equal red dwarfs with the same total light would have about 0.24 solar masses, below the lowest possible mass. Three would reach 0.34, just enough for the lowest mass, but below the mass from the orbit and far too red. A normal star of 0.5 solar masses would be far brighter.
+
+## Correction, 2 January 2027
+We should have named an earlier mass. The website exopo.st fits Gaia data by machine, and its sets from December 2026 already gave this companion 0.39 (4 December) and 0.61 (22 December) solar masses. A third set gave a much higher value together with a much lighter red dwarf. The site does not say what kind of star the companion is. Our 0.66 (0.51 to 0.99) also uses the positions from telescopes.
 
 ## Limitations
 - The orbit is only about 7% covered by Gaia, so the mass from the orbit is uncertain. The lowest mass does not depend on the orbit.
