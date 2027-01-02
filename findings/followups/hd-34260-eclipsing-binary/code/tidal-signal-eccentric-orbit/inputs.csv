@@ -1,0 +1,12 @@
+quantity,value,error,source
+P_dr4_d,12.607890492182412,0.006375061,Gaia DR4 nss_two_body_orbit Orbital (astrometry)
+e_dr4,0.23567162072494396,0.2166903,Gaia DR4
+w_dr4_deg,229.30956058347226,56.301334,Gaia DR4 (ambiguous by 180 deg)
+Tperi_dr4_d,-1.9789176947902902,1.9600562,Gaia DR4; days from J2017.5 = BJD 2457936.875
+corr_Tperi_w,0.9882642,0,DR4 correlation element
+a0_mas,0.21688845651548655,0.023243887,Gaia DR4 photocentre semi-major axis
+plx_mas,4.505687441935606,0.031266004,Gaia DR4
+incl_dr4_deg,83.47106740209132,9.129293,Gaia DR4
+P_tess_d,12.610358,0.000006,parent entry
+t0_tess_bjd,2459474.28242,0.00034,parent entry
+M1_msun,2.34,0.2,Gaia DR4 nss_masses (ORBITAL_M1); TIC v8 gives 1.73
