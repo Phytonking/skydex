@@ -1,0 +1,49 @@
+table,column,unit_as_served,description_as_served,served_at_utc
+J/A+A/684/A124,MainID,,Simbad main identifier (Main_ID),2027-01-02T15:33:29
+J/A+A/684/A124,Period,d,? Orbital period of the binary (Period),2027-01-02T15:33:29
+J/A+A/684/A124,K2,km/s,? Radial velocity semi-amplitude (K2),2027-01-02T15:33:29
+J/A+A/684/A124,Mx,Msun,? Mass of the compact object (Mx),2027-01-02T15:33:29
+J/AJ/158/87/table7,EPIC,,Star name in the Ecliptic Plane Input Catalog,2027-01-02T15:37:20
+J/AJ/158/87/table7,plx,arcsec,[1.788/35.778]? Parallax reported in Gaia DR2,2027-01-02T15:37:20
+J/AJ/158/87/table7,Dist,pc,"[27.928/550.553]? Stellar distance calculated by Bailer-Jones et al. (2018, Cat. I/347) based on the Gaia DR2 parallax",2027-01-02T15:37:20
+J/AJ/163/178/table1,Name,,Common identifier,2027-01-02T15:37:26
+J/AJ/163/178/table1,plx,arcsec,[14.1/769] Parallax,2027-01-02T15:37:26
+J/AJ/163/178/table1,e_plx,arcsec,[0.01/15] Uncertainty in plx,2027-01-02T15:37:26
+J/AJ/156/264/table2,KOI,,Kepler Object of Interest identifier (K0NNNN),2027-01-02T15:37:32
+J/AJ/156/264/table2,plx,mas,[0.302/15.668] Gaia DR2 trigonometric parallax,2027-01-02T15:37:32
+J/AJ/156/264/table2,plxspec,arcsec,[0.236/16.105] Spectroscopic parallax,2027-01-02T15:37:32
+J/AJ/156/264/table2,E_plxspec,arcsec,[0.02/1.456] Upper uncertainty in plxspec,2027-01-02T15:37:32
+J/AJ/156/264/table2,e_plxspec,arcsec,[0.025/3.654] Lower uncertainty in plxspec,2027-01-02T15:37:32
+J/AJ/158/73/catalog,ID,,"[1/709] Identifier from Kobulnicky et al. (2016, J/ApJS/227/18)",2027-01-02T15:37:12
+J/AJ/158/73/catalog,Dist,pc,[112/5295] Adopted distance (3),2027-01-02T15:37:12
+J/AJ/158/73/catalog,Plx,mas,[148/8910] Gaia DR2 parallax,2027-01-02T15:37:12
+J/AJ/158/73/catalog,e_Plx,mas,[26/785] Uncertainty in Plx,2027-01-02T15:37:12
+J/AJ/158/73/catalog,pmRA,mas/yr,[-7909/15260] Gaia DR2 proper motion in RA (pmRA*cosDE),2027-01-02T15:37:12
+J/AJ/158/73/catalog,e_pmRA,mas/yr,[29/1377] Uncertainty in pmRA,2027-01-02T15:37:12
+J/AJ/158/73/catalog,pmDE,mas/yr,[-12128/24790] Gaia DR2 proper motion in DE,2027-01-02T15:37:12
+J/AJ/158/73/catalog,e_pmDE,mas/yr,[39/1206] Uncertainty in pmDE,2027-01-02T15:37:12
+J/ApJS/229/30/catalog,KIC,,Kepler Input Catalog identifier,2027-01-02T15:33:37
+J/ApJS/229/30/catalog,Teff,K,[2500/27730] Effective temperature; output,2027-01-02T15:33:37
+J/ApJS/229/30/catalog,Rad,Rsun,[0.1/301] Radius,2027-01-02T15:33:37
+J/ApJS/229/30/catalog,Av,mag,[0/1.1] V band extinction,2027-01-02T15:33:37
+J/ApJS/229/30/catalog,Dist,kpc,[0/218828] Distance,2027-01-02T15:33:37
+J/ApJS/229/30/catalog,E_Dist,kpc,[0/45232] Upper 1{sigma} confidence interval in Dist,2027-01-02T15:33:37
+J/ApJS/229/30/catalog,e_Dist,kpc,[0/75587] Lower 1{sigma} confidence interval in Dist,2027-01-02T15:33:37
+J/ApJ/887/169/table3,dt,d,"[0.05/37.7] Time from explosion, days",2027-01-02T15:37:39
+J/ApJ/887/169/table3,Rph,10+15cm,[20/304] Black-body (photospheric) radius,2027-01-02T15:37:39
+J/ApJ/887/169/table3,e_Rph,10+15cm,[4.9/86] Lower uncertainty on Rph,2027-01-02T15:37:39
+J/ApJ/887/169/table3,E_Rph,10+15cm,[7.8/96] Upper uncertainty on Rph,2027-01-02T15:37:39
+J/ApJ/887/169/table3,Teff,K,[4.2/46.5] Black-body effective temperature,2027-01-02T15:37:39
+J/ApJ/887/169/table3,e_Teff,K,[0.3/14] Lower uncertainty on Teff,2027-01-02T15:37:39
+J/ApJ/887/169/table3,E_Teff,K,[0.3/16.1] Upper uncertainty on Teff,2027-01-02T15:37:39
+J/ApJ/887/169/table3,Lbol,10-7W,[335700000/74270000000] Bolometric Luminosity,2027-01-02T15:37:39
+J/ApJ/887/169/table3,e_Lbol,10-7W,Lower uncertainty on Lbol,2027-01-02T15:37:39
+J/ApJ/887/169/table3,E_Lbol,10-7W,[115400000/85580000000] Upper uncertainty on Lbol,2027-01-02T15:37:39
+J/ApJ/897/74/ysos,Seq,,[1/49] Sequential number,2027-01-02T15:37:44
+J/ApJ/897/74/ysos,Mass,Msun,[2.91/22.3] Stellar mass,2027-01-02T15:37:44
+J/ApJ/897/74/ysos,Teff,K,[4.26/34.28] Effective temperature (10^3^K),2027-01-02T15:37:44
+J/ApJ/897/74/ysos,e_Teff,K,[0/4.9] Error on Teff (10^3^K),2027-01-02T15:37:44
+J/ApJ/897/74/ysos,Mdisk,Msun,[0/333] Disk mass (10^-3^M{sun}),2027-01-02T15:37:44
+J/ApJ/897/74/ysos,e_Mdisk,Msun,[0/122] Error on Mdisk (10^-3^M{sun}),2027-01-02T15:37:44
+J/ApJ/897/74/ysos,Menv/dt,Msun/yr,[0/6.1] Enveloppe accretion rate (10^-3^M{sun}/yr),2027-01-02T15:37:44
+J/ApJ/897/74/ysos,e_Menv/dt,Msun/yr,[0/0.2] Error on Menv/dt (10^-3^M{sun}/yr),2027-01-02T15:37:44

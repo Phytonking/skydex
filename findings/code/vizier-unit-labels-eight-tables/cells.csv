@@ -1,0 +1,517 @@
+table,column,row,vizier_value,vizier_unit,paper_value,paper_unit,source
+J/AJ/158/87/table7,plx,201110617,6.629,arcsec,6.629,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201119435,1.788,arcsec,1.788,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201264302,13.881,arcsec,13.881,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201367065,22.661,arcsec,22.661,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201390048,8.008,arcsec,8.008,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201465501,12.025,arcsec,12.025,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201596733,8.820,arcsec,8.820,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201650711,10.911,arcsec,10.911,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201663913,4.631,arcsec,4.631,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201690160,7.034,arcsec,7.034,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201690311,2.160,arcsec,2.160,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201785059,11.340,arcsec,11.340,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201833600,3.856,arcsec,3.856,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201912552,26.269,arcsec,26.269,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,201928106,3.271,arcsec,3.271,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,202071401,7.834,arcsec,7.834,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,202083828,10.067,arcsec,10.067,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,205040048,10.956,arcsec,10.956,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,205152172,6.307,arcsec,6.307,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,205489894,21.818,arcsec,21.818,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206029450,2.940,arcsec,2.940,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206032309,6.169,arcsec,6.169,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206042996,2.187,arcsec,2.187,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206065006,2.119,arcsec,2.119,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206114294,3.070,arcsec,3.070,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206162305,5.506,arcsec,5.506,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206192813,6.499,arcsec,6.499,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206215704,9.073,arcsec,9.073,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,206298289,6.627,arcsec,6.627,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,212330265,5.606,arcsec,5.606,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,212748535,8.019,arcsec,8.019,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,212796016,5.298,arcsec,5.298,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,220194953,8.031,arcsec,8.031,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,220194974,8.006,arcsec,8.006,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,220321605,9.128,arcsec,9.128,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,220448185,4.254,arcsec,4.254,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,220621087,14.364,arcsec,14.364,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,227560005,15.449,arcsec,15.449,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,228724232,15.418,arcsec,15.418,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,228974324,15.595,arcsec,15.595,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,230517842,10.283,arcsec,10.283,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,245953291,5.094,arcsec,5.094,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246004726,7.556,arcsec,7.556,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246014919,10.039,arcsec,10.039,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246018746,5.147,arcsec,5.147,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246074965,8.930,arcsec,8.930,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246168225,7.417,arcsec,7.417,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246178445,9.382,arcsec,9.382,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246208962,5.685,arcsec,5.685,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246259341,2.964,arcsec,2.964,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246389858,33.685,arcsec,33.685,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246393474,16.133,arcsec,16.133,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,246947582,2.707,arcsec,2.707,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,247267267,9.293,arcsec,9.293,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248433930,8.705,arcsec,8.705,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248435473,12.865,arcsec,12.865,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248440276,17.305,arcsec,17.305,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248518307,16.002,arcsec,16.002,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248527514,4.953,arcsec,4.953,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248545986,32.141,arcsec,32.141,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248771979,4.619,arcsec,4.619,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248861279,8.193,arcsec,8.193,mas,arXiv:1905.11457
+J/AJ/158/87/table7,plx,248890647,5.781,arcsec,5.781,mas,arXiv:1905.11457
+J/AJ/163/178/table1,plx,2MA0006-0705AB,46.960,arcsec,46.960,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,G131-026AB,55.256,arcsec,55.256,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,LEHPM1-0255AB,60.889,arcsec,60.889,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,LHS1042,42.627,arcsec,42.627,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,GJ1005AB,169.522,arcsec,169.522,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,2MA0015-1636AB,56.096,arcsec,56.096,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,L290-072AB,40.672,arcsec,40.672,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,GJ1006AC,65.108,arcsec,65.108,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,L290-028,51.569,arcsec,51.569,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,GJ2005AB,129.317,arcsec,129.317,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,GJ2005BC,129.317,arcsec,129.317,mas,arXiv:2202.04688
+J/AJ/163/178/table1,plx,LTT00220AB,49.871,arcsec,49.871,mas,arXiv:2202.04688
+J/AJ/156/264/table2,plxspec,K00001,4.756,arcsec,4.76,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00002,3.661,arcsec,3.66,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00006,2.201,arcsec,2.20,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00007,2.112,arcsec,2.11,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00008,2.895,arcsec,2.90,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00010,1.207,arcsec,1.21,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00017,1.543,arcsec,1.54,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00018,1.254,arcsec,1.25,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00020,1.095,arcsec,1.10,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00022,1.310,arcsec,1.31,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00041,3.411,arcsec,3.41,mas,arXiv:1805.01453
+J/AJ/156/264/table2,plxspec,K00046,1.192,arcsec,1.19,mas,arXiv:1805.01453
+J/AJ/158/73/catalog,Plx,1,389,mas,389,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,1,1394,mas/yr,1394,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,1,-1045,mas/yr,-1045,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,3,640,mas,640,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,3,-2334,mas/yr,-2334,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,3,-12128,mas/yr,-12128,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,7,736,mas,736,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,7,2020,mas/yr,2020,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,7,-1929,mas/yr,-1929,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,11,385,mas,385,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,11,48,mas/yr,48,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,11,1490,mas/yr,1490,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,13,8910,mas,8910,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,13,15260,mas/yr,15260,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,13,24790,mas/yr,24790,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,16,307,mas,307,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,16,139,mas/yr,139,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,16,-949,mas/yr,-949,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,26,298,mas,298,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,26,358,mas/yr,358,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,26,-888,mas/yr,-888,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,28,390,mas,390,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,28,-820,mas/yr,-820,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,28,-2544,mas/yr,-2544,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,32,394,mas,394,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,32,-887,mas/yr,-887,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,32,-2037,mas/yr,-2037,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,46,1486,mas,1486,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,46,-4522,mas/yr,-4522,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,46,-1792,mas/yr,-1792,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,67,638,mas,638,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,67,-16,mas/yr,-16,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,67,-1329,mas/yr,-1329,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,83,340,mas,340,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,83,-965,mas/yr,-965,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,83,-2156,mas/yr,-2156,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,100,526,mas,526,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,100,67,mas/yr,67,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,100,-2455,mas/yr,-2455,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,101,404,mas,404,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,101,455,mas/yr,455,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,101,-2257,mas/yr,-2257,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,129,1130,mas,1130,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,129,1277,mas/yr,1277,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,129,-755,mas/yr,-755,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,163,187,mas,187,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,163,-2065,mas/yr,-2065,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,163,-4389,mas/yr,-4389,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,201,926,mas,926,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,201,-974,mas/yr,-974,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,201,-3618,mas/yr,-3618,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,289,441,mas,441,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,289,-3204,mas/yr,-3204,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,289,-4618,mas/yr,-4618,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,320,371,mas,371,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,320,-2567,mas/yr,-2567,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,320,-4979,mas/yr,-4979,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,322,190,mas,190,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,322,-3163,mas/yr,-3163,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,322,-4980,mas/yr,-4980,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,329,441,mas,441,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,329,-3802,mas/yr,-3802,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,329,-8341,mas/yr,-8341,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,331,598,mas,598,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,331,-3330,mas/yr,-3330,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,331,-5313,mas/yr,-5313,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,333,617,mas,617,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,333,-3072,mas/yr,-3072,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,333,-4506,mas/yr,-4506,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,338,526,mas,526,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,338,-2357,mas/yr,-2357,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,338,-4400,mas/yr,-4400,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,339,557,mas,557,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,339,4768,mas/yr,4768,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,339,2509,mas/yr,2509,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,341,587,mas,587,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,341,-2112,mas/yr,-2112,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,341,-3843,mas/yr,-3843,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,342,621,mas,621,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,342,-3143,mas/yr,-3143,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,342,-3058,mas/yr,-3058,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,344,606,mas,606,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,344,-2619,mas/yr,-2619,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,344,834,mas/yr,834,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,353,224,mas,224,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,353,-6110,mas/yr,-6110,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,353,-1240,mas/yr,-1240,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,356,358,mas,358,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,356,-2725,mas/yr,-2725,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,356,-1841,mas/yr,-1841,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,357,642,mas,642,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,357,-3827,mas/yr,-3827,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,357,-1691,mas/yr,-1691,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,361,224,mas,224,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,361,-1875,mas/yr,-1875,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,361,-981,mas/yr,-981,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,362,148,mas,148,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,362,-1620,mas/yr,-1620,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,362,-1386,mas/yr,-1386,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,367,440,mas,440,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,367,-750,mas/yr,-750,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,367,-279,mas/yr,-279,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,368,406,mas,406,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,368,-1341,mas/yr,-1341,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,368,-553,mas/yr,-553,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,369,331,mas,331,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,369,-142,mas/yr,-142,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,369,-299,mas/yr,-299,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,380,7768,mas,7768,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,380,7193,mas/yr,7193,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,380,-7043,mas/yr,-7043,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,381,855,mas,855,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,381,-2055,mas/yr,-2055,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,381,2645,mas/yr,2645,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,382,1070,mas,1070,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,382,-3140,mas/yr,-3140,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,382,3320,mas/yr,3320,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,384,232,mas,232,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,384,-2813,mas/yr,-2813,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,384,3273,mas/yr,3273,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,391,512,mas,512,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,391,-5124,mas/yr,-5124,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,391,3393,mas/yr,3393,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,392,497,mas,497,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,392,-4943,mas/yr,-4943,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,392,4739,mas/yr,4739,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,394,427,mas,427,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,394,-1142,mas/yr,-1142,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,394,-571,mas/yr,-571,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,395,344,mas,344,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,395,-5216,mas/yr,-5216,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,395,3597,mas/yr,3597,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,397,369,mas,369,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,397,-7909,mas/yr,-7909,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,397,4013,mas/yr,4013,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,404,222,mas,222,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,404,-5135,mas/yr,-5135,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,404,2393,mas/yr,2393,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,405,401,mas,401,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,405,-7009,mas/yr,-7009,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,405,3301,mas/yr,3301,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,406,332,mas,332,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,406,-6697,mas/yr,-6697,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,406,2400,mas/yr,2400,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,407,294,mas,294,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,407,-5996,mas/yr,-5996,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,407,2152,mas/yr,2152,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,409,262,mas,262,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,409,-7120,mas/yr,-7120,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,409,1870,mas/yr,1870,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,410,413,mas,413,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,410,-6968,mas/yr,-6968,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,410,1713,mas/yr,1713,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,411,455,mas,455,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,411,-6171,mas/yr,-6171,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,411,2147,mas/yr,2147,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,413,595,mas,595,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,413,-7892,mas/yr,-7892,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,413,3481,mas/yr,3481,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,414,356,mas,356,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,414,-6782,mas/yr,-6782,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,414,2264,mas/yr,2264,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,463,238,mas,238,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,463,-6063,mas/yr,-6063,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,463,-1707,mas/yr,-1707,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,555,345,mas,345,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,555,-3667,mas/yr,-3667,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,555,-2211,mas/yr,-2211,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,589,366,mas,366,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,589,-2564,mas/yr,-2564,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,589,-2358,mas/yr,-2358,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,624,252,mas,252,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,624,-2385,mas/yr,-2385,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,624,-3248,mas/yr,-3248,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,626,436,mas,436,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,626,-851,mas/yr,-851,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,626,-1131,mas/yr,-1131,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,634,530,mas,530,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,634,-295,mas/yr,-295,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,634,-2863,mas/yr,-2863,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,635,313,mas,313,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,635,-1166,mas/yr,-1166,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,635,-818,mas/yr,-818,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,637,743,mas,743,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,637,-676,mas/yr,-676,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,637,-3872,mas/yr,-3872,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,648,514,mas,514,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,648,-3205,mas/yr,-3205,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,648,-3174,mas/yr,-3174,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,653,574,mas,574,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,653,-464,mas/yr,-464,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,653,-3330,mas/yr,-3330,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,655,434,mas,434,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,655,-1480,mas/yr,-1480,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,655,-2738,mas/yr,-2738,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,673,342,mas,342,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,673,-1170,mas/yr,-1170,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,673,-2088,mas/yr,-2088,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,692,558,mas,558,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,692,1410,mas/yr,1410,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,692,-2094,mas/yr,-2094,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,694,743,mas,743,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,694,170,mas/yr,170,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,694,-951,mas/yr,-951,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,700,271,mas,271,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,700,-392,mas/yr,-392,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,700,-1478,mas/yr,-1478,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,Plx,709,299,mas,299,uas,arXiv:1906.01201
+J/AJ/158/73/catalog,pmRA,709,767,mas/yr,767,uas/yr,arXiv:1906.01201
+J/AJ/158/73/catalog,pmDE,709,-2229,mas/yr,-2229,uas/yr,arXiv:1906.01201
+J/ApJS/229/30/catalog,Dist,757076,516.783,kpc,0.52,kpc,arXiv:1609.04128
+J/ApJS/229/30/catalog,Dist,757099,751.143,kpc,0.75,kpc,arXiv:1609.04128
+J/ApJS/229/30/catalog,Dist,757137,658.681,kpc,0.66,kpc,arXiv:1609.04128
+J/ApJS/229/30/catalog,Dist,757280,490.574,kpc,0.49,kpc,arXiv:1609.04128
+J/ApJS/229/30/catalog,Dist,757450,731.732,kpc,0.73,kpc,arXiv:1609.04128
+J/ApJS/229/30/catalog,Dist,891901,591.998,kpc,0.59,kpc,arXiv:1609.04128
+J/A+A/684/A124,Period,CXOGlb J002400.9-720453,8.6700000000,d,8.67,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGlb J002403.4-720451,5.5000000000,d,5.5,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[HJV94] 9,0.4696000000,d,0.4696,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGlb J002404.9-720451,3.0870000000,d,3.087,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1037 Cas,2.4566920000,d,2.456692,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 0042+32,278.4000000000,d,278.4,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V518 Per,5.0913600000,d,5.09136,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2FGL J0427.2-6705,8.8012800000,d,8.80128,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,ATLAS 19bcxp,16.0000000000,d,16.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 0513-40,0.2814000000,d,0.2814,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2FGL J0540.1-7554,2.7000000000,d,2.7,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J0556-332,16.4300000000,d,16.43,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1055 Ori,0.7500000000,d,0.75,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,1A 0620-00,7.7523360000,d,7.752336,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J0637-430,2.2000000000,d,2.2,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* UY Vol,3.8241068690,d,3.824106869,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J0911-655,0.7388703100,d,0.73887031,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 0919-54,0.2900000000,d,0.29,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V395 Car,216.0624000000,d,216.0624,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* BW Ant,0.7263183333,d,0.7263183333,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* MM Vel,6.8449440000,d,6.844944,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,PSR J1023+0038,4.7543088460,d,4.754308846,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* KV UMa,4.0784109600,d,4.07841096,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* GU Mus,10.3824597600,d,10.38245976,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,XSS J12270-4859,6.9124600000,d,6.91246,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* GR Mus,3.9333600000,d,3.93336,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1305-704,9.4600000000,d,9.46,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1323-62,2.9419156000,d,2.9419156,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1348-630,20.0000000000,d,20.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,CRTS J135716.8-093238,2.6400000000,d,2.64,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* BW Cir,61.0675200000,d,61.06752,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2FGL J1417.5-4404,128.9724000000,d,128.9724,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V822 Cen,15.0971904000,d,15.0971904,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* KY TrA,6.2400000000,d,6.24,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,AX J1538.3-5541,29.5200000000,d,29.52,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1543-564,13.0000000000,d,13.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,1FGL J1544.5-1127,5.7968664000,d,5.7968664,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* IL Lup,26.9520000000,d,26.952,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* QU TrA,0.3033333000,d,0.3033333,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V381 Nor,37.0440000000,d,37.044,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* LU TrA,9.1368000000,d,9.1368,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* UW CrB,1.8496120330,d,1.849612033,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* QX Nor,12.8880000000,d,12.888,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V818 Sco,18.8955000000,d,18.8955,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1621-501,11.5000000000,d,11.5,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[BPH2004] CX 1,6.3077184000,d,6.3077184,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1624-49,20.8775040000,d,20.877504,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* KZ TrA,0.6902778000,d,0.6902778,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V801 Ara,3.8038780000,d,3.803878,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[GHJ2008] 3,7.6920000000,d,7.692,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1033 Sco,62.4240000000,d,62.424,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* HZ Her,40.8040269600,d,40.80402696,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,Swift J1658.2-4242,4.0000000000,d,4.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1659-152,2.4139000000,d,2.4139,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J16597-3704,0.7661700000,d,0.76617,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MXB 1658-298,7.1161099000,d,7.1161099,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V821 Ara,42.2088000000,d,42.2088,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1101 Sco,22.5300000000,d,22.53,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17062-6143,0.6328360000,d,0.632836,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V934 Her,9696.0000000000,d,9696.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2107 Oph,12.5496000000,d,12.5496,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 222,100.0000000000,d,100.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 225,3.2810632180,d,3.281063218,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,RX J1718.4-4029,0.1160000000,d,0.116,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,1H 1715-321,1.0000000000,d,1.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2293 Oph,6.6720000000,d,6.672,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,PSR J1723-2837,14.7704753500,d,14.77047535,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 241,9.3000000000,d,9.3,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2216 Oph,4.1900000000,d,4.19,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,NAME Slow Burster,1.1000000000,d,1.1,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2116 Oph,7080.0000000000,d,7080.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,KS 1731-260,912.0000000000,d,912.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17353-3539,180.0000000000,d,180.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,XTE J1737-376,1.8793990000,d,1.879399,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V926 Sco,4.6540000000,d,4.654,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,3FHL J1746.2-2852,284.0088000000,d,284.0088,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGC J174457.4-285021,1.4000000000,d,1.4,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17451-3022,6.2841667000,d,6.2841667,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,SWIFT J174510.8-262411,11.3000000000,d,11.3,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[SKM2002] 27,8.3510081110,d,8.351008111,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGC J174540.0-290031,7.7669444000,d,7.7669444,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGC J174540.0-290005,0.8300000000,d,0.83,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[CFS78] GC X-2,0.9550000000,d,0.955,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,NAME XTE J17464-3213,10.0000000000,d,10.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[JBN2011] 1004,2.3000000000,d,2.3,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,X Sgr X-1,11.0000000000,d,11.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17480-2446,21.2744000000,d,21.2744,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 281,0.8666670000,d,0.866667,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[PLV2002] CX1,8.7000000000,d,8.7,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1745-203,8.7640000000,d,8.764,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17494-3030,1.2490750000,d,1.249075,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2XMM J174931.6-280805,0.3673696000,d,0.3673696,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17498-2921,3.8432275000,d,3.8432275,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1746-371,5.1600000000,d,5.16,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 291,0.7066667000,d,0.7066667,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17511-3057,3.4687527780,d,3.468752778,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,Granat 1747-312,12.3595272700,d,12.35952727,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,XTE J1752-223,6.5000000000,d,6.5,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2MAXI J1753-013,3.2443000000,d,3.2443,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[OKM2018] SWIFT J1753.7-2382,15.0000000000,d,15.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,SWIFT J1756.9-2508,0.9116960000,d,0.911696,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,1RXS J175721.2-304405,348.0000000000,d,348.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4134 Sgr,4.4000000000,d,4.4,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17591-2342,8.8013194170,d,8.801319417,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2XMM J180112.4-254436,442.8000000000,d,442.8,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1803-298,7.7000000000,d,7.7,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,1RXS J180408.9-342058,0.6666670000,d,0.666667,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[OKM2018] SWIFT J1806.5-2223,4.0000000000,d,4.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2S 1803-245,9.0000000000,d,9.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 304,0.6679016667,d,0.6679016667,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4580 Sgr,2.0136000000,d,2.0136,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1807-10,5812.3200000000,d,5812.32,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V5511 Sgr,4.2746452500,d,4.27464525,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,SRGA J181414.6-225604,36048.0000000000,d,36048.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V5512 Sgr,577.5600000000,d,577.56,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1812-12,1.9083333000,d,1.9083333,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* NP Ser,1.4000000000,d,1.4,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,PSO J274.2181-19.6322,4.8340507200,d,4.83405072,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4641 Sgr,67.6027200000,d,67.60272,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1820+070,16.4517600000,d,16.45176,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,X Sgr X-4,0.1921111100,d,0.19211111,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J18245-2452,11.0257810000,d,11.025781,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1823-00,3.1830000000,d,3.183,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V691 CrA,5.5706128800,d,5.57061288,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4634 Sgr,2.2494000000,d,2.2494,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,X Sct X-1,14904.0000000000,d,14904.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1836-194,4.9000000000,d,4.9,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,Cl* NGC 6652 SAW V10,2.1500000000,d,2.15,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,Cl* NGC 6652 SAW V11,0.7270000000,d,0.727,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* MM Ser,2.0000000000,d,2.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1850-086,0.3425000000,d,0.3425,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,SWIFT J1858.6-0814,21.3448055600,d,21.34480556,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V406 Vul,6.6240000000,d,6.624,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,2MAXI J1900-248,1.3875717000,d,1.3875717,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1857+01,1.3300000000,d,1.33,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1910-057,6.2000000000,d,6.2,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,X Aql X-1,18.7100000000,d,18.71,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,Granat 1915+105,812.4000000000,d,812.4,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1405 Aql,0.8335000000,d,0.8335,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J19308+0530,14.6620000000,d,14.662,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J19566+0326,1.0147350000,d,1.014735,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1408 Aql,9.3310000000,d,9.331,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* QZ Vul,8.2582080000,d,8.258208,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V404 Cyg,155.3136000000,d,155.3136,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* LZ Aqr,5.9561944440,d,5.956194444,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,[WA2001] M 15 X-3,4.0000000000,d,4.0,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,CXOU J212958.1+121002,0.3763430000,d,0.376343,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,4U 2129+12,17.1129600000,d,17.11296,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1727 Cyg,5.2382400000,d,5.23824,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1341 Cyg,236.2680000000,d,236.268,h,authors file LMXBwebcat_latest.csv; paper arXiv:2401.11931
+J/ApJ/887/169/table3,Teff,0.05,13.000,K,13,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,0.48,46.437,K,46,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,0.73,34.755,K,35,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,1.00,23.791,K,24,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,1.70,26.802,K,27,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,2.74,16.019,K,16,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,3.22,25.568,K,26,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,3.83,23.149,K,23,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,4.70,18.042,K,18,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,5.89,12.505,K,13,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,8.61,7.402,K,7.4,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,9.60,7.101,K,7.1,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,10.15,6.875,K,6.9,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,11.10,6.513,K,6.5,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,12.70,5.762,K,5.8,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,13.70,5.537,K,5.5,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,15.70,5.267,K,5.3,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,17.70,4.700,K,4.7,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,20.70,4.747,K,4.7,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,24.70,4.469,K,4.5,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Teff,37.70,4.222,K,4.2,kK,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,0.05,20.675,10+15cm,21,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,0.48,22.127,10+15cm,22,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,0.73,30.674,10+15cm,31,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,1.00,45.631,10+15cm,46,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,1.70,45.506,10+15cm,46,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,2.74,78.352,10+15cm,78,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,3.22,50.315,10+15cm,50,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,3.83,55.632,10+15cm,56,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,4.70,69.245,10+15cm,69,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,5.89,104.759,10+15cm,100,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,8.61,216.436,10+15cm,220,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,9.60,200.409,10+15cm,200,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,10.15,206.919,10+15cm,210,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,11.10,219.330,10+15cm,220,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,12.70,262.186,10+15cm,260,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,13.70,268.664,10+15cm,270,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,15.70,262.757,10+15cm,260,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,17.70,303.315,10+15cm,300,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,20.70,254.422,10+15cm,250,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,24.70,237.124,10+15cm,240,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Rph,37.70,179.946,10+15cm,180,AU,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,0.05,3.98e+08,10-7W,0.04,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,0.48,7.43e+10,10-7W,7.4,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,0.73,4.48e+10,10-7W,4.5,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,1.00,2.18e+10,10-7W,2.2,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,1.70,3.49e+10,10-7W,3.5,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,2.74,1.32e+10,10-7W,1.3,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,3.22,3.53e+10,10-7W,3.5,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,3.83,2.90e+10,10-7W,2.9,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,4.70,1.66e+10,10-7W,1.7,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,5.89,8.75e+09,10-7W,0.88,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,8.61,4.59e+09,10-7W,0.46,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,9.60,3.33e+09,10-7W,0.33,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,10.15,3.12e+09,10-7W,0.31,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,11.10,2.82e+09,10-7W,0.28,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,12.70,2.47e+09,10-7W,0.25,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,13.70,2.21e+09,10-7W,0.22,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,15.70,1.73e+09,10-7W,0.17,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,17.70,1.46e+09,10-7W,0.15,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,20.70,1.07e+09,10-7W,0.11,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,24.70,7.32e+08,10-7W,0.073,10^10 Lsun,arXiv:1904.11009
+J/ApJ/887/169/table3,Lbol,37.70,3.36e+08,10-7W,0.034,10^10 Lsun,arXiv:1904.11009

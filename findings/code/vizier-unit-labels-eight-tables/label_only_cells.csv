@@ -1,0 +1,508 @@
+table,column,row,vizier_value,vizier_unit,source_value,source_unit,source
+J/A+A/684/A124,Period,CXOGlb J002400.9-720453,8.6700000000,d,8.67,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGlb J002403.4-720451,5.5000000000,d,5.5,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[HJV94] 9,0.4696000000,d,0.4696,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGlb J002404.9-720451,3.0870000000,d,3.087,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1037 Cas,2.4566920000,d,2.456692,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 0042+32,278.4000000000,d,278.4,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V518 Per,5.0913600000,d,5.09136,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2FGL J0427.2-6705,8.8012800000,d,8.80128,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,ATLAS 19bcxp,16.0000000000,d,16.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 0513-40,0.2814000000,d,0.2814,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2FGL J0540.1-7554,2.7000000000,d,2.7,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J0556-332,16.4300000000,d,16.43,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1055 Ori,0.7500000000,d,0.75,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,1A 0620-00,7.7523360000,d,7.752336,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J0637-430,2.2000000000,d,2.2,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* UY Vol,3.8241068690,d,3.824106869,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J0911-655,0.7388703100,d,0.73887031,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 0919-54,0.2900000000,d,0.29,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V395 Car,216.0624000000,d,216.0624,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* BW Ant,0.7263183333,d,0.7263183333,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* MM Vel,6.8449440000,d,6.844944,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,PSR J1023+0038,4.7543088460,d,4.754308846,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* KV UMa,4.0784109600,d,4.07841096,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* GU Mus,10.3824597600,d,10.38245976,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,XSS J12270-4859,6.9124600000,d,6.91246,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* GR Mus,3.9333600000,d,3.93336,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1305-704,9.4600000000,d,9.46,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1323-62,2.9419156000,d,2.9419156,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1348-630,20.0000000000,d,20.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,CRTS J135716.8-093238,2.6400000000,d,2.64,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* BW Cir,61.0675200000,d,61.06752,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2FGL J1417.5-4404,128.9724000000,d,128.9724,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V822 Cen,15.0971904000,d,15.0971904,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* KY TrA,6.2400000000,d,6.24,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,AX J1538.3-5541,29.5200000000,d,29.52,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1543-564,13.0000000000,d,13.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,1FGL J1544.5-1127,5.7968664000,d,5.7968664,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* IL Lup,26.9520000000,d,26.952,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* QU TrA,0.3033333000,d,0.3033333,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V381 Nor,37.0440000000,d,37.044,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* LU TrA,9.1368000000,d,9.1368,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* UW CrB,1.8496120330,d,1.849612033,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* QX Nor,12.8880000000,d,12.888,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V818 Sco,18.8955000000,d,18.8955,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1621-501,11.5000000000,d,11.5,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[BPH2004] CX 1,6.3077184000,d,6.3077184,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1624-49,20.8775040000,d,20.877504,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* KZ TrA,0.6902778000,d,0.6902778,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V801 Ara,3.8038780000,d,3.803878,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[GHJ2008] 3,7.6920000000,d,7.692,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1033 Sco,62.4240000000,d,62.424,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* HZ Her,40.8040269600,d,40.80402696,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,Swift J1658.2-4242,4.0000000000,d,4.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1659-152,2.4139000000,d,2.4139,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J16597-3704,0.7661700000,d,0.76617,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MXB 1658-298,7.1161099000,d,7.1161099,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V821 Ara,42.2088000000,d,42.2088,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1101 Sco,22.5300000000,d,22.53,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17062-6143,0.6328360000,d,0.632836,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V934 Her,9696.0000000000,d,9696.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2107 Oph,12.5496000000,d,12.5496,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 222,100.0000000000,d,100.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 225,3.2810632180,d,3.281063218,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,RX J1718.4-4029,0.1160000000,d,0.116,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,1H 1715-321,1.0000000000,d,1.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2293 Oph,6.6720000000,d,6.672,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,PSR J1723-2837,14.7704753500,d,14.77047535,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 241,9.3000000000,d,9.3,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2216 Oph,4.1900000000,d,4.19,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,NAME Slow Burster,1.1000000000,d,1.1,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V2116 Oph,7080.0000000000,d,7080.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,KS 1731-260,912.0000000000,d,912.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17353-3539,180.0000000000,d,180.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,XTE J1737-376,1.8793990000,d,1.879399,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V926 Sco,4.6540000000,d,4.654,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,3FHL J1746.2-2852,284.0088000000,d,284.0088,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGC J174457.4-285021,1.4000000000,d,1.4,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17451-3022,6.2841667000,d,6.2841667,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,SWIFT J174510.8-262411,11.3000000000,d,11.3,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[SKM2002] 27,8.3510081110,d,8.351008111,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGC J174540.0-290031,7.7669444000,d,7.7669444,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,CXOGC J174540.0-290005,0.8300000000,d,0.83,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[CFS78] GC X-2,0.9550000000,d,0.955,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,NAME XTE J17464-3213,10.0000000000,d,10.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[JBN2011] 1004,2.3000000000,d,2.3,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,X Sgr X-1,11.0000000000,d,11.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17480-2446,21.2744000000,d,21.2744,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 281,0.8666670000,d,0.866667,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[PLV2002] CX1,8.7000000000,d,8.7,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1745-203,8.7640000000,d,8.764,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17494-3030,1.2490750000,d,1.249075,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2XMM J174931.6-280805,0.3673696000,d,0.3673696,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17498-2921,3.8432275000,d,3.8432275,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1746-371,5.1600000000,d,5.16,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 291,0.7066667000,d,0.7066667,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17511-3057,3.4687527780,d,3.468752778,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,Granat 1747-312,12.3595272700,d,12.35952727,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,XTE J1752-223,6.5000000000,d,6.5,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2MAXI J1753-013,3.2443000000,d,3.2443,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[OKM2018] SWIFT J1753.7-2382,15.0000000000,d,15.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,SWIFT J1756.9-2508,0.9116960000,d,0.911696,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,1RXS J175721.2-304405,348.0000000000,d,348.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4134 Sgr,4.4000000000,d,4.4,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J17591-2342,8.8013194170,d,8.801319417,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2XMM J180112.4-254436,442.8000000000,d,442.8,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1803-298,7.7000000000,d,7.7,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,1RXS J180408.9-342058,0.6666670000,d,0.666667,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[OKM2018] SWIFT J1806.5-2223,4.0000000000,d,4.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2S 1803-245,9.0000000000,d,9.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[KRL2007b] 304,0.6679016667,d,0.6679016667,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4580 Sgr,2.0136000000,d,2.0136,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1807-10,5812.3200000000,d,5812.32,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V5511 Sgr,4.2746452500,d,4.27464525,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,SRGA J181414.6-225604,36048.0000000000,d,36048.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V5512 Sgr,577.5600000000,d,577.56,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1812-12,1.9083333000,d,1.9083333,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* NP Ser,1.4000000000,d,1.4,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,PSO J274.2181-19.6322,4.8340507200,d,4.83405072,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4641 Sgr,67.6027200000,d,67.60272,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1820+070,16.4517600000,d,16.45176,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,X Sgr X-4,0.1921111100,d,0.19211111,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J18245-2452,11.0257810000,d,11.025781,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1823-00,3.1830000000,d,3.183,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V691 CrA,5.5706128800,d,5.57061288,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V4634 Sgr,2.2494000000,d,2.2494,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,X Sct X-1,14904.0000000000,d,14904.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1836-194,4.9000000000,d,4.9,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,Cl* NGC 6652 SAW V10,2.1500000000,d,2.15,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,Cl* NGC 6652 SAW V11,0.7270000000,d,0.727,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* MM Ser,2.0000000000,d,2.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1850-086,0.3425000000,d,0.3425,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,SWIFT J1858.6-0814,21.3448055600,d,21.34480556,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V406 Vul,6.6240000000,d,6.624,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,2MAXI J1900-248,1.3875717000,d,1.3875717,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 1857+01,1.3300000000,d,1.33,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,MAXI J1910-057,6.2000000000,d,6.2,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,X Aql X-1,18.7100000000,d,18.71,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,Granat 1915+105,812.4000000000,d,812.4,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1405 Aql,0.8335000000,d,0.8335,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J19308+0530,14.6620000000,d,14.662,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,IGR J19566+0326,1.0147350000,d,1.014735,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1408 Aql,9.3310000000,d,9.331,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* QZ Vul,8.2582080000,d,8.258208,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V404 Cyg,155.3136000000,d,155.3136,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* LZ Aqr,5.9561944440,d,5.956194444,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,[WA2001] M 15 X-3,4.0000000000,d,4.0,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,CXOU J212958.1+121002,0.3763430000,d,0.376343,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,4U 2129+12,17.1129600000,d,17.11296,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1727 Cyg,5.2382400000,d,5.23824,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/A+A/684/A124,Period,V* V1341 Cyg,236.2680000000,d,236.268,h,authors' file LMXBwebcat_latest.csv; table heading in arXiv:2401.11931
+J/AJ/158/73/catalog,Plx,1,389,mas,389,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,1,1394,mas/yr,1394,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,1,-1045,mas/yr,-1045,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,3,640,mas,640,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,3,-2334,mas/yr,-2334,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,3,-12128,mas/yr,-12128,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,7,736,mas,736,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,7,2020,mas/yr,2020,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,7,-1929,mas/yr,-1929,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,11,385,mas,385,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,11,48,mas/yr,48,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,11,1490,mas/yr,1490,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,13,8910,mas,8910,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,13,15260,mas/yr,15260,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,13,24790,mas/yr,24790,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,16,307,mas,307,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,16,139,mas/yr,139,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,16,-949,mas/yr,-949,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,26,298,mas,298,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,26,358,mas/yr,358,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,26,-888,mas/yr,-888,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,28,390,mas,390,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,28,-820,mas/yr,-820,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,28,-2544,mas/yr,-2544,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,32,394,mas,394,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,32,-887,mas/yr,-887,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,32,-2037,mas/yr,-2037,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,46,1486,mas,1486,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,46,-4522,mas/yr,-4522,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,46,-1792,mas/yr,-1792,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,67,638,mas,638,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,67,-16,mas/yr,-16,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,67,-1329,mas/yr,-1329,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,83,340,mas,340,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,83,-965,mas/yr,-965,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,83,-2156,mas/yr,-2156,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,100,526,mas,526,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,100,67,mas/yr,67,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,100,-2455,mas/yr,-2455,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,101,404,mas,404,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,101,455,mas/yr,455,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,101,-2257,mas/yr,-2257,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,129,1130,mas,1130,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,129,1277,mas/yr,1277,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,129,-755,mas/yr,-755,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,163,187,mas,187,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,163,-2065,mas/yr,-2065,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,163,-4389,mas/yr,-4389,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,201,926,mas,926,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,201,-974,mas/yr,-974,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,201,-3618,mas/yr,-3618,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,289,441,mas,441,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,289,-3204,mas/yr,-3204,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,289,-4618,mas/yr,-4618,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,320,371,mas,371,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,320,-2567,mas/yr,-2567,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,320,-4979,mas/yr,-4979,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,322,190,mas,190,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,322,-3163,mas/yr,-3163,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,322,-4980,mas/yr,-4980,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,329,441,mas,441,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,329,-3802,mas/yr,-3802,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,329,-8341,mas/yr,-8341,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,331,598,mas,598,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,331,-3330,mas/yr,-3330,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,331,-5313,mas/yr,-5313,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,333,617,mas,617,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,333,-3072,mas/yr,-3072,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,333,-4506,mas/yr,-4506,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,338,526,mas,526,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,338,-2357,mas/yr,-2357,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,338,-4400,mas/yr,-4400,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,339,557,mas,557,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,339,4768,mas/yr,4768,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,339,2509,mas/yr,2509,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,341,587,mas,587,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,341,-2112,mas/yr,-2112,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,341,-3843,mas/yr,-3843,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,342,621,mas,621,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,342,-3143,mas/yr,-3143,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,342,-3058,mas/yr,-3058,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,344,606,mas,606,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,344,-2619,mas/yr,-2619,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,344,834,mas/yr,834,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,353,224,mas,224,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,353,-6110,mas/yr,-6110,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,353,-1240,mas/yr,-1240,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,356,358,mas,358,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,356,-2725,mas/yr,-2725,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,356,-1841,mas/yr,-1841,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,357,642,mas,642,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,357,-3827,mas/yr,-3827,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,357,-1691,mas/yr,-1691,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,361,224,mas,224,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,361,-1875,mas/yr,-1875,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,361,-981,mas/yr,-981,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,362,148,mas,148,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,362,-1620,mas/yr,-1620,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,362,-1386,mas/yr,-1386,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,367,440,mas,440,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,367,-750,mas/yr,-750,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,367,-279,mas/yr,-279,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,368,406,mas,406,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,368,-1341,mas/yr,-1341,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,368,-553,mas/yr,-553,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,369,331,mas,331,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,369,-142,mas/yr,-142,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,369,-299,mas/yr,-299,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,380,7768,mas,7768,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,380,7193,mas/yr,7193,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,380,-7043,mas/yr,-7043,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,381,855,mas,855,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,381,-2055,mas/yr,-2055,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,381,2645,mas/yr,2645,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,382,1070,mas,1070,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,382,-3140,mas/yr,-3140,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,382,3320,mas/yr,3320,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,384,232,mas,232,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,384,-2813,mas/yr,-2813,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,384,3273,mas/yr,3273,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,391,512,mas,512,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,391,-5124,mas/yr,-5124,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,391,3393,mas/yr,3393,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,392,497,mas,497,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,392,-4943,mas/yr,-4943,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,392,4739,mas/yr,4739,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,394,427,mas,427,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,394,-1142,mas/yr,-1142,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,394,-571,mas/yr,-571,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,395,344,mas,344,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,395,-5216,mas/yr,-5216,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,395,3597,mas/yr,3597,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,397,369,mas,369,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,397,-7909,mas/yr,-7909,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,397,4013,mas/yr,4013,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,404,222,mas,222,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,404,-5135,mas/yr,-5135,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,404,2393,mas/yr,2393,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,405,401,mas,401,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,405,-7009,mas/yr,-7009,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,405,3301,mas/yr,3301,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,406,332,mas,332,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,406,-6697,mas/yr,-6697,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,406,2400,mas/yr,2400,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,407,294,mas,294,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,407,-5996,mas/yr,-5996,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,407,2152,mas/yr,2152,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,409,262,mas,262,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,409,-7120,mas/yr,-7120,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,409,1870,mas/yr,1870,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,410,413,mas,413,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,410,-6968,mas/yr,-6968,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,410,1713,mas/yr,1713,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,411,455,mas,455,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,411,-6171,mas/yr,-6171,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,411,2147,mas/yr,2147,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,413,595,mas,595,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,413,-7892,mas/yr,-7892,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,413,3481,mas/yr,3481,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,414,356,mas,356,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,414,-6782,mas/yr,-6782,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,414,2264,mas/yr,2264,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,463,238,mas,238,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,463,-6063,mas/yr,-6063,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,463,-1707,mas/yr,-1707,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,555,345,mas,345,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,555,-3667,mas/yr,-3667,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,555,-2211,mas/yr,-2211,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,589,366,mas,366,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,589,-2564,mas/yr,-2564,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,589,-2358,mas/yr,-2358,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,624,252,mas,252,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,624,-2385,mas/yr,-2385,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,624,-3248,mas/yr,-3248,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,626,436,mas,436,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,626,-851,mas/yr,-851,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,626,-1131,mas/yr,-1131,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,634,530,mas,530,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,634,-295,mas/yr,-295,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,634,-2863,mas/yr,-2863,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,635,313,mas,313,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,635,-1166,mas/yr,-1166,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,635,-818,mas/yr,-818,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,637,743,mas,743,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,637,-676,mas/yr,-676,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,637,-3872,mas/yr,-3872,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,648,514,mas,514,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,648,-3205,mas/yr,-3205,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,648,-3174,mas/yr,-3174,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,653,574,mas,574,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,653,-464,mas/yr,-464,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,653,-3330,mas/yr,-3330,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,655,434,mas,434,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,655,-1480,mas/yr,-1480,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,655,-2738,mas/yr,-2738,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,673,342,mas,342,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,673,-1170,mas/yr,-1170,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,673,-2088,mas/yr,-2088,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,692,558,mas,558,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,692,1410,mas/yr,1410,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,692,-2094,mas/yr,-2094,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,694,743,mas,743,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,694,170,mas/yr,170,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,694,-951,mas/yr,-951,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,700,271,mas,271,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,700,-392,mas/yr,-392,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,700,-1478,mas/yr,-1478,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,Plx,709,299,mas,299,uas,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmRA,709,767,mas/yr,767,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/AJ/158/73/catalog,pmDE,709,-2229,mas/yr,-2229,uas/yr,ajab2716t2_ascii.txt (journal table 2)
+J/ApJ/897/74/ysos,Teff,1,13.03,K,13.03,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,1,20.89,Msun,20.89,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,1,0.02,Msun/yr,0.02,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,2,30.24,K,30.24,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,2,0.01,Msun,0.01,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,2,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,3,15.71,K,15.71,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,3,27.84,Msun,27.84,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,3,0.07,Msun/yr,0.07,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,4,4.26,K,4.26,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,4,0.00,Msun,0.00,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,4,6.08,Msun/yr,6.08,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,5,13.96,K,13.96,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,5,169.89,Msun,169.89,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,5,0.14,Msun/yr,0.14,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,6,4.35,K,4.35,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,6,40.43,Msun,40.43,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,6,1.05,Msun/yr,1.05,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,7,4.72,K,4.72,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,7,25.95,Msun,25.95,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,7,0.15,Msun/yr,0.15,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,8,13.12,K,13.12,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,8,19.20,Msun,19.20,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,8,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,9,19.84,K,19.84,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,9,2.80,Msun,2.80,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,9,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,10,10.41,K,10.41,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,10,8.02,Msun,8.02,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,10,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,11,9.96,K,9.96,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,11,109.48,Msun,109.48,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,11,1.16,Msun/yr,1.16,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,12,14.10,K,14.10,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,12,22.05,Msun,22.05,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,12,0.06,Msun/yr,0.06,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,13,7.37,K,7.37,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,13,32.33,Msun,32.33,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,13,0.06,Msun/yr,0.06,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,14,12.58,K,12.58,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,14,28.30,Msun,28.30,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,14,0.07,Msun/yr,0.07,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,15,10.65,K,10.65,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,15,43.95,Msun,43.95,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,15,0.08,Msun/yr,0.08,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,16,18.61,K,18.61,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,16,7.10,Msun,7.10,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,16,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,17,8.18,K,8.18,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,17,41.59,Msun,41.59,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,17,0.10,Msun/yr,0.10,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,18,13.08,K,13.08,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,18,14.95,Msun,14.95,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,18,0.02,Msun/yr,0.02,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,19,4.43,K,4.43,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,19,23.03,Msun,23.03,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,19,0.08,Msun/yr,0.08,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,20,10.22,K,10.22,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,20,27.58,Msun,27.58,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,20,0.05,Msun/yr,0.05,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,21,18.82,K,18.82,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,21,18.75,Msun,18.75,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,21,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,22,21.39,K,21.39,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,22,280.00,Msun,280.00,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,22,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,23,28.27,K,28.27,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,23,80.84,Msun,80.84,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,23,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,24,26.94,K,26.94,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,24,5.08,Msun,5.08,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,24,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,25,32.10,K,32.10,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,25,10.23,Msun,10.23,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,25,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,26,4.72,K,4.72,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,26,216.86,Msun,216.86,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,26,0.26,Msun/yr,0.26,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,27,12.14,K,12.14,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,27,17.73,Msun,17.73,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,27,0.05,Msun/yr,0.05,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,28,15.67,K,15.67,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,28,37.40,Msun,37.40,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,28,0.07,Msun/yr,0.07,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,29,8.23,K,8.23,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,29,176.00,Msun,176.00,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,29,1.85,Msun/yr,1.85,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,30,12.11,K,12.11,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,30,31.47,Msun,31.47,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,30,0.05,Msun/yr,0.05,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,31,9.60,K,9.60,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,31,32.59,Msun,32.59,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,31,0.06,Msun/yr,0.06,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,32,11.98,K,11.98,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,32,332.03,Msun,332.03,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,32,0.26,Msun/yr,0.26,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,33,32.54,K,32.54,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,33,0.01,Msun,0.01,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,33,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,34,9.47,K,9.47,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,34,36.08,Msun,36.08,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,34,0.05,Msun/yr,0.05,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,35,6.19,K,6.19,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,35,31.87,Msun,31.87,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,35,0.06,Msun/yr,0.06,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,36,9.75,K,9.75,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,36,38.13,Msun,38.13,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,36,0.06,Msun/yr,0.06,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,37,16.62,K,16.62,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,37,1.51,Msun,1.51,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,37,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,38,10.29,K,10.29,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,38,36.02,Msun,36.02,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,38,0.05,Msun/yr,0.05,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,39,11.66,K,11.66,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,39,35.19,Msun,35.19,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,39,0.05,Msun/yr,0.05,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,40,34.28,K,34.28,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,40,0.00,Msun,0.00,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,40,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,41,7.10,K,7.10,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,41,35.67,Msun,35.67,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,41,0.13,Msun/yr,0.13,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,42,4.86,K,4.86,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,42,43.69,Msun,43.69,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,42,0.15,Msun/yr,0.15,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,43,6.81,K,6.81,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,43,53.08,Msun,53.08,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,43,0.33,Msun/yr,0.33,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,44,5.08,K,5.08,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,44,101.86,Msun,101.86,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,44,0.03,Msun/yr,0.03,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,45,26.94,K,26.94,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,45,5.08,Msun,5.08,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,45,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,46,6.11,K,6.11,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,46,81.86,Msun,81.86,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,46,0.41,Msun/yr,0.41,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,47,21.80,K,21.80,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,47,25.65,Msun,25.65,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,47,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,48,19.22,K,19.22,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,48,12.29,Msun,12.29,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,48,0.03,Msun/yr,0.03,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Teff,49,32.68,K,32.68,10^3 K,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Mdisk,49,62.23,Msun,62.23,10^-3 Msun,apjab94c0t4_ascii.txt (journal table 4)
+J/ApJ/897/74/ysos,Menv/dt,49,0.00,Msun/yr,0.00,10^-3 Msun/yr,apjab94c0t4_ascii.txt (journal table 4)
