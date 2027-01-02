@@ -174,73 +174,73 @@ viewer_data:
       style: points
       points:
       - - 80.3299
-        - 18.067
+        - 18.667
         - 0.012
       - - 96.3046
-        - 17.953
+        - 18.553
         - 0.015
       - - 108.2815
-        - 17.87
+        - 18.47
         - 0.014
       - - 159.1448
-        - 17.997
+        - 18.597
         - 0.027
       - - 180.0563
-        - 18.08
+        - 18.68
         - 0.012
       - - 188.0658
-        - 18.075
+        - 18.675
         - 0.012
       - - 215.1404
-        - 18.148
+        - 18.748
         - 0.013
       - - 450.3783
-        - 18.021
+        - 18.621
         - 0.011
       - - 478.2634
-        - 18.05
+        - 18.65
         - 0.013
       - - 534.0448
-        - 18.227
+        - 18.827
         - 0.015
       - - 547.0515
-        - 18.292
+        - 18.892
         - 0.013
       - - 577.0428
-        - 18.375
+        - 18.975
         - 0.012
       - - 770.3899
-        - 18.231
+        - 18.831
         - 0.012
       - - 778.3338
-        - 18.239
+        - 18.839
         - 0.011
       - - 798.2767
-        - 18.202
+        - 18.802
         - 0.012
       - - 828.2866
-        - 18.106
+        - 18.706
         - 0.014
       - - 843.1687
-        - 18.086
+        - 18.686
         - 0.012
       - - 859.3119
-        - 18.072
+        - 18.672
         - 0.012
       - - 873.2001
-        - 18.076
+        - 18.676
         - 0.012
       - - 889.2205
-        - 18.126
+        - 18.726
         - 0.012
       - - 899.1094
-        - 18.178
+        - 18.778
         - 0.013
       - - 927.1464
-        - 18.276
+        - 18.876
         - 0.014
       - - 931.1184
-        - 18.317
+        - 18.917
         - 0.011
 reproduce:
   command: python -I -X utf8 findings/code/ngc6822-vst-new-variables-scheve/analyze.py OUTDIR
@@ -249,6 +249,12 @@ reproduce:
     label: Light-curve figures and per-star statistics from the shipped tables
   - path: findings/code/ngc6822-vst-new-variables-scheve/catalog.csv
     label: 'The 4 candidate stars: position, magnitudes, class, period, amplitude, tier, Gaia gate, SIMBAD/NED'
+  - path: findings/code/ngc6822-vst-new-variables-scheve/apply_i_erratum.py
+    label: Erratum 2027-01-02 - applies the +0.60 mag i zero-point correction to the tables in pre_erratum/
+  - path: findings/code/ngc6822-vst-new-variables-scheve/pre_erratum/catalog.csv
+    label: catalog.csv as first published (i and r-i uncorrected), kept for the record
+  - path: findings/code/ngc6822-vst-new-variables-scheve/pre_erratum/lightcurves.csv
+    label: lightcurves.csv as first published (i uncorrected), kept for the record
   - path: findings/code/ngc6822-vst-new-variables-scheve/lightcurves.csv
     label: Nightly-mean r and i photometry
   - path: findings/code/ngc6822-vst-new-variables-scheve/gaia_gate.csv
@@ -285,6 +291,44 @@ known_check:
 reported_to: not yet
 ---
 
+## Erratum (2027-01-02)
+The i magnitudes and r-i colours first published in this entry were wrong by 0.60 mag. The cause is on our side: the constant term of the Gaia G-to-i conversion used to set the i zero point had the wrong sign. We used G - i = +0.29676 + 0.64728 x - 0.10141 x^2 (x = BP - RP). Gaia DR2 (Evans et al. 2018) and Gaia EDR3/DR3 (Riello et al. 2021; constant -0.293) both have a negative constant, -0.29676 in DR2. With the wrong sign the Gaia-derived i that each frame's zero point was tied to was 2 x 0.29676 = 0.594 mag too bright. We found this in a read-only audit of our own pipeline on 2027-01-02.
+
+Effect. Every i magnitude in this entry was 0.60 mag too bright and every r-i was 0.60 mag too red. We measured the offset on 439-585 isolated constant Gaia stars in each of the six detectors used: -0.60 +/- 0.03 mag, the same in all six, with no trend over BP - RP 0.6-3.0 (fitted slope -0.03 to +0.02 mag per mag of colour). It is a zero point, not a colour term. The correction is i(true) = i + 0.60 and (r-i)(true) = (r-i) - 0.60, each +/- 0.03. The r band was not affected by the sign error.
+
+What did not change. The detections use r only (chi2, Stetson J, intrinsic scatter and the r systematics test), so the list of variables is unchanged. Periods come from the r periodogram, and amplitudes and the i coherence tests (`revision_tests.csv`) use relative magnitudes, so none of these change under a constant shift. The four headline class labels are unchanged: e7-7222 is LPV-like from its 180.4 d period; e6-3023 is a long-term variable; e8-5397 and e6-4699 are SR-like, which needs r-i > 0.8, and the corrected r-i are 1.22 and 1.14. The claim, the tiers and the Gaia and catalogue checks are unchanged. One caveat: the corrected r-i of e7-7222 (0.67) is bluer than typical for a carbon star or Mira. Its 180.4 d period still supports the LPV-like label, but the SIMBAD carbon-star-candidate identification ([M98a] NGC 6822b-1035) now fits less well, and we do not claim a carbon-star nature.
+
+What changed in this entry and its files. The r-i column above (1.27, 1.82, 1.76, 1.74 became 0.67, 1.22, 1.16, 1.14), the i light curve of e7-7222 in the plot (+0.60), and in `findings/code/ngc6822-vst-new-variables-scheve/`: the `mag_i` and `colour_r_i` columns of `catalog.csv`, the i rows of `lightcurves.csv`, the i rows of `lc_stats.csv`, the figures and `overview.png`, and `receipts.json`. The first-published `catalog.csv` and `lightcurves.csv` are kept in `pre_erratum/`. The corrected tables come from `apply_i_erratum.py` (a fixed +0.60 mag on the i points), followed by `analyze.py`. The forced-photometry code that contains the wrong sign is not in this repository, and we have not re-run it. The correction is the measured zero-point offset, not a new reduction.
+
+| star | r | i first published | i corrected | r-i first published | r-i corrected |
+|---|---|---|---|---|---|
+| e7-7222 | 19.377 | 18.106 | 18.706 | 1.271 | 0.671 |
+| e8-5397 | 21.971 | 20.153 | 20.753 | 1.818 | 1.218 |
+| e6-3023 | 21.628 | 19.866 | 20.466 | 1.762 | 1.162 |
+| e6-4699 | 21.784 | 20.047 | 20.647 | 1.738 | 1.137 |
+
+Other class labels that depended on r-i. Our catalogue rule for all 79 variable rows of the NGC 6822 search (not published in this entry; the entry claims only the four stars above) uses r-i cuts that were set on the biased colours. Re-applying the same rule with r-i lowered by 0.60 changes the label of 15 of the 79 rows. This is a re-application of the rule to the catalogue columns, not a re-run of the pipeline. None of the 15 is one of the four claimed stars, and none is claimed here. The labels after the shift are the rule's output, not astrophysical findings; several ("BSG/alpha-Cyg-like") look unphysical at these magnitudes and mostly show that the cuts need re-deriving. Treat any colour-based class label from that catalogue as unreliable until then. Two of the 15, e7-10451 and e7-11843, are the flat YSG/RSG irregulars mentioned as dropped from the first draft below.
+
+|id|tier|r|r-i old -> new|old label -> new label|
+|---|---|---|---|---|
+|e7-4586|2|19.166|0.669 -> 0.069|RSG irregular -> BSG/alpha-Cyg-like irregular|
+|e7-5224|1|18.474|0.908 -> 0.308|LPV/Mira (periodic, label a) -> Cepheid-like (periodic, label a)|
+|e7-8945|2|18.922|0.578 -> -0.022|YSG irregular -> BSG/alpha-Cyg-like irregular|
+|e7-10451|2|19.368|0.533 -> -0.067|YSG irregular -> BSG/alpha-Cyg-like irregular|
+|e7-11843|2|19.065|0.568 -> -0.032|YSG irregular -> BSG/alpha-Cyg-like irregular|
+|e7-12495|2|19.394|0.743 -> 0.143|RSG irregular -> BSG/alpha-Cyg-like irregular|
+|e7-12633|2|19.375|0.585 -> -0.015|YSG irregular -> BSG/alpha-Cyg-like irregular|
+|e8-3740|2|19.315|0.439 -> -0.161|YSG irregular -> BSG/alpha-Cyg-like irregular|
+|e8-4492|2|18.682|0.650 -> 0.050|YSG irregular -> BSG/alpha-Cyg-like irregular|
+|e8-8813|2|19.987|1.237 -> 0.637|LPV/SR-like (aperiodic) -> other/unusual (aperiodic)|
+|e8-13239|2|19.825|1.348 -> 0.748|LPV/SR-like (aperiodic) -> other/unusual (aperiodic)|
+|e8-18019|2|19.918|1.359 -> 0.759|LPV/SR-like (aperiodic) -> other/unusual (aperiodic)|
+|e3-8066|2|19.183|1.117 -> 0.517|RSG irregular -> YSG irregular|
+|e3-13707|2|18.567|0.662 -> 0.062|RSG irregular -> BSG/alpha-Cyg-like irregular|
+|e6-10048|2|19.584|1.128 -> 0.528|LPV/SR-like (aperiodic) -> other/unusual (aperiodic)|
+
+Not fixed here. Separately from the sign, our r zero point is on the Gaia DR2-derived r scale, which for red stars (BP - RP above about 1.6) differs from the VST r by 0.05-0.13 mag (VST brighter); that is about 0.07 mag at the colours of the four candidates. We have not investigated it and it is not corrected. A proper re-reduction with the right sign, and a re-derivation of the colour cuts, would be a new analysis.
+
 ## Summary
 Public VST survey frames of the dwarf irregular NGC 6822 (861 days) show four stars (r 19.4-22.0) that change brightness in r and i together, with no published variability claim that we could find. Only e7-7222 (180-day period, r = 19.4) passed a purity gate; the other three are tier 2 candidates, purity not demonstrated. Five more stars that also vary are not claimed (Gaia already classes four of them; one failed our own test); they are described in the Results text only.
 
@@ -299,14 +343,14 @@ Selection of this revised list (written before it was applied): keep a star as a
 ## Results
 New discovery (candidate):
 
-|id|RA|Dec|r|r-i|class|A_r|P|tier|Gaia DR4 classifier (class:prob)|
+|id|RA|Dec|r|r-i (corrected)|class|A_r|P|tier|Gaia DR4 classifier (class:prob)|
 |---|---|---|---|---|---|---|---|---|---|
-|e7-7222|296.2436|-14.7707|19.38|1.27|LPV-like|0.17|180.4d|1|not flagged (blazar:0.06)|
-|e8-5397|296.4027|-14.7980|21.97|1.82|SR-like|0.57|-|2|no DR4 source|
-|e6-3023|296.1176|-14.8052|21.63|1.76|long-term|0.53|-|2|not flagged (Cep:0.23)|
-|e6-4699|296.1002|-14.7866|21.78|1.74|SR-like|0.28|-|2|not flagged (dCep:0.02)|
+|e7-7222|296.2436|-14.7707|19.38|0.67|LPV-like|0.17|180.4d|1|not flagged (blazar:0.06)|
+|e8-5397|296.4027|-14.7980|21.97|1.22|SR-like|0.57|-|2|no DR4 source|
+|e6-3023|296.1176|-14.8052|21.63|1.16|long-term|0.53|-|2|not flagged (Cep:0.23)|
+|e6-4699|296.1002|-14.7866|21.78|1.14|SR-like|0.28|-|2|not flagged (dCep:0.02)|
 
-A_r = semi-amplitude of the fitted sinusoid in r (smaller than half the observed range; e7-7222 spans r 19.12-19.67); P = highest GLS peak; the tier 2 stars have no reliable period. Class labels are candidates from amplitude and colour; "LPV-like" does not mean Mira. Gaia column: FLAG = DR4 classifier probability >= 0.5 for a non-"other" class.
+A_r = semi-amplitude of the fitted sinusoid in r (smaller than half the observed range; e7-7222 spans r 19.12-19.67); P = highest GLS peak; the tier 2 stars have no reliable period. r-i is the corrected value (see the Erratum above; the first version listed 1.27, 1.82, 1.76, 1.74). Class labels are candidates from amplitude and colour; "LPV-like" does not mean Mira. Gaia column: FLAG = DR4 classifier probability >= 0.5 for a non-"other" class.
 
 e7-7222: SIMBAD lists the carbon-star candidate [M98a] NGC 6822b-1035 at 0.04 arcsec, so the star is known as an object, not as a variable. NED's own type for 2MASS J19445846-1446144 is IrS (an infrared source; 16 photometry points, no redshift). The "Extragalactic" label printed by the Skydex checker is its default when NED gives no type, and is not a NED classification. ZTF23aaovagq (ALeRCE) has two detections only (MJD 60109.4 and 60114.4, r = 19.10 and 19.07, 0.3 arcsec from e7-7222). They agree with the VST r level at that epoch (19.13) but a five-day pair says nothing about a 180-day period, so ZTF gives no independent confirmation.
 

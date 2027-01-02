@@ -11,54 +11,70 @@
   "Gaia DR3 qso_candidates (I/356) by source_id": "2026-12-24",
   "NED type of 2MASS J19445846-1446144 and ALeRCE ZTF23aaovagq": "2026-12-24"
  },
+ "erratum": {
+  "date": "2027-01-02",
+  "note": "i magnitudes +0.60, r-i -0.60 (Gaia G-to-i sign fix). Hashes below are of the files as committed (git blobs, LF line endings); the hashes in the first version of this file were of CRLF working copies for the csv/README files and did not match the committed blobs."
+ },
  "files": {
   "README.md": {
-   "sha256": "71a25da7146ba78742b60e98f61e156de32e4c14715a48435963e11eba5aab7a",
-   "bytes": 1825
+   "sha256": "a55b1afc283015507f7d45783624026b75666a7aa55b9eaae5612367bbed6ffb",
+   "bytes": 3243
   },
   "analyze.py": {
    "sha256": "e2d61d740496dfd0bc6e8d4a622390bec635bca3eae8cfc8fb2321f1c1f7f854",
    "bytes": 5787
   },
+  "apply_i_erratum.py": {
+   "sha256": "a2318e3b703f9105672963421a5678181a5a02bbe752f3899c012e0d07f34f5d",
+   "bytes": 3071
+  },
   "catalog.csv": {
-   "sha256": "c1c6d947b346b3bc318e6c3a4f5412ac052066af53d3ecdcfe83c0f76f3986dc",
-   "bytes": 2713
+   "sha256": "5bad76faa5491992b0de5148e3d81c9b1cfdc9f64354d268982685335b6ca3ce",
+   "bytes": 3060
   },
   "figures/VST6822-e6-3023.png": {
-   "sha256": "1d184cf64ba3949a1b40c205ca3b78d873be7beb83a7d6bcaa647143f5ed7a90",
-   "bytes": 19268
+   "sha256": "3547e0ab42be92d4ddd23b23ab6ba47ac3be6aa6d5864bfd8ea274f03162970a",
+   "bytes": 19508
   },
   "figures/VST6822-e6-4699.png": {
-   "sha256": "5a6c394f3f44bd58224b38d3a52791ee16c6e5326d8f624432dd67eb2f485872",
-   "bytes": 19248
+   "sha256": "4bacf4c8a9fb7fec630e29d5ffcdeb7a503fe777a01768dec59f522b37d7ed06",
+   "bytes": 19659
   },
   "figures/VST6822-e7-7222.png": {
-   "sha256": "59bbf3ea2e5b049c4d0a7895b9fb3986fe0fcffd7f7dc584b65218eea5769c32",
-   "bytes": 19026
+   "sha256": "e19b1f16b82b2c0b88cb9fef8fc3b27549e509f0bc6f08ec3e853a218af31b1c",
+   "bytes": 19062
   },
   "figures/VST6822-e8-5397.png": {
-   "sha256": "045d14a8d729edc0c125211546226226f34b3e9fabb66b282595765cbf27de82",
-   "bytes": 20131
+   "sha256": "f491c4c42f650886b4d3528314e3f1fc4b5c81b759f7d37784f5cb185a40a9db",
+   "bytes": 20108
   },
   "gaia_gate.csv": {
-   "sha256": "2a9328654cf40e22dc9e0b0ec85bb164815cca3eddfd002d0beb07f86a23056f",
-   "bytes": 683
+   "sha256": "6d4197ff54c91b5bcd6ca0e0951b3dd04f52726d1eb5d10ffe8dfe3696b86ae3",
+   "bytes": 678
   },
   "lc_stats.csv": {
-   "sha256": "497b7e3ee717c789067e30a6e3fa841a3263ba8c0ece2a59863e9a2eb7c0ff3e",
-   "bytes": 525
+   "sha256": "5eaf2f9b75e5b3a67a3a57c710e37f1d5b69235b0f3e8210f759c6b80cb1385b",
+   "bytes": 516
   },
   "lightcurves.csv": {
-   "sha256": "c34a8f40aaaf352530322497ebd6d95147008382e764b9e7a494e6b7a290f1a1",
-   "bytes": 20673
+   "sha256": "b95fc0db00b6d0c9d7fee40f4a6093b79a34958dedc51369d8eb1384b26cc7d3",
+   "bytes": 19920
   },
   "overview.png": {
-   "sha256": "735752248f83a0645d76f6cbffb2231b48f2781d5e86e3483e6b896fbea7a654",
-   "bytes": 45958
+   "sha256": "808181288416d97b2a6ef475544e11b09eb327293cd754233c58ab5b338cb94c",
+   "bytes": 45481
+  },
+  "pre_erratum/catalog.csv": {
+   "sha256": "fa98e098a1f2a37e302686e4d17180f882dc9ca62de1987587a25ae0f8e06cd3",
+   "bytes": 2708
+  },
+  "pre_erratum/lightcurves.csv": {
+   "sha256": "6c82344e8b764c9426f56b96c91016e3bb53e535eebed6543b31e7c7cd0306a5",
+   "bytes": 20439
   },
   "revision_tests.csv": {
-   "sha256": "73022d384e7be700978746461cb1d25e10709cdae4c26da5ad9f1040adeb6d40",
-   "bytes": 409
+   "sha256": "9c9b837eb43e6bbb2209d903e21ceae9c0c788e16731589b80255e81df7e7cc0",
+   "bytes": 404
   }
  }
 }
