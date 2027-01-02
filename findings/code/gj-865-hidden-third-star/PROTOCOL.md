@@ -1,0 +1,6 @@
+Question: in which ESA pairs with curved paths is the fainter star the heavier one?
+Share f = |pull on bright star| / (|pull on bright| + |pull on faint|), from acceleration_primary and acceleration_diff. Independent of distance.
+Expected share from G with a dwarf mass table. Rules set before looking: parallax > 6.5 mas, absolute G 4 to 16 for both, pulls opposite within 25 deg, along the pair within 25 deg, error of f < 0.04, main sequence by colour where known.
+Heavy: f - expected > 4 combined sigma (7% mass scatter per star included) and f > 0.5 by 3 sigma for the fainter star. Mirror control: bright star too heavy by the same amount.
+Changes: mild cases only (total minimum mass < 2.2 x expected, separation < 1.2"), since absurd totals mean one star is moved by its own hidden companion. Shares re-measured from single visits. Pairs in the 480-orbit census of Mitra & Cao (Skydex) are set apart as known.
+Final rule (fixed before the full run): own share and ESA share both > 4 sigma from expected, where sigma includes the empirical scatter of normal pairs; own error < 0.03; both stars' fit rms < 1.5 mas; the two shares agree within 0.04; expected share from G recomputed with brightness from single visits must still leave > 4 sigma.
