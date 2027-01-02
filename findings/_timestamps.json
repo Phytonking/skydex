@@ -23942,6 +23942,10 @@
       "at": "2026-12-27T17:14:36Z",
       "sha": "66bbd54"
     },
+    "six-wide-pairs-eclipsing-every-181-days-to-four-years/the-181-day-pair-is-two-giants": {
+      "at": "2027-01-02T17:57:57Z",
+      "sha": "2057534"
+    },
     "sixty-stars-pattern-przybylskis-star/two-hundred-thirty-one-more-stars": {
       "at": "2027-01-01T10:35:32Z",
       "sha": "348d0dd"
@@ -34069,7 +34073,8 @@
     "6926": "/sn-2023rve-pre-explosion-source#followup-position-and-brightness-rechecked",
     "6927": "/sn-2008bk-webb-2026-source#followup-webb-source-confirmed-in-eight-exposures",
     "6928": "/roman-j034258-470415#followup-brightening-rechecked-with-74-stars",
-    "6929": "/at-2023ljj-supernova-from-first-light#followup-tess-first-light-measured-again"
+    "6929": "/at-2023ljj-supernova-from-first-light#followup-tess-first-light-measured-again",
+    "6930": "/six-wide-pairs-eclipsing-every-181-days-to-four-years#followup-the-181-day-pair-is-two-giants"
   },
   "verifications": {
     "jws059": [
