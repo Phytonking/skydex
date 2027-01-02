@@ -1,0 +1,37 @@
+comparison stars 71
+LAMOST minus Gaia, plate of 17 Dec 2018: 0.00, scatter 1.61 km/s, 29 stars
+LAMOST minus Gaia, same camera: 0.00, scatter 1.45 km/s, 19 stars
+LAMOST minus Gaia, plate of 12 Jan 2019: 0.04, scatter 0.87 km/s, 32 stars
+orbit shape, 80 draws of nights
+   P 180.981 (180.977 to 180.985)
+   first eclipse 1324.72 (1324.69 to 1324.75)
+   e 0.299 (0.294 to 0.308)
+   w -53.5 (-54.7 to -52.6)
+   r1/a 0.1306 (0.1238 to 0.1337)
+   r2/a 0.1305 (0.1272 to 0.1373)
+   r1+r2 0.2610 (0.2584 to 0.2627)
+   tilt 86.92 (86.85 to 87.00)
+   share of star 2 0.491 (0.472 to 0.543)
+   pull on 17 Dec 2018 -0.820 (-0.821 to -0.819)
+   pull 12 Jan 2019 -0.337 (-0.347 to -0.329)
+mean speed from 19 Gaia visits when the lines overlap: -73.13 +- 1.16; Gaia listed -71.53 +- 0.82
+K1 31.56 (29.25 to 33.81)
+K2 34.79 (32.46 to 37.15)
+K1+K2 66.35 (64.77 to 67.86)
+mass 2/1 0.91 (0.79 to 1.03)
+M1 2.50 (2.27 to 2.75)
+M2 2.27 (2.05 to 2.50)
+M1+M2 4.77 (4.44 to 5.11)
+a 226.73 (221.22 to 231.92)
+R1 29.40 (28.07 to 30.61)
+R2 29.74 (28.38 to 31.28)
+mean radius 29.57 (28.78 to 30.30)
+log g of the mean star 1.87 (1.86 to 1.89)
+predicted for 12 Jan 2019: gap 22.4 (21.6 to 23.2) (seen 30.7)
+next first 2027-06-25 21:15 +- 0.07
+next first 2027-12-23 20:47 +- 0.08
+next second 2027-03-06 09:13 +- 0.06
+next second 2027-09-03 08:46 +- 0.07
+light of both together, bolometric magnitude -2.35 (-2.40 to -2.29)
+Gaia spectra at their own best speeds gain 85.3
+at the LAMOST speeds gain 83.1
