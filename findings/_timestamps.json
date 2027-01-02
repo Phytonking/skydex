@@ -20262,6 +20262,10 @@
       "at": "2026-12-30T08:38:32Z",
       "sha": "3cda00e"
     },
+    "fourteen-stars-with-deep-or-repeated-fadings/asas-sn-confirms-six-one-is-faint-now": {
+      "at": "2027-01-02T19:08:33Z",
+      "sha": "11a7c11"
+    },
     "fw-vul-fading-eclipses/velocities-back-the-third-star": {
       "at": "2026-12-26T02:51:50Z",
       "sha": "4975352"
@@ -34141,7 +34145,8 @@
     "6948": "/cfht-d4tnod#followup-seen-again-2021-2022",
     "6949": "/jodrell-glitch-table-rows",
     "6950": "/oppenheimer-2001-white-dwarfs-gaia-dr4",
-    "6951": "/vizier-position-pair-blocks"
+    "6951": "/vizier-position-pair-blocks",
+    "6952": "/fourteen-stars-with-deep-or-repeated-fadings#followup-asas-sn-confirms-six-one-is-faint-now"
   },
   "verifications": {
     "jws059": [
