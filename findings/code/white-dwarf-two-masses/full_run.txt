@@ -1,0 +1,30 @@
+H rows tested 126218
+  below 30,000 K: n 123052, within 0.01 of the stated sequences 121739, of the other layer 0, more than 0.01 above stated 1313, more than 0.03 above 285
+  30,000 K and above: n 3166, within 0.01 of the stated sequences 3121, of the other layer 0, more than 0.01 above stated 45, more than 0.03 above 0
+He rows tested 114953
+  below 30,000 K: n 107303, within 0.01 of the stated sequences 96541, of the other layer 8990, more than 0.01 above stated 10762, more than 0.03 above 2267
+  30,000 K and above: n 7650, within 0.01 of the stated sequences 1, of the other layer 7587, more than 0.01 above stated 7649, more than 0.03 above 5856
+mixed rows tested 102308
+  below 30,000 K: n 94650, within 0.01 of the stated sequences 84503, of the other layer 8427, more than 0.01 above stated 10147, more than 0.03 above 2188
+  30,000 K and above: n 7658, within 0.01 of the stated sequences 3, of the other layer 7594, more than 0.01 above stated 7655, more than 0.03 above 5845
+He 30,000 K and above, mass minus a local fit to H-column rows: rows with 6 neighbours 7620 of 7650, within 0.005: 7573, median -0.0000
+  thin-layer mass at the same radius: served minus it 5/50/95 per cent [0.035 0.053 0.06 ] ; below 0.46: 597
+mixed 30,000 K and above, mass minus a local fit to H-column rows: rows with 6 neighbours 7634 of 7658, within 0.005: 7588, median -0.0000
+  thin-layer mass at the same radius: served minus it 5/50/95 per cent [0.035 0.053 0.06 ] ; below 0.46: 592
+stars below 30,000 K more than 0.01 above: 13528
+stars below 30,000 K more than 0.03 above: 2348
+He more than 0.03 above: rows 2267 Teff 14436.0 29999.0 log g 7.534 7.86 mass 0.46 0.667 excess min/median/max [0.03  0.044 0.132] mass at radius [0.379 0.424 0.462] below 0.46: 2203 H column median 0.438
+He 0.01 to 0.03 above: rows 8495 served minus thin mass at radius, median 0.04
+   10000 K bin: rows more than 0.01 above 6790, median excess 0.021
+   14000 K bin: rows more than 0.01 above 2182, median excess 0.026
+   18000 K bin: rows more than 0.01 above 843, median excess 0.040
+   22000 K bin: rows more than 0.01 above 340, median excess 0.073
+   26000 K bin: rows more than 0.01 above 607, median excess 0.075
+mixed more than 0.03 above: rows 2188 Teff 14348.0 30000.0 log g 7.538 7.858 mass 0.46 0.663 excess min/median/max [0.03  0.044 0.13 ] mass at radius [0.379 0.423 0.462] below 0.46: 2136 H column median 0.437
+mixed 0.01 to 0.03 above: rows 7959 served minus thin mass at radius, median 0.04
+   10000 K bin: rows more than 0.01 above 6337, median excess 0.021
+   14000 K bin: rows more than 0.01 above 2073, median excess 0.026
+   18000 K bin: rows more than 0.01 above 809, median excess 0.040
+   22000 K bin: rows more than 0.01 above 338, median excess 0.072
+   26000 K bin: rows more than 0.01 above 590, median excess 0.074
+of the 2348 stars, with an SDSS spectrum in the catalogue: 261
