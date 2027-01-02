@@ -1,0 +1,17 @@
+masses 2.38 2.04, distance of the stars 16.5 Rsun, sizes 1.90 1.93 Rsun
+
+period 94.2 wobble 1.1 min: as light travel swing 15.3 km/s, third star at least 1.01 Msun
+  third star 0.1: swing of pair up to 1.7 km/s, full turn of the tilt about 397 yr (x1/cos tilt), needed tilt between orbits about 28 deg for 0.43 deg/yr, size of pull delays up to ~0.7 min
+  third star 0.2: swing of pair up to 3.4 km/s, full turn of the tilt about 203 yr (x1/cos tilt), needed tilt between orbits about 14 deg for 0.43 deg/yr, size of pull delays up to ~1.4 min
+  third star 0.3: swing of pair up to 5.0 km/s, full turn of the tilt about 138 yr (x1/cos tilt), needed tilt between orbits about 9 deg for 0.43 deg/yr, size of pull delays up to ~2.1 min
+  third star 0.5: swing of pair up to 8.1 km/s, full turn of the tilt about 86 yr (x1/cos tilt), needed tilt between orbits about 6 deg for 0.43 deg/yr, size of pull delays up to ~3.4 min
+  third star 1.0: swing of pair up to 15.2 km/s, full turn of the tilt about 48 yr (x1/cos tilt), needed tilt between orbits about 3 deg for 0.43 deg/yr, size of pull delays up to ~6.1 min
+  third star 2.0: swing of pair up to 27.1 km/s, full turn of the tilt about 28 yr (x1/cos tilt), needed tilt between orbits about 2 deg for 0.43 deg/yr, size of pull delays up to ~10.3 min
+
+period 190.1 wobble 1.58 min: as light travel swing 10.9 km/s, third star at least 0.89 Msun
+  third star 0.1: swing of pair up to 1.4 km/s, full turn of the tilt about 1615 yr (x1/cos tilt), needed tilt between orbits about 90 deg for 0.43 deg/yr, size of pull delays up to ~0.4 min
+  third star 0.2: swing of pair up to 2.7 km/s, full turn of the tilt about 825 yr (x1/cos tilt), needed tilt between orbits about 80 deg for 0.43 deg/yr, size of pull delays up to ~0.7 min
+  third star 0.3: swing of pair up to 3.9 km/s, full turn of the tilt about 562 yr (x1/cos tilt), needed tilt between orbits about 42 deg for 0.43 deg/yr, size of pull delays up to ~1.0 min
+  third star 0.5: swing of pair up to 6.4 km/s, full turn of the tilt about 352 yr (x1/cos tilt), needed tilt between orbits about 25 deg for 0.43 deg/yr, size of pull delays up to ~1.7 min
+  third star 1.0: swing of pair up to 12.0 km/s, full turn of the tilt about 194 yr (x1/cos tilt), needed tilt between orbits about 13 deg for 0.43 deg/yr, size of pull delays up to ~3.0 min
+  third star 2.0: swing of pair up to 21.4 km/s, full turn of the tilt about 115 yr (x1/cos tilt), needed tilt between orbits about 8 deg for 0.43 deg/yr, size of pull delays up to ~5.1 min

@@ -1,0 +1,13 @@
+real gain with every date free 151
+same-day pairs -107.86: -0.1 and -25.8 (+- 12.1, 8.6)
+same-day pairs -107.61: -25.8 and -14.1 (+- 8.6, 7.4)
+same-day pairs -29.37: +3.2 and -3.0 (+- 8.5, 9.7)
+same-day pairs 460.87: -3.0 and +5.0 (+- 12.8, 12.5)
+same-day pairs 667.76: -0.4 and +17.8 (+- 12.3, 11.5)
+same-day pairs 839.47: +1.0 and +17.7 (+- 12.9, 13.2)
+same-day pairs 883.78: -7.9 and +27.9 (+- 13.2, 12.7)
+same-day pairs 1761.24: +9.2 and +7.8 (+- 10.3, 8.6)
+extra scatter 0 km/s: gain median 62, 38 to 79 | K1 104.5 +- 2.2 K2 120.7 +- 1.1
+extra scatter 6 km/s: gain median 101, 62 to 131 | K1 105.0 +- 3.0 K2 119.9 +- 2.0
+extra scatter 10 km/s: gain median 155, 96 to 197 | K1 105.4 +- 4.2 K2 118.8 +- 3.3
+extra scatter 15 km/s: gain median 211, 135 to 275 | K1 105.9 +- 5.9 K2 117.1 +- 4.7

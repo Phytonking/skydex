@@ -1,0 +1,33 @@
+('tilt', 0, 0.3, 0) rate -0.431 deg/yr, scatter 0.098; bend 0.0127; 90 deg in 2010.7; grazing limit 76.6 deg, reached 2042
+   ASAS-SN  main   11 seasons | as predicted chi2 5.0 | one scale 0.98 +- 0.01: 3.7 | steady depth 159.0 | before 2019.5: seen [(39.8, 1.8), (39.2, 1.8), (35.6, 1.4)] predicted [40.6 39.4 36.5]
+   ASAS-SN  second  9 seasons | as predicted chi2 81.3 | one scale 0.87 +- 0.01: 2.8 | steady depth 157.1 | before 2019.5: seen [(31.5, 1.2), (30.4, 1.0), (28.8, 1.2)] predicted [36.9 34.9 31.3]
+   WISE     main    5 seasons | as predicted chi2 42.5 | one scale 0.87 +- 0.02: 6.8 | steady depth 22.0 | before 2019.5: seen [(42.8, 3.5), (36.5, 1.2), (35.6, 2.5)] predicted [52.3 43.4 36.5]
+   WISE     second  5 seasons | as predicted chi2 15.3 | one scale 1.00 +- 0.03: 15.3 | steady depth 5.9 | before 2019.5: seen [(35.7, 6.6), (33.3, 1.4), (32.2, 1.4)] predicted [44.7 36.3 31.1]
+   straight line, main eclipse %: 1928:0.0 1937:0.0 1945:0.0 1961:0.0 1970:0.0 1975:0.0 1982:1.2 1990:11.3 1999:28.6 2010:51.6 2030:13.7 2035:5.9 2040:0.7 2045:0.0
+('tilt', 1, 0.3, 0) rate -0.435 deg/yr, scatter 0.099; bend 0.0128; 90 deg in 2010.9; grazing limit 76.6 deg, reached 2042
+   ASAS-SN  main   11 seasons | as predicted chi2 6.3 | one scale 0.98 +- 0.01: 3.8 | steady depth 159.0 | before 2019.5: seen [(39.8, 1.8), (39.2, 1.8), (35.6, 1.4)] predicted [40.8 39.7 36.8]
+   ASAS-SN  second  9 seasons | as predicted chi2 61.5 | one scale 0.89 +- 0.01: 2.8 | steady depth 157.1 | before 2019.5: seen [(31.5, 1.2), (30.4, 1.0), (28.8, 1.2)] predicted [36.3 34.3 30.8]
+   WISE     main    5 seasons | as predicted chi2 46.1 | one scale 0.86 +- 0.02: 6.9 | steady depth 22.0 | before 2019.5: seen [(42.8, 3.5), (36.5, 1.2), (35.6, 2.5)] predicted [52.5 43.7 36.7]
+   WISE     second  5 seasons | as predicted chi2 15.5 | one scale 1.01 +- 0.03: 15.2 | steady depth 5.9 | before 2019.5: seen [(35.7, 6.6), (33.3, 1.4), (32.2, 1.4)] predicted [44.  35.6 30.6]
+   straight line, main eclipse %: 1928:0.0 1937:0.0 1945:0.0 1961:0.0 1970:0.0 1975:0.0 1982:0.9 1990:10.7 1999:28.2 2010:51.5 2030:13.7 2035:5.8 2040:0.7 2045:0.0
+('tilt', 1, 0.5, 0) rate -0.432 deg/yr, scatter 0.099; bend 0.0129; 90 deg in 2010.7; grazing limit 76.4 deg, reached 2042
+   ASAS-SN  main   11 seasons | as predicted chi2 7.1 | one scale 0.97 +- 0.01: 3.6 | steady depth 159.0 | before 2019.5: seen [(39.8, 1.8), (39.2, 1.8), (35.6, 1.4)] predicted [40.8 39.6 36.9]
+   ASAS-SN  second  9 seasons | as predicted chi2 64.3 | one scale 0.89 +- 0.01: 2.8 | steady depth 157.1 | before 2019.5: seen [(31.5, 1.2), (30.4, 1.0), (28.8, 1.2)] predicted [36.3 34.2 30.8]
+   WISE     main    5 seasons | as predicted chi2 44.8 | one scale 0.86 +- 0.02: 6.3 | steady depth 22.0 | before 2019.5: seen [(42.8, 3.5), (36.5, 1.2), (35.6, 2.5)] predicted [52.  43.6 36.8]
+   WISE     second  5 seasons | as predicted chi2 14.4 | one scale 1.01 +- 0.03: 14.1 | steady depth 5.9 | before 2019.5: seen [(35.7, 6.6), (33.3, 1.4), (32.2, 1.4)] predicted [43.2 35.5 30.7]
+   straight line, main eclipse %: 1928:0.0 1937:0.0 1945:0.0 1961:0.0 1970:0.0 1975:0.0 1982:1.2 1990:11.3 1999:28.8 2010:51.2 2030:13.7 2035:5.9 2040:0.9 2045:0.0
+[('Harvard plates', 1929.1, 47.7, 5.9), ('Harvard plates', 1937.0, 23.3, 5.9), ('Harvard plates', 1945.5, 9.8, 4.5), ('APPLAUSE plates', 1961.1, 7.3, 13.3), ('Harvard plates', 1982.2, 11.3, 8.6)]
+swing period, chi2 modern + plates, middle tilt, half-swing, depths on plates, farthest tilt, end of eclipses
+70 48.6 + 53.3 = 101.9 [  82.8    5.1 2009.8] [31.0, 41.1, 36.5, 13.8, 4.3] range 77.7 to 87.9 none from never
+80 47.6 + 13.5 = 61.1 [  80.8   -6.8 1970.8] [40.8, 38.5, 18.7, 0.7, 1.3] range 74.0 to 87.6 none from 2038.5
+90 48.6 + 7.4 = 56.0 [  80.6    7.4 2009. ] [35.6, 21.0, 3.6, 0.0, 3.6] range 73.2 to 88.0 none from 2038.75
+100 51.2 + 43.8 = 95.0 [  81.1    7.5 2006. ] [16.3, 4.2, 0.0, 0.0, 10.6] range 73.5 to 88.6 none from 2040.25
+110 101.7 + 26.0 = 127.7 [  98.9   15.5 1974.8] [30.9, 45.7, 15.5, 0.0, 0.0] range 83.4 to 114.4 none from 2062.0
+120 90.9 + 7.0 = 97.9 [  98.3   15.3 1971.7] [45.4, 34.8, 5.1, 0.0, 0.0] range 83.0 to 113.6 none from 2067.75
+130 81.7 + 4.6 = 86.3 [  95.9   13.7 1970.4] [47.8, 30.7, 5.4, 0.0, 0.0] range 82.2 to 109.6 none from 2079.25
+140 77.1 + 3.5 = 80.5 [  94.1   12.7 1969.3] [47.5, 29.0, 6.4, 0.0, 0.2] range 81.4 to 106.8 none from 2091.75
+160 72.9 + 2.1 = 75.0 [  91.3   11.9 1967.8] [45.3, 28.6, 10.2, 0.9, 3.2] range 79.5 to 103.2 none from 2122.75
+180 69.0 + 2.1 = 71.1 [  89.3   12.1 1966.6] [42.7, 28.3, 12.8, 4.3, 7.8] range 77.3 to 101.4 none from never
+200 66.5 + 2.9 = 69.5 [  87.6   12.9 1965.7] [40.8, 27.8, 14.3, 6.7, 10.9] range 74.7 to 100.5 none from 2046.5
+240 64.0 + 5.2 = 69.1 [  84.1   15.3 1964.5] [38.5, 27.4, 16.2, 10.0, 14.8] range 68.8 to 99.4 none from 2042.75
+300 62.2 + 7.7 = 70.0 [  78.3   20.4 1963.2] [36.3, 26.8, 17.4, 12.5, 17.9] range 57.9 to 98.7 none from 2041.25

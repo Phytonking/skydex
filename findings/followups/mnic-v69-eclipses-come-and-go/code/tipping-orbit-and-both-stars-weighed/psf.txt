@@ -1,0 +1,8 @@
+16 935 star light 2621 image [ 0.074  0.039  0.803  0.687 -0.012  2.287  0.164] | neighbours against Gaia (1 = as expected) [0.99, 1.02, 0.97, 1.08, 0.83, 0.87]
+17 1126 star light 2383 image [-0.09   0.028  0.505  0.479 -0.8    2.331  0.518] | neighbours against Gaia (1 = as expected) [1.2, 1.05, 1.27, 0.86, 1.12, 1.26]
+56 11766 star light 2873 image [-0.09  -0.     0.701  0.757  0.034  2.409  0.367] | neighbours against Gaia (1 = as expected) [0.93, 1.14, 0.77, 0.82, 1.06, 1.29]
+57 10791 star light 2339 image [-0.097  0.016  0.417  0.451 -0.8    2.526  0.576] | neighbours against Gaia (1 = as expected) [1.06, 1.25, 0.79, 0.93, 1.06, 1.32]
+76 11413 star light 2601 image [ 0.141 -0.005  0.468  0.4    0.015  2.669  0.581] | neighbours against Gaia (1 = as expected) [1.01, 1.13, 1.04, 0.88, 1.0, 1.37]
+77 7684 star light 2365 image [-0.025  0.058  0.413  0.4   -0.281  2.869  0.352] | neighbours against Gaia (1 = as expected) [1.07, 1.06, 0.99, 0.69, 0.88, 1.02]
+83 10462 star light 2651 image [-0.054 -0.026  0.627  0.747  0.164  2.702  0.302] | neighbours against Gaia (1 = as expected) [0.95, 1.0, 0.68, 0.71, 0.99, 1.01]
+84 10555 star light 2305 image [-0.017  0.028  0.428  0.514 -0.8    2.535  0.469] | neighbours against Gaia (1 = as expected) [1.12, 1.07, 0.99, 0.83, 0.87, 1.13]

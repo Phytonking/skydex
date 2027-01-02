@@ -1,0 +1,16 @@
+all                      K1 104.0 K2 121.2 masses 2.39 2.05
+light 0.50               K1 103.9 K2 120.7 masses 2.37 2.04
+light 0.60               K1 104.0 K2 121.8 masses 2.41 2.06
+less smooth              K1 104.5 K2 120.7 masses 2.38 2.06
+smoother                 K1 102.7 K2 119.4 masses 2.29 1.97
+first half               K1 101.1 K2 114.8 masses 2.08 1.83
+second half              K1 101.7 K2 125.0 masses 2.49 2.03
+strong spectra only      K1 104.4 K2 121.7 masses 2.42 2.07
+without phase 0.94-0.97  K1 104.2 K2 122.5 masses 2.44 2.08
+redrawn dates (60 sets, 26 visits): median, 16%, 84%
+   K1 [104.33  99.84 109.48]
+   K2 [118.12 110.83 123.73]
+   m1 [2.28 2.03 2.56]
+   m2 [2.   1.8  2.26]
+   total [4.33 3.88 4.79]
+   ratio [0.88 0.84 0.96]

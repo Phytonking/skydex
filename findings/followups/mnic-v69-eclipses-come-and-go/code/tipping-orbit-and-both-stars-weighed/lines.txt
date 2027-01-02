@@ -1,0 +1,14 @@
+fit to TESS, main eclipse %: [34.  34.7 27.2 28.2 24.4 25.  23.6 24.3] entry ['35.7', '34.7', '28.6', '28.1', '25.1', '25.4', '24.1', '23.9']
+('tilt', 1, 0.3, 0) rate -0.435, tilt late 2019 86.13, late 2024 83.95, 90 deg in 2011, last eclipses 2042
+('tilt', 0, 0.3, 0) rate -0.431, tilt late 2019 86.10, late 2024 83.95, 90 deg in 2011, last eclipses 2042
+('tilt', 1, 0.15, 0) rate -0.439, tilt late 2019 86.19, late 2024 83.99, 90 deg in 2011, last eclipses 2041
+('tilt', 1, 0.5, 0) rate -0.432, tilt late 2019 86.11, late 2024 83.95, 90 deg in 2011, last eclipses 2042
+('tilt', 1, 0.3, 1.8) rate -0.498, tilt late 2019 86.23, late 2024 83.74, 90 deg in 2012, last eclipses 2039
+sector 16 hours below 98 percent of full light: 5.71 step 1798 s
+sector 17 hours below 98 percent of full light: 5.79 step 1798 s
+sector 56 hours below 98 percent of full light: 5.40 step 200 s
+sector 57 hours below 98 percent of full light: 5.38 step 199 s
+sector 76 hours below 98 percent of full light: 5.24 step 199 s
+sector 77 hours below 98 percent of full light: 5.30 step 199 s
+sector 83 hours below 98 percent of full light: 5.21 step 200 s
+sector 84 hours below 98 percent of full light: 5.21 step 199 s

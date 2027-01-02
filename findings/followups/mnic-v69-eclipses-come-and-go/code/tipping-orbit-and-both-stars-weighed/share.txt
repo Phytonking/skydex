@@ -1,0 +1,10 @@
+('real', 94, 'mean') period 94.21 wobble 1.10 min, predicted swing 15.3 km/s | share seen 0.21 | chi2 by share {-2.0: 115.3, -1.5: 75.3, -1.0: 41.0, -0.5: 13.7, 0.0: 0.0, 0.5: 1.1, 1.0: 5.7, 1.5: 19.5, 2.0: 48.0, 2.5: 84.7} | chi2(1)-chi2(0) 5.7
+('real', 94, 'QLP') period 94.40 wobble 1.25 min, predicted swing 17.3 km/s | share seen 0.19 | chi2 by share {-2.0: 94.7, -1.5: 67.8, -1.0: 34.4, -0.5: 9.8, 0.0: 0.0, 0.5: 1.2, 1.0: 8.7, 1.5: 3.3, 2.0: 9.0, 2.5: 30.8} | chi2(1)-chi2(0) 8.7
+('real', 94, 'pixels') period 94.11 wobble 0.96 min, predicted swing 13.4 km/s | share seen 0.26 | chi2 by share {-2.0: 103.1, -1.5: 52.4, -1.0: 34.9, -0.5: 13.3, 0.0: 0.1, 0.5: 0.0, 1.0: 6.9, 1.5: 22.2, 2.0: 53.2, 2.5: 78.6} | chi2(1)-chi2(0) 6.8
+('real', 189, 'mean') period 190.10 wobble 1.58 min, predicted swing 10.9 km/s | share seen -0.29 | chi2 by share {-2.0: 47.3, -1.5: 29.6, -1.0: 15.2, -0.5: 0.0, 0.0: 1.3, 0.5: 5.5, 1.0: 21.0, 1.5: 47.3, 2.0: 79.0, 2.5: 115.7} | chi2(1)-chi2(0) 19.7
+('real', 189, 'QLP') period 189.47 wobble 1.84 min, predicted swing 12.7 km/s | share seen -0.11 | chi2 by share {-2.0: 62.7, -1.5: 36.7, -1.0: 21.2, -0.5: 1.5, 0.0: 0.0, 0.5: 3.9, 1.0: 26.0, 1.5: 68.1, 2.0: 116.9, 2.5: 143.3} | chi2(1)-chi2(0) 26.0
+('real', 189, 'pixels') period 190.89 wobble 1.32 min, predicted swing 9.1 km/s | share seen -0.38 | chi2 by share {-2.0: 35.0, -1.5: 21.3, -1.0: 10.1, -0.5: 0.0, 0.0: 3.6, 0.5: 9.9, 1.0: 19.4, 1.5: 39.9, 2.0: 58.2, 2.5: 75.9} | chi2(1)-chi2(0) 15.8
+94 made-up, truth: light | share found median 0.66, middle 68% 0.14 to 1.28, all -0.39 to 1.76 | chi2(1)-chi2(0) median -13.5, lowest -127.0 highest 90.7 sets 40
+94 made-up, truth: none | share found median 0.04, middle 68% -0.22 to 0.39, all -0.55 to 0.65 | chi2(1)-chi2(0) median 53.2, lowest -19.8 highest 123.4 sets 40
+189 made-up, truth: light | share found median 0.96, middle 68% 0.72 to 1.25, all 0.43 to 2.22 | chi2(1)-chi2(0) median -39.3, lowest -106.6 highest 7.4 sets 40
+189 made-up, truth: none | share found median -0.01, middle 68% -0.34 to 0.26, all -0.74 to 0.93 | chi2(1)-chi2(0) median 43.9, lowest -54.7 highest 82.7 sets 40
