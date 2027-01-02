@@ -16248,6 +16248,10 @@
       "at": "2026-12-28T10:41:40Z",
       "sha": "636c7ac"
     },
+    "tic-32000625-triple": {
+      "at": "2027-01-02T19:43:35Z",
+      "sha": "c4d70d6"
+    },
     "tic-321043595-eclipses": {
       "at": "2026-12-10T21:36:30Z",
       "sha": "58ca511"
@@ -22078,6 +22082,10 @@
       "at": "2027-01-02T13:27:04Z",
       "sha": "c5ee48a"
     },
+    "glass-ib-visible-1905-1952/in-view-again-in-1965": {
+      "at": "2027-01-02T19:43:57Z",
+      "sha": "ea0c331"
+    },
     "gonggong-system-mass/own-hubble-measurement-confirms-the-higher-mass": {
       "at": "2027-01-01T11:23:26Z",
       "sha": "9c1711d"
@@ -25034,6 +25042,10 @@
       "at": "2026-12-13T06:14:05Z",
       "sha": "fbefe54"
     },
+    "two-long-eclipses-in-cygnus/both-stars-eclipsed-in-2011": {
+      "at": "2027-01-02T19:44:20Z",
+      "sha": "666f6f4"
+    },
     "two-more-gaia-dr4-sb2-tess-eclipsers/tic-33065877-orbit-turns-as-relativity-predicts": {
       "at": "2026-12-28T02:20:50Z",
       "sha": "7f1fdc7"
@@ -26511,6 +26523,9 @@
     ],
     "gct0098/decam-precovery-2014-2019": [
       "findings/followups/gct0098/assets/decam-precovery-2014-2019/gct0098_precovery.png"
+    ],
+    "glass-ib-visible-1905-1952/in-view-again-in-1965": [
+      "findings/followups/glass-ib-visible-1905-1952/assets/in-view-again-in-1965/two-photographs.webp"
     ],
     "grb-230309a-tess-optical/grb-230309a-flare-templates": [
       "findings/followups/grb-230309a-tess-optical/assets/grb-230309a-flare-templates/aperture.webp",
@@ -34206,7 +34221,11 @@
     "6963": "/vlti-gravity-gaia-dr4-calibrator-audit#followup-supplementary-dr4-solutions",
     "6964": "/gaia-dr3-sb-tess-eleven-variables#followup-dr4-inner-and-outer-orbits",
     "6965": "/swift-lsxps-summer-time",
-    "6966": "/tyc-4226-807-1-heavy-white-dwarf"
+    "6966": "/tyc-4226-807-1-heavy-white-dwarf",
+    "6967": "/a1p008-subaru-2008",
+    "6968": "/tic-32000625-triple",
+    "6969": "/glass-ib-visible-1905-1952#followup-in-view-again-in-1965",
+    "6970": "/two-long-eclipses-in-cygnus#followup-both-stars-eclipsed-in-2011"
   },
   "verifications": {
     "jws059": [
