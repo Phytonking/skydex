@@ -1416,6 +1416,10 @@
       "at": "2026-12-29T23:05:49Z",
       "sha": "8967b15"
     },
+    "cosmos-web-vanished-high-z-galaxies": {
+      "at": "2027-01-02T19:45:56Z",
+      "sha": "1527ced"
+    },
     "cosmos2025-665004": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
@@ -34225,7 +34229,8 @@
     "6967": "/a1p008-subaru-2008",
     "6968": "/tic-32000625-triple",
     "6969": "/glass-ib-visible-1905-1952#followup-in-view-again-in-1965",
-    "6970": "/two-long-eclipses-in-cygnus#followup-both-stars-eclipsed-in-2011"
+    "6970": "/two-long-eclipses-in-cygnus#followup-both-stars-eclipsed-in-2011",
+    "6971": "/cosmos-web-vanished-high-z-galaxies"
   },
   "verifications": {
     "jws059": [
