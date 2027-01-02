@@ -1,0 +1,19 @@
+quantity,data,p2.5,p16,p50,p84,p97.5
+period_yr,Gaia and Hubble,11.86,13.66,19.37,29.28,45.4
+period_yr,with 2009-2013 ground motion,19.82,22.19,25.76,31.03,39.68
+eccentricity,Gaia and Hubble,0.17,0.23,0.41,0.74,0.9
+eccentricity,with 2009-2013 ground motion,0.17,0.2,0.25,0.31,0.38
+periastron_yr,Gaia and Hubble,6.85,8.06,12.15,22.78,42.3
+periastron_yr,with 2009-2013 ground motion,12.2,14.48,18.28,24.9,35.43
+semi_major_axis_au,Gaia and Hubble,3.04,3.23,3.74,4.76,6.34
+semi_major_axis_au,with 2009-2013 ground motion,3.65,3.94,4.34,4.92,5.78
+inclination_deg,Gaia and Hubble,109.1,111.71,116.17,123.02,128.09
+inclination_deg,with 2009-2013 ground motion,109.62,111.24,112.93,114.76,116.8
+total_mass_MJ,Gaia and Hubble,118.92,127.19,138.38,178.22,423.38
+total_mass_MJ,with 2009-2013 ground motion,115.82,122.28,129.89,137.19,145.14
+mass_B_MJ,Gaia and Hubble,59.03,61.25,65.42,85.54,203.74
+mass_B_MJ,with 2009-2013 ground motion,59.04,60.8,63.07,65.58,68.33
+mass_A_MJ,Gaia and Hubble,57.83,64.75,73.2,93.61,218.18
+mass_A_MJ,with 2009-2013 ground motion,54.12,60.1,66.71,72.91,79.19
+parallax_mas,Gaia and Hubble,92.05,92.22,92.4,92.57,92.74
+parallax_mas,with 2009-2013 ground motion,92.06,92.23,92.4,92.57,92.75

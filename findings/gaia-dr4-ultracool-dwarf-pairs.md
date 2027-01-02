@@ -121,7 +121,7 @@ known_check:
   - "Titles of papers that SIMBAD links to each named star; arXiv searches on ultracool binaries"
   - "Vrijmoet et al. 2020, Dieterich et al. 2014, Bardalez Gagliuffi et al. 2014 and Deacon et al. 2017"
   - "Gaia DR4 table nss_resolved_pair; the GitHub project phillippro/Gaia-DR4; all Skydex files by Gaia number"
-  - "Not checked: ADS full text and observatory archives"
+  - "Not checked: ADS full text and the ESO archive"
   result: "None of the 21 was found as a resolved pair. Dieterich et al. (2014, arXiv:1312.1736) inferred the companion of DENIS J1454-6604 from its wobble. 6 further pairs are in phillippro/Gaia-DR4 and are not claimed."
 reported_to: not yet
 viewer: data-plot
@@ -193,7 +193,7 @@ BP and RP take in the light of both stars, while G is measured for each. The ext
 
 Names without a catalogue use the DR4 position. All values are in `pairs.csv`.
 
-**DENIS J1454-6604.** Dieterich et al. (2014) followed this L3.5 dwarf for four years and saw it wobble. They wrote that one sharp image of both objects, together with the full wobble, would give the two masses. DR4 lists the second object 0.41 arcsec away at position angle 122 degrees and 2.2 magnitudes fainter in G. For a total of about 0.15 Suns, an orbit of that size takes roughly 24 years. Gaia flags the second object's astrometry as unreliable. Its parallax is 89.8 ± 1.3 mas, against 93.36 ± 0.16 mas for the brighter one.
+**DENIS J1454-6604.** Dieterich et al. (2014) followed this L3.5 dwarf for four years and saw it wobble. They wrote that one sharp image of both objects, together with the full wobble, would give the two masses. DR4 lists the second object 0.41 arcsec away at position angle 122 degrees and 2.2 magnitudes fainter in G. For a total of about 0.15 Suns, an orbit of that size takes roughly 24 years. Gaia flags the second object's astrometry as unreliable. Its parallax is 89.8 ± 1.3 mas, against 93.36 ± 0.16 mas for the brighter one. Update, same day: public Hubble images from December 2014 (program 13724, PI Todd Henry) show both objects, so this pair is confirmed. Masses are in the finding `denis-j1454-6604-brown-dwarf-masses`.
 
 **DENIS J1347-7610.** This L0 dwarf at 30 pc is a known companion of the star UCAC4 070-020389, 17 arcsec away. DR4 shows two nearly equal objects 0.35 arcsec apart (about 10 au).
 
@@ -207,4 +207,4 @@ Names without a catalogue use the DR4 position. All values are in `pairs.csv`.
 - The list is not complete: each star needs a parallax ten times its error.
 
 ## What would settle it
-One adaptive optics image of DENIS J1454-6604 would confirm the pair. With the wobble data from 2009 onward, it could lead to masses for both objects.
+Sharp images, as now found for DENIS J1454-6604. We searched the Hubble and Keck NIRC2 archives for all 54 pairs in `pairs.csv`. Only that one and 2MASSI J1743348+584411 have Hubble images.
